@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 664" width="720" height="664" role="img">
+<title>Bunkering without a spill</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="664" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="664" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Bunkering without a spill</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Most spills happen at the fuel dock. Plan it, watch it, finish it.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="204" height="290" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="40" y="118" width="204" height="44" rx="12" fill="#0f766e"/><rect x="40" y="146" width="204" height="16" fill="#0f766e"/>
+<text x="142" y="147" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Before</text>
+<circle cx="60" cy="187" r="3.5" fill="#0f766e"/>
+<text x="70" y="192" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Agree the tank, amount,</text>
+<text x="70" y="212" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">rate and how to stop.</text>
+<circle cx="60" cy="239" r="3.5" fill="#0f766e"/>
+<text x="70" y="244" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Test the stop signal.</text>
+<circle cx="60" cy="271" r="3.5" fill="#0f766e"/>
+<text x="70" y="276" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Work out the room in</text>
+<text x="70" y="296" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">each tank. Set valves.</text>
+<circle cx="60" cy="323" r="3.5" fill="#0f766e"/>
+<text x="70" y="328" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Plug scuppers. Drip trays</text>
+<text x="70" y="348" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">and spill gear ready.</text>
+<circle cx="60" cy="375" r="3.5" fill="#0f766e"/>
+<text x="70" y="380" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">No smoking or hot work.</text>
+<line x1="246" y1="262" x2="256" y2="262" stroke="#52606d" stroke-width="2.5" marker-end="url(#ahg)"/>
+<rect x="258" y="118" width="204" height="290" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="258" y="118" width="204" height="44" rx="12" fill="#ea580c"/><rect x="258" y="146" width="204" height="16" fill="#ea580c"/>
+<text x="360" y="147" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">During</text>
+<circle cx="278" cy="187" r="3.5" fill="#ea580c"/>
+<text x="288" y="192" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Start slow. Check for</text>
+<text x="288" y="212" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">leaks, then speed up.</text>
+<circle cx="278" cy="239" r="3.5" fill="#ea580c"/>
+<text x="288" y="244" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Watch the level and</text>
+<text x="288" y="264" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">the tank vent.</text>
+<circle cx="278" cy="291" r="3.5" fill="#ea580c"/>
+<text x="288" y="296" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stay at the valves.</text>
+<circle cx="278" cy="323" r="3.5" fill="#ea580c"/>
+<text x="288" y="328" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Slow down near full.</text>
+<circle cx="278" cy="355" r="3.5" fill="#ea580c"/>
+<text x="288" y="360" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stop well before full:</text>
+<text x="288" y="380" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">leave room to expand.</text>
+<line x1="464" y1="262" x2="474" y2="262" stroke="#52606d" stroke-width="2.5" marker-end="url(#ahg)"/>
+<rect x="476" y="118" width="204" height="290" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="476" y="118" width="204" height="44" rx="12" fill="#2563eb"/><rect x="476" y="146" width="204" height="16" fill="#2563eb"/>
+<text x="578" y="147" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">After</text>
+<circle cx="496" cy="187" r="3.5" fill="#2563eb"/>
+<text x="506" y="192" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Close the valves.</text>
+<circle cx="496" cy="219" r="3.5" fill="#2563eb"/>
+<text x="506" y="224" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Drain the hose into a</text>
+<text x="506" y="244" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">container. Cap the fill.</text>
+<circle cx="496" cy="271" r="3.5" fill="#2563eb"/>
+<text x="506" y="276" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Sound the tanks.</text>
+<circle cx="496" cy="303" r="3.5" fill="#2563eb"/>
+<text x="506" y="308" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Record what you got.</text>
+<circle cx="496" cy="335" r="3.5" fill="#2563eb"/>
+<text x="506" y="340" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Check the bilge</text>
+<text x="506" y="360" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">for leaks.</text>
+<text x="40" y="446" font-size="19" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">If it spills anyway</text>
+<rect x="40.0" y="462" width="204.0" height="110" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="490" r="14" fill="#dc2626"/>
+<text x="66.0" y="496" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="496" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Stop the source</text>
+<text x="58.0" y="526" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stop the pump, close</text>
+<text x="58.0" y="546" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">the valve. Alarm.</text>
+<rect x="258.0" y="462" width="204.0" height="110" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="490" r="14" fill="#dc2626"/>
+<text x="284.0" y="496" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306.0" y="496" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Contain it</text>
+<text x="276.0" y="526" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Pads and boom. Keep it</text>
+<text x="276.0" y="546" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">on deck or in the tray.</text>
+<rect x="476.0" y="462" width="204.0" height="110" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="490" r="14" fill="#dc2626"/>
+<text x="502.0" y="496" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="524.0" y="496" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tell the master</text>
+<text x="494.0" y="526" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Who reports it right</text>
+<text x="494.0" y="546" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">away to the Coast Guard.</text>
+<text x="40" y="610" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">No detergent or dispersant unless an authority says so. Record it all.</text>
+<text x="360" y="646" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

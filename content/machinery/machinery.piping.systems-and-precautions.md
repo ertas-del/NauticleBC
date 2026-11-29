@@ -21,6 +21,10 @@ key_facts:
   - "Pressure gauges read above atmospheric pressure. Vacuum gauges read below atmospheric and belong on pump suctions."
   - "Steel pipes carrying hot liquid expand. Water hammer is a shock from a sudden change in flow. Open and close valves slowly."
   - "A cross connection can let one liquid flow into the wrong system. Check the valve line-up every time."
+figures:
+  - id: svmo-bilge-system
+    caption: "The bilge system"
+    alt: "A hull divided into a fore hold, an engine room and an aft space. Each has a suction pipe ending in a strum box, with a non-return valve, joining a manifold to the bilge pump. The pump discharges overboard through the hull side with an overboard non-return valve. A float switch and high bilge alarm sit in the engine room. A warning says oily bilge water must never be pumped overboard."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -32,6 +36,8 @@ ballast systems, fuel and lubricating oil systems, valves, drains, traps and oth
 precautions for ==pipe expansion, water hammer, cross connections, venting and overflow, and routine pumping==.
 
 ## Bilge system
+
+{{figure:svmo-bilge-system}}
 
 The bilge system removes water that collects in the lowest parts of the vessel.
 

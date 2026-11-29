@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img">
+<title>Launching and boarding a liferaft</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="640" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="640" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Launching and boarding a liferaft</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Painter fast first. Board dry if you can.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40.0" y="118" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="146" r="14" fill="#ea580c"/>
+<text x="66.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Painter made fast</text>
+<text x="58.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Check the painter is tied</text>
+<text x="58.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">to the vessel first.</text>
+<rect x="367.0" y="118" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="146" r="14" fill="#ea580c"/>
+<text x="393.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="415.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Throw and inflate</text>
+<text x="385.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Over the side, clear of</text>
+<text x="385.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">obstructions. Pull the painter.</text>
+<rect x="40.0" y="236" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="264" r="14" fill="#ea580c"/>
+<text x="66.0" y="270" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="88.0" y="270" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Board dry</text>
+<text x="58.0" y="300" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Step in from the vessel if you</text>
+<text x="58.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">can. Ramp or ladder if not.</text>
+<rect x="367.0" y="236" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="264" r="14" fill="#ea580c"/>
+<text x="393.0" y="270" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4</text>
+<text x="415.0" y="270" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Cut and clear</text>
+<text x="385.0" y="300" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Cut the painter when ordered.</text>
+<text x="385.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Get clear of the vessel.</text>
+<rect x="40.0" y="354" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="382" r="14" fill="#ea580c"/>
+<text x="66.0" y="388" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">5</text>
+<text x="88.0" y="388" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Close up</text>
+<text x="58.0" y="418" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Close the canopy, take roll,</text>
+<text x="58.0" y="438" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">stream the sea anchor.</text>
+<rect x="367.0" y="354" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="382" r="14" fill="#ea580c"/>
+<text x="393.0" y="388" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">6</text>
+<text x="415.0" y="388" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Be found</text>
+<text x="385.0" y="418" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">EPIRB on, flares ready,</text>
+<text x="385.0" y="438" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">look for survivors.</text>
+<rect x="40" y="476" width="640" height="80" rx="12" fill="#e6f4f1"/>
+<text x="60" y="508" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Before you sail: know where the raft is, how it releases,</text>
+<text x="60" y="532" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">and your job on the station bill.</text>
+<text x="360" y="592" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

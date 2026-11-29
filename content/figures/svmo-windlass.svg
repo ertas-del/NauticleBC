@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 690" width="720" height="690" role="img">
+<title>Windlass and anchor chain</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="690" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="690" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Windlass and anchor chain</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">The gypsy grips the chain. Brake and stopper hold it, not the motor.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="330" rx="12" fill="#ffffff" filter="url(#s)"/>
+<path d="M60,250 L560,250 L640,200" fill="none" stroke="#52606d" stroke-width="4"/>
+<path d="M560,250 L600,420" fill="none" stroke="#52606d" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="170" y="196" width="70" height="46" rx="6" fill="#94a3b8" stroke="#334e68" stroke-width="2"/>
+<rect x="240" y="212" width="40" height="14" fill="#64748b"/>
+<circle cx="310" cy="216" r="30" fill="#ffffff" stroke="#334e68" stroke-width="3"/>
+<circle cx="334.0" cy="216.0" r="4" fill="#334e68"/>
+<circle cx="327.0" cy="233.0" r="4" fill="#334e68"/>
+<circle cx="310.0" cy="240.0" r="4" fill="#334e68"/>
+<circle cx="293.0" cy="233.0" r="4" fill="#334e68"/>
+<circle cx="286.0" cy="216.0" r="4" fill="#334e68"/>
+<circle cx="293.0" cy="199.0" r="4" fill="#334e68"/>
+<circle cx="310.0" cy="192.0" r="4" fill="#334e68"/>
+<circle cx="327.0" cy="199.0" r="4" fill="#334e68"/>
+<path d="M286,240 A34,34 0 0 0 334,240" fill="none" stroke="#dc2626" stroke-width="6"/>
+<line x1="310" y1="246" x2="310" y2="250" stroke="#334e68" stroke-width="3"/>
+<path d="M330,190 Q420,186 440,232 L520,240 L560,250" fill="none" stroke="#475569" stroke-width="5" stroke-dasharray="7 4"/>
+<rect x="430" y="230" width="34" height="20" rx="3" fill="#0f766e"/>
+<path d="M300,246 L300,330" fill="none" stroke="#475569" stroke-width="5" stroke-dasharray="7 4"/>
+<rect x="262" y="330" width="80" height="60" rx="6" fill="#e2e8f0" stroke="#334e68" stroke-width="2"/>
+<path d="M600,420 l-16,-20 M600,420 l16,-20 M600,420 l0,-30" stroke="#334e68" stroke-width="4" fill="none"/>
+<text x="205" y="186" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Motor</text>
+<text x="310" y="172" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Gypsy (wildcat)</text>
+<text x="262" y="304" font-size="15" text-anchor="end" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Brake</text>
+<line x1="292" y1="246" x2="266" y2="292" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="470" y="284" font-size="15" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Chain stopper</text>
+<text x="302" y="416" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Chain locker</text>
+<text x="620" y="196" font-size="15" text-anchor="end" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Hawse</text>
+<text x="640" y="432" font-size="15" text-anchor="end" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Anchor</text>
+<text x="70" y="240" font-size="13.5" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Deck</text>
+<rect x="40.0" y="466" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="494" r="14" fill="#102a43"/>
+<text x="66.0" y="500" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="500" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Let go</text>
+<text x="58.0" y="530" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Lower the anchor until</text>
+<text x="58.0" y="550" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">it touches bottom.</text>
+<rect x="258.0" y="466" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="494" r="14" fill="#102a43"/>
+<text x="284.0" y="500" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306.0" y="500" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Pay out</text>
+<text x="276.0" y="530" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Ease out chain as the</text>
+<text x="276.0" y="550" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">vessel backs away.</text>
+<rect x="476.0" y="466" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="494" r="14" fill="#102a43"/>
+<text x="502.0" y="500" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="524.0" y="500" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Brake, then stopper</text>
+<text x="494.0" y="530" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Brake on. Stopper on.</text>
+<text x="494.0" y="550" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Take the load off.</text>
+<text x="40" y="610" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Heave in while the vessel drives slowly up to the anchor.</text>
+<text x="40" y="634" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Hauling her up against wind or current from a distance overloads the windlass.</text>
+<text x="360" y="668" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

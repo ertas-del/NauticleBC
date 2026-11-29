@@ -23,6 +23,10 @@ key_facts:
   - "A confined space with a poor atmosphere can kill within breaths. Never enter to rescue someone without breathing apparatus and a plan."
   - "Treat electrical equipment as live until isolated and proved dead. Never use water near it."
   - "Report every injury, near miss and hazard to the master or supervisor."
+figures:
+  - id: svmo-lockout
+    caption: "Lockout and tag-out"
+    alt: "Six numbered steps: tell the master and anyone affected; isolate by stopping the machine, opening the breaker, shutting valves and taking the start key; put your lock and a named tag on the isolator; release stored energy such as hydraulic and air pressure and heat; test that it cannot start; when finished, replace guards, remove your lock and tell everyone before restoring power. Only the person who placed the lock removes it."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -69,6 +73,8 @@ PPE is the last line of defence. It does not replace removing the hazard, but yo
 | Rotating shafts and belts | Close-fitting clothing. No loose sleeves, jewellery or dangling lanyards. Tie back long hair. |
 
 ## Lockout and tag-out
+
+{{figure:svmo-lockout}}
 
 Many injuries happen when a machine that was "off" starts. Before working on any machine that could move, start or
 release stored energy:

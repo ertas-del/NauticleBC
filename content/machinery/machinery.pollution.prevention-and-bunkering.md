@@ -23,6 +23,10 @@ key_facts:
   - "An oil record book records oil transfers, bunkering and bilge discharges where regulations require one."
   - "Plastic must never be thrown overboard. Garbage and sewage discharge is limited by regulation. When in doubt keep it on board."
   - "Do not use detergent or dispersant on a spill unless authorised. It spreads the harm and hides the evidence."
+figures:
+  - id: svmo-bunkering
+    caption: "Bunkering: before, during and after"
+    alt: "Three columns. Before: agree the tank, amount, rate and how to stop, test the stop signal, work out the room in each tank and set valves, plug scuppers with drip trays and spill gear ready, no smoking or hot work. During: start slow, watch the level and vent, stay at the valves, stop well before full. After: close valves, drain the hose, sound the tanks, record, check the bilge. If it spills: stop the source, contain it, tell the master who reports it."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -71,6 +75,8 @@ allowed to discharge or can pump out ashore.
 - Keep a log of bunkering and transfers. A good record helps you show you did the right thing.
 
 ## Bunkering without a spill
+
+{{figure:svmo-bunkering}}
 
 Most spills happen at the fuel dock, not at sea. Treat bunkering as a planned job.
 

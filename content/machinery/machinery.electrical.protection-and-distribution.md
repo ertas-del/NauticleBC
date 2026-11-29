@@ -21,6 +21,10 @@ key_facts:
   - "A generator or alternator turns mechanical energy into electrical energy. A motor does the reverse."
   - "Paralleling means connecting two generators to the same bus so they share the load and one can be taken off without a blackout."
   - "A blackout is the total loss of main electrical power. The emergency bus is supplied from the emergency generator or batteries."
+figures:
+  - id: svmo-earth-lamps
+    caption: "Earth lamps"
+    alt: "Two circuits, each with line 1, line 2 and two lamps wired from each line to the hull. With no fault, both lamps glow the same. With an earth fault on line 2, the lamp on line 2 goes dark and the lamp on line 1 glows bright. To find the fault, switch circuits off one at a time until the lamps glow evenly again."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -47,6 +51,8 @@ breakers need to cool for a short time before they will reset. ==Do not keep res
 a warning that something is wrong. Find and fix the cause first.
 
 ## Earth faults and earth lamps
+
+{{figure:svmo-earth-lamps}}
 
 An ==earth fault== (or ground fault) occurs when a live conductor touches the hull or a metal frame. On larger vessels
 the distribution system is ==insulated== from the hull so that one earth fault does not stop the supply, but you must

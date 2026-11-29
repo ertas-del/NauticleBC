@@ -21,6 +21,10 @@ key_facts:
   - "Galvanic corrosion happens when two different metals touch in an electrolyte such as seawater. The less noble metal wastes away."
   - "A sacrificial zinc anode is bolted on so that it corrodes instead of the shaft, propeller or hull. Replace it when it is mostly gone."
   - "Dezincification is zinc leaching out of brass in seawater, leaving weak, porous copper. Bronze is preferred for seawater fittings."
+figures:
+  - id: svmo-galvanic
+    caption: "Galvanic corrosion and the zinc anode"
+    alt: "A scale from less noble to more noble: zinc, aluminium, steel, brass and bronze, then stainless steel and propeller bronze. The less noble metal is eaten first. Below, a shaft leaves the hull with a zinc anode on it next to a bronze propeller; the zinc wastes away so the propeller, shaft and rudder do not. Check anodes at every haul-out, replace them when mostly gone, and never paint them."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -93,6 +97,8 @@ for hoses, gaskets, seals and some fittings. They age, harden and crack with hea
 part of your rounds.
 
 ## Galvanic corrosion and sacrificial anodes
+
+{{figure:svmo-galvanic}}
 
 Seawater conducts electricity. If two different metals touch (or are joined by a wire) while both are wet with
 seawater, they behave like a weak battery and one of them wastes away. This is ==galvanic corrosion==. The metal that is

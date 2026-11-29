@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 622" width="720" height="622" role="img">
+<title>The bilge system</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="622" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="622" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">The bilge system</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Every compartment has its own suction. Non-return valves stop water running back.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="370" rx="12" fill="#ffffff" filter="url(#s)"/>
+<path d="M60,170 L660,170 L660,330 Q640,380 600,384 L120,384 Q80,380 60,330 Z" fill="#f8fafc" stroke="#52606d" stroke-width="3"/>
+<line x1="260" y1="170" x2="260" y2="384" stroke="#52606d" stroke-width="3"/>
+<line x1="460" y1="170" x2="460" y2="384" stroke="#52606d" stroke-width="3"/>
+<text x="160" y="196" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Fore hold</text>
+<text x="360" y="196" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Engine room</text>
+<text x="560" y="196" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Aft space</text>
+<rect x="80" y="364" width="160" height="14" fill="#bfe3f0"/>
+<rect x="280" y="364" width="160" height="14" fill="#bfe3f0"/>
+<rect x="480" y="364" width="160" height="14" fill="#bfe3f0"/>
+<line x1="160" y1="368" x2="160" y2="280" stroke="#334e68" stroke-width="4"/>
+<rect x="148" y="360" width="24" height="16" rx="3" fill="#ffffff" stroke="#334e68" stroke-width="2" stroke-dasharray="3 2"/>
+<polygon points="151,318 169,318 160,332" fill="#ea580c"/>
+<line x1="360" y1="368" x2="360" y2="280" stroke="#334e68" stroke-width="4"/>
+<rect x="348" y="360" width="24" height="16" rx="3" fill="#ffffff" stroke="#334e68" stroke-width="2" stroke-dasharray="3 2"/>
+<polygon points="351,318 369,318 360,332" fill="#ea580c"/>
+<line x1="560" y1="368" x2="560" y2="280" stroke="#334e68" stroke-width="4"/>
+<rect x="548" y="360" width="24" height="16" rx="3" fill="#ffffff" stroke="#334e68" stroke-width="2" stroke-dasharray="3 2"/>
+<polygon points="551,318 569,318 560,332" fill="#ea580c"/>
+<line x1="160" y1="280" x2="560" y2="280" stroke="#334e68" stroke-width="4"/>
+<line x1="420" y1="280" x2="420" y2="260" stroke="#334e68" stroke-width="4"/>
+<path d="M436,244 L664,244" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#ah)"/>
+<circle cx="420" cy="244" r="16" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="420" y="250" font-size="16" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">P</text>
+<polygon points="594,235 594,253 608,244" fill="#ea580c"/>
+<line x1="320" y1="336" x2="320" y2="360" stroke="#334e68" stroke-width="2"/><circle cx="320" cy="364" r="6" fill="#fde68a" stroke="#334e68" stroke-width="2"/>
+<text x="104" y="418" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Strum box</text>
+<line x1="148" y1="376" x2="116" y2="404" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="174" y="324" font-size="13.5" text-anchor="start" fill="#ea580c" font-weight="bold" font-family="Liberation Sans">Non-return</text>
+<text x="174" y="340" font-size="13.5" text-anchor="start" fill="#ea580c" font-weight="bold" font-family="Liberation Sans">valve</text>
+<text x="400" y="236" font-size="14" text-anchor="end" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Bilge pump</text>
+<text x="340" y="418" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Float switch and high bilge alarm</text>
+<line x1="322" y1="372" x2="336" y2="404" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="650" y="234" font-size="14" text-anchor="end" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Overboard</text>
+<text x="601" y="268" font-size="12.5" text-anchor="middle" fill="#ea580c" font-family="Liberation Sans">non-return</text>
+<text x="360" y="450" font-size="14.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Each suction has a strainer and a non-return valve, so one flooded</text>
+<text x="360" y="470" font-size="14.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">compartment can&#x27;t flood another through the pipes.</text>
+<rect x="40" y="504" width="640" height="72" rx="12" fill="#fdf0ee" stroke="#f2c5bf" stroke-width="2"/>
+<text x="60" y="534" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Oily bilge water must never be pumped overboard.</text>
+<text x="60" y="558" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">It is a pollution offence. Keep the bilge clean.</text>
+<text x="360" y="600" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

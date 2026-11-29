@@ -22,6 +22,10 @@ key_facts:
   - "High coolant temperature: reduce load, tell the master, then check coolant level, the sea water strainer, belt or impeller and thermostat. Never open a hot pressure cap."
   - "A crankcase explosion happens when oil mist ignites. Stop the engine and do not open the crankcase until it has cooled, because fresh air can cause a second explosion."
   - "Running hours are recorded so that servicing is done on time."
+figures:
+  - id: svmo-exhaust-smoke
+    caption: "Exhaust smoke colours and causes"
+    alt: "Four exhaust stacks. Clear or light grey smoke is normal. Black smoke is too much fuel for the air: overload or a fouled propeller, a dirty air filter or bad injectors. Blue smoke is lube oil burning: worn rings or valve guides, an overfull sump or a turbo seal. White smoke once warm is water in the cylinders, such as a failed head gasket, or unburnt fuel. A note says a little white smoke on a cold start that clears is normal."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -70,6 +74,8 @@ Record ==running hours==. They tell you when the oil, filters and other services
 problems early.
 
 ## Exhaust smoke
+
+{{figure:svmo-exhaust-smoke}}
 
 | Colour | Usual cause |
 |---|---|

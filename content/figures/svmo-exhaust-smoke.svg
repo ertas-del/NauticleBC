@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 604" width="720" height="604" role="img">
+<title>What the exhaust smoke tells you</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="604" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="604" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">What the exhaust smoke tells you</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Light grey or almost clear is normal. The colour points to the cause.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="148" height="384" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="102" y="268" width="24" height="56" fill="#52606d"/><rect x="98" y="262" width="32" height="10" rx="2" fill="#334e68"/>
+<circle cx="114" cy="240" r="20" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2" opacity="0.92"/>
+<circle cx="100" cy="212" r="22" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2" opacity="0.92"/>
+<circle cx="126" cy="186" r="24" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2" opacity="0.92"/>
+<circle cx="110" cy="160" r="18" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2" opacity="0.92"/>
+<text x="114" y="354" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Clear or light grey</text>
+<text x="114" y="382" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Normal.</text>
+<rect x="202" y="118" width="148" height="384" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="264" y="268" width="24" height="56" fill="#52606d"/><rect x="260" y="262" width="32" height="10" rx="2" fill="#334e68"/>
+<circle cx="276" cy="240" r="20" fill="#1f2933" stroke="#111827" stroke-width="2" opacity="0.92"/>
+<circle cx="262" cy="212" r="22" fill="#1f2933" stroke="#111827" stroke-width="2" opacity="0.92"/>
+<circle cx="288" cy="186" r="24" fill="#1f2933" stroke="#111827" stroke-width="2" opacity="0.92"/>
+<circle cx="272" cy="160" r="18" fill="#1f2933" stroke="#111827" stroke-width="2" opacity="0.92"/>
+<text x="276" y="354" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Black</text>
+<text x="276" y="382" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Too much fuel for</text>
+<text x="276" y="402" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">the air: overload or</text>
+<text x="276" y="422" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">fouled propeller,</text>
+<text x="276" y="442" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">dirty air filter,</text>
+<text x="276" y="462" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">bad injectors.</text>
+<rect x="364" y="118" width="148" height="384" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="426" y="268" width="24" height="56" fill="#52606d"/><rect x="422" y="262" width="32" height="10" rx="2" fill="#334e68"/>
+<circle cx="438" cy="240" r="20" fill="#6b8fc9" stroke="#3b5f9e" stroke-width="2" opacity="0.92"/>
+<circle cx="424" cy="212" r="22" fill="#6b8fc9" stroke="#3b5f9e" stroke-width="2" opacity="0.92"/>
+<circle cx="450" cy="186" r="24" fill="#6b8fc9" stroke="#3b5f9e" stroke-width="2" opacity="0.92"/>
+<circle cx="434" cy="160" r="18" fill="#6b8fc9" stroke="#3b5f9e" stroke-width="2" opacity="0.92"/>
+<text x="438" y="354" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Blue</text>
+<text x="438" y="382" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Burning lube oil:</text>
+<text x="438" y="402" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">worn rings or valve</text>
+<text x="438" y="422" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">guides, sump overfull,</text>
+<text x="438" y="442" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">turbo seal.</text>
+<rect x="526" y="118" width="148" height="384" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="588" y="268" width="24" height="56" fill="#52606d"/><rect x="584" y="262" width="32" height="10" rx="2" fill="#334e68"/>
+<circle cx="600" cy="240" r="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" opacity="0.92"/>
+<circle cx="586" cy="212" r="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" opacity="0.92"/>
+<circle cx="612" cy="186" r="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" opacity="0.92"/>
+<circle cx="596" cy="160" r="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" opacity="0.92"/>
+<text x="600" y="354" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">White, once warm</text>
+<text x="600" y="382" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Water in the</text>
+<text x="600" y="402" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">cylinders, such as</text>
+<text x="600" y="422" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">a head gasket, or</text>
+<text x="600" y="442" font-size="14" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">unburnt fuel.</text>
+<rect x="40" y="520" width="640" height="50" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="551" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">A little white smoke on a cold start that clears as it warms is normal.</text>
+<text x="360" y="588" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

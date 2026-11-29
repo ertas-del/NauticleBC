@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img">
+<title>Lockout and tag-out</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="640" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="640" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Lockout and tag-out</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">&quot;Off&quot; is not safe. Lock it off, tag it, and prove it before you reach in.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40.0" y="118" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="146" r="14" fill="#dc2626"/>
+<text x="66.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tell</text>
+<text x="58.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">The master or bridge, and</text>
+<text x="58.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">anyone the job affects.</text>
+<rect x="367.0" y="118" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="146" r="14" fill="#dc2626"/>
+<text x="393.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="415.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Isolate</text>
+<text x="385.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stop it, open the breaker, shut</text>
+<text x="385.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">the valves, take the start key.</text>
+<rect x="40.0" y="236" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="264" r="14" fill="#dc2626"/>
+<text x="66.0" y="270" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="88.0" y="270" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Lock and tag</text>
+<text x="58.0" y="300" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Your lock on the isolator, and a</text>
+<text x="58.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">tag with your name and reason.</text>
+<rect x="367.0" y="236" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="264" r="14" fill="#dc2626"/>
+<text x="393.0" y="270" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4</text>
+<text x="415.0" y="270" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Release stored energy</text>
+<text x="385.0" y="300" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Bleed hydraulic and air pressure.</text>
+<text x="385.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Let hot parts cool. Block loads.</text>
+<rect x="40.0" y="354" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="382" r="14" fill="#dc2626"/>
+<text x="66.0" y="388" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">5</text>
+<text x="88.0" y="388" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Test</text>
+<text x="58.0" y="418" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Try the start button. It must</text>
+<text x="58.0" y="438" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">not start before you reach in.</text>
+<rect x="367.0" y="354" width="313.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="393.0" cy="382" r="14" fill="#dc2626"/>
+<text x="393.0" y="388" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">6</text>
+<text x="415.0" y="388" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Finish safely</text>
+<text x="385.0" y="418" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Guards back, your lock off,</text>
+<text x="385.0" y="438" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">tell everyone, then power on.</text>
+<rect x="40" y="476" width="640" height="104" rx="12" fill="#fdf0ee" stroke="#f2c5bf" stroke-width="2"/>
+<rect x="64" y="510" width="40" height="32" rx="5" fill="#b4413a"/><path d="M72,510 v-10 a12,12 0 0 1 24,0 v10" fill="none" stroke="#b4413a" stroke-width="5"/>
+<rect x="112" y="502" width="40" height="52" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="2"/><circle cx="132" cy="512" r="4" fill="#ffffff" stroke="#d97706"/>
+<text x="176" y="518" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Only the person who put the lock on takes it off.</text>
+<text x="176" y="544" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Never rely on a stop button alone.</text>
+<text x="360" y="612" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>
