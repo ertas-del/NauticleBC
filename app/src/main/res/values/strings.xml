@@ -304,7 +304,8 @@
     <string name="today_oral">Oral cards</string>
     <string name="today_oral_unavailable">Not on this ticket</string>
     <string name="tickets_title">Tickets</string>
-    <string name="home_art_desc">Painting of a BC fishing boat punching through big seas under a stormy sky, with a second boat in the distance.</string>
+    <string name="home_art_desc">Painting by John Brillon of a BC fishing boat punching through big seas under a stormy sky, with a second boat in the distance.</string>
+    <string name="home_art_credit">Painting by John Brillon</string>
     <string name="home_hero_title">NauticleBC</string>
     <string name="home_hero_sub">Study for your BC marine tickets</string>
     <string name="home_tickets_heading">Your tickets</string>

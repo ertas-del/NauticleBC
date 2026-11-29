@@ -40,6 +40,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
@@ -236,6 +237,18 @@ private fun HeroBanner() {
                         1f to Color(0xCC07283F),
                     ),
                 ),
+        )
+        Text(
+            stringResource(R.string.home_art_credit),
+            style = MaterialTheme.typography.labelSmall,
+            color = Color(0xE6FFFFFF),
+            modifier = Modifier
+                .align(Alignment.TopEnd)
+                .padding(8.dp)
+                .background(Color(0x66000000), RoundedCornerShape(6.dp))
+                .padding(horizontal = 6.dp, vertical = 2.dp)
+                // The credit is already read out with the picture's description.
+                .clearAndSetSemantics { },
         )
         Column(
             modifier = Modifier
