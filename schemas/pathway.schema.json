@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nauticlebc.local/schemas/pathway.schema.json",
+  "title": "Upgrade pathway",
+  "description": "content/pathways/*.json: what carries over, what must be upgraded and what is new when moving from one ticket to a higher one. Shown in the app as a 'Moving up' notice on the lower ticket. Regulatory, so it cites sources and stays needs_expert_review until a human signs off.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "from": {
+      "$ref": "common.schema.json#/$defs/ticket"
+    },
+    "to": {
+      "$ref": "common.schema.json#/$defs/ticket"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "carry",
+              "upgrade",
+              "new"
+            ],
+            "description": "carry: counts as is. upgrade: you hold a lower level and need a higher one. new: not part of the lower ticket at all."
+          },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 300
+                }
+              },
+              "required": [
+                "name",
+                "detail"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "description": "Extra points such as sea time and how long exam passes stay valid."
+    },
+    "source_ids": {
+      "$ref": "common.schema.json#/$defs/sourceIds"
+    },
+    "review_status": {
+      "$ref": "common.schema.json#/$defs/reviewStatus"
+    },
+    "reviewed_by": {
+      "type": "string"
+    },
+    "reviewed_on": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "id",
+    "from",
+    "to",
+    "title",
+    "summary",
+    "groups",
+    "source_ids",
+    "review_status"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "review_status": {
+        "const": "expert_reviewed"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "reviewed_by",
+      "reviewed_on"
+    ]
+  }
+}
