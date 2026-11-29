@@ -55,6 +55,9 @@ fun TicketScreen(
             modifier = Modifier.fillMaxSize().padding(padding).padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            item(key = "cover") {
+                TicketCoverNotice(ticketId, modifier = Modifier.padding(top = 8.dp))
+            }
             if (modules.isEmpty()) {
                 item {
                     Text(stringResource(R.string.ticket_empty), style = MaterialTheme.typography.bodyLarge)
