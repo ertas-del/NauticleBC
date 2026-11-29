@@ -97,7 +97,10 @@ fun NauticleApp() {
                 onOpenChart = { navController.navigate(Routes.CHARTS) },
                 onOpenOral = { navController.navigate(Routes.oral(ticketId)) },
                 onOpenAlmanac = { navController.navigate(Routes.ALMANAC) },
-                onChangeTicket = { navController.navigate(Routes.TICKETS) },
+                onOpenTicket = {
+                    chooseTicket(it)
+                    navController.navigate(Routes.ticket(it))
+                },
             )
         }
 
