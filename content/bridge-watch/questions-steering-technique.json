@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A ship's head swings to starboard. What happens to the reading at the lubber line of a magnetic compass?",
@@ -28,7 +29,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A new helmsman puts on a lot of rudder, sees the head moving the right way, takes the rudder off, and finds the ship still swinging past the course. What is the main cause?",
@@ -50,7 +52,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are making a 30 degree alteration to starboard. When is the best time to check the swing (\"meet her\")?",
@@ -73,7 +76,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which description fits good steering of a steady course?",
@@ -95,7 +99,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does the rudder angle indicator show?",
@@ -118,7 +123,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel is passing close to another in a narrow channel and the engine is stopped. How is the rudder affected?",
@@ -141,7 +147,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why is steering on a mark or range ahead often better than steering by compass alone when a mark is available?",
@@ -165,7 +172,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are steering toward a range. The front and rear marks, which were in line, now open. What does this tell you?",
@@ -188,7 +196,8 @@
       "lesson_id": "bridge-watch.steering-technique",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Scenario: you are steering toward a range with the rear mark appearing to the left of the front mark. Which statement is most likely to be correct, and what should you do?",

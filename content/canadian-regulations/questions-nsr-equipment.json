@@ -5,7 +5,8 @@
       "id": "canadian-regulations.nsr-equipment.q01",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A tug's radar fails in port the evening before a planned departure, and no repair shop in the port can fix it. Under s. 5 of the Navigation Safety Regulations, 2020, what must the master do?",
@@ -26,7 +27,8 @@
       "id": "canadian-regulations.nsr-equipment.q02",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 7.5 m open boat works only within sight of navigation marks in sheltered water. What does s. 106 require about a standard magnetic compass?",
@@ -47,7 +49,8 @@
       "id": "canadian-regulations.nsr-equipment.q03",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement about compass records is correct for a non-pleasure vessel being inspected?",
@@ -68,7 +71,8 @@
       "id": "canadian-regulations.nsr-equipment.q04",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 220 GT Canadian vessel on a Near Coastal Class 2 voyage that is not an international voyage is not subject to Division 2. Which item is it required to carry because it is 150 GT or more?",
@@ -89,7 +93,8 @@
       "id": "canadian-regulations.nsr-equipment.q05",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 350 GT vessel on a Near Coastal Class 2 voyage is under 500 GT. Besides echo-sounding equipment, which items does s. 110 require?",
@@ -110,7 +115,8 @@
       "id": "canadian-regulations.nsr-equipment.q06",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these vessels must carry AIS Class A under s. 118(1)?",
@@ -131,7 +137,8 @@
       "id": "canadian-regulations.nsr-equipment.q07",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An 11 m non-pleasure vessel carries three passengers on a Near Coastal Class 2 voyage. A crew member says AIS is unnecessary because she is under 20 m. What does s. 118 say?",
@@ -152,7 +159,8 @@
       "id": "canadian-regulations.nsr-equipment.q08",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "When must the AIS be switched on before departure, and for how long must it stay on?",
@@ -173,7 +181,8 @@
       "id": "canadian-regulations.nsr-equipment.q09",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 14 m, 22 GT towboat is on a Near Coastal Class 1 voyage. Which towboat radar and echo sounder fit-out does s. 125 require, and is anything extra needed for an unlimited voyage?",
@@ -194,7 +203,8 @@
       "id": "canadian-regulations.nsr-equipment.q10",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessel must carry two searchlights under s. 121(1)?",
@@ -215,7 +225,8 @@
       "id": "canadian-regulations.nsr-equipment.q11",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 19 m coastal workboat on a Near Coastal Class 2 voyage and a 21 m workboat on the same route are inspected for hand lead lines. Which needs one?",
@@ -236,7 +247,8 @@
       "id": "canadian-regulations.nsr-equipment.q12",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 70 GT passenger-carrying vessel leaves Victoria on a Near Coastal Class 2 voyage and is under 100 GT. Under s. 142, which of these is true about charts and publications?",
@@ -257,7 +269,8 @@
       "id": "canadian-regulations.nsr-equipment.q13",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which sequence is the master's duty before embarking, under ss. 144 to 146?",
@@ -278,7 +291,8 @@
       "id": "canadian-regulations.nsr-equipment.q14",
       "lesson_id": "canadian-regulations.nsr-equipment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Section 106(5) requires a vessel with a magnetic compass to have a means of correcting headings and bearings to true at all times. Which vessel is excepted?",

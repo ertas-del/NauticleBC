@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Under the international Rule 28, what may a vessel constrained by her draught show in addition to her power-driven lights?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What day shape may a vessel constrained by her draught show?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A loaded bulk carrier is berthing in a Canadian harbour on the BC coast. Under the Canadian modification, may she show three all-round red lights in a vertical line to indicate that she is constrained by her draught?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which kind of vessel can be a \"vessel constrained by her draught\" under the Rules?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Outside Canadian waters, your power-driven vessel meets a ship showing three all-round red lights in a vertical line with her masthead lights and sidelights. What do the Rules ask of you?",
@@ -121,7 +126,8 @@
       "lesson_id": "colregs.rule-28.constrained-by-draught",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which word in the international Rule 28 tells you that showing the constrained-by-draught signal is the vessel's choice?",

@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel is using a traffic separation scheme. Where should she be?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You must cross a traffic lane. How should you do it?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are skipper of a 15 metre power vessel travelling along a coast with a traffic separation scheme offshore. There is an inshore traffic zone between the scheme and the shore, and you can safely use the adjacent lane. May you use the inshore traffic zone?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a reason that allows a vessel to enter a separation zone or cross a separation line?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You command a 30 metre power-driven vessel. Under the Canadian addition to Rule 10, what applies to your use of a recommended traffic separation scheme that you could safely use for your passage, and what if you choose not to use it?",
@@ -122,7 +127,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A fishing vessel is trolling in or near a routing system in Canadian waters. Which statement best describes the Canadian provision?",
@@ -145,7 +151,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are on a passage that does not use a traffic separation scheme, but your route passes near one. What does Rule 10 ask of you?",
@@ -168,7 +175,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You need to join a traffic lane partway along its length rather than at its end. How should you join?",
@@ -191,7 +199,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 12 metre sailing vessel is about to sail across a traffic lane in which a large power-driven ship is following the lane. What duty does Rule 10 put on the sailing vessel?",
@@ -214,7 +223,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Two power-driven vessels in the same traffic lane are on courses that create a risk of collision. One says, \"We are both following the lane, so the crossing and overtaking rules do not apply here.\" Which statement is correct?",

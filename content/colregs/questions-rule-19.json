@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Rule 19 applies to which vessels?",
@@ -31,7 +32,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In restricted visibility, what does Rule 19(b) require of a power-driven vessel beyond a safe speed?",
@@ -55,7 +57,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In fog, a radar contact is fine on your starboard bow, closing, with a steady bearing. You decide to alter course. Which alteration does Rule 19(d) tell you to avoid, so far as possible?",
@@ -79,7 +82,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In fog, a radar contact is closing from abaft your starboard beam. If you alter course, which direction should you avoid?",
@@ -103,7 +107,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In fog you hear, apparently forward of your beam, the fog signal of a vessel you cannot see. You have not determined that there is no risk of collision. What does Rule 19(e) require?",
@@ -127,7 +132,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In thick fog, who is the stand-on vessel between two power-driven vessels that detect each other only by radar, one crossing from the other's starboard side?",
@@ -151,7 +157,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In fog you are overtaking a slower vessel that is fine on your port bow, by radar only, and the range is closing. Which statement about Rule 19(d) is correct?",
@@ -175,7 +182,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In fog you hear a fog signal forward of the beam. Your radar plot of the vessel that is sounding it shows she will pass 3 miles off and is opening. When does Rule 19(e) NOT require you to slow to bare steerage way?",

@@ -5,7 +5,8 @@
       "id": "electronic-navigation.plotters-and-integration.q01",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A navigation plotter shows the boat symbol on land but the radar and depth are normal. Which input should you suspect first?",
@@ -27,7 +28,8 @@
       "id": "electronic-navigation.plotters-and-integration.q02",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "ARPA-type target tracking in chart software needs which connections?",
@@ -49,7 +51,8 @@
       "id": "electronic-navigation.plotters-and-integration.q03",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Alarm limits are CPA 0.5 nm and TCPA 10 minutes. A target closes at a relative speed of 12 knots. At about what range does a dangerous-target alarm sound for a target with a CPA of 0.3 nm?",
@@ -71,7 +74,8 @@
       "id": "electronic-navigation.plotters-and-integration.q04",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A radar overlay shows the headland echo 6 degrees away from the charted point at a range of 3.0 nm. About how far is that sideways?",
@@ -93,7 +97,8 @@
       "id": "electronic-navigation.plotters-and-integration.q05",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under NSR s. 129, what must be done when equipment fitted on or after 1 July 2002 offers alternative modes of operation?",
@@ -114,7 +119,8 @@
       "id": "electronic-navigation.plotters-and-integration.q06",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does s. 130 require when a subsystem of an integrated bridge system fails?",
@@ -135,7 +141,8 @@
       "id": "electronic-navigation.plotters-and-integration.q07",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "One part of an integrated navigation system has failed. What does s. 131 say must still be possible?",
@@ -156,7 +163,8 @@
       "id": "electronic-navigation.plotters-and-integration.q08",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "From what size does the NSR require an echo sounder, and on which smaller vessel is it also required?",
@@ -177,7 +185,8 @@
       "id": "electronic-navigation.plotters-and-integration.q09",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "When a heading or track control system is used in a hazardous navigational situation, what must the person in charge of the deck watch ensure?",
@@ -198,7 +207,8 @@
       "id": "electronic-navigation.plotters-and-integration.q10",
       "lesson_id": "electronic-navigation.plotters-and-integration",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How often must manual steering be tested while the heading or track control system is not in use?",

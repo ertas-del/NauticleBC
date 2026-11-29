@@ -2,7 +2,7 @@
 id: fm4.chart.compass-errors-and-log
 title: "The log book, compass error and deviation"
 module: fm4-chartwork
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 240
 summary: "Why a log is kept, how to care for plotting instruments, how to find compass error by comparison with true bearings, how to work out deviation, and how to correct courses and bearings."
 objectives:

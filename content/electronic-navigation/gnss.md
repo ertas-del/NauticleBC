@@ -2,7 +2,7 @@
 id: electronic-navigation.gnss
 title: "GPS and GNSS"
 module: electronic-navigation
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 1
 summary: "What GNSS and GPS are, where the Navigation Safety Regulations, 2020 require a receiver, how accurate a position is and what spoils it, why the chart datum matters, and how jamming and spoofing can mislead you without any alarm."
 objectives:

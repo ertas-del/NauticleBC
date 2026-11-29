@@ -2,7 +2,7 @@
 id: seamanship.maintenance-and-repair
 title: "Maintenance and repair on deck"
 module: seamanship
-tickets: [bridge-watch-rating]
+tickets: [bridge-watch-rating, master-150gt-domestic]
 order: 180
 summary: The routine deck jobs (cleaning, surface preparation, painting, lubrication), why a ship has a preventive maintenance programme, the safety rules for hot work, tools, lock-out and working aloft, and how to dispose of waste properly.
 objectives:

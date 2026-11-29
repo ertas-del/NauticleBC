@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is advanced in a running fix?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel at 9 knots takes a bearing of a headland light 45 degrees on the bow at 0905 and again when it is abeam at 0930. How far off is the light when abeam?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At 6 knots a vessel takes an object 25 degrees on the bow, then 50 degrees on the bow 30 minutes later. What is the distance off at the second bearing?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In the same observation (25 and 50 degrees on the bow, 3.0 nm run), what will the distance be when the object is abeam, if the ship keeps her course and speed?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "For the doubling-the-angle method, what is the condition on the first bearing?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A ship steers 270 degrees at 8 knots through the water. A known current sets 180 degrees at 1 knot. Between two bearings 30 minutes apart, what run should the first line be advanced by?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why is a running fix less reliable than a simultaneous fix?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How is a running fix labelled on the chart?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship steers 270 degrees. The first line of position is drawn through a tower. In which direction is the first line moved to be advanced to the time of the second bearing?",
@@ -213,7 +222,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A compass bearing is used in a running fix. What must be done before the first line is advanced?",
@@ -236,7 +246,8 @@
       "lesson_id": "chartwork.running-fix",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A ship is heading 090 degrees true. A light bears 060 degrees true. What is the angle on the bow, and does the doubling method need a steady course and speed?",

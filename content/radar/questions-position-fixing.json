@@ -5,7 +5,8 @@
       "id": "radar.position-fixing.q01",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Why is a position fixed from radar ranges to two or more objects preferred to a fix from radar bearings?",
@@ -27,7 +28,8 @@
       "id": "radar.position-fixing.q02",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How is a radar range plotted on the chart as a position line?",
@@ -49,7 +51,8 @@
       "id": "radar.position-fixing.q03",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "For a fix from two range arcs, what angle between the two objects (as seen from the ship) gives the best result?",
@@ -71,7 +74,8 @@
       "id": "radar.position-fixing.q04",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Two range arcs cross at two points, one on the water you expect and one on the far side of the coast. How do you pick the right one?",
@@ -93,7 +97,8 @@
       "id": "radar.position-fixing.q05",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the main weakness of a quick fix from the range and bearing of one object?",
@@ -115,7 +120,8 @@
       "id": "radar.position-fixing.q06",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A radar bearing is 4 degrees in error on an object 5.0 nm away. About what position error results?",
@@ -137,7 +143,8 @@
       "id": "radar.position-fixing.q07",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tangent bearing is taken to the edge of a steep-sided island. Which statement about it is correct?",
@@ -159,7 +166,8 @@
       "id": "radar.position-fixing.q08",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why must you identify an object positively before using its radar range in a fix?",
@@ -181,7 +189,8 @@
       "id": "radar.position-fixing.q09",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At 10 knots you take the range to a headland dead ahead, and two minutes later the range to an island on the beam. What is the problem if both are plotted as one fix?",
@@ -203,7 +212,8 @@
       "id": "radar.position-fixing.q10",
       "lesson_id": "radar.position-fixing",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is parallel indexing used for?",

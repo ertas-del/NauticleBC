@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In Canadian tidal waters, charted depths are measured from which level?",
@@ -28,7 +29,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "To which level are charted vertical clearances of bridges and overhead cables normally referred in Canadian tidal waters?",
@@ -51,7 +53,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Charted depth 5.6 m, height of tide 1.9 m, draught 2.4 m. How much water is under the keel? (Invented figures.)",
@@ -74,7 +77,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A rock is charted with an underlined figure 1.6. The height of tide is 3.4 m. How much water covers the rock? (Invented figures.)",
@@ -97,7 +101,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does an underlined figure 0.9 on a drying area of a chart mean?",
@@ -120,7 +125,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A bridge has a charted clearance of 9.0 m. HHWLT at the place is 4.2 m above chart datum and the present height of tide is 2.2 m. Your mast is 10.2 m above the waterline. How much room is there between the masthead and the bridge? (Invented figures.)",
@@ -143,7 +149,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why may the real depth of water be less than the charted depth plus the predicted tide?",
@@ -166,7 +173,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement about soundings on a metric Canadian chart matches Chart 1?",
@@ -188,7 +196,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A channel has a charted depth of 1.8 m. Your draught is 2.1 m and you want at least 0.6 m under the keel. What is the least height of tide you need? (Invented figures.)",
@@ -211,7 +220,8 @@
       "lesson_id": "chartwork.chart-datums",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "An old chart's title block says depths are in fathoms and feet, but the tide table gives metres. What should you do before working out the water under your keel?",

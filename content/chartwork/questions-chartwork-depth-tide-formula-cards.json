@@ -7,7 +7,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Depth of water equals:",
@@ -31,7 +32,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Charted depth 3.0 m with a tide of 2.0 m gives a depth of:",
@@ -55,7 +57,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Under-keel clearance equals:",
@@ -79,7 +82,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Depth 5.0 m and draught 1.2 m give a clearance of:",
@@ -103,7 +107,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In the rule of twelfths, the water moves each hour by:",
@@ -127,7 +132,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Low water 0.5 m at 10:00, high water 4.7 m at 16:00. At 12:00 the tide is:",
@@ -151,7 +157,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Same tide. At 14:00 the tide is:",
@@ -175,7 +182,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A rock dries 1.2 m. The tide is 2.0 m. The water over the rock is:",
@@ -199,7 +207,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "If the tide equals the drying height, the rock is:",
@@ -223,7 +232,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Narrow tidal passes are best taken near:",

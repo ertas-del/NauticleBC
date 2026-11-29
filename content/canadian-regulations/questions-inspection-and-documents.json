@@ -5,7 +5,8 @@
       "id": "canadian-regulations.inspection-and-documents.q01",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Under CSA s. 107, who must ensure that the Canadian maritime documents required under Part 4 have been obtained, and by when?",
@@ -29,7 +30,8 @@
       "id": "canadian-regulations.inspection-and-documents.q02",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Who must ensure that the vessel is inspected for the purpose of obtaining its Canadian maritime documents and that every term or condition on them is met?",
@@ -53,7 +55,8 @@
       "id": "canadian-regulations.inspection-and-documents.q03",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel's safety certificate will expire in two weeks and the Minister cannot issue a new one in time. What does CSA s. 17 allow?",
@@ -77,7 +80,8 @@
       "id": "canadian-regulations.inspection-and-documents.q04",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 14 GT vessel carries 12 passengers. Under the Vessel Safety Certificates Regulations Division 2, does she need a safety certificate?",
@@ -101,7 +105,8 @@
       "id": "canadian-regulations.inspection-and-documents.q05",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 16 GT workboat carries a crew of three and no passengers. Which regime applies?",
@@ -125,7 +130,8 @@
       "id": "canadian-regulations.inspection-and-documents.q06",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is NOT one of the subjects the Minister checks before issuing a safety certificate under VSCR s. 13(1)?",
@@ -149,7 +155,8 @@
       "id": "canadian-regulations.inspection-and-documents.q07",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A safety certificate is valid for five years. What does s. 13(2) require during that time?",
@@ -173,7 +180,8 @@
       "id": "canadian-regulations.inspection-and-documents.q08",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A safety certificate lists a Near Coastal Class 2 voyage with a condition that limits operation in specified wave heights. The master wants to run a trip in conditions beyond the limit because the passengers are keen. What is the legal position?",
@@ -197,7 +205,8 @@
       "id": "canadian-regulations.inspection-and-documents.q09",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A passenger vessel with a safety certificate is damaged in a grounding and no longer meets all the requirements behind her certificate. Under VSCR s. 17, what must the authorized representative do?",
@@ -221,7 +230,8 @@
       "id": "canadian-regulations.inspection-and-documents.q10",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these must hold a radio inspection certificate under NSR s. 240(1), assuming it is not a Safety Convention vessel?",
@@ -245,7 +255,8 @@
       "id": "canadian-regulations.inspection-and-documents.q11",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Where must the Radio Aids to Marine Navigation and, if required, the radio inspection certificate be kept?",
@@ -269,7 +280,8 @@
       "id": "canadian-regulations.inspection-and-documents.q12",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which entries does the NSR direct the master or deck watch officer to make in the official log book (or any log book)?",
@@ -293,7 +305,8 @@
       "id": "canadian-regulations.inspection-and-documents.q13",
       "lesson_id": "canadian-regulations.inspection-and-documents",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A marine safety inspector asks to see the compass records of a non-pleasure vessel. What does the master show?",

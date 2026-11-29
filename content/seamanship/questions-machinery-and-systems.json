@@ -5,7 +5,8 @@
       "id": "seamanship.machinery-and-systems.q01",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Before starting an enclosed gasoline inboard engine, what should the master make sure has happened?",
@@ -27,7 +28,8 @@
       "id": "seamanship.machinery-and-systems.q02",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which engine space is covered by the Small Vessel Regulations rule that powered ventilation must supplement natural ventilation (s. 603)?",
@@ -48,7 +50,8 @@
       "id": "seamanship.machinery-and-systems.q03",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 9 m passenger-carrying vessel is being fitted out. Which of these appliances may NOT be installed on it?",
@@ -69,7 +72,8 @@
       "id": "seamanship.machinery-and-systems.q04",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under SVR s. 602 every vessel must have a way to positively shut off underwater penetrations. Which penetration is excepted?",
@@ -90,7 +94,8 @@
       "id": "seamanship.machinery-and-systems.q05",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A seacock sits low in an engine space where a fire would be a risk. Which statement about it matches SVR s. 602(1)?",
@@ -111,7 +116,8 @@
       "id": "seamanship.machinery-and-systems.q06",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which pair of requirements comes from SVR Part 6 for fuel installations?",
@@ -132,7 +138,8 @@
       "id": "seamanship.machinery-and-systems.q07",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A master asks whether a battery charger fitted in a gasoline engine bilge needs to be ignition-protected. Which answer best matches SVR s. 608?",
@@ -153,7 +160,8 @@
       "id": "seamanship.machinery-and-systems.q08",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the minimum pumping or bailing equipment for a 10 m passenger-carrying vessel under SVR Part 4 (s. 412)?",
@@ -174,7 +182,8 @@
       "id": "seamanship.machinery-and-systems.q09",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug's steering system fails completely while crossing a busy channel, putting the tug at risk. What is the master's reporting duty?",
@@ -195,7 +204,8 @@
       "id": "seamanship.machinery-and-systems.q10",
       "lesson_id": "seamanship.machinery-and-systems",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which sequence best describes the order of thought for a master after a total engine failure in a tidal channel?",

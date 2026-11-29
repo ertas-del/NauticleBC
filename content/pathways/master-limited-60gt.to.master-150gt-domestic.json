@@ -1,0 +1,78 @@
+{
+  "id": "pathway.master-limited-60gt.to.master-150gt-domestic",
+  "from": "master-limited-60gt",
+  "to": "master-150gt-domestic",
+  "title": "From the 60 ton to Master 150 GT",
+  "summary": "The 150 GT is a full officer's ticket: any vessel up to 150 GT, not just the one boat on your 60 ton. Expect 12 to 24 months of sea time, three more MED courses and three brand-new written exams.",
+  "groups": [
+    {
+      "kind": "carry",
+      "items": [
+        {
+          "name": "Navigation Safety, Level 1 (NS1)",
+          "detail": "If you passed NS1 for your 60 ton, it counts. A pass stays good for life once you get a certificate with it."
+        },
+        {
+          "name": "Radio: ROC-MC",
+          "detail": "The same commercial radio certificate. If you hold an ROC-MC, you're done."
+        }
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "items": [
+        {
+          "name": "Chartwork and Pilotage, Level 1 to Level 2",
+          "detail": "Level 2 goes much deeper: tide tables for secondary ports, tidal streams and currents, running fixes and passage planning."
+        },
+        {
+          "name": "MED to the STCW set",
+          "detail": "The 60 ton needs basic safety MED, often the domestic MED DVS course. The 150 GT needs STCW Basic Safety, Survival Craft and Rescue Boats, and Advanced Fire Fighting."
+        },
+        {
+          "name": "First aid: basic to advanced",
+          "detail": "Marine Basic First Aid is not enough. You need Marine Advanced First Aid."
+        },
+        {
+          "name": "The oral",
+          "detail": "Still general seamanship, but much broader. Your ticket is no longer tied to one boat and one stretch of water."
+        }
+      ]
+    },
+    {
+      "kind": "new",
+      "items": [
+        {
+          "name": "Ship Construction and Stability, Level 3 (SCS3)",
+          "detail": "Stability sums, shifting weights, free surface effect and hull construction. Many call it the hardest exam in the set."
+        },
+        {
+          "name": "General Ship Knowledge, Level 3 (GSK3)",
+          "detail": "The law and the master's duties, pollution prevention, and keeping crew, passengers and safety gear in order."
+        },
+        {
+          "name": "Meteorology, Level 1 (MET1)",
+          "detail": "Weather systems, pressure, fronts, forecasts and reports."
+        },
+        {
+          "name": "SEN Limited",
+          "detail": "A simulator course on radar and electronic navigation."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Sea time: 12 months of deck duties after an approved training program, or 24 months without one, on vessels of 5 GT or more.",
+    "An exam pass stays valid for 5 years. Plan your exams so they don't run out before you apply."
+  ],
+  "source_ids": [
+    "pw-mpr-ss128-138",
+    "pw-mpr-s113",
+    "sixty-holland-ns1",
+    "sixty-holland-cp1",
+    "pw-sstl-med-dvs",
+    "pw-camosun-m150",
+    "pw-tp2293-2019-draft-syllabi"
+  ],
+  "review_status": "needs_expert_review"
+}

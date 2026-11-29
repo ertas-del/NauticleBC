@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which part of the Collision Regulations does Rule 38 make up?",
@@ -31,7 +32,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessels can be exempted under Rule 38?",
@@ -55,7 +57,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How long did the Rule 38 exemption from the Annex III sound signal appliance requirements last?",
@@ -78,7 +81,8 @@
       "lesson_id": "colregs.rule-38.exemptions",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Under the Canadian paragraph of Rule 38, the 9-year periods are generally counted from July 15, 1977. Roughly when did those exemptions end?",
@@ -102,7 +106,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An owner says his 1960s fishing boat is \"grandfathered\" under Rule 38, so her weak sound signal gear is fine. Which reply is best?",

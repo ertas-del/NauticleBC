@@ -2,7 +2,7 @@
 id: canadian-regulations.svr-workboats-and-construction
 title: "Workboats, construction and compliance"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 80
 summary: "Small Vessel Regulations for workboats and tugs of 15 GT or less: the Part 5 equipment tables, the stability and strength duty, which vessels the construction and compliance-notice parts catch (tugs are out), and where the SVR stop and an inspection certificate begins."
 objectives:

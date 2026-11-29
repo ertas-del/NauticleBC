@@ -2,7 +2,7 @@
 id: fm4.colregs.application-and-steering-rules
 title: "Collision regulations: general and steering and sailing rules"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 300
 summary: "Application and responsibility, lookout, safe speed, risk of collision, action to avoid collision, narrow channels, traffic separation schemes, the steering rules, and restricted visibility."
 objectives:

@@ -5,7 +5,8 @@
       "id": "stability.passengers-standards-and-assessment.q01",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What must the passenger safety briefing under the Small Vessel Regulations cover about stability?",
@@ -30,7 +31,8 @@
       "id": "stability.passengers-standards-and-assessment.q02",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A crowd of passengers goes up to an upper deck and then moves to one rail. Which two effects do they have on the vessel?",
@@ -55,7 +57,8 @@
       "id": "stability.passengers-standards-and-assessment.q03",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Ten passengers weighing 80 kg each (0.8 t in all) move 2.0 m to one side of a 20 t vessel with GM 0.40 m. What is the list (tan(list) = GG1 / GM)?",
@@ -80,7 +83,8 @@
       "id": "stability.passengers-standards-and-assessment.q04",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under the Small Vessel Regulations, what must the owner and operator of a vessel other than a pleasure craft ensure about stability?",
@@ -105,7 +109,8 @@
       "id": "stability.passengers-standards-and-assessment.q05",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Who must inform the Minister of a major modification, and what counts?",
@@ -130,7 +135,8 @@
       "id": "stability.passengers-standards-and-assessment.q06",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "For larger certificated vessels, which stability standard do the Vessel Certificates and Equipment Regulations require?",
@@ -155,7 +161,8 @@
       "id": "stability.passengers-standards-and-assessment.q07",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "As quoted in this lesson (and not verified in the code itself), which is among the 2008 IS Code general GZ criteria?",
@@ -180,7 +187,8 @@
       "id": "stability.passengers-standards-and-assessment.q08",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In an inclining experiment on a 20 t vessel, a 0.4 t weight is moved 2.5 m across the deck and the list gives tan(heel) = 0.10. What GM does this give?",
@@ -205,7 +213,8 @@
       "id": "stability.passengers-standards-and-assessment.q09",
       "lesson_id": "stability.passengers-standards-and-assessment",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which best describes a stability booklet or notice on a vessel?",

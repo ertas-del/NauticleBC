@@ -2,7 +2,7 @@
 id: seamanship.vessel-types-and-organisation
 title: "Vessel types and who does what on board"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 60
 summary: The main types of commercial vessel you will meet, the departments on a ship, and the roles of the master, deck officers and ratings, including where a Bridge Watch Rating fits.
 objectives:

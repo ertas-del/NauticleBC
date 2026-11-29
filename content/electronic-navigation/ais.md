@@ -2,7 +2,7 @@
 id: electronic-navigation.ais
 title: "AIS"
 module: electronic-navigation
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 2
 summary: "What AIS transmits and how, the Canadian carriage thresholds in NSR s. 118 (who needs Class A, who can use Class A or B), the 30-minute rule, and the limits of AIS as a collision-avoidance tool."
 objectives:

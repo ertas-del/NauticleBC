@@ -1,0 +1,53 @@
+{
+  "id": "pathway.svop.to.master-limited-60gt",
+  "from": "svop",
+  "to": "master-limited-60gt",
+  "title": "From the SVOP to the 60 ton",
+  "summary": "The 60 ton lets you be master of a vessel under 60 GT, for the vessel type and area on your certificate. It needs sea time on that kind of vessel, MED, first aid, a radio certificate and exams.",
+  "groups": [
+    {
+      "kind": "carry",
+      "items": [
+        {
+          "name": "Radio certificate",
+          "detail": "If you already hold a marine radio certificate, it counts. One is needed if the vessel has a VHF."
+        }
+      ]
+    },
+    {
+      "kind": "new",
+      "items": [
+        {
+          "name": "Sea time",
+          "detail": "At least 2 months on a vessel like the one the certificate is for, on the same kind of voyages. One month is enough after an approved on-board program."
+        },
+        {
+          "name": "MED",
+          "detail": "Basic safety MED, or a practical MED exam on the vessel's own gear if it doesn't carry passengers. Passenger vessels need the passenger MED courses."
+        },
+        {
+          "name": "Marine Basic First Aid",
+          "detail": "Required for the 60 ton."
+        },
+        {
+          "name": "Written exams",
+          "detail": "Set for your vessel and area. In BC the usual route is Navigation Safety Level 1 and Chartwork and Pilotage Level 1."
+        },
+        {
+          "name": "The oral",
+          "detail": "General seamanship, often on board the vessel you will run."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "An exam pass stays valid for 5 years until it's used for a certificate, then for life."
+  ],
+  "source_ids": [
+    "pw-mpr-ss128-138",
+    "pw-mpr-s113",
+    "sixty-holland-ns1",
+    "sixty-holland-cp1"
+  ],
+  "review_status": "needs_expert_review"
+}

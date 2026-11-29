@@ -5,7 +5,8 @@
       "id": "radar.displays-and-errors.q01",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "On a head-up radar display, what is at the top of the screen and what kind of bearing do you read off the scale?",
@@ -28,7 +29,8 @@
       "id": "radar.displays-and-errors.q02",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A radar is set to north-up. What does it need to be stabilised?",
@@ -51,7 +53,8 @@
       "id": "radar.displays-and-errors.q03",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In course-up mode, what is held at the top of the screen?",
@@ -74,7 +77,8 @@
       "id": "radar.displays-and-errors.q04",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a relative motion display with own ship fixed at the centre, how does a stationary buoy abeam appear to move as you pass it?",
@@ -97,7 +101,8 @@
       "id": "radar.displays-and-errors.q05",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which is generally more accurate on a marine radar, a range or a bearing?",
@@ -119,7 +124,8 @@
       "id": "radar.displays-and-errors.q06",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A radar has a horizontal beam width of 2 degrees. About how much wider sideways does the beam make a target echo appear at 3.0 nm?",
@@ -141,7 +147,8 @@
       "id": "radar.displays-and-errors.q07",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Echoes appear on the bearing of a mast on your own ship, at the same range as a large target ahead, and they move in a way no real vessel would. What are they most likely?",
@@ -164,7 +171,8 @@
       "id": "radar.displays-and-errors.q08",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A ship is passing on a parallel course at 1.5 nm. Fainter echoes appear on the same bearing at 3.0 nm and 4.5 nm. What are they?",
@@ -187,7 +195,8 @@
       "id": "radar.displays-and-errors.q09",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which is a typical sign of side-lobe echoes?",
@@ -210,7 +219,8 @@
       "id": "radar.displays-and-errors.q10",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A funnel and a crane block part of the radar beam. What risk does this create?",
@@ -232,7 +242,8 @@
       "id": "radar.displays-and-errors.q11",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which target is likely to give the strongest radar echo?",
@@ -254,7 +265,8 @@
       "id": "radar.displays-and-errors.q12",
       "lesson_id": "radar.displays-and-errors",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A pulse of 0.5 microsecond is used, at about 164 yards of distortion per microsecond of pulse length. By about how much is a target stretched in range?",

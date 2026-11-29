@@ -2,7 +2,7 @@
 id: fm4.stab.gm-gz-and-righting-levers
 title: "GM, GZ and righting moment: the formulas"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 410
 summary: "The formulas for GM, GZ and the moment of statical stability with worked examples, and how G and B create the righting lever when heeled."
 objectives:

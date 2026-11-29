@@ -1,0 +1,180 @@
+{
+  "module": "m150-overview",
+  "questions": [
+    {
+      "id": "m150.path.certificate-and-requirements.q01",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "After an approved training program, how much deck-duty sea time does Master 150 GT, Domestic need?",
+      "options": [
+        "2 months",
+        "6 months",
+        "12 months",
+        "36 months"
+      ],
+      "correct_index": 2,
+      "explanation": "12 months after an approved program, or 24 months without one, on vessels of 5 GT or more.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q02",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Without an approved training program, the sea time for Master 150 GT, Domestic is:",
+      "options": [
+        "24 months of deck duties on vessels of 5 GT or more",
+        "12 months on fishing vessels of 6 m or more",
+        "2 months on a vessel like the one you will run",
+        "18 months on any vessel"
+      ],
+      "correct_index": 0,
+      "explanation": "24 months of deck duties on vessels of 5 GT or more, or 12 months after an approved program.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q03",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which two written exams for Master 150 GT, Domestic are at level 3?",
+      "options": [
+        "Chartwork and Pilotage, and Meteorology",
+        "Navigation Safety, and Meteorology",
+        "Chartwork and Pilotage, and Navigation Safety",
+        "Ship Construction and Stability, and General Ship Knowledge"
+      ],
+      "correct_index": 3,
+      "explanation": "SCS3 and GSK3 are level 3. Chartwork is level 2; Navigation Safety and Meteorology are level 1.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q04",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which MED courses does Master 150 GT, Domestic need?",
+      "options": [
+        "Domestic vessel safety, and small passenger vessel safety",
+        "STCW basic safety, survival craft and rescue boats, and advanced fire fighting",
+        "STCW basic safety, fast rescue boats, and medical first aid",
+        "Domestic vessel safety, and survival craft and rescue boats"
+      ],
+      "correct_index": 1,
+      "explanation": "The STCW set of three. Fast rescue boats are not required.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q05",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "A pass in a master's written exam stays valid for how long before you get the certificate?",
+      "options": [
+        "1 year",
+        "2 years",
+        "5 years",
+        "For life"
+      ],
+      "correct_index": 2,
+      "explanation": "5 years after the exam. Once a certificate is issued with it, the pass is valid for life.",
+      "source_ids": [
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q06",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "You passed NS1 for your Fishing Master 4 certificate eight years ago. Do you rewrite it for the 150 GT?",
+      "options": [
+        "Yes: every pass expires after 5 years",
+        "No: a pass used for a certificate stays valid for life",
+        "Yes: NS1 is a different exam for the 150 GT",
+        "Only if your FM4 has expired"
+      ],
+      "correct_index": 1,
+      "explanation": "NS1 is the same exam, and a pass is valid for life once a certificate was issued with it.",
+      "source_ids": [
+        "pw-mpr-s113",
+        "pw-mpr-ss139-143"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q07",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "When do you take the oral exam on general seamanship for the 150 GT?",
+      "options": [
+        "First, before any written exam",
+        "Any time, in any order",
+        "Only if you fail a written exam",
+        "Last, after every other requirement is met"
+      ],
+      "correct_index": 3,
+      "explanation": "The oral comes after the other requirements.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.path.certificate-and-requirements.q08",
+      "lesson_id": "m150.path.certificate-and-requirements",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A 60 ton holder moving up to the 150 GT already has Marine Basic First Aid. What first aid course does the 150 GT need?",
+      "options": [
+        "Marine advanced first aid",
+        "None: basic first aid carries over",
+        "Standard first aid with CPR",
+        "Medical care on board"
+      ],
+      "correct_index": 0,
+      "explanation": "The 150 GT needs marine advanced first aid; basic is not enough.",
+      "source_ids": [
+        "pw-mpr-ss128-138",
+        "pw-mpr-s113"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

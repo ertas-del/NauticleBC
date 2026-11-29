@@ -7,7 +7,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What do the letters TVMDC stand for?",
@@ -31,7 +32,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Going from True to Compass, East variation is:",
@@ -55,7 +57,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Going from Compass to True, East error is:",
@@ -79,7 +82,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "True 090°, variation 17°E, deviation 2°W. The compass course is:",
@@ -103,7 +107,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Compass 350°, deviation 3°E, variation 17°E. The true bearing is:",
@@ -127,7 +132,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "True 270°, variation 17°E, deviation 4°E. The compass course is:",
@@ -151,7 +157,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A compass reads 062° on a mark whose true bearing is 071°. The compass error is:",
@@ -175,7 +182,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Compass error 9°E and variation 16°E give a deviation of:",
@@ -199,7 +207,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Variation is shown on the chart:",
@@ -223,7 +232,8 @@
       "tickets": [
         "svop",
         "fishing-master-4",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Deviation comes from:",

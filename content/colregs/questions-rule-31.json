@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A seaplane cannot carry lights with the exact characteristics and positions the Rules prescribe. What does Rule 31 require?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Do the Canadian Collision Regulations apply to a floatplane taxiing on the water in a Canadian harbour?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Your water taxi and a taxiing floatplane are converging in a harbour, but there is not yet a risk of collision. What is the floatplane's general duty?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A seaplane on the water and your vessel are now on crossing courses with risk of collision. Which rules govern the situation?",
@@ -98,7 +102,8 @@
       "lesson_id": "colregs.rule-31.seaplanes-wig",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night you see power-driven vessel lights plus a high-intensity all-round flashing red light on a craft accelerating close to the surface. What is she most likely to be?",

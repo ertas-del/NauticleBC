@@ -2,7 +2,7 @@
 id: fm4.stab.weights-and-calculations
 title: "Adding, removing, shifting and suspending weights"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 420
 summary: "How adding, removing, transferring and suspending weights changes displacement, KG, GM and list, with worked calculations and the rules for each case."
 objectives:

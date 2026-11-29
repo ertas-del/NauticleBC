@@ -2,7 +2,7 @@
 id: seamanship.knots-bends-hitches
 title: "Knots, bends and hitches"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 80
 summary: The knots a deck rating is expected to know, what each is for and how to choose, from the bowline, clove hitch and rolling hitch to sheet bends, stoppers and the sheepshank.
 objectives:

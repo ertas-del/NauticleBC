@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Two power-driven vessels are crossing with risk of collision. Which one keeps out of the way?",
@@ -31,7 +32,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In a crossing situation, what does Rule 15 say the give-way vessel should avoid, if the circumstances of the case admit?",
@@ -55,7 +57,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night, in a power-driven vessel, you see a white masthead light and a red sidelight on your starboard bow. The bearing is steady and the range is closing. What is your role?",
@@ -78,7 +81,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are the give-way vessel in a crossing situation with plenty of sea room. Which action best fits Rules 15 and 16?",
@@ -101,7 +105,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Rule 15 decides who gives way when which two vessels cross?",
@@ -125,7 +130,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You are crossing a river in Canadian waters (not the St. Lawrence). A power-driven vessel is coming down the river on your port side, bearing steady. Under the Canadian Rule 15(b), which is correct?",
@@ -149,7 +155,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Where does the Canadian river-crossing paragraph, Rule 15(b), NOT apply?",

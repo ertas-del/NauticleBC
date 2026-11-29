@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "On a standard radar display, where is own ship shown and how do you judge an echo's range?",
@@ -29,7 +30,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is an echo?",
@@ -52,7 +54,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which description fits a dangerous echo?",
@@ -75,7 +78,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An approaching vessel's compass bearing does not appreciably change. What does Rule 7 say?",
@@ -98,7 +102,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Own ship is on a steady course. An echo is 30 degrees on the starboard bow at 3.0 nm, and five minutes later it is still 30 degrees on the starboard bow at 2.5 nm. What are the closing speed and the time to meet if nothing changes?",
@@ -121,7 +126,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a head-up screen, own ship alters course 20 degrees to starboard and the relative bearing of an echo moves to about 010 from 030. What is the best way to think about it?",
@@ -144,7 +150,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which target types might radar fail to show at an adequate range?",
@@ -167,7 +174,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why can turning the clutter controls up be a mistake?",
@@ -191,7 +199,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does a racon do on a radar screen?",
@@ -215,7 +224,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How does a radar SART appear on the screen of a ship that is approaching it?",
@@ -239,7 +249,8 @@
       "lesson_id": "bridge-watch.radar-for-lookouts",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You can hear a fog signal that the radar does not show. What should you do?",

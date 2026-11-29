@@ -5,7 +5,8 @@
       "id": "radar.plotting-cpa-tcpa.q01",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does Rule 7(c) of the Collision Regulations say about assumptions?",
@@ -27,7 +28,8 @@
       "id": "radar.plotting-cpa-tcpa.q02",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In a six-minute radar plot, what are R, M and the DRM line?",
@@ -48,7 +50,8 @@
       "id": "radar.plotting-cpa-tcpa.q03",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How is the closest point of approach (CPA) read from a relative plot?",
@@ -69,7 +72,8 @@
       "id": "radar.plotting-cpa-tcpa.q04",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a relative plot the DRM line passes exactly through the centre. What does that mean?",
@@ -90,7 +94,8 @@
       "id": "radar.plotting-cpa-tcpa.q05",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a six-minute plot, the target moves 0.85 nm along the line from R to M. What is the relative speed?",
@@ -111,7 +116,8 @@
       "id": "radar.plotting-cpa-tcpa.q06",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A target on a steady bearing is at 6.0 nm, then 5.4 nm six minutes later. What is the time to CPA, measured from the second plot, if neither vessel changes?",
@@ -132,7 +138,8 @@
       "id": "radar.plotting-cpa-tcpa.q07",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Over six minutes a target's bearing changes from 045° to 043° relative while the range falls from 6.0 nm to 4.8 nm. What is the best conclusion?",
@@ -154,7 +161,8 @@
       "id": "radar.plotting-cpa-tcpa.q08",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A plot gives a good CPA, but the target then alters course. What is the effect on the plot?",
@@ -175,7 +183,8 @@
       "id": "radar.plotting-cpa-tcpa.q09",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A buoy is plotted over six minutes while your ship steams steadily ahead. How does its DRM line compare with your own course?",
@@ -196,7 +205,8 @@
       "id": "radar.plotting-cpa-tcpa.q10",
       "lesson_id": "radar.plotting-cpa-tcpa",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At the first sighting an echo is at 8.0 nm and at the second, six minutes later, 6.8 nm, bearing steady. The mate says the target is probably passing clear. Which reply is best?",

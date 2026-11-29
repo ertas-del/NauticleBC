@@ -2,7 +2,7 @@
 id: radar.principles-and-controls
 title: "How radar works and its controls"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 1
 summary: "How a radar turns a timed pulse into range and bearing, what the 9 GHz and 3 GHz bands mean, what the screen shows, what gain, sea, rain, tuning, EBL and VRM do, and which vessels must carry radar under the Navigation Safety Regulations, 2020."
 objectives:

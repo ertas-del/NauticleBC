@@ -2,7 +2,7 @@
 id: electronic-navigation.ecs-ecdis-and-apps
 title: "Plotters, ECDIS, phones and tablets"
 module: electronic-navigation
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 3
 summary: "ENC, raster and paper charts, what makes an ECDIS different from a chart plotter (ECS), when an electronic chart counts as the carried chart under NSR s. 143, the under-100 GT exception, safety contour settings, and the limits of phones and tablets."
 objectives:

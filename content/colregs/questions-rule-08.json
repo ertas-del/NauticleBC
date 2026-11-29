@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "When you alter course or speed to avoid a collision, how large should the alteration be?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You are the give-way vessel and the range is closing. Which approach best matches Rule 8?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "With plenty of sea room, an alteration of course alone can be a very effective avoiding action. Which set of conditions does Rule 8 attach to that?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You have altered course and the other vessel now appears to be passing clear. For how long should you keep checking that your action is effective?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You are the give-way vessel in a narrow inlet. The other vessel is closing, there is a rocky shore close on the side you would like to turn towards, and a third vessel is astern of you. Which action is most consistent with Rule 8?",
@@ -122,7 +127,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A vessel that the rules say must not impede the passage of another vessel finds itself approaching that vessel so that risk of collision exists. Which statement is correct?",
@@ -145,7 +151,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "If the circumstances of the case admit, what qualities does Rule 8 ask of any action taken to avoid collision?",
@@ -168,7 +175,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A large vessel can safely navigate only within a narrow channel, and a small vessel that must not impede her is closing so that risk of collision exists. What does Rule 8 say about the large vessel?",

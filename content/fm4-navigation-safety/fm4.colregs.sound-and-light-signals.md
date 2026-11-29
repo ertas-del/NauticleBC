@@ -2,7 +2,7 @@
 id: fm4.colregs.sound-and-light-signals
 title: "Sound and light signals: manoeuvring, warning and fog"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 330
 summary: "Manoeuvring and warning signals, signals in narrow channels, signals to attract attention, and fog signals for each type of vessel."
 objectives:

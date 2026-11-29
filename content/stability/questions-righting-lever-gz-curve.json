@@ -6,7 +6,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the righting lever GZ?",
@@ -31,7 +32,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel displaces 30 t and has a righting lever GZ of 0.15 m. What is her righting moment?",
@@ -56,7 +58,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel has GM 0.60 m. Using the small-angle formula, what is GZ at 12 degrees of heel?",
@@ -81,7 +84,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 50 t vessel has GM 0.40 m. What is her righting moment at 6 degrees of heel, by the small-angle formula?",
@@ -106,7 +110,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does the starting slope of a GZ curve (at small angles of heel) tell you?",
@@ -131,7 +136,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a GZ curve, what is the range of stability?",
@@ -156,7 +162,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A GZ curve has the values 0 m at 0 degrees, 0.10 m at 10 degrees and 0.18 m at 20 degrees. Using the trapezoidal rule, what is the area under the curve from 0 to 20 degrees?",
@@ -181,7 +188,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is dynamic stability?",
@@ -206,7 +214,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel's GZ curve is calculated assuming the hull stays closed. An engine-room door is left open and goes under at 24 degrees of heel. What does this mean for the curve?",
@@ -231,7 +240,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A steady wind makes a heeling lever of 0.06 m on a vessel with GM 0.40 m. At about what angle of heel (small-angle formula) will she settle?",
@@ -256,7 +266,8 @@
       "lesson_id": "stability.righting-lever-gz-curve",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How does losing freeboard (by loading deeper) affect the GZ curve?",

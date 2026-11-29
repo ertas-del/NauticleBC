@@ -5,7 +5,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q01",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which collision rule requires a look-out by sight and hearing and by all available means?",
@@ -27,7 +28,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q02",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Required navigation equipment stops working. What does NSR s. 5(3) say the master must do?",
@@ -48,7 +50,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q03",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Required equipment fails in a port with no repair facilities. What does s. 5(4) require of the master?",
@@ -69,7 +72,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q04",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under s. 5(1), when may a vessel engage on a voyage without the equipment required by the NSR?",
@@ -90,7 +94,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q05",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement best matches what the ECDIS chapter of a standard navigation text says about electronic chart monitoring?",
@@ -112,7 +117,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q06",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A GNSS receiver is being spoofed. The plotter shows no alarm. How might you notice?",
@@ -134,7 +140,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q07",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In a published bulk-carrier grounding, which of these was found?",
@@ -156,7 +163,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q08",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In the same case, how long did the watchkeeper go without checking the ship's position after a series of course changes?",
@@ -178,7 +186,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q09",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Required charts and publications must be corrected from which sources before a voyage is planned and carried out?",
@@ -199,7 +208,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q10",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does NSR s. 144(3) require of the master during the voyage?",
@@ -220,7 +230,8 @@
       "id": "electronic-navigation.limits-and-cross-checking.q11",
       "lesson_id": "electronic-navigation.limits-and-cross-checking",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "The plotter says 0.8 nm off a headland. The radar says 0.52 nm, and the echo sounder reads 14 m where the chart shows 31 m at the plotter position. What is the best response?",

@@ -23,7 +23,8 @@ import ca.nauticlebc.app.oral.OralCards
 private val MODULE_ORDER = listOf(
     "bridge-watch", "sixty-ton", "colregs", "seamanship", "chartwork", "tides", "stability", "meteorology",
     "radio", "radar", "electronic-navigation", "canadian-regulations", "machinery", "fishing",
-    "svop", "pcoc", "fm4-overview", "fm4-chartwork", "fm4-navigation-safety", "fm4-stability-construction", "fm4-oral",
+    "svop", "pcoc", "m150-overview", "m150-stability-construction", "m150-chartwork", "m150-ship-knowledge",
+    "m150-meteorology", "m150-oral", "fm4-overview", "fm4-chartwork", "fm4-navigation-safety", "fm4-stability-construction", "fm4-oral",
 )
 
 /** Tickets with these subjects get the practice sums card. */
@@ -40,6 +41,7 @@ fun TicketScreen(
     onOpenCharts: () -> Unit,
     onOpenOral: () -> Unit,
     onBack: () -> Unit,
+    onOpenTicket: ((String) -> Unit)? = null,
 ) {
     val ticketBundle = remember(bundle, ticketId) { bundle.forTicket(ticketId) }
     val modules = remember(ticketBundle) {
@@ -57,6 +59,12 @@ fun TicketScreen(
         ) {
             item(key = "cover") {
                 TicketCoverNotice(ticketId, modifier = Modifier.padding(top = 8.dp))
+            }
+            items(bundle.pathwaysFrom(ticketId), key = { "up-" + it.id }) { p ->
+                PathwayCard(p, R.string.pathway_moving_up, onOpenTicket)
+            }
+            items(bundle.pathwaysTo(ticketId), key = { "in-" + it.id }) { p ->
+                PathwayCard(p, R.string.pathway_how_to_get_here, onOpenTicket)
             }
             if (modules.isEmpty()) {
                 item {

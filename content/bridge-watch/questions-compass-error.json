@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which statement about variation and deviation is correct?",
@@ -28,7 +29,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Variation is 12 degrees west and deviation is 4 degrees east. What is the compass error?",
@@ -50,7 +52,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the correct order of the five headings in the chain from true to compass?",
@@ -72,7 +75,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The compass reads 087 and the compass error is 6 degrees west. What is the true heading?",
@@ -94,7 +98,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The chart course is true 270 and the compass error is 10 degrees east. What compass heading should the helmsman steer?",
@@ -116,7 +121,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "True heading 100, variation 10 degrees west, deviation 3 degrees east. What are the magnetic heading and the compass heading?",
@@ -138,7 +144,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A gyro repeater reads 004 and the gyro error is 3 degrees east. What is the true heading?",
@@ -161,7 +168,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Scenario: the compass reads 355 and the compass error is 10 degrees east. What is the true heading?",
@@ -183,7 +191,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why is deviation not printed on a chart?",
@@ -206,7 +215,8 @@
       "lesson_id": "bridge-watch.compass-error",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A ship has an easterly compass error. How does the compass reading compare with the true heading?",

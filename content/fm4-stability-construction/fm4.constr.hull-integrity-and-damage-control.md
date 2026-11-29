@@ -2,7 +2,7 @@
 id: fm4.constr.hull-integrity-and-damage-control
 title: "Hull integrity, bulkheads and damage control"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 510
 summary: "How watertight and weathertight integrity is kept, freeing ports, doors, windows, ventilators, hatches, sounding devices, crew protection, hull openings, bulkheads, bilge systems and damage control for flooding."
 objectives:

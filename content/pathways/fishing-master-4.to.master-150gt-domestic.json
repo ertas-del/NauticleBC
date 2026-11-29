@@ -1,0 +1,77 @@
+{
+  "id": "pathway.fishing-master-4.to.master-150gt-domestic",
+  "from": "fishing-master-4",
+  "to": "master-150gt-domestic",
+  "title": "From Fishing Master 4 to Master 150 GT",
+  "summary": "Your FM4 already covers much of the 150 GT: NS1, the radio, SEN Limited and advanced first aid. What's left is two exams moved up a level, two new exams and two more MED courses.",
+  "groups": [
+    {
+      "kind": "carry",
+      "items": [
+        {
+          "name": "Navigation Safety, Level 1 (NS1)",
+          "detail": "The same exam. Your FM4 pass stays good for life."
+        },
+        {
+          "name": "Radio: ROC-MC",
+          "detail": "The same certificate."
+        },
+        {
+          "name": "SEN Limited",
+          "detail": "The same simulator course."
+        },
+        {
+          "name": "Marine Advanced First Aid",
+          "detail": "The same course. Watch its expiry date."
+        }
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "items": [
+        {
+          "name": "Chartwork and Pilotage, Level 1 to Level 2",
+          "detail": "Level 2 adds secondary-port tides, tidal streams and currents, running fixes and fuller passage planning."
+        },
+        {
+          "name": "Ship Construction and Stability, Level 1 to Level 3",
+          "detail": "From the basics to real stability sums: GM, shifting weights, free surface, list and trim."
+        },
+        {
+          "name": "MED to the STCW set",
+          "detail": "If your basic safety MED was the domestic DVS course, you need STCW Basic Safety. Survival Craft and Rescue Boats and Advanced Fire Fighting are added too."
+        },
+        {
+          "name": "The oral",
+          "detail": "Broader than the FM4 oral, and not only about fishing vessels."
+        }
+      ]
+    },
+    {
+      "kind": "new",
+      "items": [
+        {
+          "name": "General Ship Knowledge, Level 3 (GSK3)",
+          "detail": "The law and the master's duties, pollution prevention, and keeping crew, passengers and safety gear in order."
+        },
+        {
+          "name": "Meteorology, Level 1 (MET1)",
+          "detail": "Weather systems, pressure, fronts, forecasts and reports."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Sea time: 12 months of deck duties after an approved training program, or 24 months without one, on vessels of 5 GT or more. Ask Transport Canada how your fishing time will be credited.",
+    "An exam pass stays valid for 5 years until it's used for a certificate, then for life."
+  ],
+  "source_ids": [
+    "pw-mpr-ss128-138",
+    "pw-mpr-s113",
+    "pw-mpr-ss139-143",
+    "pw-sstl-med-dvs",
+    "pw-camosun-m150",
+    "pw-tp2293-2019-draft-syllabi"
+  ],
+  "review_status": "needs_expert_review"
+}

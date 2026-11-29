@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel is proceeding along a narrow channel. Which side should she keep to?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which of these must not impede a vessel that can safely navigate only within a narrow channel?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are in a 9 metre power vessel and want to cross a dredged channel. A deep-draught ship is approaching along it and can only navigate safely inside the channel. What does Rule 9 say about your crossing?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are approaching a sharp bend in a narrow channel where other vessels may be hidden by the land. What does Rule 9 ask of you?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In the Canadian waters of a narrow tidal channel, two power-driven vessels are meeting head-on so that risk of collision exists. Vessel A is going with the tidal stream. Vessel B is going against it. Under the Canadian addition to Rule 9, what applies?",
@@ -122,7 +127,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In a narrow channel you intend to overtake a slower vessel and have sounded the overtaking signal. The slower vessel replies with the agreement signal and eases over. Which statement is correct?",
@@ -145,7 +151,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A barge is being moored in the Canadian waters of a narrow channel at a spot where it would block part of the fairway used by other vessels. What does the Canadian addition to Rule 9 say?",
@@ -168,7 +175,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A vessel engaged in fishing is working in a narrow fairway. A 15 metre power-driven vessel comes along the fairway; she is not limited to the fairway by her draught. What does Rule 9 say about the fishing vessel?",
@@ -191,7 +199,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does Rule 9 say about anchoring in a narrow channel?",

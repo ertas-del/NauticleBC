@@ -2,7 +2,7 @@
 id: canadian-regulations.crew-training-and-first-aid
 title: "Crew MED, familiarization and first aid"
 module: canadian-regulations
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 50
 summary: "The training the Marine Personnel Regulations require of everyone on board: familiarization before first duty, a Marine Emergency Duties certificate within six months of sea service, fire team and survival craft training, and first aid by voyage class."
 objectives:

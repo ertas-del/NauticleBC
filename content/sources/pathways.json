@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "pw-mpr-ss128-138",
+      "title": "Marine Personnel Regulations, SOR/2007-115, ss. 128 to 138 (s. 129 Master 150 Gross Tonnage, Domestic; s. 131 Master, Limited for a Vessel of Less Than 60 Gross Tonnage)",
+      "publisher": "Department of Justice Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-115/page-5.html",
+      "edition": "Consolidated text, accessed 2026-11-29",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via an automated summariser that quoted the s. 129 and s. 131 tables (experience, certificates, examinations)."
+    },
+    {
+      "id": "pw-mpr-ss139-143",
+      "title": "Marine Personnel Regulations, SOR/2007-115, ss. 139 to 143 (s. 142 Fishing Master, Fourth Class)",
+      "publisher": "Department of Justice Canada",
+      "url": "https://www.laws-lois.justice.gc.ca/eng/regulations/SOR-2007-115/page-7.html",
+      "edition": "Consolidated text, accessed 2026-11-29",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via an automated summariser that quoted the s. 142 table."
+    },
+    {
+      "id": "pw-mpr-s113",
+      "title": "Marine Personnel Regulations, SOR/2007-115, s. 113 (validity of examination passes)",
+      "publisher": "Department of Justice Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-115/page-3.html",
+      "edition": "Consolidated text, accessed 2026-11-29",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "s. 113(1): a pass in a Master or Mate examination stays valid for 5 years after the exam; s. 113(3): it stays valid for life once the certificate is obtained. Read via an automated summariser."
+    },
+    {
+      "id": "pw-camosun-m150",
+      "title": "Master 150T, Domestic: course schedule",
+      "publisher": "Camosun College",
+      "url": "https://prosit.camosun.ca/srs/upload/Master%20150T%2C%20Domestic.pdf",
+      "edition": "2022-2023 tentative schedule, accessed 2026-11-29",
+      "kind": "provider-page",
+      "reproduction": "not-permitted",
+      "read_directly": false,
+      "notes": "Eight courses and hours: CP2 180 h, NS1 60 h, MET1 90 h, MAFA 26 h, ROC-MC 24 h, SEN-L 30 h, SCS3 180 h, GSK3 120 h."
+    },
+    {
+      "id": "pw-nauticalmind-m150",
+      "title": "Master 150GT (Transport Canada exam guide)",
+      "publisher": "The Nautical Mind",
+      "url": "https://www.nauticalmind.com/blog/transport-canada-exam-guide/certificates/master-150-gross-tonnage-domestic/",
+      "edition": "Accessed 2026-11-29",
+      "kind": "provider-page",
+      "reproduction": "not-permitted",
+      "read_directly": false,
+      "notes": "Bookseller's exam guide: lists the CP2, GSK3, MET1, NS1 and SCS3 exams and the oral; says the certificate covers near coastal Class 2 and up to 500 GT in sheltered waters. The voyage limits are not yet checked against the regulations."
+    },
+    {
+      "id": "pw-sstl-med-dvs",
+      "title": "Domestic Vessel Safety, MED DVS",
+      "publisher": "Survival Systems Training Ltd.",
+      "url": "https://www.sstl.com/training-sectors/marine/marine-international/domestic-vessel-safety-med-dvs/",
+      "edition": "Accessed 2026-11-29",
+      "kind": "provider-page",
+      "reproduction": "not-permitted",
+      "read_directly": false,
+      "notes": "MED DVS is a Transport Canada domestic course (TP 4957) for seafarers on passenger vessels, workboats and fishing vessels in domestic waters; it replaced MED A1 and A2. STCW Basic Safety is listed as a separate course."
+    },
+    {
+      "id": "pw-tp2293-2019-draft-syllabi",
+      "title": "TP 2293E, Qualifications for the Certification of Seafarers, Revision 8 draft, chapter 3 (C&P 2, MET 1, SCS 3, GSK 3 syllabi)",
+      "publisher": "Transport Canada (draft copy hosted by dieselduck.info)",
+      "url": "https://www.dieselduck.info/training/_docs/2019.04-TC%20Draft%20TP2293E.pdf",
+      "edition": "Draft dated April 2019",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Draft, not in force. Maps each exam to STCW Code tables: C&P 2 to A-II/1 and A-II/2 (terrestrial and coastal navigation), MET 1 to A-II/1 and A-II/3, SCS 3 to column 2 of A-II/3, GSK 3 to A-II/1 and A-II/2 (pollution prevention, legislation, safety of crew and passengers). Pass mark 70 per cent."
+    }
+  ]
+}

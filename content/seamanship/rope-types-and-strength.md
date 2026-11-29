@@ -2,7 +2,7 @@
 id: seamanship.rope-types-and-strength
 title: "Rope types, construction and strength"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 70
 summary: Natural, synthetic, high-modulus and wire rope; how rope is laid or braided; breaking strength versus safe working load and safety factors; and how to look after rope.
 objectives:

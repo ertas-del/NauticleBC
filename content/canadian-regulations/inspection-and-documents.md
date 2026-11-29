@@ -2,7 +2,7 @@
 id: canadian-regulations.inspection-and-documents
 title: "Certificates and documents the vessel needs"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 130
 summary: "Which vessels need an inspection-based safety certificate, who must obtain and keep the papers, the radio papers, and the other records the Navigation Safety Regulations expect to find on board."
 objectives:

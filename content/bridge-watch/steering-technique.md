@@ -2,7 +2,7 @@
 id: bridge-watch.steering-technique
 title: "Steering a steady course"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 120
 summary: "How a helmsman holds a steady course and makes a smooth turn: the ship turns under the compass card, small early rudder, checking the swing, using the rudder and rate-of-turn indicators, steering by marks and ranges, and how speed and load change the feel."
 objectives:

@@ -2,7 +2,7 @@
 id: radio.vhf-basics-for-ratings
 title: "VHF basics: channels and distress calls"
 module: radio
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 10
 summary: What a deck rating needs to know about the bridge VHF radio on the BC coast, the jobs of Channels 16, 70, 13 and 21B, what MAYDAY, PAN PAN and SECURITE mean, who may use the set, and what to do when you hear a call.
 objectives:

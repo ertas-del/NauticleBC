@@ -2,7 +2,7 @@
 id: radio.certificates-and-carriage
 title: "Radio certificates and what the vessel must carry"
 module: radio
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 20
 summary: Which radio operator certificate the Master, Limited exam and the watch rules require, which vessels must carry a VHF-DSC radio under the Navigation Safety Regulations, 2020, and the documents, card and spares that go with it.
 objectives:

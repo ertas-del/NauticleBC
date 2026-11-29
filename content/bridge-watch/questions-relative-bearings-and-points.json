@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A relative bearing is measured from which reference, and in which direction?",
@@ -29,7 +30,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the relative bearing of an object on the port beam?",
@@ -52,7 +54,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How many degrees are there in one point of the compass?",
@@ -75,7 +78,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which description matches \"broad on the starboard bow\"?",
@@ -98,7 +102,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A look-out reports \"three points on the port bow\". What is the relative bearing, to the nearest degree?",
@@ -121,7 +126,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A boat is reported \"two points abaft the starboard beam\". What is its relative bearing?",
@@ -144,7 +150,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An object bears 225 relative. Which description fits?",
@@ -167,7 +174,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Your ship's true heading is 290 degrees. A tug is at 100 degrees relative. What is the tug's true bearing?",
@@ -190,7 +198,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement about a look-out's bearing reports is correct?",
@@ -213,7 +222,8 @@
       "lesson_id": "bridge-watch.relative-bearings-and-points",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which pair of terms correctly describes a position close to dead ahead, and a position close to dead astern?",

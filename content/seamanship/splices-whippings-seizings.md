@@ -2,7 +2,7 @@
 id: seamanship.splices-whippings-seizings
 title: "Splices, whippings and seizings"
 module: seamanship
-tickets: [bridge-watch-rating]
+tickets: [bridge-watch-rating, master-150gt-domestic]
 order: 90
 summary: The splices in the Bridge Watch Rating course standard (short, long, cut, eye, back; eight-strand and braided eye), how whippings stop rope ends unlaying, and what seizings are for.
 objectives:

@@ -2,7 +2,7 @@
 id: fm4.stab.terms-and-equilibrium
 title: "Stability terms and the three kinds of equilibrium"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 400
 summary: "Displacement, deadweight, lightship, G, B, M, KG, GM, GZ, list, heel, loll, reserve buoyancy, trim, draft and freeboard, with stable, neutral and unstable equilibrium."
 objectives:

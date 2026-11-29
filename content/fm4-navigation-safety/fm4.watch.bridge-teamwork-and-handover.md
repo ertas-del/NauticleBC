@@ -2,7 +2,7 @@
 id: fm4.watch.bridge-teamwork-and-handover
 title: "Bridge teamwork, handover and communication"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 360
 summary: "The principles of bridge teamwork: conduct, handover and relief of the watch, responsibility for navigation, coordination, communication and acknowledgement, verification, and reporting mistakes."
 objectives:

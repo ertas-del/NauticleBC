@@ -2,7 +2,7 @@
 id: canadian-regulations.svr-passenger-vessels
 title: "Small Vessel Regulations: passenger vessels up to 15 GT and 12 passengers"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 70
 summary: "Part 4 of the Small Vessel Regulations for small passenger vessels: the pre-departure briefing and person-on-board report, cold-water measures, and the equipment tables by vessel length (lifejackets, flares, life raft, anchor, fire extinguishers, detectors)."
 objectives:

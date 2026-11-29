@@ -2,7 +2,7 @@
 id: seamanship.wire-chain-shackles
 title: "Wire rope, chain, shackles and clips"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 100
 summary: How wire rope is built and cared for, where the saddle of a bulldog clip goes, the common shackle types and why pins are moused, what a Kenter shackle does in chain, and why safe working loads and safety factors matter.
 objectives:

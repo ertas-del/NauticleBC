@@ -101,6 +101,7 @@ fun NauticleApp() {
                     chooseTicket(it)
                     navController.navigate(Routes.ticket(it))
                 },
+                upgrades = bundle?.pathwaysFrom(ticketId).orEmpty(),
             )
         }
 
@@ -128,6 +129,10 @@ fun NauticleApp() {
                 TicketScreen(
                     ticketId = ticketId,
                     bundle = bundle,
+                    onOpenTicket = {
+                        chooseTicket(it)
+                        navController.navigate(Routes.ticket(it))
+                    },
                     onOpenModule = { navController.navigate(Routes.module(it, ticketId)) },
                     onOpenMocks = { navController.navigate(Routes.mocks(ticketId)) },
                     onOpenDrills = { navController.navigate(Routes.DRILLS) },

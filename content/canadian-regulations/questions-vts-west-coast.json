@@ -5,7 +5,8 @@
       "id": "canadian-regulations.vts-west-coast.q01",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A study note written in 2024 describes the BC VTS rules. What has changed for BC since then?",
@@ -29,7 +30,8 @@
       "id": "canadian-regulations.vts-west-coast.q02",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which pair are the Western VTS Zones in Schedule 1?",
@@ -53,7 +55,8 @@
       "id": "canadian-regulations.vts-west-coast.q03",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug is leaving the Victoria zone for open water north of Cape Caution. Which zone covers the water just north of the Cape Caution to Cape Sutil line?",
@@ -77,7 +80,8 @@
       "id": "canadian-regulations.vts-west-coast.q04",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under CSA s. 126, which of these may an MCTS officer do to a vessel of a prescribed class that is about to enter or is within a VTS Zone?",
@@ -101,7 +105,8 @@
       "id": "canadian-regulations.vts-west-coast.q05",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 280 GT tug is pushing a 250 GT barge, with a combined gross tonnage of 530. Which statement is correct about the general class in s. 3?",
@@ -125,7 +130,8 @@
       "id": "canadian-regulations.vts-west-coast.q06",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In the Western zones, which of these is covered by the extra 20 m class in s. 9(1)(a)?",
@@ -149,7 +155,8 @@
       "id": "canadian-regulations.vts-west-coast.q07",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 31 m private motor yacht (a pleasure craft) and a 25 m pleasure craft cruise the Strait of Georgia. Which are covered by the Western add-on class?",
@@ -173,7 +180,8 @@
       "id": "canadian-regulations.vts-west-coast.q08",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 15 m tug pushes a log boom whose length is 30 m on open water in the Strait of Georgia. Under s. 9(1)(b), is she covered?",
@@ -197,7 +205,8 @@
       "id": "canadian-regulations.vts-west-coast.q09",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessels must file the 24-hour sailing plan on entering a VTS Zone from outside Canadian waters?",
@@ -221,7 +230,8 @@
       "id": "canadian-regulations.vts-west-coast.q10",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A covered 20 m vessel is about to leave a berth in the Victoria zone. When is the sailing plan due, and when is the position report due?",
@@ -245,7 +255,8 @@
       "id": "canadian-regulations.vts-west-coast.q11",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel has just crossed Active Pass and is passing a calling-in point named in RAMN Part 3 in the Victoria zone. What report does s. 12 require?",
@@ -269,7 +280,8 @@
       "id": "canadian-regulations.vts-west-coast.q12",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A covered vessel is about to leave the Victoria zone and enter the Prince Rupert zone, with no stop between. When is the final report due?",
@@ -293,7 +305,8 @@
       "id": "canadian-regulations.vts-west-coast.q13",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these must be reported to MCTS as an \"other report\" under s. 14 once the master is aware of it?",
@@ -317,7 +330,8 @@
       "id": "canadian-regulations.vts-west-coast.q14",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Halfway through a passage in a VTS zone, a vessel changes its destination and ETA from what it reported earlier. What report follows?",
@@ -341,7 +355,8 @@
       "id": "canadian-regulations.vts-west-coast.q15",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A covered vessel inside the Victoria zone loses its VHF to an equipment failure and the vessel is not in a port or anchorage where it can be repaired. What does CSA s. 126(6) require?",
@@ -365,7 +380,8 @@
       "id": "canadian-regulations.vts-west-coast.q16",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel cannot get a clearance because MCTS does not answer, and there is no equipment failure on the vessel. What is the position under s. 126(4) and (5)?",
@@ -389,7 +405,8 @@
       "id": "canadian-regulations.vts-west-coast.q17",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Inside the Victoria traffic zone, which VHF channel does the NSR require for the listening watch and navigation safety calls?",
@@ -413,7 +430,8 @@
       "id": "canadian-regulations.vts-west-coast.q18",
       "lesson_id": "canadian-regulations.vts-west-coast",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You are headed out of Haro Strait into the Strait of Georgia in the Victoria zone. According to the 2026 RAMN extract used for this lesson, which channel does Victoria Traffic use for the sector covering Haro Strait, Boundary Pass and the Strait of Georgia?",

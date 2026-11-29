@@ -5,7 +5,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q01",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "GM = KM − KG. KM is 4.10 m and KG is 3.50 m. GM is:",
@@ -27,7 +28,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q02",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "GZ = GM × sin θ. GM 0.60 m, θ 8° (sin 0.139). GZ is:",
@@ -49,7 +51,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q03",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Righting moment equals:",
@@ -71,7 +74,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q04",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Δ = 80 t and GZ = 0.0835 m. The righting moment is:",
@@ -93,7 +97,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q05",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The GZ formula GM × sin θ is valid for:",
@@ -115,7 +120,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q06",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Raising G on a vessel normally:",
@@ -137,7 +143,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q07",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Lowering G normally:",
@@ -159,7 +166,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q08",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In a sketch of a heeled vessel, the righting lever GZ is the:",
@@ -181,7 +189,8 @@
       "id": "fm4.stab.gm-gz-and-righting-levers.q09",
       "lesson_id": "fm4.stab.gm-gz-and-righting-levers",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "KM comes from:",

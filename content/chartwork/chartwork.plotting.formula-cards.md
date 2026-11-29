@@ -2,7 +2,7 @@
 id: chartwork.plotting.formula-cards
 title: "Chart plotting and distance, speed, time: the cards"
 module: chartwork
-tickets: [svop, fishing-master-4, master-limited-60gt]
+tickets: [svop, fishing-master-4, master-limited-60gt, master-150gt-domestic]
 order: 600
 summary: "A plain, step-by-step guide to plotting a position, measuring a course and distance, working out speed, distance and time, and finding a dead reckoning position."
 objectives:

@@ -6,7 +6,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel has KM = 2.80 m and KG = 2.35 m. What is her GM, and is she stable?",
@@ -31,7 +32,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel has KM = 1.90 m and KG = 2.05 m. What does this tell you?",
@@ -56,7 +58,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which equation correctly finds the height of G above the keel from a table of weights and heights?",
@@ -81,7 +84,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An invented vessel's loading table: lightship 20 t at KG 1.80 m; fuel 3 t at 0.50 m; crew and gear 2 t at 2.40 m; deck cargo 5 t at 2.20 m. What is her KG?",
@@ -106,7 +110,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these does NOT affect a vessel's KM at a given draught?",
@@ -131,7 +136,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessel will have the long, slow, lazy roll?",
@@ -156,7 +162,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why is a very large GM not the goal?",
@@ -181,7 +188,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A vessel leaves harbour with GM 0.45 m. After a few days she has burned fuel and water from low tanks, while the deck load stays aboard. What has probably happened to her GM, and why?",
@@ -206,7 +214,8 @@
       "lesson_id": "stability.metacentric-height",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does a vessel with negative GM do, as she settles?",

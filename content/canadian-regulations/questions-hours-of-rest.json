@@ -6,7 +6,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A Canadian passenger vessel runs a sheltered waters voyage in BC. Which section sets its minimum rest?",
@@ -28,7 +29,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What do the regulations say counts as hours of rest?",
@@ -50,7 +52,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 15 m private motor yacht carrying no passengers is used only for pleasure. Do the hours-of-rest rules apply to its crew?",
@@ -72,7 +75,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which fishing vessels are caught by the hours-of-rest rules for sheltered waters and near coastal voyages?",
@@ -94,7 +98,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A crew member's roster gives 12 hours of rest in 24 hours but the interval from the end of one rest period to the start of the next is 4 hours. Under s. 320, what is the result?",
@@ -116,7 +121,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Under s. 321, which pair of limits is an acceptable alternative to the pair '10 hours rest in 24 and 77 hours rest in 7 days'?",
@@ -138,7 +144,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Mid-passage a master suspends the rest schedule to help a vessel in distress. What does s. 322 require afterwards?",
@@ -160,7 +167,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How long must the master keep the record of each crew member's daily hours of work or rest?",
@@ -182,7 +190,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A Canadian vessel on a near coastal Class 2 voyage in Canadian waters wonders whether it must post a table of shipboard working arrangements under s. 324. What is the position?",
@@ -204,7 +213,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Besides the work or rest totals, what does s. 321(2) require about how rest hours are arranged?",
@@ -226,7 +236,8 @@
       "lesson_id": "canadian-regulations.hours-of-rest",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A foreign-flag vessel is in Canadian waters. Which hours-of-rest rule applies to it?",

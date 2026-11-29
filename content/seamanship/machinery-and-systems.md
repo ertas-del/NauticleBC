@@ -2,7 +2,7 @@
 id: seamanship.machinery-and-systems
 title: "Engine, fuel and bilge systems: the master's checks"
 module: seamanship
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 200
 summary: What a master of a small vessel must know about the engine space without being the engineer - blower time, powered ventilation, fuel and gas rules, ignition protection, seacocks, pumping and bailing, and what to report when machinery or steering fails.
 objectives:

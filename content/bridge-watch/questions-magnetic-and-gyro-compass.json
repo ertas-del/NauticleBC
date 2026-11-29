@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which description of the two compasses is correct?",
@@ -29,7 +30,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the lubber line on a magnetic compass?",
@@ -51,7 +53,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these must a vessel that has a magnetic compass also have under s. 106 of the Navigation Safety Regulations, 2020?",
@@ -73,7 +76,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What must be kept on board near a magnetic compass under the Navigation Safety Regulations, 2020?",
@@ -95,7 +99,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "During an inspection of the compasses on a vessel, the master must be able to show the inspector what?",
@@ -117,7 +122,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessel is not required to carry a standard magnetic compass?",
@@ -139,7 +145,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "From what gross tonnage must a vessel carry a spare magnetic compass interchangeable with the main one?",
@@ -161,7 +168,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a limitation of a gyro-compass?",
@@ -183,7 +191,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Scenario: a vessel is steering by gyro repeater. The gyro alarm sounds and the repeater starts to wander, while the standard magnetic compass is steady. What should the helmsman do?",
@@ -206,7 +215,8 @@
       "lesson_id": "bridge-watch.magnetic-and-gyro-compass",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Why does a magnetic compass become unreliable at high latitudes near the magnetic pole?",

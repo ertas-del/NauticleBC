@@ -43,4 +43,26 @@ class ContentBundleTest {
             ContentBundle.parse("""{"format_version": 99}""")
         }
     }
+
+    @Test
+    fun parsesPathwaysAndFindsThemByTicket() {
+        val text = """
+            {
+              "format_version": 1,
+              "pathways": [
+                {"id": "pathway.a.to.b", "from": "fishing-master-4", "to": "master-150gt-domestic",
+                 "title": "Up", "summary": "S",
+                 "groups": [{"kind": "carry", "items": [{"name": "NS1", "detail": "Same exam."}]}],
+                 "notes": ["n"], "source_ids": ["s1"], "review_status": "needs_expert_review"}
+              ]
+            }
+        """.trimIndent()
+        val bundle = ContentBundle.parse(text)
+        assertEquals(1, bundle.pathwaysFrom("fishing-master-4").size)
+        assertEquals(1, bundle.pathwaysTo("master-150gt-domestic").size)
+        assertEquals(0, bundle.pathwaysFrom("svop").size)
+        val group = bundle.pathways.first().groups.first()
+        assertEquals("carry", group.kind)
+        assertEquals("NS1", group.items.first().name)
+    }
 }

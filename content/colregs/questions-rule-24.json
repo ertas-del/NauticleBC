@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 25 m tug is towing a barge astern on a 150 m towline (measured from her stern to the after end of the barge). Which lights does the tug show?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug is towing astern. How is the length of the tow measured, and what changes when it exceeds 200 m?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug is pushing a barge ahead. They are not a rigidly connected composite unit. What does the tug show?",
@@ -75,7 +78,8 @@
       "lesson_id": "colregs.rule-24.towing-pushing",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An articulated tug and barge is rigidly connected and designed as a dedicated, integrated combination. How is it lit?",
@@ -98,7 +102,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What lights does a vessel being towed astern show, and what does a vessel being towed alongside show?",
@@ -120,7 +125,8 @@
       "lesson_id": "colregs.rule-24.towing-pushing",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An inconspicuous, partly submerged object 30 m wide and 250 m long is being towed at sea. Which lights meet the international Rule 24(g)?",
@@ -143,7 +149,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In Canadian inland waters, a log tow 30 m wide and 180 m long cannot meet Rule 24(g). Under the Canadian modification, which lights does it show?",
@@ -165,7 +172,8 @@
       "lesson_id": "colregs.rule-24.towing-pushing",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In a Canadian harbour, a tug tows three barges grouped together, 120 m long overall, that cannot show sidelights and sternlights. Under the Canadian modification, how may the group be lit?",

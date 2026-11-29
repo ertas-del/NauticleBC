@@ -2,7 +2,7 @@
 id: canadian-regulations.occurrence-reporting
 title: "Reporting accidents and hazards"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 110
 summary: "What must be reported, by whom, how fast and to whom: the Transportation Safety Board's list of marine occurrences, the danger-to-navigation message, reports on aids to navigation and uncharted hazards, and keeping evidence."
 objectives:

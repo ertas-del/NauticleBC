@@ -2,7 +2,7 @@
 id: fm4.constr.terms-types-and-materials
 title: "Construction terms, hull materials and fishing vessel types"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 500
 summary: "Length overall, length between perpendiculars, breadth, depth, gross and net tonnage, open and closed construction, weathertight and watertight, principal structural members, hull materials and the main types of fishing vessel."
 objectives:

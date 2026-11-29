@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is deviation?",
@@ -28,7 +29,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which of these changes with the ship's heading?",
@@ -50,7 +52,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Invented card, entered with compass heading: Compass heading 000: 3 E; 045: 1 E; 090: 2 W; 135: 4 W; 180: 2 W; 225: 0; 270: 3 E; 315: 4 E. Interpolating, what is the deviation on a compass heading of 110 degrees?",
@@ -73,7 +76,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Same card (Compass heading 000: 3 E; 045: 1 E; 090: 2 W; 135: 4 W; 180: 2 W; 225: 0; 270: 3 E; 315: 4 E). What is the deviation on a compass heading of 070 degrees?",
@@ -96,7 +100,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Same card (Compass heading 000: 3 E; 045: 1 E; 090: 2 W; 135: 4 W; 180: 2 W; 225: 0; 270: 3 E; 315: 4 E). What is the deviation on a compass heading of 250 degrees?",
@@ -118,7 +123,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Same card (Compass heading 000: 3 E; 045: 1 E; 090: 2 W; 135: 4 W; 180: 2 W; 225: 0; 270: 3 E; 315: 4 E), entered with compass heading. You want to make good 120 degrees true. Corrected variation is 15 degrees E. About what compass course do you steer?",
@@ -141,7 +147,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The compass error found on a charted transit is 12 degrees E. The variation is 15 degrees E. What is the deviation on that heading?",
@@ -163,7 +170,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Variation is 15 degrees E and deviation on the present heading is 4 degrees W. What is the compass error?",
@@ -185,7 +193,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A deviation card has a heading column. What must you check before you enter it?",
@@ -207,7 +216,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You fit a steel toolbox and a loudspeaker beside the binnacle. What is the correct response?",
@@ -229,7 +239,8 @@
       "lesson_id": "chartwork.deviation-card",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Where must the table or curve of residual deviations be kept, according to NSR 2020 s. 106(4)?",

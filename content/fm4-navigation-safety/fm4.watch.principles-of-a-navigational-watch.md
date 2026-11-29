@@ -2,7 +2,7 @@
 id: fm4.watch.principles-of-a-navigational-watch
 title: "Keeping a safe navigational watch"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 350
 summary: "The principles of keeping a navigational watch, the duties of the officer in charge of the watch, what to check, when to call the master, and watchkeeping at anchor and in port."
 objectives:

@@ -2,7 +2,7 @@
 id: fm4.colregs.fishing-vessels-and-priorities
 title: "Fishing vessels and the collision regulations"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 310
 summary: "What counts as a vessel engaged in fishing, how fishing vessels are treated in the steering rules, narrow channels and traffic schemes, and the duties of other vessels toward them."
 objectives:

@@ -5,7 +5,8 @@
       "id": "electronic-navigation.gnss.q01",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these receiver types is listed in Schedule 1 to the Navigation Safety Regulations, 2020 alongside GPS and GLONASS?",
@@ -26,7 +27,8 @@
       "id": "electronic-navigation.gnss.q02",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "From what size must a vessel carry a GNSS receiver under NSR s. 109(1)(a)?",
@@ -47,7 +49,8 @@
       "id": "electronic-navigation.gnss.q03",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Radio equipment can automatically send the vessel's position in a distress alert. Where must the position and time come from, under NSR s. 221?",
@@ -68,7 +71,8 @@
       "id": "electronic-navigation.gnss.q04",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The GPS commitment of 'a signal-in-space range error of 2.0 m or better, with 95% probability' describes what?",
@@ -90,7 +94,8 @@
       "id": "electronic-navigation.gnss.q05",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Under open sky, a smartphone's GPS is typically accurate to about what?",
@@ -112,7 +117,8 @@
       "id": "electronic-navigation.gnss.q06",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a typical cause of GNSS position error?",
@@ -134,7 +140,8 @@
       "id": "electronic-navigation.gnss.q07",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What horizontal datum do Canadian Hydrographic Service charts normally use, as set out in the Notices to Mariners?",
@@ -156,7 +163,8 @@
       "id": "electronic-navigation.gnss.q08",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A chart on an older datum has a note: move a satellite position 0.05 minute north and 0.10 minute west. The ship is at 50°N. About how big is the total shift? (cos 50° = 0.643)",
@@ -178,7 +186,8 @@
       "id": "electronic-navigation.gnss.q09",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the difference between GNSS jamming and spoofing?",
@@ -200,7 +209,8 @@
       "id": "electronic-navigation.gnss.q10",
       "lesson_id": "electronic-navigation.gnss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "The plotter says you are 0.8 nm off a headland and the radar range to it is 0.5 nm. No GNSS alarm is showing. What is the best action?",

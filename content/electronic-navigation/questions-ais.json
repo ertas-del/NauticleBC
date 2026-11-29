@@ -5,7 +5,8 @@
       "id": "electronic-navigation.ais.q01",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these must be fitted with an AIS Class A under NSR s. 118(1)?",
@@ -26,7 +27,8 @@
       "id": "electronic-navigation.ais.q02",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 9 m water taxi carrying 6 passengers is on a near coastal Class 2 voyage. What does s. 118 require?",
@@ -47,7 +49,8 @@
       "id": "electronic-navigation.ais.q03",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In the NSR, what is a 'passenger vessel'?",
@@ -68,7 +71,8 @@
       "id": "electronic-navigation.ais.q04",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessels must have a means of displaying graphically the relative ranges and bearings received by the AIS?",
@@ -89,7 +93,8 @@
       "id": "electronic-navigation.ais.q05",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A Class A AIS and a gyro-compass are both fitted. What does s. 118(4) require?",
@@ -110,7 +115,8 @@
       "id": "electronic-navigation.ais.q06",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How long before departure must a vessel's required AIS be in operation?",
@@ -131,7 +137,8 @@
       "id": "electronic-navigation.ais.q07",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which three kinds of information does an AIS unit broadcast?",
@@ -154,7 +161,8 @@
       "id": "electronic-navigation.ais.q08",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On which VHF frequencies does AIS operate?",
@@ -176,7 +184,8 @@
       "id": "electronic-navigation.ais.q09",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement compares Class A and Class B AIS correctly?",
@@ -198,7 +207,8 @@
       "id": "electronic-navigation.ais.q10",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A mate sees no AIS target in the direction of a fog signal and decides nothing is there. What is wrong with this?",
@@ -221,7 +231,8 @@
       "id": "electronic-navigation.ais.q11",
       "lesson_id": "electronic-navigation.ais",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 22 m pleasure craft, privately owned, no passengers for hire, on a near coastal voyage. What does NSR s. 118 require?",

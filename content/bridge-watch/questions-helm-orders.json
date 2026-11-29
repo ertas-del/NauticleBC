@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "The officer of the watch gives a helm order. What must the helmsman do first?",
@@ -29,7 +30,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does the order \"Midships\" mean?",
@@ -51,7 +53,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "The order is \"Hard-a-starboard\". What is the correct rudder position?",
@@ -73,7 +76,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The ship is turning to port with port twenty on. The officer orders \"Ease to ten\". What does the helmsman do?",
@@ -95,7 +99,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which pair correctly matches an order with its meaning?",
@@ -117,7 +122,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The ship is steering 088 and swinging slowly to starboard. The officer says \"Steady as she goes\" when the compass reads 092. What should the helmsman steer?",
@@ -139,7 +145,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A pilot with a different first language boards a Canadian vessel and the bridge team does not share another common language with the pilot. In what language must the pilot and bridge watchkeepers communicate on board?",
@@ -161,7 +168,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Scenario: the OOW says \"Port fifteen.\" The helmsman replies \"Port fifteen, sir\" and turns the wheel. Five seconds later the rudder angle indicator still shows zero and the ship's head has not moved. What should the helmsman do?",
@@ -184,7 +192,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which wording belongs to standard IMO and Canadian helm orders?",
@@ -207,7 +216,8 @@
       "lesson_id": "bridge-watch.helm-orders",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does \"Finished with wheel\" mean?",

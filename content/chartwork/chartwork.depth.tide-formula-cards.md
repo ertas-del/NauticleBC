@@ -2,7 +2,7 @@
 id: chartwork.depth.tide-formula-cards
 title: "Depth and tide sums: the cards"
 module: chartwork
-tickets: [svop, fishing-master-4, master-limited-60gt]
+tickets: [svop, fishing-master-4, master-limited-60gt, master-150gt-domestic]
 order: 610
 summary: "A plain, step-by-step guide to working out depth from the chart and tide, under-keel clearance, tide height at any time by the rule of twelfths, and the water over a drying rock."
 objectives:

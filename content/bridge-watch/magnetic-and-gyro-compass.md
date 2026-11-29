@@ -2,7 +2,7 @@
 id: bridge-watch.magnetic-and-gyro-compass
 title: "Magnetic and gyro compasses"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 160
 summary: How a magnetic compass and a gyro-compass work and differ, the parts of a magnetic compass, what the Navigation Safety Regulations require vessels to carry, the deviation card, repeaters, and the limits of both compasses in high latitudes.
 objectives:

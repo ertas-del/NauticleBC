@@ -6,7 +6,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the wind range for a gale warning?",
@@ -29,7 +30,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A forecast says 'wind northwest 25, gusts to 40'. Is a gale warning needed for that wind?",
@@ -52,7 +54,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A hurricane force wind warning means:",
@@ -75,7 +78,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "When and where are strong wind warnings issued on the Pacific coast?",
@@ -98,7 +102,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which warnings can cover offshore marine areas?",
@@ -121,7 +126,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At what ice build-up rate does ECCC warn of freezing spray?",
@@ -144,7 +150,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "About how cold must the air be for sea spray to freeze?",
@@ -168,7 +175,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the difference between a squall watch and a squall warning?",
@@ -192,7 +200,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Where does a warning appear in a regular forecast?",
@@ -216,7 +225,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What map colour is used for a warning, a watch and an advisory?",
@@ -240,7 +250,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What extra information do BC wind warnings give about the wind?",
@@ -264,7 +275,8 @@
       "lesson_id": "meteorology.marine-warnings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Who issues ice warnings?",
