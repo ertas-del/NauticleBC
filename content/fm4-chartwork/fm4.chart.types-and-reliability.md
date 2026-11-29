@@ -2,7 +2,7 @@
 id: fm4.chart.types-and-reliability
 title: "Charts: types, projections and how reliable they are"
 module: fm4-chartwork
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 200
 summary: "The nature and function of a chart, Mercator and polyconic charts, distortion, numbering, the way information is shown, and the factors that affect a chart's reliability."
 objectives:

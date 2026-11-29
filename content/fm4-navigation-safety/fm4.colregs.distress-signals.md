@@ -2,7 +2,7 @@
 id: fm4.colregs.distress-signals
 title: "Distress signals and attracting attention"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 340
 summary: "The distress signals listed in the collision regulations and the International Code of Signals, how and when to use them, and the prohibition on misuse."
 objectives:

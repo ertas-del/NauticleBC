@@ -2,7 +2,7 @@
 id: bridge-watch.compass-error
 title: "Compass error: variation, deviation, gyro error"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 170
 summary: What variation, deviation and compass error are, the True-Variation-Magnetic-Deviation-Compass order, and how to convert between true and compass headings with simple east and west sums, including gyro error. Full chartwork conversions come later.
 objectives:

@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Two sailing vessels are converging with risk of collision. One has the wind on her port side, the other on her starboard side. Which keeps out of the way?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Two sailboats both have the wind on their starboard side and are converging. Which one keeps out of the way?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "For the purposes of Rule 12, how is the windward side of a fore-and-aft rigged sailing vessel decided?",
@@ -77,7 +80,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are sailing with the wind on your port side. A sailboat to windward is approaching, but her sails are edge-on and you cannot tell which tack she is on. What does Rule 12 require?",
@@ -101,7 +105,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Running downwind, a sailboat has her main boom well out to starboard. For Rule 12, which tack is she on?",
@@ -125,7 +130,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A sailboat on starboard tack is coming up from 40 degrees abaft your beam and gaining on you. You are a sailboat on port tack. Who keeps out of the way?",
@@ -148,7 +154,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A sailboat with sails up and engine running in gear is crossing ahead of another sailboat that is under sail only. Which rule decides who keeps out of the way?",

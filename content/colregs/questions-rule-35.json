@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You are on a power-driven vessel making way through the water in fog. What do you sound, and how often?",
@@ -32,7 +33,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "It is a bright afternoon where you are, but a fog bank sits half a mile ahead across your track. When does Rule 35 require you to start your fog signal?",
@@ -56,7 +58,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A pilot boat on pilotage duty is underway but stopped, with no way on, waiting in fog. Which signal fits?",
@@ -81,7 +84,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Your tug is towing a manned barge astern in fog. What do the two vessels sound?",
@@ -105,7 +109,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You are on watch aboard a 180 metre ship anchored in fog. A small vessel is closing on radar and does not seem to have noticed you. Which signals are correct?",
@@ -130,7 +135,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How does the fog signal of a vessel aground differ from that of a vessel at anchor?",
@@ -154,7 +160,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are anchored in fog in a 10 metre boat and do not have a bell. What does Rule 35 require?",
@@ -178,7 +185,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "On the Fraser River in fog, an 8 metre boom boat built for pushing logs is working outside the booming grounds. Under the Canadian paragraph of Rule 35, what applies?",

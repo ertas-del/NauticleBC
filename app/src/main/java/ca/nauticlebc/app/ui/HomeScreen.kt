@@ -46,6 +46,13 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.ContentBundle
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.text.font.FontWeight
+import ca.nauticlebc.app.content.Pathway
 
 private data class TicketCard(
     val id: String,
@@ -61,6 +68,8 @@ private val tickets = listOf(
         R.string.ticket_cover_bridge_watch, Color(0xFF2E6DA4)),
     TicketCard("master-limited-60gt", R.string.ticket_master_limited, R.string.ticket_master_limited_desc,
         R.string.ticket_cover_master_limited, Color(0xFF0B3C5D)),
+    TicketCard("master-150gt-domestic", R.string.ticket_master_150, R.string.ticket_master_150_desc,
+        R.string.ticket_cover_master_150, Color(0xFF5B3E96)),
     TicketCard("svmo", R.string.ticket_svmo, R.string.ticket_svmo_desc,
         R.string.ticket_cover_svmo, Color(0xFF8C6A32)),
     TicketCard("fishing-master-4", R.string.ticket_fishing_master, R.string.ticket_fishing_master_desc,
@@ -103,6 +112,12 @@ fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "fm4-navigation-safety" -> R.string.module_fm4_navigation_safety
     "fm4-stability-construction" -> R.string.module_fm4_stability_construction
     "fm4-oral" -> R.string.module_fm4_oral
+    "m150-overview" -> R.string.module_m150_overview
+    "m150-stability-construction" -> R.string.module_m150_stability_construction
+    "m150-ship-knowledge" -> R.string.module_m150_ship_knowledge
+    "m150-chartwork" -> R.string.module_m150_chartwork
+    "m150-meteorology" -> R.string.module_m150_meteorology
+    "m150-oral" -> R.string.module_m150_oral
     else -> null
 }
 
@@ -123,6 +138,7 @@ fun HomeScreen(
     onOpenOral: () -> Unit,
     onOpenAlmanac: () -> Unit,
     onOpenTicket: (String) -> Unit,
+    upgrades: List<Pathway> = emptyList(),
 ) {
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -162,6 +178,12 @@ fun HomeScreen(
                     }
                     if (row.size == 1) Spacer(Modifier.weight(1f))
                 }
+            }
+            if (upgrades.isNotEmpty()) {
+                UpgradeNotice(
+                    upgrades = upgrades,
+                    onOpen = { onOpenTicket(ticketId) },
+                )
             }
             Text(
                 stringResource(R.string.home_study_heading),
@@ -392,6 +414,137 @@ fun TicketListScreen(
                     style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.padding(bottom = 16.dp),
                 )
+            }
+        }
+    }
+}
+
+/** Home-screen nudge: the current ticket has a way up. Tapping opens the ticket, where the details are. */
+@Composable
+private fun UpgradeNotice(upgrades: List<Pathway>, onOpen: () -> Unit) {
+    val accent = ticketAccent(upgrades.first().to) ?: MaterialTheme.colorScheme.primary
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpen),
+        colors = CardDefaults.cardColors(containerColor = accent.copy(alpha = 0.12f)),
+        border = BorderStroke(1.dp, accent.copy(alpha = 0.5f)),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(
+                stringResource(R.string.home_upgrade_title),
+                style = MaterialTheme.typography.titleMedium,
+                color = accent,
+            )
+            upgrades.forEach { p ->
+                val toRes = ticketTitleRes(p.to)
+                Text(
+                    stringResource(R.string.home_upgrade_line, if (toRes != null) stringResource(toRes) else p.to),
+                    style = MaterialTheme.typography.bodyLarge,
+                )
+            }
+        }
+    }
+}
+
+/** A colour for each kind of pathway group. */
+private fun pathwayKindColor(kind: String): Color = when (kind) {
+    "carry" -> Color(0xFF2E7D32)
+    "upgrade" -> Color(0xFFB26A00)
+    else -> Color(0xFF2E6DA4)
+}
+
+@StringRes
+private fun pathwayKindTitle(kind: String): Int = when (kind) {
+    "carry" -> R.string.pathway_kind_carry
+    "upgrade" -> R.string.pathway_kind_upgrade
+    else -> R.string.pathway_kind_new
+}
+
+/**
+ * One upgrade path on a ticket screen: title and summary, then (when opened) what carries over,
+ * what steps up a level and what is brand new, each in its own colour, plus the notes.
+ */
+@Composable
+fun PathwayCard(pathway: Pathway, headingRes: Int, onOpenTicket: ((String) -> Unit)?, modifier: Modifier = Modifier) {
+    var open by rememberSaveable(pathway.id) { mutableStateOf(false) }
+    val accent = ticketAccent(pathway.to) ?: MaterialTheme.colorScheme.primary
+    Card(
+        modifier = modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = accent.copy(alpha = 0.10f)),
+        border = BorderStroke(1.dp, accent.copy(alpha = 0.5f)),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(
+                stringResource(headingRes),
+                style = MaterialTheme.typography.labelLarge,
+                color = accent,
+            )
+            Text(
+                pathway.title,
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.semantics { heading() },
+            )
+            Spacer(Modifier.height(4.dp))
+            Text(pathway.summary, style = MaterialTheme.typography.bodyLarge)
+            if (open) {
+                pathway.groups.forEach { group ->
+                    val c = pathwayKindColor(group.kind)
+                    Spacer(Modifier.height(12.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            modifier = Modifier
+                                .width(12.dp)
+                                .height(12.dp)
+                                .background(c, RoundedCornerShape(3.dp)),
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            stringResource(pathwayKindTitle(group.kind)),
+                            style = MaterialTheme.typography.titleSmall,
+                            color = c,
+                            modifier = Modifier.semantics { heading() },
+                        )
+                    }
+                    group.items.forEach { item ->
+                        Row(
+                            modifier = Modifier
+                                .padding(top = 6.dp)
+                                .height(IntrinsicSize.Min),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .width(3.dp)
+                                    .fillMaxHeight()
+                                    .background(c.copy(alpha = 0.6f)),
+                            )
+                            Column(modifier = Modifier.padding(start = 10.dp)) {
+                                Text(item.name, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold)
+                                Text(item.detail, style = MaterialTheme.typography.bodyMedium)
+                            }
+                        }
+                    }
+                }
+                if (pathway.notes.isNotEmpty()) {
+                    Spacer(Modifier.height(12.dp))
+                    pathway.notes.forEach { note ->
+                        Text("\u2022 $note", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(bottom = 4.dp))
+                    }
+                }
+                Spacer(Modifier.height(8.dp))
+                Text(stringResource(R.string.pathway_check), style = MaterialTheme.typography.bodySmall)
+                if (onOpenTicket != null) {
+                    val other = if (headingRes == R.string.pathway_moving_up) pathway.to else pathway.from
+                    val otherRes = ticketTitleRes(other)
+                    if (otherRes != null) {
+                        TextButton(onClick = { onOpenTicket(other) }) {
+                            Text(stringResource(R.string.pathway_open_ticket, stringResource(otherRes)))
+                        }
+                    }
+                }
+            }
+            TextButton(onClick = { open = !open }) {
+                Text(stringResource(if (open) R.string.pathway_hide else R.string.pathway_show))
             }
         }
     }

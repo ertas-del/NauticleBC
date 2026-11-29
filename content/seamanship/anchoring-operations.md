@@ -2,7 +2,7 @@
 id: seamanship.anchoring-operations
 title: "Anchors, cable and anchoring"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 120
 summary: Anchor types and parts, the shackle of cable (15 fathoms, 27.5 m) and how chain is marked, scope rules of thumb with a worked example, the order of events for letting go and weighing, standard terms, signs of dragging, securing for sea and small-vessel minimum rode.
 objectives:

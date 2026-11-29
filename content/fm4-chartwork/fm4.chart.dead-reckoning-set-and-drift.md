@@ -2,7 +2,7 @@
 id: fm4.chart.dead-reckoning-set-and-drift
 title: "Dead reckoning, set and drift, and course made good"
 module: fm4-chartwork
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 230
 summary: "How to find a DR position, the effect of wind and current, estimated position, speed over the ground and course made good, and a course to steer allowing for current."
 objectives:

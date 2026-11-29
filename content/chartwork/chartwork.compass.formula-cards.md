@@ -2,7 +2,7 @@
 id: chartwork.compass.formula-cards
 title: "Compass errors: the formula cards"
 module: chartwork
-tickets: [svop, fishing-master-4, master-limited-60gt]
+tickets: [svop, fishing-master-4, master-limited-60gt, master-150gt-domestic]
 order: 620
 summary: "A plain, step-by-step guide to converting between true, magnetic and compass directions, with short cards and worked examples."
 objectives:

@@ -5,7 +5,8 @@
       "id": "radar.arpa-sart-racon.q01",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "From what size must a vessel carry an automatic tracking aid (ATA) or an ARPA under the Navigation Safety Regulations, 2020?",
@@ -26,7 +27,8 @@
       "id": "radar.arpa-sart-racon.q02",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does the NSR say an ARPA must do?",
@@ -47,7 +49,8 @@
       "id": "radar.arpa-sart-racon.q03",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An ARPA is fed a heading that is 15° wrong. What is the main effect?",
@@ -68,7 +71,8 @@
       "id": "radar.arpa-sart-racon.q04",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why can a tracked-target display miss a small boat that the radar itself cannot see?",
@@ -90,7 +94,8 @@
       "id": "radar.arpa-sart-racon.q05",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A plotter has a CPA limit of 0.5 nm and a TCPA limit of 10 minutes. A target has a CPA of 0.3 nm and a TCPA of 25 minutes. Will it be flagged as dangerous now?",
@@ -112,7 +117,8 @@
       "id": "radar.arpa-sart-racon.q06",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How does a radar SART appear on a rescuer's radar?",
@@ -134,7 +140,8 @@
       "id": "radar.arpa-sart-racon.q07",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which radar can trigger a radar SART?",
@@ -156,7 +163,8 @@
       "id": "radar.arpa-sart-racon.q08",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is a racon?",
@@ -178,7 +186,8 @@
       "id": "radar.arpa-sart-racon.q09",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which vessel must, if practicable, carry a radar reflector under Rule 40 of the Collision Regulations?",
@@ -200,7 +209,8 @@
       "id": "radar.arpa-sart-racon.q10",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A skipper wants to test a radar SART at sea to show a trainee the display. What does Rule 41 say?",
@@ -222,7 +232,8 @@
       "id": "radar.arpa-sart-racon.q11",
       "lesson_id": "radar.arpa-sart-racon",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 280 GT coastal freighter is not a towboat and not a passenger vessel. Which of these does s. 110 of the NSR require of it?",

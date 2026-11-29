@@ -2,7 +2,7 @@
 id: radar.target-course-speed-and-action
 title: "Target course and speed, and taking action"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 5
 summary: "How the R-T-M triangle turns a relative plot into the target's true course and speed, what Rule 19(d), Rule 8 and Rule 19(e) say about acting on radar information in restricted visibility, and a worked example of how a manoeuvre changes the CPA."
 objectives:

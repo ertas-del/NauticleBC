@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "At night you see two all-round lights in a vertical line, red over white, and a green sidelight below them. What is she?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You see two all-round lights in a vertical line at a masthead, white over red, with both a red and a green sidelight below. What is she and where is she heading?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "At night you see two all-round lights in a vertical line, green over white, a white masthead light higher and further aft, and a red sidelight. What is she?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You see three all-round lights in a vertical line: red, white, red. There are no other lights. What is she?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You see two all-round red lights in a vertical line, an all-round white light forward and a lower all-round white light aft. What is she?",
@@ -122,7 +127,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night you see two white lights in a vertical line, a green sidelight below them, and nothing else. Later, from astern of her, you see a yellow light above a white light. What is she?",
@@ -145,7 +151,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "You see a red sidelight and a green sidelight close together, and a white light from the same vessel only when she passes and you are astern of her. You never see a masthead light, and no tug is in sight. What is she most likely to be?",
@@ -168,7 +175,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Ahead of you at night are two white masthead lights, one above the other and in line, with both a red and a green sidelight below them. What does this tell you?",
@@ -191,7 +199,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "By day you see a vessel with two black balls in a vertical line. What is she?",
@@ -214,7 +223,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "By day, which shape signal is matched correctly to its meaning?",
@@ -237,7 +247,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "By day a vessel shows two cones with their points together, one above the other, and a single cone, point upwards, off to her port side. What is she and where is her gear?",
@@ -260,7 +271,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "By day a sailing yacht with her sails set shows a single black cone, point downwards, forward. How should you treat her?",
@@ -282,7 +294,8 @@
       "lesson_id": "colregs.lights.night-recognition",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At night a warship shows her masthead lights and sidelights plus three all-round green lights: one near the top of her foremast and one at each end of her fore yard. What does this mean for you?",
@@ -305,7 +318,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "By day you see a vessel showing ball, diamond, ball in a vertical line. On her starboard side she has two balls in a vertical line and on her port side two diamonds. Which side should you pass?",
@@ -328,7 +342,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Outside Canadian inland waters you see a large ship showing her masthead lights and sidelights plus three all-round red lights in a vertical line. What is she, and why would you not expect this signal inside a Canadian harbour?",

@@ -39,6 +39,7 @@ class Content:
     mock_exams: list[dict] = field(default_factory=list)
     charts: list[dict] = field(default_factory=list)  # synthetic charts + "path"
     chart_exercises: list[dict] = field(default_factory=list)  # exercise + "chart_id" + "path"
+    pathways: list[dict] = field(default_factory=list)  # upgrade pathway + "path"
     report: Report = field(default_factory=Report)
 
 
@@ -121,6 +122,7 @@ def load_content() -> Content:
     v_mock = _validator("mock-exam", registry)
     v_chart = _validator("chart", registry)
     v_chart_ex = _validator("chart-exercise", registry)
+    v_pathway = _validator("pathway", registry)
     modules = set(json.loads((SCHEMA_DIR / "common.schema.json").read_text())["$defs"]["module"]["enum"])
 
     # Sources: content/sources.json plus any content/sources/*.json (one file per lane avoids merge conflicts)
@@ -206,9 +208,40 @@ def load_content() -> Content:
         for ex in data["exercises"]:
             c.chart_exercises.append({**ex, "chart_id": data["chart_id"], "path": where})
 
+    # Upgrade pathways (one per file)
+    for path in sorted((CONTENT_DIR / "pathways").glob("*.json")):
+        where = _rel(path)
+        data = _load_json(path, r)
+        if data is not None and _validate(v_pathway, data, where, r):
+            c.pathways.append({**data, "path": where})
+
     _cross_check(c)
     _check_charts(c)
+    _check_pathways(c)
     return c
+
+
+def _check_pathways(c: Content) -> None:
+    """Pathways: unique ids, two different tickets, one pathway per pair, known sources, each group kind once."""
+    r = c.report
+    ids: set[str] = set()
+    pairs: set[tuple[str, str]] = set()
+    for p in c.pathways:
+        if p["id"] in ids:
+            r.error(p["path"], f"duplicate pathway id {p['id']}")
+        ids.add(p["id"])
+        if p["from"] == p["to"]:
+            r.error(p["path"], f"{p['id']}: from and to are the same ticket")
+        pair = (p["from"], p["to"])
+        if pair in pairs:
+            r.error(p["path"], f"{p['id']}: a second pathway from {pair[0]} to {pair[1]}")
+        pairs.add(pair)
+        kinds = [g["kind"] for g in p["groups"]]
+        if len(kinds) != len(set(kinds)):
+            r.error(p["path"], f"{p['id']}: a group kind appears twice; merge them")
+        for src in p["source_ids"]:
+            if src not in c.sources:
+                r.error(p["path"], f"{p['id']}: unknown source id '{src}'")
 
 
 def _in_extent(pos: dict, ext: dict) -> bool:

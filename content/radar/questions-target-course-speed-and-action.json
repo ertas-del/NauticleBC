@@ -5,7 +5,8 @@
       "id": "radar.target-course-speed-and-action.q01",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In the R-T-M triangle, which side represents the target's own true movement over the plotting interval?",
@@ -26,7 +27,8 @@
       "id": "radar.target-course-speed-and-action.q02",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Own speed is 15 knots. How long is the own-run line RT on a six-minute plot?",
@@ -47,7 +49,8 @@
       "id": "radar.target-course-speed-and-action.q03",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "On a six-minute plot, the line TM measures 0.8 nm. What is the target's true speed?",
@@ -68,7 +71,8 @@
       "id": "radar.target-course-speed-and-action.q04",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a head-up plot, TM points 100° from your heading line, and your course is 280°T. What is the target's true course?",
@@ -89,7 +93,8 @@
       "id": "radar.target-course-speed-and-action.q05",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under Rule 19(d), what must a vessel that detects another by radar alone do?",
@@ -111,7 +116,8 @@
       "id": "radar.target-course-speed-and-action.q06",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In restricted visibility, radar alone shows a target 30° on your starboard bow with risk of collision. Under Rule 19(d), which course alteration is to be avoided so far as possible?",
@@ -133,7 +139,8 @@
       "id": "radar.target-course-speed-and-action.q07",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A mate proposes a series of 5° course changes to avoid a ship detected by radar. What does Rule 8(b) say?",
@@ -155,7 +162,8 @@
       "id": "radar.target-course-speed-and-action.q08",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under Rule 19(e), a vessel cannot avoid a close-quarters situation with a vessel forward of her beam. What must she do?",
@@ -177,7 +185,8 @@
       "id": "radar.target-course-speed-and-action.q09",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "After altering course for a radar target, when can the vessel stop checking its effect?",
@@ -199,7 +208,8 @@
       "id": "radar.target-course-speed-and-action.q10",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A radar-only target is forward of your beam on the starboard bow. The plot shows CPA 0.8 nm. Using the worked example's figures, which choice best opens the CPA while following Rule 19(d)?",
@@ -221,7 +231,8 @@
       "id": "radar.target-course-speed-and-action.q11",
       "lesson_id": "radar.target-course-speed-and-action",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a plot, the point T lands exactly on M. What does that tell you about the target?",

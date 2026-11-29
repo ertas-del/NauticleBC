@@ -2,7 +2,7 @@
 id: seamanship.towing-and-girding
 title: "Towing safely and girding"
 module: seamanship
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 230
 summary: "What girding is and why it capsizes tugs, the factors that cause it, the tow plan, the emergency release and the Small Vessel Regulations rules for towing vessels, including no passengers, lifejackets, escapes, a clear aft deck and searchlights."
 objectives:

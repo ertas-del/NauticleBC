@@ -2,7 +2,7 @@
 id: stability.passengers-standards-and-assessment
 title: "Passengers, stability standards and assessments"
 module: stability
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 110
 summary: How passengers move a vessel's stability, what the Small Vessel Regulations and the Vessel Certificates and Equipment Regulations require, the IS Code criteria numbers (to verify), the inclining experiment, and the booklet and notice a master may be asked about.
 objectives:

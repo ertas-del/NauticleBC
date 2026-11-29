@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which list matches the ten pieces of bridge equipment named in the Bridge Watch Rating standard?",
@@ -29,7 +30,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the relationship between a gyro-compass and a gyro repeater?",
@@ -52,7 +54,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under the Navigation Safety Regulations, 2020, which vessel must have a gyro-compass heading repeater at the emergency steering position?",
@@ -75,7 +78,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A rate-of-turn indicator reads 15 degrees per minute. How long does a turn of 90 degrees take at that rate?",
@@ -98,7 +102,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "From what size of vessel do the regulations require a rate-of-turn indicator?",
@@ -121,7 +126,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel of 300 GT or more must carry which pair of items under section 110?",
@@ -144,7 +150,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A ship has an AIS Class A and a gyro-compass both fitted. What must be true about their connection?",
@@ -167,7 +174,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "From what size of vessel must a GNSS receiver be carried, and where does an automatic distress alert get its position?",
@@ -190,7 +198,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What do the regulations require for a VHF radiotelephone on the bridge?",
@@ -213,7 +222,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which reading must be displayed at the main steering position?",
@@ -236,7 +246,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The ship is in restricted visibility with the autopilot on. What must the arrangements allow?",
@@ -259,7 +270,8 @@
       "lesson_id": "bridge-watch.bridge-equipment-tour",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The radar shows nothing ahead in fog, but you can hear a horn. What does Rule 5 expect you to do?",

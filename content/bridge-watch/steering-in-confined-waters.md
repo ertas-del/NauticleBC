@@ -2,7 +2,7 @@
 id: bridge-watch.steering-in-confined-waters
 title: "Steering in channels and rivers: squat, bank effect, interaction"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 130
 summary: "What happens to a vessel in shallow or narrow water: squat, bank cushion and bank suction, interaction with other vessels, and the effect of current and tide, with the practical steps a helmsman and watchkeeper take."
 objectives:

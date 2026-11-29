@@ -2,7 +2,7 @@
 id: radar.displays-and-errors
 title: "Display modes and radar errors"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 2
 summary: "Head-up, north-up and course-up displays, relative and true motion, why stabilised modes need a heading input, and the errors that fool radar users: beam and pulse distortion, false echoes, shadow sectors and weak or missing targets."
 objectives:

@@ -6,7 +6,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the centre of gravity (G) of a vessel?",
@@ -31,7 +32,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the centre of buoyancy (B)?",
@@ -56,7 +58,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel with nothing shifting heels over a few degrees to starboard. What happens to G and to B?",
@@ -81,7 +84,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At a small angle of heel, which is the metacentre (M)?",
@@ -106,7 +110,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "M is below G in a vessel that is upright in still water. What kind of equilibrium is she in, and what will happen?",
@@ -131,7 +136,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel's GM is exactly zero. Which description fits?",
@@ -156,7 +162,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An invented box-shaped barge is 8.0 m long and 3.0 m wide and floats at a draught of 0.80 m. Using KB = half the draught and BM = I / V with I = L x B^3 / 12, what is KM?",
@@ -181,7 +188,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Two barges have the same length and draught, but the second is twice as wide as the first. Compared with the first, how does the second barge's BM compare?",
@@ -206,7 +214,8 @@
       "lesson_id": "stability.g-b-and-m",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which is the most common cause of lost stability on small vessels?",

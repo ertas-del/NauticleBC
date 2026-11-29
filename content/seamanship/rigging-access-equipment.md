@@ -2,7 +2,7 @@
 id: seamanship.rigging-access-equipment
 title: "Bosun's chair, staging, ladders, gangways and pilot ladders"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 140
 summary: The rules and checks for a bosun's chair, stages and scaffolds, rope ladders, gangways and accommodation ladders, and how a pilot ladder is built and rigged, with the Canadian figures for climb height, man-ropes and safety nets.
 objectives:

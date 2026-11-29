@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A current is said to have a set of 135 degrees. What does this mean?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement defines rate and drift correctly?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A current sets 270 degrees at 2.5 knots. How far does it carry the ship in 45 minutes?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A fix is taken 1.5 hours after the DR was started. It lies 2.0 nm from the DR position in the direction 045 degrees. What are the set and the rate?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why can the difference between a DR and a fix not simply be called 'the current'?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship steers 000 degrees at 6 knots for 3 hours. The current sets 090 degrees at 1.0 knot. Which gives the track and speed made good?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How is the estimated position found from a DR and a known set and rate?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A current sets 270 degrees. In which direction does it push the ship?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.set-and-drift",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "After finding the set and drift from a DR and a fix, from where is the next DR laid?",

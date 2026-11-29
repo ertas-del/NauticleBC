@@ -2,7 +2,7 @@
 id: canadian-regulations.pilotage-and-local-rules
 title: "Pilotage and local rules in BC"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 140
 summary: "Compulsory pilotage on the BC coast: who must have a pilot (including tug and tow combinations), the five areas, boarding stations, notice, waivers and the master's position, plus where the other local rules for a BC small vessel actually come from."
 objectives:

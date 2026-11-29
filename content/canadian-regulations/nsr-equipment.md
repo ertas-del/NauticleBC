@@ -2,7 +2,7 @@
 id: canadian-regulations.nsr-equipment
 title: "Navigation equipment rules"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 90
 summary: "What Part 1 of the Navigation Safety Regulations, 2020 requires on a small BC vessel: compass rules, the AIS and towboat radar thresholds, searchlights, lead line, the 150 and 300 GT items, charts and publications, and the duty to keep gear working."
 objectives:

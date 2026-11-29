@@ -6,7 +6,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is squat?",
@@ -28,7 +29,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel squats 0.80 m at 10 knots. About how much does she squat at 5 knots, if squat is roughly proportional to speed squared?",
@@ -50,7 +52,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel draws 2.0 m. At 10 knots she squats 0.50 m. Over a shoal the charted depth plus tide gives 2.4 m of water. Using the squat figure, what is the safest decision?",
@@ -72,7 +75,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Squat is likely to be most noticeable in which situation?",
@@ -94,7 +98,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a symptom of squat that a helmsman would notice?",
@@ -116,7 +121,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which statement about bank effects is correct?",
@@ -139,7 +145,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which interaction situation between two vessels is the most dangerous?",
@@ -162,7 +169,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What usually makes interaction effects stronger?",
@@ -185,7 +193,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Scenario: a small workboat is about to pass close alongside a much larger vessel in a narrow channel. The skipper decides to stop his engine \"to be gentle on the wash\". What is the main risk?",
@@ -207,7 +216,8 @@
       "lesson_id": "bridge-watch.steering-in-confined-waters",
       "tickets": [
         "bridge-watch-rating",
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A vessel is heading up a tidal river with a strong cross-set. Why is it good practice to steer by marks ashore as well as the compass?",

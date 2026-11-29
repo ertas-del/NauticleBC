@@ -2,7 +2,7 @@
 id: radio.navigation-safety-calls
 title: "Navigation safety calls"
 module: radio
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 40
 summary: The eleven situations that require a navigation safety call, what the call must contain and in what order, the one-minute limit, the 15-minute departure call, and why a radio call never replaces whistle signals.
 objectives:

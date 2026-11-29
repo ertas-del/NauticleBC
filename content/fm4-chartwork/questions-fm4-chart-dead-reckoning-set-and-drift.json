@@ -5,7 +5,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q01",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A DR position is plotted from:",
@@ -27,7 +28,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q02",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Set is:",
@@ -49,7 +51,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q03",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Drift is:",
@@ -71,7 +74,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q04",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Leeway is:",
@@ -93,7 +97,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q05",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 2-knot current acting for 3 hours moves a boat:",
@@ -115,7 +120,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q06",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An estimated position is the DR position corrected for:",
@@ -137,7 +143,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q07",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Speed over ground between two fixes equals:",
@@ -159,7 +166,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q08",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "To make good an easterly track against a current setting south, you should steer:",
@@ -181,7 +189,8 @@
       "id": "fm4.chart.dead-reckoning-set-and-drift.q09",
       "lesson_id": "fm4.chart.dead-reckoning-set-and-drift",
       "tickets": [
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Course made good is:",

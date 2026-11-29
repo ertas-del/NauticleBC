@@ -2,7 +2,7 @@
 id: fm4.colregs.lights-and-shapes
 title: "Lights and shapes: power-driven, fishing, towing, anchored and others"
 module: fm4-navigation-safety
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 320
 summary: "The definitions and visibility of lights, the lights and shapes for power-driven vessels, towing, sailing, fishing, not under command, restricted in ability to manoeuvre, anchored and aground vessels."
 objectives:

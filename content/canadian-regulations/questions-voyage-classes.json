@@ -6,7 +6,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which description matches a near coastal voyage, Class 2?",
@@ -29,7 +30,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is an unlimited voyage?",
@@ -52,7 +54,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A boat on a river above tidal waters cannot be more than 2.5 nautical miles from the nearest shore. What voyage class does this describe?",
@@ -75,7 +78,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A passenger vessel holds an inspection certificate for a near coastal voyage, Class 1. Which of these voyages may it also make?",
@@ -98,7 +102,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel holds a certificate for a near coastal voyage, Class 2. Which of these voyages does that certificate also cover?",
@@ -121,7 +126,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A charter skipper in BC says: 'The Strait of Georgia is sheltered water.' Which statement is closest to what Schedule 1 says?",
@@ -144,7 +150,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A tour boat runs from Squamish into Howe Sound north of the Gower Point to Cape Roger Curtis line. When is that run a sheltered waters voyage under Schedule 1?",
@@ -167,7 +174,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 12 m boat is run offshore from Tofino at 18 nautical miles from shore, never more than 100 nautical miles from a place of refuge, in waters contiguous to Canada. The waters are not listed in Schedule 1. What voyage class is this?",
@@ -190,7 +198,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Why does the voyage class matter to someone applying for a Master, Limited certificate under 60 gross tonnage?",
@@ -213,7 +222,8 @@
       "lesson_id": "canadian-regulations.voyage-classes",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which statement about the Class 1 definition is correct?",

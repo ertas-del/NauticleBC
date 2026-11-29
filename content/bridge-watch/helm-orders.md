@@ -2,7 +2,7 @@
 id: bridge-watch.helm-orders
 title: "Helm orders and replies"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 110
 summary: The standard wheel orders used on the bridge, what each one means, why the helmsman repeats every order and reports back, and how courses and rudder angles are spoken, with a worked exchange.
 objectives:

@@ -5,7 +5,8 @@
       "id": "canadian-regulations.occurrence-reporting.q01",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which of these people is NOT listed in the Transportation Safety Board Regulations as someone who must report a marine occurrence they know about directly?",
@@ -28,7 +29,8 @@
       "id": "canadian-regulations.occurrence-reporting.q02",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A deckhand falls off a work barge into harbour water, is pulled out within two minutes and is uninjured. Is this reportable to the TSB?",
@@ -51,7 +53,8 @@
       "id": "canadian-regulations.occurrence-reporting.q03",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug passes through a narrow channel at low tide and touches the bottom for a moment, then carries on with no damage and no grounding. What is the correct reporting position?",
@@ -74,7 +77,8 @@
       "id": "canadian-regulations.occurrence-reporting.q04",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of the following is a reportable failure under s. 3(1)(d)(x)?",
@@ -97,7 +101,8 @@
       "id": "canadian-regulations.occurrence-reporting.q05",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A crew member slashes a forearm on a winch drum. The cut bleeds heavily and the tendon is damaged. Under the TSB Regulations, how should the injury be classified?",
@@ -120,7 +125,8 @@
       "id": "canadian-regulations.occurrence-reporting.q06",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Another crew member suffers burns on a hot exhaust. Which burn is a serious injury under the definition?",
@@ -143,7 +149,8 @@
       "id": "canadian-regulations.occurrence-reporting.q07",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Shortly after a collision, a master has some of the details of the TSB report but not all. What is the correct timing for the report?",
@@ -166,7 +173,8 @@
       "id": "canadian-regulations.occurrence-reporting.q08",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug master reports a reportable occurrence by VHF to a Marine Communications and Traffic Services centre. What is the legal effect?",
@@ -189,7 +197,8 @@
       "id": "canadian-regulations.occurrence-reporting.q09",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship being towed is involved in a reportable occurrence. According to s. 3(7), a reference to the operator or master of that ship includes whom?",
@@ -212,7 +221,8 @@
       "id": "canadian-regulations.occurrence-reporting.q10",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 6.5 m pleasure craft used only for recreation hits a log and takes on water. Does s. 3 of the TSB Regulations require its operator to report?",
@@ -235,7 +245,8 @@
       "id": "canadian-regulations.occurrence-reporting.q11",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "After a serious incident the master needs to cut away fouled gear to secure the vessel. What do the evidence rules say?",
@@ -258,7 +269,8 @@
       "id": "canadian-regulations.occurrence-reporting.q12",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A master meets winds of force 10 on the Beaufort scale, and no storm warning had been received for the area. Which duty applies, and to whom is notice given?",
@@ -281,7 +293,8 @@
       "id": "canadian-regulations.occurrence-reporting.q13",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A tug's tow drags a lit buoy off station while turning near a log dump. Under CSA s. 129, what does the person in charge of the tug do?",
@@ -304,7 +317,8 @@
       "id": "canadian-regulations.occurrence-reporting.q14",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "During passage, the mate sees an aid to navigation that is malfunctioning but which nobody has touched. What does s. 129 require?",
@@ -327,7 +341,8 @@
       "id": "canadian-regulations.occurrence-reporting.q15",
       "lesson_id": "canadian-regulations.occurrence-reporting",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A deckhand on a vessel run by another company sees a reportable incident but is not one of the people required to report. What does the TSB Regulations provide?",

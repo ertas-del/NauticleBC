@@ -2,7 +2,7 @@
 id: electronic-navigation.plotters-and-integration
 title: "Chart plotters, TimeZero-type software and bridge integration"
 module: electronic-navigation
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 4
 summary: "How a chart plotter or navigation software combines GNSS, heading, radar, AIS and depth, how radar overlay and ARPA targets depend on those inputs, what the NSR say about integrated systems, echo sounders and autopilots, and how alarm settings behave."
 objectives:

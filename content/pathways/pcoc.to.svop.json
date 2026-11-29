@@ -1,0 +1,31 @@
+{
+  "id": "pathway.pcoc.to.svop",
+  "from": "pcoc",
+  "to": "svop",
+  "title": "From the PCOC to the SVOP",
+  "summary": "The PCOC is for boating for fun. To run a small boat for work, such as a water taxi, guide boat, crew boat or small fishing vessel, you need the SVOP. The rules of the road, lights, buoys and weather you learned for the PCOC are all part of it.",
+  "groups": [
+    {
+      "kind": "new",
+      "items": [
+        {
+          "name": "An approved SVOP course",
+          "detail": "It covers the master's duties, stability, charts and compass, radar and GPS, and emergencies."
+        },
+        {
+          "name": "Age 18",
+          "detail": "You must be at least 18 to hold the SVOP."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The SVOP covers commercial vessels up to 5 GT (not tugs) and fishing vessels up to 15 GT or 12 m, on near coastal Class 2 or sheltered waters voyages."
+  ],
+  "source_ids": [
+    "tc-svop",
+    "tp14692",
+    "mpr-sor-2007-115"
+  ],
+  "review_status": "needs_expert_review"
+}

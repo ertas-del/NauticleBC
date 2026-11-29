@@ -2,7 +2,7 @@
 id: fm4.stab.stability-booklet-and-curves
 title: "The stability booklet, TPC and curves of statical stability"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 440
 summary: "How to use displacement and TPC scales, the deadweight scale and fish loading limits, pre-calculated conditions, and how to read a curve of statical stability."
 objectives:

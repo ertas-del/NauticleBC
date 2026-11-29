@@ -5,7 +5,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q01",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is an ENC?",
@@ -27,7 +28,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q02",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is the main limit of a raster navigational chart (RNC) compared with an ENC?",
@@ -49,7 +51,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q03",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under NSR s. 143, an electronic chart may take the place of a required chart only if it is displayed on what?",
@@ -70,7 +73,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q04",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An ECDIS has to use a raster chart in an area with no ENC. What else does s. 143 require?",
@@ -91,7 +95,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q05",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An ECDIS backup arrangement under s. 143 must be connected to the main and emergency sources of power. What minimum emergency supply is required?",
@@ -112,7 +117,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q06",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A skipper says: 'My chart plotter has electronic charts, so I don't need CHS charts.' What is the best response?",
@@ -134,7 +140,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q07",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "NSR s. 117 requires an ECDIS on which vessels?",
@@ -155,7 +162,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q08",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 40 GT vessel does not carry the s. 142(1) charts. When can this be allowed?",
@@ -176,7 +184,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q09",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the Canadian Hydrographic Service doing with its digital raster charts (BSB)?",
@@ -198,7 +207,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q10",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A tug draws 3.2 m and the skipper wants a 1.0 m margin. Available contours are 3 m, 5 m and 10 m. Which safety contour should be set?",
@@ -221,7 +231,8 @@
       "id": "electronic-navigation.ecs-ecdis-and-apps.q11",
       "lesson_id": "electronic-navigation.ecs-ecdis-and-apps",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Under NSR s. 146, what must be done to required charts before they are used to plan and execute a voyage?",

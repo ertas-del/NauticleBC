@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which set of lights does a power-driven vessel of 80 m show when underway?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A 40 m power-driven vessel is underway at night showing one masthead light, sidelights and a sternlight. Is she showing correct lights?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night you see a white masthead light, a red sidelight, and an all-round flashing yellow light. What is she?",
@@ -75,7 +78,8 @@
       "lesson_id": "colregs.rule-23.power-driven-underway",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which extra light does a WIG craft show, and when?",
@@ -98,7 +102,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What lights may a 10 m power-driven workboat show underway instead of the full masthead light, sidelights and sternlight?",
@@ -121,7 +126,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A Canadian 6 m aluminium skiff with a top speed of 6 knots runs at night near Prince Rupert. Under the Canadian Collision Regulations, which statement is correct?",
@@ -143,7 +149,8 @@
       "lesson_id": "colregs.rule-23.power-driven-underway",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Under Annex I, on a power-driven vessel of 20 m or more with two masthead lights, how must they be placed relative to each other?",
@@ -165,7 +172,8 @@
       "lesson_id": "colregs.rule-23.power-driven-underway",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You are fitting an all-round white light and sidelights to a 9 m power-driven vessel. Under Annex I, how high must the white light be relative to the sidelights?",

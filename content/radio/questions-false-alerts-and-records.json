@@ -5,7 +5,8 @@
       "id": "radio.false-alerts-and-records.q01",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A distress alert was sent by accident. What must be done?",
@@ -27,7 +28,8 @@
       "id": "radio.false-alerts-and-records.q02",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which is the correct set of cancel steps for a VHF DSC false alert (RAMN)?",
@@ -49,7 +51,8 @@
       "id": "radio.false-alerts-and-records.q03",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In the cancel broadcast, how is the date and time of the original alert stated?",
@@ -71,7 +74,8 @@
       "id": "radio.false-alerts-and-records.q04",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How long must the radio record be kept?",
@@ -93,7 +97,8 @@
       "id": "radio.false-alerts-and-records.q05",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A paper radio record must be kept:",
@@ -115,7 +120,8 @@
       "id": "radio.false-alerts-and-records.q06",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Who initials entries in the radio record?",
@@ -137,7 +143,8 @@
       "id": "radio.false-alerts-and-records.q07",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "What must be recorded about an inadvertent distress transmission?",
@@ -159,7 +166,8 @@
       "id": "radio.false-alerts-and-records.q08",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How must a radio operator state the time on a domestic BC voyage in voice communications?",
@@ -181,7 +189,8 @@
       "id": "radio.false-alerts-and-records.q09",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At sea, how often is a VHF installation assessed and tested?",
@@ -203,7 +212,8 @@
       "id": "radio.false-alerts-and-records.q10",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A radio has been out of service for 40 days. What must the operator do?",
@@ -225,7 +235,8 @@
       "id": "radio.false-alerts-and-records.q11",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does s. 245 say about transmitter power?",
@@ -247,7 +258,8 @@
       "id": "radio.false-alerts-and-records.q12",
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "When must the radio equipment be confirmed to be in proper operating condition?",

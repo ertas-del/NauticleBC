@@ -2,7 +2,7 @@
 id: bridge-watch.autopilot-changeover
 title: "Autopilot and hand steering changeover"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 150
 summary: When and how a vessel changes between autopilot (heading or track control) and hand steering, what the Navigation Safety Regulations require in heavy traffic and poor visibility, who must supervise the changeover, and how often manual steering must be tested.
 objectives:

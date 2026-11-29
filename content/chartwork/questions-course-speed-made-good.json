@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How is the course made good found?",
@@ -30,7 +31,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Two fixes are 15.0 nm apart and were taken 2 hours 30 minutes apart. What is the speed made good?",
@@ -54,7 +56,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why can the course made good differ from the course steered, and speed made good from log speed?",
@@ -78,7 +81,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At 0915 a vessel has 24 nm to go. Her speed made good is 6 knots; the log reads 8 knots. What is the ETA, using the right speed?",
@@ -102,7 +106,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A destination is 27 nm away and you must arrive within 3 hours. What speed over the ground is needed?",
@@ -126,7 +131,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Fuel consumption is 18 litres per hour. The passage will take 4 hours 20 minutes at that rate. How much fuel is burned, before any reserve?",
@@ -150,7 +156,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 20 nm passage burns 15 litres per hour. Planned speed made good is 8 knots, but a foul current cuts it to 5 knots. How much extra fuel does the foul current cost?",
@@ -174,7 +181,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which consumption figure should be used when planning the fuel for a passage?",
@@ -198,7 +206,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How big a fuel reserve must be carried according to the sources used for this course?",
@@ -222,7 +231,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A tank holds 500 L, of which 90 percent is usable. The engine burns 25 L/h and the speed made good is 8 knots. What is the range?",
@@ -246,7 +256,8 @@
       "lesson_id": "chartwork.course-speed-made-good",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "When should the ETA and the fuel remaining be recalculated?",

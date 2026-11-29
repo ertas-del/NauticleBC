@@ -2,7 +2,7 @@
 id: radar.arpa-sart-racon
 title: "ARPA, SARTs and racons"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 6
 summary: "What automatic tracking aids and ARPA do and where they are required, their limits, and the three radar-related devices a mariner must recognise: the radar SART, the racon and the radar reflector, including Rule 40 and Rule 41."
 objectives:

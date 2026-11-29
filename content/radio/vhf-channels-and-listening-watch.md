@@ -2,7 +2,7 @@
 id: radio.vhf-channels-and-listening-watch
 title: "Listening watch and channels"
 module: radio
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 30
 summary: When a vessel with a compulsory VHF must keep a continuous listening watch, which channel it must be set to outside and inside a traffic zone, when the watch may be interrupted, and who is responsible. Includes the Victoria and Prince Rupert MCTS centres.
 objectives:

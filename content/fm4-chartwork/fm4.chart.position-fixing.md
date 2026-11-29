@@ -2,7 +2,7 @@
 id: fm4.chart.position-fixing
 title: "Fixing a position: bearings, distances and lat/long"
 module: fm4-chartwork
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 220
 summary: "How to fix a position from bearings, ranges and landmarks, how to read and plot latitude and longitude, and how to lay off and measure courses and distances."
 objectives:

@@ -5,7 +5,8 @@
       "id": "radio.navigation-safety-calls.q01",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How long may a navigation safety call last?",
@@ -26,7 +27,8 @@
       "id": "radio.navigation-safety-calls.q02",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In what order must the content of the call be given?",
@@ -47,7 +49,8 @@
       "id": "radio.navigation-safety-calls.q03",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel departs from a berth. When must the navigation safety call(s) be made?",
@@ -68,7 +71,8 @@
       "id": "radio.navigation-safety-calls.q04",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a circumstance requiring a call?",
@@ -89,7 +93,8 @@
       "id": "radio.navigation-safety-calls.q05",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A vessel in a narrow channel is about to overtake another. What does NSR 2020 require?",
@@ -110,7 +115,8 @@
       "id": "radio.navigation-safety-calls.q06",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which of these is a status that the call may include?",
@@ -131,7 +137,8 @@
       "id": "radio.navigation-safety-calls.q07",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A towboat manoeuvres around a booming ground, will not impede others, and calls 15 minutes before its final departure. What does s. 253(4) say about the other two calls?",
@@ -152,7 +159,8 @@
       "id": "radio.navigation-safety-calls.q08",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Two vessels agree by radio on a passing arrangement that breaks a steering and sailing rule. What governs?",
@@ -173,7 +181,8 @@
       "id": "radio.navigation-safety-calls.q09",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In restricted visibility a vessel approaches a ferry route. Is a call required?",
@@ -194,7 +203,8 @@
       "id": "radio.navigation-safety-calls.q10",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Who makes the call if the person making it is not in charge of the deck watch?",
@@ -215,7 +225,8 @@
       "id": "radio.navigation-safety-calls.q11",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On which channel is the navigation safety call made by a vessel outside a BC traffic zone?",
@@ -236,7 +247,8 @@
       "id": "radio.navigation-safety-calls.q12",
       "lesson_id": "radio.navigation-safety-calls",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You make a call but you are not the person in charge of the deck watch. What does s. 250(2) require?",

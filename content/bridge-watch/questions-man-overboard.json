@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "You see a crew member fall overboard from the port side. What do you do first?",
@@ -31,7 +32,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A person falls overboard on the starboard side. In which direction does the officer of the watch put the helm first?",
@@ -55,7 +57,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does the single-letter flag O mean in the International Code of Signals?",
@@ -78,7 +81,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which description matches the Williamson turn?",
@@ -102,7 +106,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship is steering 090 and a person falls from the starboard side. She makes a Williamson turn, turning to starboard first. What are the headings at which the rudder is put the other way, and at which it is centred?",
@@ -125,7 +130,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In good visibility a person has just fallen overboard and is still clearly in sight. Which turn is quickest?",
@@ -149,7 +155,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "It is night with poor visibility, and the person was reported missing some time ago. Which turn is usually chosen to return along the original track?",
@@ -173,7 +180,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which statement correctly describes the Scharnow turn?",
@@ -197,7 +205,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A passenger-carrying vessel of 8 m (not more than 15 gross tonnage, 12 passengers or fewer) is being inspected under the Small Vessel Regulations. Which personal life-saving appliance satisfies the heaving line and lifebuoy item for her length, and what else must she carry?",
@@ -220,7 +229,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A person falls into 8 degree Celsius water. According to the 1-10-1 principle, about how long do they have useful movement before cold incapacitation sets in?",

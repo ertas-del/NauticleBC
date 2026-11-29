@@ -5,7 +5,8 @@
       "id": "seamanship.maintenance-and-repair.q01",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A welder finishes a job at 14:00 on a deck close to cargo. The qualified person decides a fire watch is necessary afterwards. For how long does the regulation say it continues, at most as a set period?",
@@ -26,7 +27,8 @@
       "id": "seamanship.maintenance-and-repair.q02",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A cargo space might still hold petrol vapour. Under what condition may hot work be done there?",
@@ -47,7 +49,8 @@
       "id": "seamanship.maintenance-and-repair.q03",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these needs a written work permit before work starts?",
@@ -68,7 +71,8 @@
       "id": "seamanship.maintenance-and-repair.q04",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does the regulation require the employer to develop and implement to avoid failures that could create a hazard to employees?",
@@ -89,7 +93,8 @@
       "id": "seamanship.maintenance-and-repair.q05",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "You find that the buckle of a harness is cracked. What must happen?",
@@ -110,7 +115,8 @@
       "id": "seamanship.maintenance-and-repair.q06",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does 'lock out' mean?",
@@ -131,7 +137,8 @@
       "id": "seamanship.maintenance-and-repair.q07",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A person is painting from a staging over the side. What must be done with tools and materials?",
@@ -152,7 +159,8 @@
       "id": "seamanship.maintenance-and-repair.q08",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A bosun asks you to freshen a non-metallic (fibreglass) portable ladder with a coat of paint. What is the correct response?",
@@ -173,7 +181,8 @@
       "id": "seamanship.maintenance-and-repair.q09",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A frayed nylon mooring line is to be got rid of at sea. What does the Vessel Pollution and Dangerous Chemicals Regulations rule say?",
@@ -194,7 +203,8 @@
       "id": "seamanship.maintenance-and-repair.q10",
       "lesson_id": "seamanship.maintenance-and-repair",
       "tickets": [
-        "bridge-watch-rating"
+        "bridge-watch-rating",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A deck-house wall is 8 m long and 2.5 m high. It needs 2 coats of paint that covers 10 square metres per litre per coat. Allowing 10 per cent extra, how many litres should be drawn?",

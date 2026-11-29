@@ -6,7 +6,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A wind of 30 knots is which Beaufort force?",
@@ -29,7 +30,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which force and name correspond to 11 to 16 knots?",
@@ -52,7 +54,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 52-knot wind is which force?",
@@ -75,7 +78,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which Beaufort forces fall inside an Environment Canada gale warning?",
@@ -98,7 +102,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A forecast says 'southeast 25 knots'. What is the force and what is the speed in km/h to the nearest whole number?",
@@ -121,7 +126,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A forecast wind direction of 'northwest' means:",
@@ -145,7 +151,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "When does a marine forecast state gusts?",
@@ -168,7 +175,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which three factors together make big waves?",
@@ -192,7 +200,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Approximately what wave height does the UBC table give for force 8?",
@@ -216,7 +225,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is significant wave height?",
@@ -240,7 +250,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Under CSA 2001 s. 112 a master meets force 10 wind with no storm warning received. The master must:",
@@ -264,7 +275,8 @@
       "lesson_id": "meteorology.wind-and-beaufort",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A hurricane force wind warning (64 knots or more) corresponds to Beaufort:",

@@ -2,7 +2,7 @@
 id: bridge-watch.relative-bearings-and-points
 title: "Relative bearings and points"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 40
 summary: "How to say where something is: relative bearings in degrees measured from the ship's head, the 32-point system with 11.25 degrees to a point, and names such as fine on the bow, broad on the bow, abeam and on the quarter."
 objectives:

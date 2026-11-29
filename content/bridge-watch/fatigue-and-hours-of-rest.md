@@ -2,7 +2,7 @@
 id: bridge-watch.fatigue-and-hours-of-rest
 title: "Fatigue and hours of rest"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 100
 summary: "Why fatigue matters on watch and the Marine Personnel Regulations hours of rest: 6 consecutive hours in 24 and 16 in 48 for domestic voyages, and the 14/72 or 10/77 rules for unlimited and foreign-waters voyages, with exceptions and records."
 objectives:

@@ -2,7 +2,7 @@
 id: canadian-regulations.hours-of-rest
 title: "Hours of work and rest"
 module: canadian-regulations
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 60
 summary: "The regulatory view of hours of rest: which vessels and voyages the rules cover, which of the two rest rules applies to a BC boat, the exceptions the master may use, and the records and posting duties."
 objectives:

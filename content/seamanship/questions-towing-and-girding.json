@@ -5,7 +5,8 @@
       "id": "seamanship.towing-and-girding.q01",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is girding?",
@@ -26,7 +27,8 @@
       "id": "seamanship.towing-and-girding.q02",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which combination makes girding MORE likely?",
@@ -47,7 +49,8 @@
       "id": "seamanship.towing-and-girding.q03",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "When may a tug tow with the winch clutch engaged, according to the bulletin?",
@@ -68,7 +71,8 @@
       "id": "seamanship.towing-and-girding.q04",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is part of the regular test of a tug's emergency release system?",
@@ -89,7 +93,8 @@
       "id": "seamanship.towing-and-girding.q05",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which item belongs in a master's tow plan?",
@@ -110,7 +115,8 @@
       "id": "seamanship.towing-and-girding.q06",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A passenger-carrying vessel under Part 4 of the Small Vessel Regulations is about to take a barge in tow. What must be true, except in an emergency?",
@@ -131,7 +137,8 @@
       "id": "seamanship.towing-and-girding.q07",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which list matches the requirements of SVR s. 521 for a workboat that tows?",
@@ -152,7 +159,8 @@
       "id": "seamanship.towing-and-girding.q08",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An open (not decked) workboat is used for towing. Which SVR s. 521 requirement applies to her hull?",
@@ -173,7 +181,8 @@
       "id": "seamanship.towing-and-girding.q09",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "According to Transport Canada's tug guidance, how can the towline of a tug on a winch be dealt with in an emergency?",
@@ -194,7 +203,8 @@
       "id": "seamanship.towing-and-girding.q10",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 9 GT tug designed and built for towing is fitted out for general towing work (not log salvage). What do the Navigation Safety Regulations, 2020 require under s. 121?",
@@ -215,7 +225,8 @@
       "id": "seamanship.towing-and-girding.q11",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A tug is towing a barge and the tow is more than 200 m long (measured as in the Rules). How is this shown?",
@@ -236,7 +247,8 @@
       "id": "seamanship.towing-and-girding.q12",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement about girding in Canadian waters is supported by the TSB figures reported?",
@@ -257,7 +269,8 @@
       "id": "seamanship.towing-and-girding.q13",
       "lesson_id": "seamanship.towing-and-girding",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A towing watch is posted on a tow. What does the Canadian Coast Guard's 1993 SAR guidance say about the watch?",

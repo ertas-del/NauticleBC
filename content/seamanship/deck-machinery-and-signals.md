@@ -2,7 +2,7 @@
 id: seamanship.deck-machinery-and-signals
 title: "Deck machinery and hand signals"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 130
 summary: What a windlass, capstan, winch, crane and derrick are, the rules for operating deck equipment safely (clear view or a signaller, a code of signals, safe working loads) and a worked set of standard hand signals as an example of a code.
 objectives:

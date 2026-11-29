@@ -2,7 +2,7 @@
 id: fm4.constr.fire-protection-inspection-and-maintenance
 title: "Fire protection, inspection and maintenance"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 520
 summary: "Quick-closing valves, fire dampers and fire extinguishing systems, the normal maintenance needed to keep a vessel in compliance, corrosion and cathodic protection, and the Transport Canada inspection regime."
 objectives:

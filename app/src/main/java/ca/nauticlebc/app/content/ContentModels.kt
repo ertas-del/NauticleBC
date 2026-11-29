@@ -14,7 +14,14 @@ data class ContentBundle(
     @SerialName("mock_exams") val mockExams: List<MockExam> = emptyList(),
     val charts: List<Chart> = emptyList(),
     @SerialName("chart_exercises") val chartExercises: List<ChartExercise> = emptyList(),
+    val pathways: List<Pathway> = emptyList(),
 ) {
+    /** Ways up from [ticket] to a higher ticket. */
+    fun pathwaysFrom(ticket: String): List<Pathway> = pathways.filter { it.from == ticket }
+
+    /** Ways into [ticket] from a lower one. */
+    fun pathwaysTo(ticket: String): List<Pathway> = pathways.filter { it.to == ticket }
+
     /** Only the lessons and questions that count towards [ticket]; an empty id keeps everything. */
     fun forTicket(ticket: String): ContentBundle =
         if (ticket.isEmpty()) this else copy(
@@ -211,3 +218,27 @@ data class ChartExercise(
     val answers: List<ChartAnswer> = emptyList(),
     val method: List<String> = emptyList(),
 )
+
+/** An upgrade path from one ticket to a higher one: what carries over, what moves up a level, and what is new. */
+@Serializable
+data class Pathway(
+    val id: String,
+    val from: String,
+    val to: String,
+    val title: String,
+    val summary: String,
+    val groups: List<PathwayGroup> = emptyList(),
+    val notes: List<String> = emptyList(),
+    @SerialName("source_ids") val sourceIds: List<String> = emptyList(),
+    @SerialName("review_status") val reviewStatus: String = "needs_expert_review",
+)
+
+@Serializable
+data class PathwayGroup(
+    /** "carry", "upgrade" or "new". */
+    val kind: String,
+    val items: List<PathwayItem> = emptyList(),
+)
+
+@Serializable
+data class PathwayItem(val name: String, val detail: String)

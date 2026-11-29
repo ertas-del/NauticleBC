@@ -2,7 +2,7 @@
 id: fm4.stab.fishing-operations-and-catch-handling
 title: "Stability in fishing operations and catch handling"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 450
 summary: "How fishing gear, hang-ups, catch handling, fish on deck, anti-rolling devices and changes during a voyage affect stability."
 objectives:

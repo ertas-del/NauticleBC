@@ -2,7 +2,7 @@
 id: fm4.stab.free-surface-and-loll
 title: "Free surface effect and angle of loll"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 430
 summary: "Why slack tanks and water on deck reduce GM, how to calculate the loss, how to reduce free surface, and what angle of loll is and how to correct it."
 objectives:

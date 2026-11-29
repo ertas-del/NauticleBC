@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A single radar range to a charted lighthouse puts the ship on what?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why is a fix from two radar ranges preferred to range and bearing of one object?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Two range arcs cross at two points about 6 nm apart. The DR is within 1 nm of one of them. What do you do?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At what angle should two range arcs ideally cross as seen from the ship?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A lighthouse at 49 degrees 00.0 minutes N, 123 degrees 30.0 minutes W is 2.4 nm away on a bearing of 090 degrees true from the ship. cos 49 degrees = 0.656. What is the ship's position?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "The echo sounder reads 9.6 m below the transducer, which is 0.6 m below the waterline. The height of tide is 2.2 m. What depth do you compare with the chart?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A single echo-sounder reading matches a charted sounding. What does that tell you?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Where is a radar range measured with dividers read off the chart?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which radar target is best for a range fix?",
@@ -213,7 +222,8 @@
       "lesson_id": "chartwork.fixes-ranges-and-mixed",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Radar gives you the range and the bearing of one lighthouse at the same instant. What can you say about the resulting position?",

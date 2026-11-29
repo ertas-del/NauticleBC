@@ -2,7 +2,7 @@
 id: seamanship.cargo-and-stores
 title: "Cargo, stores and dangerous goods labels"
 module: seamanship
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 170
 summary: Safe stowage and securing of cargo and stores, the nine UN dangerous goods classes with their divisions, how the hazard label diamond is built, flag B, and the entry rules for holds and enclosed spaces.
 objectives:

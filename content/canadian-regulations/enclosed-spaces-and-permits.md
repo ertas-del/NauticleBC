@@ -2,7 +2,7 @@
 id: canadian-regulations.enclosed-spaces-and-permits
 title: "Enclosed spaces, work permits and hot work"
 module: canadian-regulations
-tickets: [bridge-watch-rating]
+tickets: [bridge-watch-rating, master-150gt-domestic]
 order: 210
 summary: "When a work permit is required, what makes a space a confined space, the atmosphere limits, the attendant and entry rules, and the fire watch for hot work, from the Maritime Occupational Health and Safety Regulations and the Safe Working Practices Regulations."
 objectives:

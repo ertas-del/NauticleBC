@@ -2,7 +2,7 @@
 id: bridge-watch.steering-systems-and-checks
 title: "Steering systems, checks and emergency steering"
 module: bridge-watch
-tickets: [bridge-watch-rating, master-limited-60gt]
+tickets: [bridge-watch-rating, master-limited-60gt, master-150gt-domestic]
 order: 140
 summary: How steering gear is arranged, the difference between follow-up and non-follow-up control, the pre-departure checks and drills the Navigation Safety Regulations require, and what a watchkeeper does if the steering fails.
 objectives:

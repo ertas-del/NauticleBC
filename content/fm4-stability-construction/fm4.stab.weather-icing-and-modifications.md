@@ -2,7 +2,7 @@
 id: fm4.stab.weather-icing-and-modifications
 title: "Weather, icing, modifications and estimating GM"
 module: fm4-stability-construction
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 460
 summary: "The effects of severe wind and sea, following seas, water on deck and ice on stability, the effect of gear and vessel modifications, and the inclining and rolling tests."
 objectives:

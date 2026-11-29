@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which description of the plot for the course to steer is correct?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Track 090 degrees, speed 8 knots, current setting 040 degrees at 2 knots. What is the course to steer?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "For the same problem (track 090, 8 knots, current 040 at 2 knots), what is the speed made good?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The course to steer is 342 degrees true. The compass error is 14 degrees E. What compass course is given to the helm?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "The wanted track is 095 degrees true, the ship's speed is 12 knots, and the current sets 170 degrees at 2.5 knots. What is the course to steer?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Track 000 degrees, speed 8 knots, current setting 180 degrees at 2 knots. What are the course to steer and the speed made good?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A ship steers 270 degrees at 6 knots. The current sets 180 degrees at 1.5 knots. What are the track and speed made good?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A track is 18.3 nm long and the speed made good is 9.14 knots. What is the time on passage?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A boat doing 4 knots must cross a current whose cross-track part is 5 knots. What is the result?",
@@ -213,7 +222,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "To which side of the track does the bow point to counter a current?",
@@ -236,7 +246,8 @@
       "lesson_id": "chartwork.course-to-steer",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which formula checks the correction angle for a course to steer?",

@@ -6,7 +6,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "At what local times is the Pacific regular marine forecast issued?",
@@ -29,7 +30,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At what times are the extended and wave height forecasts issued?",
@@ -52,7 +54,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does the extended forecast give?",
@@ -76,7 +79,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is the correct order of items in a regular forecast?",
@@ -99,7 +103,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does 'fog' mean in an Environment Canada marine forecast?",
@@ -122,7 +127,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A forecast says 'tonight'. Which period does that cover?",
@@ -145,7 +151,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In a forecast, wind is stated once as 'northwest 15 knots' and no later line changes it. What does that mean?",
@@ -168,7 +175,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does a wave height forecast give for 'significant wave height'?",
@@ -192,7 +200,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On the BC coast the Coast Guard continuous marine broadcast is on:",
@@ -217,7 +226,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "From which transmitters does Prince Rupert MCTS send NAVTEX (518 kHz)?",
@@ -240,7 +250,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which of these is a 'significant change' in wind in the guide?",
@@ -263,7 +274,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "In the invented forecast 'Wind southeast 25 to 35 knots becoming northwest 15 to 25 late this evening', when does the shift occur?",
@@ -286,7 +298,8 @@
       "lesson_id": "meteorology.bc-marine-forecasts",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these is NOT a Pacific marine forecast area name?",

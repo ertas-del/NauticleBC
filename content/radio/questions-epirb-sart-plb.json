@@ -6,7 +6,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What frequency band do EPIRBs and PLBs use?",
@@ -28,7 +29,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does a radar SART do?",
@@ -52,7 +54,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "How does a radar SART appear on a rescuer's radar within about 8 nautical miles?",
@@ -75,7 +78,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A float-free EPIRB is required on:",
@@ -97,7 +101,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 10 m vessel on a near coastal Class 2 voyage may carry which of these instead of a float-free EPIRB?",
@@ -119,7 +124,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Where must a manual EPIRB, PLB or DSC handheld used under s. 209(3) be kept?",
@@ -141,7 +147,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How soon must a change be entered in the Canadian Beacon Registry?",
@@ -163,7 +170,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How often must an EPIRB, PLB or SART be inspected and tested by a radio operator?",
@@ -185,7 +193,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which beacon is the primary alert device and which is secondary?",
@@ -208,7 +217,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does s. 208 require for one of the SARTs on board?",
@@ -230,7 +240,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "An EPIRB battery must be replaced when:",
@@ -252,7 +263,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "An EPIRB sends a 406 MHz signal to satellites. What is its 121.5 MHz signal for?",
@@ -275,7 +287,8 @@
       "lesson_id": "radio.epirb-sart-plb",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which is a requirement for a float-free EPIRB under s. 209(2)?",

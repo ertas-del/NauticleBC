@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Between which times do the Rules require navigation lights to be shown?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "It is mid-morning, the sun is well up, and you run into thick fog in the Strait of Georgia. What does Rule 20 say about your navigation lights?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night your deckhand wants to switch on bright deck floodlights while you are underway. Under Rule 20, which concern decides whether that is allowed?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "When do the Rules about day shapes apply, and in what weather do the Part C Rules apply?",
@@ -98,7 +102,8 @@
       "lesson_id": "colregs.rule-20.lights-shapes-application",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Where are the detailed requirements for the positioning, spacing, colour and intensity of navigation lights and the size of shapes found?",
@@ -121,7 +126,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At night in Canadian waters you see a police boat showing a blue flashing light, closing from your port side on a crossing course. Which statement is correct?",
@@ -144,7 +150,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "In a Canadian harbour, a barge is loading dangerous goods alongside a terminal. Under the Canadian additional provisions, what does it show, and what changes once it is underway under tow?",
@@ -167,7 +174,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a clear but very dark, overcast afternoon you think your vessel would be easier to see with navigation lights on. What does Rule 20 allow?",

@@ -2,7 +2,7 @@
 id: bridge-watch.certificate-pathway
 title: "The Bridge Watch Rating certificate pathway"
 module: bridge-watch
-tickets: [bridge-watch-rating]
+tickets: [bridge-watch-rating, master-150gt-domestic]
 order: 10
 summary: "What a Bridge Watch Rating certificate is, who may hold one, and the steps the Marine Personnel Regulations require: age, sea service, training certificates, steering testimonial, medical and a written exam."
 objectives:

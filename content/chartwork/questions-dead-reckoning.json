@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What is dead reckoning?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which of these does a DR position leave out?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is an estimated position (EP)?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which list gives the times a DR position must be plotted?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "At 1000 a fix is obtained. The DR plotted from the 0900 fix is 1.5 nm away from it. From where is the next course line laid?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At 1430 a vessel is at a fix of 49 degrees 30.0 minutes N, 123 degrees 30.0 minutes W. She steers 200 degrees true at 9 knots. What is the latitude of the DR at 1500?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A helmsman steers 115 degrees by compass. The compass error is 13 degrees E. What true course is laid off in the DR?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How should the DR plot be labelled?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A fix at 0900 starts a DR. A current has set 090 degrees at 1.5 knots since then. At 1100 the DR has been plotted. Where does the EP for 1100 lie?",
@@ -213,7 +222,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which speed is used for a DR?",
@@ -236,7 +246,8 @@
       "lesson_id": "chartwork.dead-reckoning",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "The Master Limited chartwork competence in the draft TP 2293 says position is determined by dead reckoning allowing for what?",

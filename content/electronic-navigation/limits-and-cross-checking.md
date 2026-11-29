@@ -2,7 +2,7 @@
 id: electronic-navigation.limits-and-cross-checking
 title: "Limits of electronic aids and cross-checking"
 module: electronic-navigation
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 5
 summary: "Why every electronic aid can mislead, the common failure patterns (settings, datum, overscale, muted alarms, spoofing), a table of quick cross-checks, how to weigh disagreeing sources, and the legal duties when required equipment fails."
 objectives:

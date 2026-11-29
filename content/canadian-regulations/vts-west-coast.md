@@ -2,7 +2,7 @@
 id: canadian-regulations.vts-west-coast
 title: "Vessel Traffic Services on the BC coast"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 120
 summary: "The Vessel Traffic Services Zones Regulations as they apply to BC from 31 March 2026: the two Western zones, who must report (including the 20 m and tow classes), the four report types and their timing, and what to do if you cannot reach MCTS."
 objectives:

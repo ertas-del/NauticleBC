@@ -7,7 +7,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "At night you see two all-round lights in a vertical line, green over white, with a white masthead light higher and abaft them, a red sidelight and no other lights visible. What is she?",
@@ -30,7 +31,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What all-round lights in a vertical line identify a vessel engaged in fishing other than trawling, such as a gillnetter?",
@@ -53,7 +55,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What day shape does a vessel engaged in fishing show?",
@@ -76,7 +79,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A seiner is engaged in fishing at night and is stopped, not making way. Which lights does she show?",
@@ -99,7 +103,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "By day, a gillnetter shows two cones apex together and, a little to one side, a single cone apex upwards. What does the single cone mean?",
@@ -122,7 +127,8 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A troller is fishing with trolling lines that do not restrict her manoeuvrability. What lights should she show at night?",
@@ -144,7 +150,8 @@
       "lesson_id": "colregs.rule-26.fishing-vessels",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 30 m trawler working near other trawlers shows, below her green over white, two more lights in a vertical line: white over red. Under Annex II, what is she doing?",
@@ -166,7 +173,8 @@
       "lesson_id": "colregs.rule-26.fishing-vessels",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which statement about the Annex II and Canadian additional fishing signals is correct?",

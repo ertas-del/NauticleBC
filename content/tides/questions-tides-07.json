@@ -6,7 +6,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "What does a current table give for each day at a station?",
@@ -34,7 +35,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "In the CHS current tables, what does a minus sign in front of a speed mean?",
@@ -62,7 +64,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which statement defines flood and ebb correctly?",
@@ -90,7 +93,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Is slack water always at the time of high or low water?",
@@ -118,7 +122,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "At a reference station, slack is at 1145 and maximum ebb is 4.0 knots. A secondary station has a slack time difference of -0 h 20 min and a speed of 75 percent. In standard time, what are the secondary slack time and maximum ebb speed?",
@@ -146,7 +151,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why are the times for a secondary current station less certain than those for a reference station?",
@@ -174,7 +180,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "A current table for BC shows a slack at 1415 and daylight saving time is in effect. What is the clock time?",
@@ -202,7 +209,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A current prediction for a narrow pass applies to which position?",
@@ -230,7 +238,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What can strong, prolonged wind do to the times in a current table?",
@@ -258,7 +267,8 @@
       "lesson_id": "tides.current-stations-and-slack",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which book do you use to time a passage through a narrows or rapid?",

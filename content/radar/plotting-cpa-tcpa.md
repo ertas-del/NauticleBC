@@ -2,7 +2,7 @@
 id: radar.plotting-cpa-tcpa
 title: "Plotting: CPA and TCPA"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 4
 summary: "The six-minute radar plot: how two plotted positions give the direction of relative motion, the closest point of approach (CPA), the relative speed and the time to CPA (TCPA), with a fully worked example and what the plot can and cannot tell you."
 objectives:

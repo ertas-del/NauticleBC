@@ -2,7 +2,7 @@
 id: canadian-regulations.mpr-crewing-and-watch
 title: "Crewing, deck watch and certificates on board"
 module: canadian-regulations
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 40
 summary: "What the Marine Personnel Regulations say about who must be on board: the master, deck officers, the person in charge of the deck watch, the additional lookout at 5 GT and above, the radio certificate for VHF, and the safe manning document."
 objectives:

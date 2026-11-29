@@ -6,7 +6,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How is a fix by cross bearings obtained?",
@@ -29,7 +30,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A lighthouse bears 072 degrees true from the ship. How is the line of position plotted?",
@@ -52,7 +54,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "The ship is heading 100 degrees C with a compass error of 14 degrees E. A lighthouse bears 316 degrees C. What true bearing is plotted?",
@@ -75,7 +78,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which choice of objects for two bearings gives the best fix?",
@@ -98,7 +102,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "For the same bearing errors, how does a fix with a 30 degree angle of cut compare with one at 90 degrees?",
@@ -121,7 +126,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Three bearings give a cocked hat about 0.3 nm across. A dangerous rock lies 0.4 nm from one corner on the seaward side. Which position should be used for safety?",
@@ -144,7 +150,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What does a large cocked hat tell you?",
@@ -167,7 +174,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why does a bearing of a floating buoy give only an estimated position?",
@@ -190,7 +198,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Why should the bearings be taken quickly and the time of each noted?",
@@ -213,7 +222,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A hand-bearing compass, held clear of iron, reads 080 degrees on a beacon. Variation is 16 degrees E. What true bearing is plotted?",
@@ -236,7 +246,8 @@
       "lesson_id": "chartwork.fixes-bearings",
       "tickets": [
         "master-limited-60gt",
-        "fishing-master-4"
+        "fishing-master-4",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which set of objects would you choose for a three-bearing fix?",

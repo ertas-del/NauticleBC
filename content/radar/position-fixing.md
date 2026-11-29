@@ -2,7 +2,7 @@
 id: radar.position-fixing
 title: "Fixing by radar"
 module: radar
-tickets: [master-limited-60gt]
+tickets: [master-limited-60gt, master-150gt-domestic]
 order: 3
 summary: "How to fix a position from radar ranges and bearings, why ranges beat bearings, how to choose objects and angles, what goes wrong with identification, and what parallel indexing is for."
 objectives:

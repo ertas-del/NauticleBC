@@ -5,7 +5,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q01",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Part 4 of the Small Vessel Regulations applies to which vessels?",
@@ -26,7 +27,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q02",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Before leaving the place where passengers embark, what must the operator include with the safety briefing?",
@@ -47,7 +49,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q03",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What must an operator do before departure about the number of persons on board?",
@@ -68,7 +71,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q04",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A water taxi carries no life raft and the water temperature is 9 degrees C. What does s. 403 require?",
@@ -89,7 +93,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q05",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A 7.5 m passenger-carrying vessel needs visual signals. Which is correct?",
@@ -110,7 +115,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q06",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "A hand flare was manufactured on March 1, 2022 and purchased new on May 1, 2022. When does it expire under s. 20?",
@@ -131,7 +137,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q07",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which vessel is NOT required by s. 411 to carry a life raft with capacity for everyone on board?",
@@ -152,7 +159,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q08",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How much anchor rode (cable, rope or chain) must an 11 m passenger vessel carry under s. 412?",
@@ -173,7 +181,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q09",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which portable extinguisher fits a 7 m passenger vessel with no cooking appliance under s. 414?",
@@ -194,7 +203,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q10",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 5.8 m passenger boat has an enclosed engine space. Which detector does s. 418 require in the engine space?",
@@ -215,7 +225,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q11",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "What quantity of carbon dioxide must a portable extinguisher intended for direct discharge into an enclosed engine space contain, and how fast must it discharge?",
@@ -236,7 +247,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q12",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "How long must the engine space blower run before a gasoline-powered vessel's engine is started?",
@@ -257,7 +269,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q13",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What must the owner of a passenger-carrying vessel do before the vessel is first put in service?",
@@ -278,7 +291,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q14",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A 9.5 m passenger vessel must carry throwing gear. Which choice meets s. 409?",
@@ -299,7 +313,8 @@
       "id": "canadian-regulations.svr-passenger-vessels.q15",
       "lesson_id": "canadian-regulations.svr-passenger-vessels",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On a passenger boat, who must be given an inherently buoyant lifejacket, and when is a reboarding device not required?",

@@ -5,7 +5,8 @@
       "id": "radio.dsc-and-gmdss.q01",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Sea area A1 is within the coverage of:",
@@ -27,7 +28,8 @@
       "id": "radio.dsc-and-gmdss.q02",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which sea area is outside A1 but within MF coast station coverage?",
@@ -49,7 +51,8 @@
       "id": "radio.dsc-and-gmdss.q03",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "About how far does the RAMN say A1 and A2 extend?",
@@ -71,7 +74,8 @@
       "id": "radio.dsc-and-gmdss.q04",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which MMSI statement is correct?",
@@ -93,7 +97,8 @@
       "id": "radio.dsc-and-gmdss.q05",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "easy",
       "stem": "Which VHF channel is used for DSC?",
@@ -115,7 +120,8 @@
       "id": "radio.dsc-and-gmdss.q06",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "List the DSC call categories.",
@@ -138,7 +144,8 @@
       "id": "radio.dsc-and-gmdss.q07",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "How is a DSC distress alert started on VHF, and what follows?",
@@ -160,7 +167,8 @@
       "id": "radio.dsc-and-gmdss.q08",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship hears a DSC distress alert on VHF. Which statement is correct?",
@@ -182,7 +190,8 @@
       "id": "radio.dsc-and-gmdss.q09",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "A ship receives an all-stations DSC safety announcement. It:",
@@ -204,7 +213,8 @@
       "id": "radio.dsc-and-gmdss.q10",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "What is maritime safety information (MSI)?",
@@ -226,7 +236,8 @@
       "id": "radio.dsc-and-gmdss.q11",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "On what frequency does the international NAVTEX service broadcast in English?",
@@ -248,7 +259,8 @@
       "id": "radio.dsc-and-gmdss.q12",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "Which vessels must be able to reach an MCTS centre at any time on a voyage with part outside A1 (s. 206)?",
@@ -270,7 +282,8 @@
       "id": "radio.dsc-and-gmdss.q13",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "hard",
       "stem": "DSC is defined in NSR 2020 as a system of digital codes that conforms to:",
@@ -292,7 +305,8 @@
       "id": "radio.dsc-and-gmdss.q14",
       "lesson_id": "radio.dsc-and-gmdss",
       "tickets": [
-        "master-limited-60gt"
+        "master-limited-60gt",
+        "master-150gt-domestic"
       ],
       "difficulty": "medium",
       "stem": "Which two NAVTEX transmitters does Prince Rupert MCTS use on the BC coast?",

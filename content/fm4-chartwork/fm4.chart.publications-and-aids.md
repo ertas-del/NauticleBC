@@ -2,7 +2,7 @@
 id: fm4.chart.publications-and-aids
 title: "Publications, lights, tide tables and notices"
 module: fm4-chartwork
-tickets: [fishing-master-4]
+tickets: [fishing-master-4, master-150gt-domestic]
 order: 210
 summary: "Light characteristics and colours, sound signals, the List of Lights, tide and current tables, sailing directions, radio aids, the buoyage system and notices to mariners and shipping."
 objectives:
