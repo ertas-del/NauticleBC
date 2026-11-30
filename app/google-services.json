@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855026110814",
+    "project_id": "ca-nauticlebc-app",
+    "storage_bucket": "ca-nauticlebc-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855026110814:android:11811bac529d49c07e7fcf",
+        "android_client_info": {
+          "package_name": "ca.nauticlebc.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuc1ZyD4ohrvYxpNPwfxV91bbs-GFWnHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
