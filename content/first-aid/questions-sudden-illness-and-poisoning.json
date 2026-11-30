@@ -1,0 +1,215 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q01",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A crew member has chest pressure and is short of breath. What may they chew while you call for help?",
+      "options": [
+        "2 acetaminophen tablets",
+        "1 regular-strength or 2 low-dose ASA tablets",
+        "2 ibuprofen tablets",
+        "Nothing at all"
+      ],
+      "correct_index": 1,
+      "explanation": "Have them chew 1 regular-strength or 2 low-dose ASA tablets. Acetaminophen and ibuprofen are not substitutes.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q02",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What does the T in FAST stand for?",
+      "options": [
+        "Temperature",
+        "Tongue",
+        "Time: call for help now and note when the signs started",
+        "Tablets"
+      ],
+      "correct_index": 2,
+      "explanation": "Face, Arm, Speech, Time.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q03",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "Which is a FAST stroke check?",
+      "options": [
+        "Ask them to raise both arms and look for one drifting down",
+        "Check their pulse for 1 minute",
+        "Ask them to stand on one leg",
+        "Look at their feet"
+      ],
+      "correct_index": 0,
+      "explanation": "Arm: ask the person to raise both arms with palms up and look for drifting.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q04",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "What must you NOT do during a seizure?",
+      "options": [
+        "Move hard objects away",
+        "Protect the head",
+        "Note how long it lasts",
+        "Hold the person down"
+      ],
+      "correct_index": 3,
+      "explanation": "Protect the person from injury but do not hold them down. Afterwards, roll them into the recovery position.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q05",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "When does a seizure need medical help?",
+      "options": [
+        "Every time, after an hour",
+        "When it lasts more than a few minutes or seizures repeat",
+        "Never",
+        "Only if the person bites their tongue"
+      ],
+      "correct_index": 1,
+      "explanation": "Call for help if the seizure lasts more than a few minutes or the person has several in a row.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q06",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A diabetic crew member is confused but can swallow safely. What do you give?",
+      "options": [
+        "Insulin",
+        "Nothing",
+        "Sugar, such as glucose tablets",
+        "A salty snack"
+      ],
+      "correct_index": 2,
+      "explanation": "Give sugar if they can swallow safely. Never give insulin.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q07",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Where is an epinephrine auto-injector given?",
+      "options": [
+        "Into the outer thigh",
+        "Into the arm muscle",
+        "Into the stomach",
+        "Into the buttock"
+      ],
+      "correct_index": 0,
+      "explanation": "Push the auto-injector firmly against the outer thigh until it clicks and hold for 5 to 10 seconds.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q08",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "After an epinephrine injection there is no improvement. When may a second dose be given?",
+      "options": [
+        "Never",
+        "After 1 hour",
+        "After 30 seconds",
+        "After 5 minutes"
+      ],
+      "correct_index": 3,
+      "explanation": "If there is no improvement within 5 minutes, give a second dose.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q09",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A crew member has swallowed a cleaning chemical. What should you NOT do unless told to?",
+      "options": [
+        "Call the poison centre",
+        "Make them vomit",
+        "Check the container",
+        "Watch their breathing"
+      ],
+      "correct_index": 1,
+      "explanation": "Do not induce vomiting unless EMS or the poison centre tells you to.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.sudden-illness-and-poisoning.q10",
+      "lesson_id": "first-aid.sudden-illness-and-poisoning",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "A person with suspected opioid poisoning is unresponsive with abnormal breathing. What do you do?",
+      "options": [
+        "Give sugar",
+        "Put them in the recovery position only",
+        "Start CPR and give naloxone",
+        "Give them water"
+      ],
+      "correct_index": 2,
+      "explanation": "Unresponsive with abnormal breathing: start CPR and give naloxone. Give a second dose if no improvement in 2 to 5 minutes.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

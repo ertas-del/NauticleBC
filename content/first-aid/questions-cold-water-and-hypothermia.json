@@ -1,0 +1,217 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q01",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "In 1-10-1, what does the first 1 stand for?",
+      "options": [
+        "1 hour of useful movement",
+        "About 1 minute of cold shock",
+        "1 lifejacket per person",
+        "1 degree of cooling"
+      ],
+      "correct_index": 1,
+      "explanation": "About 1 minute of cold shock, about 10 minutes of useful movement, and about 1 hour before hypothermia causes unconsciousness.",
+      "source_ids": [
+        "sea-c-csbc-1-10-1"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q02",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "In 1-10-1, roughly how long does a person in cold water have before hypothermia makes them unconscious?",
+      "options": [
+        "About 10 minutes",
+        "About 1 minute",
+        "About 1 hour",
+        "About 6 hours"
+      ],
+      "correct_index": 2,
+      "explanation": "About 1 hour, even in very cold water. The first minutes carry the drowning risk.",
+      "source_ids": [
+        "sea-c-csbc-1-10-1"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q03",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "A crew member is in the water close alongside. What is the right order of rescue for an untrained person?",
+      "options": [
+        "Talk, throw, reach",
+        "Jump in, swim, tow",
+        "Reach, jump, swim",
+        "Throw, jump, carry"
+      ],
+      "correct_index": 0,
+      "explanation": "Talk to them, throw a line or something that floats, or reach with something rigid. Do not go in without water-rescue training.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q04",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which signs fit mild hypothermia?",
+      "options": [
+        "Unresponsive",
+        "No shivering, not moving",
+        "Not breathing",
+        "Complains of cold, shivering, clumsy movement"
+      ],
+      "correct_index": 3,
+      "explanation": "Mild hypothermia: complaining of cold, shivering and impaired movement.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q05",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "A rescued person has stopped shivering but has not been warmed. What does this suggest?",
+      "options": [
+        "They are recovering",
+        "They may be getting worse",
+        "They are just tired",
+        "Nothing important"
+      ],
+      "correct_index": 1,
+      "explanation": "Stopping shivering without being rewarmed can mean moderate hypothermia, which is worse, not better.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025",
+        "pcoc-c-redcross-cold"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q06",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Where should you apply heat to a hypothermic casualty?",
+      "options": [
+        "Hands and feet",
+        "The head only",
+        "The upper trunk",
+        "Nowhere; let them warm on their own"
+      ],
+      "correct_index": 2,
+      "explanation": "Insulate the person and apply heat to the upper trunk.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q07",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Who may be given a high-calorie drink?",
+      "options": [
+        "A person with mild hypothermia",
+        "A person with moderate hypothermia",
+        "An unresponsive person",
+        "Anyone pulled from the water"
+      ],
+      "correct_index": 0,
+      "explanation": "Give a high-calorie food or drink for mild hypothermia only. Moderate or severe: nothing by mouth.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q08",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "After rescue, a person with mild hypothermia wants to walk to the cabin. What does the Red Cross advise?",
+      "options": [
+        "Let them walk to warm up",
+        "Make them jog on the spot",
+        "Keep them horizontal and do not let them stand or walk for at least 30 minutes",
+        "Sit them up in the wind"
+      ],
+      "correct_index": 2,
+      "explanation": "Keep the person horizontal and avoid standing or walking for at least 30 minutes.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q09",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "A severely hypothermic person is unresponsive. How long do you check breathing for?",
+      "options": [
+        "5 seconds",
+        "Up to 60 seconds",
+        "10 minutes",
+        "You do not check; start CPR at once"
+      ],
+      "correct_index": 1,
+      "explanation": "For severe hypothermia, check breathing for up to 60 seconds. If not breathing, start CPR.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cold-water-and-hypothermia.q10",
+      "lesson_id": "first-aid.cold-water-and-hypothermia",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these should you NOT do for a hypothermic casualty?",
+      "options": [
+        "Handle them gently",
+        "Insulate them",
+        "Keep them horizontal",
+        "Rub their skin briskly"
+      ],
+      "correct_index": 3,
+      "explanation": "Handle them gently and do not rub the skin.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025",
+        "pcoc-c-redcross-cold"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

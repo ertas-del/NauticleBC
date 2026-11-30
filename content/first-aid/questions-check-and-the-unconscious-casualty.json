@@ -1,0 +1,215 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q01",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "In Check, Call, Care, what do you check first?",
+      "options": [
+        "The casualty's pockets",
+        "The scene, for danger",
+        "The first aid kit",
+        "The radio"
+      ],
+      "correct_index": 1,
+      "explanation": "The scene check comes first: is it safe, what happened, and how many are hurt.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q02",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What does ABC stand for in the primary assessment?",
+      "options": [
+        "Airway, breathing, circulation",
+        "Alarm, bandage, call",
+        "Assess, bleed, cool",
+        "Arms, back, chest"
+      ],
+      "correct_index": 0,
+      "explanation": "After checking responsiveness, check the airway, breathing and circulation.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q03",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "For how long do you check an unresponsive person's breathing?",
+      "options": [
+        "1 to 2 seconds",
+        "30 seconds",
+        "5 to 10 seconds",
+        "2 minutes"
+      ],
+      "correct_index": 2,
+      "explanation": "Look, listen and feel for 5 to 10 seconds.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q04",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "An unresponsive person is taking an occasional gasp. How do you treat this?",
+      "options": [
+        "As normal breathing",
+        "As a sign they are waking up",
+        "As choking",
+        "As not breathing normally, so start CPR"
+      ],
+      "correct_index": 3,
+      "explanation": "Occasional gasping (agonal breathing) is not normal breathing. Treat it as not breathing.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q05",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you open the airway of an unresponsive person?",
+      "options": [
+        "Head-tilt, chin-lift",
+        "Pull the tongue out",
+        "Sit them up",
+        "Turn the head sharply to one side"
+      ],
+      "correct_index": 0,
+      "explanation": "Red Cross teaches a head-tilt, chin-lift: gently tilt the head back until the chin points up.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q06",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "A person is unresponsive but breathing normally. What do you do?",
+      "options": [
+        "Start CPR",
+        "Put them in the recovery position and keep checking",
+        "Give them water",
+        "Leave them on their back"
+      ],
+      "correct_index": 1,
+      "explanation": "An unresponsive person who is breathing normally goes in the recovery position to keep the airway clear.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q07",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you roll a person into the recovery position?",
+      "options": [
+        "By the arm only",
+        "By the legs first",
+        "Supporting the head and rolling the body as one unit",
+        "Quickly, without supporting the head"
+      ],
+      "correct_index": 2,
+      "explanation": "Support and protect the head and roll the person as one unit, then check the ABCs again.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q08",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What may an unconscious casualty be given by mouth?",
+      "options": [
+        "A little water",
+        "A hot sweet drink",
+        "A painkiller",
+        "Nothing"
+      ],
+      "correct_index": 3,
+      "explanation": "TP 13008 says nothing by mouth for an unconscious casualty.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q09",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "Which of these is a scene-check question?",
+      "options": [
+        "How many people are hurt?",
+        "What is the casualty's name?",
+        "Who owns the boat?",
+        "Is the radio working?"
+      ],
+      "correct_index": 0,
+      "explanation": "The scene check asks: is it safe, what happened, and how many people are hurt.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.check-and-the-unconscious-casualty.q10",
+      "lesson_id": "first-aid.check-and-the-unconscious-casualty",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Where does the person who is unresponsive and NOT breathing normally go in your plan?",
+      "options": [
+        "Recovery position",
+        "Straight to CPR, with someone sent for the AED",
+        "Sitting up against the rail",
+        "Into a bunk to rest"
+      ],
+      "correct_index": 1,
+      "explanation": "Unresponsive and not breathing normally means get help and an AED, and start CPR.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

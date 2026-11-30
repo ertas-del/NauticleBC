@@ -1,0 +1,215 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.bleeding-and-shock.q01",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the first step to control severe bleeding?",
+      "options": [
+        "Apply a tourniquet",
+        "Firm, direct pressure on the wound",
+        "Raise the legs",
+        "Wash the wound"
+      ],
+      "correct_index": 1,
+      "explanation": "Apply firm, direct pressure, then a dressing and bandage.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q02",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Blood soaks through the dressing. What do you do?",
+      "options": [
+        "Add another dressing on top",
+        "Remove the first dressing and start again",
+        "Pour water on it",
+        "Loosen the bandage"
+      ],
+      "correct_index": 0,
+      "explanation": "Add another dressing and bandage on top. Lifting the first one disturbs the clot.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q03",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "When should you consider a tourniquet?",
+      "options": [
+        "For every cut",
+        "Before trying direct pressure",
+        "For a nosebleed",
+        "When direct pressure does not control bleeding from a limb"
+      ],
+      "correct_index": 3,
+      "explanation": "If direct pressure does not control the bleeding, consider a tourniquet.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q04",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "Where should a tourniquet be placed?",
+      "options": [
+        "On the joint nearest the wound",
+        "Directly over the wound",
+        "5 to 10 cm above the wound and at least 2.5 cm above a joint",
+        "Anywhere on the limb"
+      ],
+      "correct_index": 2,
+      "explanation": "Place it 5 to 10 cm above the injury and at least 2.5 cm above any joint.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q05",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "What must you record when you put on a tourniquet?",
+      "options": [
+        "The time it was tightened",
+        "The casualty's address",
+        "The make of the tourniquet",
+        "Nothing"
+      ],
+      "correct_index": 0,
+      "explanation": "Tighten until the bleeding stops and document the time it was tightened.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q06",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "A fishhook is buried deep in a crew member's hand. What do you do with it?",
+      "options": [
+        "Pull it out quickly",
+        "Leave it in place and stabilize it with dressings",
+        "Push it through",
+        "Cut the skin around it"
+      ],
+      "correct_index": 1,
+      "explanation": "Leave an impaled object in place and stabilize it without putting pressure on it.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q07",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "After bandaging a wound, how do you know if the bandage is too tight?",
+      "options": [
+        "The bleeding starts again",
+        "The person feels sleepy",
+        "Circulation below the injury is reduced",
+        "The bandage looks neat"
+      ],
+      "correct_index": 2,
+      "explanation": "Check circulation below the injury before and after bandaging, and loosen the bandage if circulation is reduced.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q08",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is a sign of shock?",
+      "options": [
+        "Warm, dry, pink skin",
+        "Slow, deep breathing",
+        "Feeling very calm",
+        "Cool, clammy skin"
+      ],
+      "correct_index": 3,
+      "explanation": "Signs of shock include anxiety or confusion, cool clammy skin, weakness, thirst, fast breathing, drowsiness and nausea.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q09",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which is part of the care for shock?",
+      "options": [
+        "Keep the person from getting chilled or overheated, treat the cause, and keep checking them",
+        "Give an alcoholic drink",
+        "Make them walk around",
+        "Leave them alone to rest"
+      ],
+      "correct_index": 0,
+      "explanation": "Call for help, care for the cause, keep them from getting chilled or overheated, and give continual care.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.bleeding-and-shock.q10",
+      "lesson_id": "first-aid.bleeding-and-shock",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you care for a nosebleed?",
+      "options": [
+        "Tilt the head well back",
+        "Sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes",
+        "Lie flat on the back",
+        "Blow the nose hard"
+      ],
+      "correct_index": 1,
+      "explanation": "Have the person sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

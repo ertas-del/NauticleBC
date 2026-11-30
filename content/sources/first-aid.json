@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "fa-tc-tp13008",
+      "title": "TP 13008: Training Standards for Marine First Aid and Marine Medical Care, Chapters 1 and 3 (Marine Basic First Aid)",
+      "publisher": "Transport Canada",
+      "url": "https://tc.canada.ca/en/marine-transportation/publications/tp-13008-training-standards-marine-first-aid-marine-medical-care",
+      "edition": "Effective 1 July 2007 with the Marine Personnel Regulations; accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser (WebFetch); the page was longer than one read. Supports: the courses follow STCW Regulation VI and Code Chapter VI (1.1); Marine Basic First Aid is 16.0 hours of lectures, demonstrations and practical work (3.5), at most 18 trainees per instructor (3.1); it is for candidates for rating certificates or endorsements, Master or Chief Mate Limited certificates, and the person designated to give first aid on a near coastal Class 2 or sheltered waters voyage (3.3); topics and suggested hours: general principles 1.0 (raise the alarm, own safety first, emergency checklist), body structure and functions 2.0, positioning of casualty 1.5, the unconscious casualty 1.0 (airway, nothing by mouth), resuscitation 2.0 (CPR, choking), bleeding 1.5 (pressure, dressings, slings, tourniquet use and dangers), shock 1.0 (and fainting), burns, scalds and electrical accidents 1.0 (including hazards to rescuers), rescue and transport of casualty 1.5 (alone or with help, stretchers, improvised aids, pelvic and spinal injuries), other topics 2.5 (first aid kit, improvised bandages, confined-space dangers, infectious disease precautions, hygiene), assessment 1.0. Fractures, cold exposure, toxic hazards, radio medical advice and drowning are Marine Advanced First Aid (Chapter 4, 31 hours) topics."
+    },
+    {
+      "id": "fa-redcross-mbfa-course",
+      "title": "Canadian Red Cross: Marine Basic First Aid course description",
+      "publisher": "Canadian Red Cross",
+      "url": "https://redcross.ca/training-and-certification/course-descriptions/workplace-first-aid-courses/marine-basic-first-aid",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: 16 hours over two days (blended option offered); 3-year certification in Marine Basic First Aid and CPR/AED Level A; no prerequisites; recertification not permitted under federal regulations (the full course is retaken); meets the Transport Canada requirements in TP 13008; topics include responding to emergencies, Check Call Care, airway, breathing and circulation emergencies, adult respiratory and cardiac arrest, wound care, head and spine, bone, muscle and joint injuries, sudden medical emergencies, environmental emergencies and poisons."
+    },
+    {
+      "id": "fa-redcross-fa-cpr-2025",
+      "title": "First Aid & CPR (learner guide), 2025",
+      "publisher": "Canadian Red Cross",
+      "url": "https://cdn.redcross.ca/prodmedia/crc/azure/documents/first-aid-program-2025/fa_cpr_learner_guide_en.pdf",
+      "edition": "2025; accessed 2026-11-30",
+      "kind": "textbook",
+      "reproduction": "not-permitted",
+      "read_directly": false,
+      "notes": "Read via an automated summariser; paraphrase only. Supports: scene check and primary assessment (responsiveness, then airway, breathing, circulation; check breathing 5 to 10 seconds; gasping is not normal breathing) p. 11-12; recovery position (support the head, roll as one unit) p. 14; shock signs and care p. 17; adult choking: alternate two of back blows, abdominal thrusts and chest thrusts, up to 5 of each; unresponsive choking: call EMS and start CPR with compressions p. 18-19; heart attack: chew 1 regular or 2 low-dose ASA, rest, call EMS, get an AED, do not substitute acetaminophen or ibuprofen p. 21; stroke FAST p. 22; severe bleeding: firm direct pressure, dressing and bandage, add more on top if it soaks through; tourniquet 5 to 10 cm above the wound and at least 2.5 cm above a joint, tighten until bleeding stops, note the time p. 23-24; adult CPR 100 to 120 compressions a minute, at least 5 cm deep, 30 compressions to 2 breaths, compression-only acceptable p. 26-29; AED: turn on, bare and dry chest, pads at least 2.5 cm from a pacemaker, follow prompts, nobody touching for the shock, resume compressions; move the person out of water first p. 30; anaphylaxis auto-injector into the outer thigh, hold 5 to 10 seconds, repeat after 5 minutes if no improvement p. 33; burns: cool at least 10 minutes with cool, not freezing, water; do not remove what is stuck; watch for hypothermia when cooling large burns; chemical burns: brush off powder, remove clothing, flush at least 15 minutes; electrical: make sure the power is off, check ABCs, look for entry and exit burns p. 35-37; spinal: suspect after high fall, diving, strong blow to head or torso; keep still, support the head in the position found; no pressure on an injured pelvis p. 44-45; fractures: immobilize as found, splint above and below, pad, check warmth and colour before and after; RICE p. 47-48; diabetic: give sugar if able to swallow, more after 10 minutes if no better, never give insulin p. 51; seizures: protect the head, do not restrain, recovery position after, call EMS if more than a few minutes or repeated p. 52; hypothermia stages and care (horizontal, insulate, heat to the upper trunk, high-calorie drink only if mild, handle gently, severe: check breathing 60 seconds, CPR if not breathing) p. 58-59; poisoning: poison centre 1-844-POISON-X, do not induce vomiting unless told, naloxone for suspected opioid poisoning p. 60-64; cold-water rescue: talk, throw, reach; do not go in without water-rescue training; treat for hypothermia, CPR if unresponsive and not breathing p. 70-71; barrier devices and gloves, remove gloves touching only the outside, wash hands at least 30 seconds p. 8-9."
+    }
+  ]
+}
