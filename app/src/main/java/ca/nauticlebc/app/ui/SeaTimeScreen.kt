@@ -72,6 +72,10 @@ private fun seaTimeTicketName(id: String): Int = when (id) {
     "svmo" -> R.string.ticket_svmo
     "fishing-master-4" -> R.string.ticket_fishing_master
     "svop" -> R.string.ticket_svop
+    "roc-m" -> R.string.ticket_roc_m
+    "roc-mc" -> R.string.ticket_roc_mc
+    "marine-basic-first-aid" -> R.string.ticket_first_aid
+    "med-dvs" -> R.string.ticket_med_dvs
     else -> R.string.ticket_pcoc
 }
 
