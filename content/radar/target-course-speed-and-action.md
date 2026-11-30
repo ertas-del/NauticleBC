@@ -23,6 +23,10 @@ key_facts:
   - Under Rule 8(b), an alteration of course or speed to avoid collision should be large enough to be readily apparent to another vessel observing visually or by radar, and a succession of small alterations should be avoided.
   - Under Rule 19(e), a vessel that cannot avoid a close-quarters situation with a vessel forward of her beam must reduce speed to the minimum at which she can be kept on her course, take all way off if necessary, and navigate with extreme caution until danger of collision is over.
   - Under Rule 8(d), the effectiveness of the action must be carefully checked until the other vessel is finally past and clear.
+figures:
+  - id: colregs-fog-alterations
+    caption: "Rule 19: turns to avoid in fog"
+    alt: "Your vessel in the middle of a circle split at the beam. For a radar contact forward of the beam on either side, don't turn to port; the usual answer is a turn to starboard or slowing down, except for a vessel you are overtaking. For a contact abeam or abaft on the starboard side, don't turn to starboard toward her. On the port side, don't turn to port. If you hear a fog signal forward of the beam, slow to steerage way and take all way off if needed."
 source_ids: [renav-oceannavigator-rapid-plotting, renav-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -70,6 +74,8 @@ your port side. Your own course is 030° and the CPA was 0.83 nm. In sight, this
 fog Rule 19 applies, not the crossing rule.
 
 ## Rule 19: acting on radar alone
+
+{{figure:colregs-fog-alterations}}
 
 Rule 19 applies to vessels that are not in sight of one another in or near restricted visibility. You must proceed at a
 safe speed with engines ready for immediate manoeuvre (Rule 19(b)). Rule 19(d) covers the radar-only case:

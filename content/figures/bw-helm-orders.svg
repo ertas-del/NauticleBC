@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700" role="img">
+<title>Helm orders: the closed loop</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="700" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="700" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Helm orders: the closed loop</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Order, repeat, do it, report. Port and starboard, never left and right.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="330" height="340" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="148" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Every order, every time</text>
+<circle cx="205" cy="292" r="90" fill="none" stroke="#d9e2ec" stroke-width="10"/>
+<path d="M235.8,207.4 A90,90 0 0 1 289.6,261.2" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M289.6,322.8 A90,90 0 0 1 235.8,376.6" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M174.2,376.6 A90,90 0 0 1 120.4,322.8" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M120.4,261.2 A90,90 0 0 1 174.2,207.4" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="137.0" y="180.0" width="136" height="44" rx="10" fill="#ffffff" stroke="#102a43" stroke-width="2"/>
+<text x="205.0" y="199.0" font-size="13.5" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">1 Order</text>
+<text x="205.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">&quot;Port ten.&quot;</text>
+<rect x="227.0" y="270.0" width="136" height="44" rx="10" fill="#ffffff" stroke="#102a43" stroke-width="2"/>
+<text x="295.0" y="289.0" font-size="13.5" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">2 Repeat</text>
+<text x="295.0" y="306.0" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">&quot;Port ten, sir.&quot;</text>
+<rect x="137.0" y="360.0" width="136" height="44" rx="10" fill="#ffffff" stroke="#102a43" stroke-width="2"/>
+<text x="205.0" y="379.0" font-size="13.5" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">3 Do it</text>
+<text x="205.0" y="396.0" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">rudder 10 port</text>
+<rect x="47.0" y="270.0" width="136" height="44" rx="10" fill="#ffffff" stroke="#102a43" stroke-width="2"/>
+<text x="115.0" y="289.0" font-size="13.5" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">4 Report</text>
+<text x="115.0" y="306.0" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">&quot;Wheel is port ten.&quot;</text>
+<text x="205" y="440" font-size="13.5" text-anchor="middle" fill="#627d98" font-weight="bold" font-family="Liberation Sans">The OOW listens and corrects at once.</text>
+<rect x="386" y="118" width="294" height="340" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="406" y="148" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Rudder orders</text>
+<line x1="533" y1="226" x2="457.3" y2="334.1" stroke="#dc2626" stroke-width="3" opacity="0.8"/>
+<text x="449.3" y="349.6" font-size="12" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">35</text>
+<line x1="533" y1="226" x2="477.2" y2="345.6" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="487.9" y2="350.0" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<text x="483.1" y="367.2" font-size="12" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">20</text>
+<line x1="533" y1="226" x2="498.8" y2="353.5" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="510.1" y2="356.0" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="521.5" y2="357.5" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="533.0" y2="358.0" stroke="#102a43" stroke-width="3" opacity="0.8"/>
+<line x1="533" y1="226" x2="544.5" y2="357.5" stroke="#16a34a" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="555.9" y2="356.0" stroke="#16a34a" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="567.2" y2="353.5" stroke="#16a34a" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="578.1" y2="350.0" stroke="#16a34a" stroke-width="1.5" opacity="0.8"/>
+<text x="582.9" y="367.2" font-size="12" text-anchor="middle" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">20</text>
+<line x1="533" y1="226" x2="588.8" y2="345.6" stroke="#16a34a" stroke-width="1.5" opacity="0.8"/>
+<line x1="533" y1="226" x2="608.7" y2="334.1" stroke="#16a34a" stroke-width="3" opacity="0.8"/>
+<text x="616.7" y="349.6" font-size="12" text-anchor="middle" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">35</text>
+<path d="M533,166 C551,186 551,216 547,238 L519,238 C515,216 515,186 533,166 z" fill="#ffffff" stroke="#102a43" stroke-width="2.5"/>
+<text x="533" y="378" font-size="13" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Midships</text>
+<text x="441" y="266" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Port</text>
+<text x="625" y="266" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">Stbd</text>
+<text x="406" y="444" font-size="12.5" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Steps 5, 10, 15, 20, 25. Hard over: often 35.</text>
+<rect x="40" y="474" width="640" height="190" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="504" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Phrases that get mixed up</text>
+<text x="60" y="534" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Midships</text>
+<text x="250" y="534" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">rudder fore and aft</text>
+<text x="60" y="560" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Ease to ten</text>
+<text x="250" y="560" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">reduce rudder to 10 and hold</text>
+<text x="60" y="586" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Meet her</text>
+<text x="250" y="586" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">check the swing with opposite rudder</text>
+<text x="60" y="612" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Steady</text>
+<text x="250" y="612" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">stop the swing now</text>
+<text x="60" y="638" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Steady as she goes</text>
+<text x="250" y="638" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">hold the heading you are on, report it</text>
+<text x="360" y="688" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

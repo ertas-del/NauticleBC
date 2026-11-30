@@ -23,6 +23,10 @@ key_facts:
   - VHF channel 13 is the bridge-to-bridge channel, and VHF channel 16 is for distress, urgency, safety and calling.
   - A Bridge Watch Rating must know the ship's internal communication and alarm systems and how to use them.
   - Bridge resource management means arranging people sensibly, everyone understanding their roles and responsibilities, and using every resource effectively.
+figures:
+  - id: bw-helm-orders
+    caption: "Helm orders: order, repeat, do it, report"
+    alt: "A loop of four steps: the OOW orders \"Port ten\", the helmsman repeats \"Port ten, sir\", puts 10 degrees of port rudder on, and reports \"Wheel is port ten\". The OOW listens and corrects at once. Beside it, a rudder fan under a ship: port to the left in red, starboard to the right in green, steps of 5 to 25 degrees, hard over often 35, midships straight aft. Below, five phrases: midships, ease to ten, meet her, steady, steady as she goes."
 source_ids: [bw-tp10936-ed2-html, bw-stcw-table-a-ii-4, bw-nsr-2020-sor-2020-216, bw-ccg-ramn-2026-general, bw-watch-amsa242-paras, bw-watch-navedtra-14067-pages]
 review_status: needs_expert_review
 ---
@@ -39,6 +43,8 @@ passed on. TP 10936 asks you to **understand orders**, **communicate with the of
 shipboard terms** clearly. It also asks you to know the **internal communication and alarm systems** on board.
 
 ## Closed-loop communication
+
+{{figure:bw-helm-orders}}
 
 Closed loop is a simple habit with three steps:
 

@@ -24,6 +24,10 @@ key_facts:
   - A sector light shows different colours over different arcs; white is the safe sector and red marks the obstruction side.
   - A light description such as Fl(2) W 10s 25m 15M gives characteristic, colour, period, height and range in nautical miles.
   - Report an aid to navigation that is damaged, missing, off position or not working to MCTS without delay.
+figures:
+  - id: seam-light-characteristics
+    caption: "Light characteristics on a 12-second timeline"
+    alt: "Ten bars, each showing 12 seconds of a light, yellow for lit and dark for dark: F fixed; Fl 5s short flashes; LFl 10s a 2-second flash; Oc 4s mostly lit with short eclipses; Iso 4s equal light and dark; Q 60 flashes a minute; VQ 120; Fl(2) 10s a pair of flashes, period 10 s from start to start; Fl(2+1) composite; Mo(A) short then long. Below, the entry Fl(2) W 10s 25m 15M read as flashes, colour, period, height, range."
 source_ids: [sea-a-chs-chart1-light-characters, sea-a-ccg-atons-2023-html, bw-ccg-aids-to-navigation-2023, sixty-ccg-atons-2023, sixty-csa-2001-xml]
 review_status: needs_expert_review
 ---
@@ -41,6 +45,8 @@ and Fog Signals*.
 - The ==period== is the time for ==one full cycle==, in seconds.
 
 ## The basic rhythms
+
+{{figure:seam-light-characteristics}}
 
 | Abbreviation | Name | What it looks like |
 |---|---|---|

@@ -25,6 +25,10 @@ key_facts:
   - "A vessel that cannot reach MCTS may proceed on its route but must take all reasonable measures to communicate as soon as possible; if the cause is equipment failure it must stay in a port or anchorage where repair is possible, or go to the nearest reasonably safe port or anchorage on its route when safe, until communication works (CSA s. 126(4) to (6))."
   - "Inside a traffic zone, the listening watch and navigation safety calls are on the appropriate VHF channel for the zone instead of Channel 16 (NSR Schedule 4 item 2), and a vessel that is reporting to a traffic centre need not make the departure or dredge-approach navigation safety call (s. 253(4))."
   - "RAMN Part 3 sets the sector channels: for example Victoria Traffic works Haro Strait, Boundary Pass and the Strait of Georgia on Channel 11, and Prince Rupert Traffic works the west coast of Vancouver Island on Channel 74; check the current edition for the full tables (RAMN 2026 Part 3, not directly read for this lesson)."
+figures:
+  - id: radio-vhf-watch
+    caption: "The VHF listening watch: when and which channel"
+    alt: "Top: open water, watch Channel 16; inside a VTS traffic zone, watch the sector's VTS channel; back to 16 on leaving. Middle: a timeline. The watch starts 15 minutes before the vessel is underway and may end only when she is secured and not a hazard to others. Bottom: Channel 70 for DSC alerts, 21B for the continuous broadcast; a turned-down set is not a watch. Victoria MCTS is VAK and Prince Rupert MCTS is VAJ."
 source_ids: [regs-b-vts-zones-2025, regs-b-csa-2001, regs-b-nsr-2020, regs-b-ramn-2026-part3]
 review_status: needs_expert_review
 ---
@@ -85,6 +89,8 @@ The ==other reports== list (s. 14) covers: fire or explosion; collision, groundi
 Under CSA s. 126(4) to (6), a vessel that cannot get a clearance, or loses communication after getting one, ==may still proceed on its route==, but the master must ==take all reasonable measures to communicate as soon as possible== and obtain a clearance as soon as communication is established. If the cause is ==equipment failure== on the vessel, the vessel must ==stay== in a port or anchorage where the equipment can be repaired until communication works, or, if not in such a place, ==proceed to the nearest reasonably safe port or anchorage on its route== when it is safe to do so and stay there until communication works.
 
 ## Radio
+
+{{figure:radio-vhf-watch}}
 
 Inside a traffic zone the listening watch and navigation safety call are on the ==appropriate VHF channel== for the zone rather than Channel 16 (NSR Schedule 4, item 2). A vessel ==reporting to a traffic centre== need not make the departure or dredge-approach navigation safety call (s. 253(4)(b)). The sector channels are in RAMN Part 3: for example ==Victoria Traffic is on Channel 11== for Haro Strait, Boundary Pass and the Strait of Georgia, and ==Prince Rupert Traffic is on Channel 74== for the west coast of Vancouver Island. These come from the 2026 RAMN page as seen in summary only, so confirm them in the current edition.
 
