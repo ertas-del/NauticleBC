@@ -23,7 +23,7 @@ key_facts:
 figures:
   - id: fa-check-call-care
     caption: "Check, call, care"
-    alt: "A flowchart. 1 Check the scene: is it safe, what happened, how many hurt. 2 Check the person and call: tap and shout, call for help and the AED, open the airway, check breathing for 5 to 10 seconds. Breathing normally? Yes: recovery position, support the head, roll as one unit, recheck, nothing by mouth. No or gasping: start CPR, 30 compressions and 2 breaths, AED as soon as it arrives."
+    alt: "A painting of a deckhand in rain gear kneeling on a wet deck beside a crew member lying on his back, hand on his shoulder, asking if he is okay. Then a flowchart: check the scene; check the person and call for help and the AED; breathing normally? Yes: recovery position, nothing by mouth. No or gasping: start CPR, 30 compressions and 2 breaths, AED as soon as it arrives."
 source_ids: [fa-tc-tp13008, fa-redcross-mbfa-course, fa-redcross-fa-cpr-2025, regs-a-mpr-2007]
 review_status: needs_expert_review
 ---

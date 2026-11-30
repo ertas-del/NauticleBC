@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img">
 <title>Placing a tourniquet</title>
 <defs>
+<filter id="pg" filterUnits="userSpaceOnUse" x="0" y="0" width="720" height="640"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.24  0 0 0 0.13 0"/></filter><filter id="hand" filterUnits="userSpaceOnUse" x="-20" y="-20" width="760" height="680"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="1" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
 <filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
 <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
 <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
@@ -11,45 +12,71 @@
 <marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
 <marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
 </defs>
-<rect width="720" height="560" fill="url(#paper)"/>
-<rect x="0" y="0" width="10" height="560" fill="#0f766e"/>
+<rect width="720" height="640" fill="#f6f1e6"/>
+<rect x="0" y="0" width="10" height="640" fill="#0f766e"/>
 <text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Placing a tourniquet</text>
 <text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Only when firm direct pressure does not stop bleeding from a limb.</text>
 <line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
-<rect x="40" y="118" width="640" height="270" rx="12" fill="#ffffff" filter="url(#s)"/>
-<path d="M70,210 L330,214 Q360,215 372,230 L600,236 Q640,236 652,250 Q660,266 640,276 L600,282 L372,288 Q356,300 330,300 L70,302 z" fill="#f5d6c4" stroke="#b07a5a" stroke-width="2"/>
-<text x="350" y="330" font-size="13.5" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">elbow (joint)</text>
-<line x1="350" y1="300" x2="350" y2="316" stroke="#94a3b8" stroke-width="1.5"/>
-<ellipse cx="520" cy="258" rx="18" ry="9" fill="#b91c1c"/>
-<text x="520" y="316" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">wound</text>
-<rect x="420" y="222" width="22" height="72" rx="5" fill="#334e68"/>
-<rect x="414" y="250" width="34" height="14" rx="3" fill="#ea580c"/>
-<text x="431" y="210" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">tourniquet</text>
-<line x1="442" y1="176" x2="510" y2="176" stroke="#0f766e" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
-<text x="476" y="166" font-size="13.5" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">5 to 10 cm above the wound</text>
-<line x1="442" y1="182" x2="442" y2="220" stroke="#0f766e" stroke-width="1" stroke-dasharray="3 3"/><line x1="510" y1="182" x2="510" y2="248" stroke="#0f766e" stroke-width="1" stroke-dasharray="3 3"/>
-<line x1="372" y1="356" x2="420" y2="356" stroke="#d97706" stroke-width="2" marker-start="url(#aho)" marker-end="url(#aho)"/>
-<text x="396" y="376" font-size="13.5" text-anchor="middle" fill="#d97706" font-weight="bold" font-family="Liberation Sans">at least 2.5 cm above a joint</text>
-<line x1="372" y1="300" x2="372" y2="350" stroke="#d97706" stroke-width="1" stroke-dasharray="3 3"/><line x1="420" y1="294" x2="420" y2="350" stroke="#d97706" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="140" y="196" font-size="13.5" text-anchor="start" fill="#627d98" font-weight="bold" font-family="Liberation Sans">towards the heart</text>
-<line x1="132" y1="191" x2="78" y2="191" stroke="#52606d" stroke-width="2" marker-end="url(#ahg)"/>
-<rect x="40.0" y="402" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
-<circle cx="66.0" cy="430" r="14" fill="#0f766e"/>
-<text x="66.0" y="436" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
-<text x="88.0" y="436" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Pressure first</text>
-<text x="58.0" y="466" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Firm, direct pressure.</text>
-<text x="58.0" y="486" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Add dressings on top.</text>
-<rect x="258.0" y="402" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
-<circle cx="284.0" cy="430" r="14" fill="#0f766e"/>
-<text x="284.0" y="436" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
-<text x="306.0" y="436" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Not enough?</text>
-<text x="276.0" y="466" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Tourniquet between the</text>
-<text x="276.0" y="486" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">wound and the heart.</text>
-<rect x="476.0" y="402" width="204.0" height="104" rx="12" fill="#ffffff" filter="url(#s)"/>
-<circle cx="502.0" cy="430" r="14" fill="#0f766e"/>
-<text x="502.0" y="436" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
-<text x="524.0" y="436" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tighten, then time</text>
-<text x="494.0" y="466" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Until bleeding stops.</text>
-<text x="494.0" y="486" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Write down the time.</text>
-<text x="360" y="540" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a substitute for a hands-on first aid course.</text>
+<defs><clipPath id="p3_clip"><rect x="40" y="116" width="640" height="340" rx="12"/></clipPath></defs>
+<g clip-path="url(#p3_clip)"><svg x="40" y="116" width="640" height="340" viewBox="0 50 640 340" preserveAspectRatio="xMidYMid slice" overflow="hidden"><defs>
+<filter id="p3_flat" filterUnits="userSpaceOnUse" x="-50" y="-50" width="740" height="500">
+  <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+  <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="17" result="pig"/>
+  <feColorMatrix in="pig" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.22 0.86" result="pa"/>
+  <feComposite in="d" in2="pa" operator="arithmetic" k1="1"/>
+</filter>
+<filter id="p3_soft" filterUnits="userSpaceOnUse" x="-50" y="-50" width="740" height="500">
+  <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="9" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="12" xChannelSelector="R" yChannelSelector="G" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="1.4"/>
+</filter>
+<filter id="p3_inkf" filterUnits="userSpaceOnUse" x="-50" y="-50" width="740" height="500">
+  <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="1" seed="6" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="0.9" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="p3_paper" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="2" result="g"/>
+  <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0.16 0"/>
+</filter>
+</defs><rect x="-20" y="-20" width="700" height="460" fill="#f3ecdf"/><rect x="-10" y="-10" width="660" height="420" fill="#b79f82" filter="url(#p3_flat)"/><path d="M-10,20 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M20,20 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,66 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M117,66 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,112 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M214,112 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,158 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M311,158 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,204 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M408,204 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,250 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M505,250 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,296 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M602,296 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,342 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M99,342 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M-10,388 H650" fill="none" stroke="#6f5b44" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M196,388 v46" fill="none" stroke="#6f5b44" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M0,262 Q300,276 640,256 L640,282 Q300,296 0,286 Z" fill="#3b3025" opacity="0.35" filter="url(#p3_soft)"/><path d="M-20,142 L200,148 Q214,200 200,256 L-20,262 Z" fill="#e2722b" opacity="0.95" filter="url(#p3_flat)"/><path d="M-20,142 L200,148 Q214,200 200,256 L-20,262 Z" fill="none" stroke="#1b2630" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M40,146 q8,56 0,112" fill="none" stroke="#a24c19" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M100,146 q8,56 0,112" fill="none" stroke="#a24c19" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M160,146 q8,56 0,112" fill="none" stroke="#a24c19" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#p3_inkf)"/><path d="M196,146 Q218,148 222,202 Q218,256 196,258 Q186,202 196,146 Z" fill="#c8611f" opacity="0.95" filter="url(#p3_flat)"/><path d="M196,146 Q218,148 222,202 Q218,256 196,258 Q186,202 196,146 Z" fill="none" stroke="#1b2630" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M214,164 Q300,170 470,184 Q520,186 548,196 Q600,196 626,210 Q640,224 620,236 Q596,244 548,232 Q520,240 470,240 Q300,246 214,244 Z" fill="#e3b48f" opacity="0.95" filter="url(#p3_flat)"/><path d="M214,164 Q300,170 470,184 Q520,186 548,196 Q600,196 626,210 Q640,224 620,236 Q596,244 548,232 Q520,240 470,240 Q300,246 214,244 Z" fill="none" stroke="#1b2630" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M560,214 q20,-2 42,6 M558,226 q22,4 40,4" fill="none" stroke="#9a6a4b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" filter="url(#p3_inkf)"/><path d="M300,190 q60,4 120,6" fill="none" stroke="#9a6a4b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#p3_inkf)"/><path d="M392,206 q22,-10 44,0 q-8,14 -44,8 z" fill="#9e1b1b" opacity="1" filter="url(#p3_flat)"/><path d="M380,214 q40,14 70,0" fill="#b22222" opacity="0.5" filter="url(#p3_soft)"/><path d="M394,206 q20,-8 40,0" fill="none" stroke="#5a0f0f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" filter="url(#p3_inkf)"/><path d="M300,160 L330,162 L330,250 L300,250 Z" fill="#2c3237" opacity="0.95" filter="url(#p3_flat)"/><path d="M300,160 L330,162 L330,250 L300,250 Z" fill="none" stroke="#1b2630" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M304,166 V246 M326,166 V246" fill="none" stroke="#59626a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#p3_inkf)"/><path d="M286,196 L346,194 L346,208 L286,210 Z" fill="#d4641c" opacity="0.95" filter="url(#p3_flat)"/><path d="M286,196 L346,194 L346,208 L286,210 Z" fill="none" stroke="#1b2630" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M334,174 L352,172 L352,188 L334,190 Z" fill="#7a858e" opacity="0.95" filter="url(#p3_flat)"/><path d="M334,174 L352,172 L352,188 L334,190 Z" fill="none" stroke="#1b2630" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M330,256 L372,262 L368,290 L326,284 Z" fill="#fdf7e3" opacity="0.95" filter="url(#p3_flat)"/><path d="M330,256 L372,262 L368,290 L326,284 Z" fill="none" stroke="#1b2630" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><text x="349" y="279" font-family="Liberation Sans" font-size="12" font-weight="bold" fill="#c8282a" text-anchor="middle" transform="rotate(8 349 276)">14:32</text><path d="M316,250 L340,258" fill="none" stroke="#1b2630" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#p3_inkf)"/><path d="M500,300 a30,22 0 1,0 60,0 a30,22 0 1,0 -60,0 Z" fill="#f7f3ea" opacity="0.95" filter="url(#p3_flat)"/><path d="M500,300 a30,22 0 1,0 60,0 a30,22 0 1,0 -60,0 Z" fill="none" stroke="#1b2630" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><path d="M523.0,300.0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" fill="#e3ddd0" opacity="0.95" filter="url(#p3_flat)"/><path d="M523.0,300.0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" fill="none" stroke="#1b2630" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" filter="url(#p3_inkf)"/><path d="M560,296 L630,284 L634,300 L564,312 Z" fill="#f7f3ea" opacity="0.95" filter="url(#p3_flat)"/><path d="M560,296 L630,284 L634,300 L564,312 Z" fill="none" stroke="#1b2630" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#p3_inkf)"/><rect width="640" height="400" filter="url(#p3_paper)"/></svg></g>
+<rect x="40" y="116" width="640" height="340" rx="12" fill="none" stroke="#1b2630" stroke-width="1.6" opacity="0.75" filter="url(#hand)"/>
+<line x1="370" y1="156" x2="454" y2="156" stroke="#0f766e" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="370" y1="162" x2="370" y2="226" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="454" y1="162" x2="454" y2="266" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<rect x="310.4" y="130.0" width="203.3" height="23.0" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="412.0" y="146" font-size="13" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">5 to 10 cm above the wound</text>
+<line x1="250" y1="432" x2="340" y2="432" stroke="#d97706" stroke-width="2.5" marker-start="url(#aho)" marker-end="url(#aho)"/>
+<line x1="250" y1="322" x2="250" y2="428" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="340" y1="316" x2="340" y2="428" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4 3"/>
+<rect x="166.5" y="394.5" width="217.0" height="22.5" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="275.0" y="410" font-size="12.5" text-anchor="middle" fill="#d97706" font-weight="bold" font-family="Liberation Sans">at least 2.5 cm above a joint</text>
+<rect x="227.5" y="186.5" width="49.0" height="22.5" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="252" y="202" font-size="12.5" text-anchor="middle" fill="#1b2630" font-family="Liberation Sans">elbow</text>
+<rect x="440.5" y="234.5" width="49.0" height="22.5" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="465" y="250" font-size="12.5" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">wound</text>
+<rect x="409.0" y="362.5" width="175.0" height="22.5" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="416" y="378" font-size="12.5" text-anchor="start" fill="#1b2630" font-family="Liberation Sans">time written on the tag</text>
+<rect x="49.0" y="424.5" width="147.0" height="22.5" rx="6" fill="#fffdf8" opacity="0.92"/>
+<text x="56" y="440" font-size="12.5" text-anchor="start" fill="#1b2630" font-family="Liberation Sans">← towards the heart</text>
+<rect x="40.0" y="472" width="204.0" height="104" rx="12" fill="#fffdf8" filter="url(#s)"/>
+<rect x="40.0" y="472" width="204.0" height="104" rx="12" fill="none" stroke="#1b2630" stroke-width="1.2" opacity="0.28" filter="url(#hand)"/>
+<circle cx="66.0" cy="500" r="14" fill="#0f766e"/>
+<text x="66.0" y="506" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="506" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Pressure first</text>
+<text x="58.0" y="536" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Firm, direct pressure.</text>
+<text x="58.0" y="556" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Add dressings on top.</text>
+<rect x="258.0" y="472" width="204.0" height="104" rx="12" fill="#fffdf8" filter="url(#s)"/>
+<rect x="258.0" y="472" width="204.0" height="104" rx="12" fill="none" stroke="#1b2630" stroke-width="1.2" opacity="0.28" filter="url(#hand)"/>
+<circle cx="284.0" cy="500" r="14" fill="#0f766e"/>
+<text x="284.0" y="506" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306.0" y="506" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Not enough?</text>
+<text x="276.0" y="536" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Tourniquet between the</text>
+<text x="276.0" y="556" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">wound and the heart.</text>
+<rect x="476.0" y="472" width="204.0" height="104" rx="12" fill="#fffdf8" filter="url(#s)"/>
+<rect x="476.0" y="472" width="204.0" height="104" rx="12" fill="none" stroke="#1b2630" stroke-width="1.2" opacity="0.28" filter="url(#hand)"/>
+<circle cx="502.0" cy="500" r="14" fill="#0f766e"/>
+<text x="502.0" y="506" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="524.0" y="506" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tighten, then time</text>
+<text x="494.0" y="536" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Until bleeding stops.</text>
+<text x="494.0" y="556" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Write down the time.</text>
+<text x="360" y="612" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a substitute for a hands-on first aid course.</text>
 </svg>

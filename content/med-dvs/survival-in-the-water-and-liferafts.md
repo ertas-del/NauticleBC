@@ -28,7 +28,7 @@ figures:
     alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
   - id: med-raft-righting
     caption: "Righting a capsized liferaft"
-    alt: "Three panels. 1: a person climbs onto the bottom of an upside-down raft and grabs the righting strap. 2: they lean back and pull, and the raft starts to lift. 3: as it flips over, they spring back into the water so it does not land on them. A note below: board by the ladder or ramp, help the others in, close the canopy."
+    alt: "Three paintings. 1: a person in a red immersion suit kneels on the black floor of an upside-down liferaft, holding the righting strap near the gas cylinder. 2: standing on the edge, they lean back and pull, and the far side lifts out of the water showing the orange canopy. 3: as the raft flips over towards them they spring back into the water. Then board by the ladder, help others in, close the canopy."
   - id: svmo-liferaft-launch
     caption: "Launching and boarding a liferaft"
     alt: "Six numbered steps: check the painter is made fast; throw the raft clear and pull the painter to inflate it; board dry from the vessel if you can, or by the ramp or ladder; cut the painter when ordered and get clear; close the canopy, take roll and stream the sea anchor; keep the EPIRB on, flares ready and look for survivors."

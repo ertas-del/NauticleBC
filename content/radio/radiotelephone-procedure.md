@@ -26,13 +26,13 @@ key_facts:
 figures:
   - id: radio-call-format
     caption: "Making a routine call"
-    alt: "Six numbered steps: say their name three times; THIS IS; your own name and call sign if any; a short message; OVER; then agree a working channel and move. Below, the procedure words OVER, OUT, ROGER, STAND BY and CORRECTION with their meanings, and a warning: never say over and out."
+    alt: "A painting of a wheelhouse VHF set showing Channel 16. Six steps: their name three times; THIS IS; your name and call sign if any; a short message; OVER; then agree a working channel and move. Below, OVER, OUT, ROGER, STAND BY and CORRECTION with their meanings, and a warning: never say over and out."
   - id: radio-phonetic-alphabet
     caption: "The phonetic alphabet"
-    alt: "A grid of 26 cards, A Alfa through Z Zulu, with Alfa and Juliett highlighted for their spelling. A note shows LARK spoken as Lima Alfa Romeo Kilo."
+    alt: "A painted seiner dressed overall in signal flags, then a grid of 26 cards, A Alfa through Z Zulu, each with its signal flag, since the flags share the phonetic names. Alfa and Juliett are highlighted for their spelling. A note shows LARK spoken as Lima Alfa Romeo Kilo."
   - id: radio-priority-ladder
     caption: "Order of priority on the radio"
-    alt: "Four stacked bands, highest first: 1 MAYDAY, distress, grave and imminent danger, absolute priority; 2 PAN PAN, urgency, very urgent message about the safety of a vessel or person; 3 SECURITE, safety, navigation or weather warnings; 4 routine traffic, never on Channel 16 for long."
+    alt: "Four bands, each with a small painting, highest first: 1 MAYDAY, a boat sinking by the stern in a storm, absolute priority; 2 PAN PAN, a disabled boat with crew waving, very urgent safety message; 3 SECURITE, a drifting log under a squall, navigation or weather warning; 4 routine, two boats in sunshine, never on Channel 16 for long."
 source_ids: [roc-ramn-2026-procedures, rmet-ramn-general, roc-tc-safe-boating-guide-2026, rmet-nsr-2020-xml, roc-icom-vhf-range-power, roc-raymarine-operating-rules]
 review_status: needs_expert_review
 ---

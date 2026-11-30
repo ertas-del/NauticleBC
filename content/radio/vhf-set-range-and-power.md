@@ -25,7 +25,7 @@ key_facts:
 figures:
   - id: radio-vhf-range
     caption: "Why antenna height beats power"
-    alt: "Two side views. Left: two small boats with low antennas on either side of the curve of the earth; the dashed line between them is blocked. Right: a vessel with a tall mast has a clear line to a coast station on a hill. Below: start on 1 W, use 25 W only if not heard, handhelds give about 5 W, full power in distress; keep the whip upright, check the coax, keep calls short."
+    alt: "Two paintings. Top: two small boats with low antennas on either side of the exaggerated curve of the sea; the line between them is blocked. Bottom: a packer with a tall mast has a clear line to a coast radio station on a forested headland. Below: start on 1 W, 25 W only if not heard, handhelds about 5 W, full power in distress; keep the whip upright, check the coax, keep calls short."
 source_ids: [roc-icom-vhf-range-power, roc-westmarine-vhf-fixed, roc-wiki-marine-vhf, rmet-nsr-2020-xml, roc-ramn-2026-procedures, roc-tc-safe-boating-guide-2026, roc-ised-ric25-exam]
 review_status: needs_expert_review
 ---

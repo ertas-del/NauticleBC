@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: fa-tourniquet
     caption: "Placing a tourniquet"
-    alt: "A drawing of an arm with a wound on the forearm. The tourniquet sits 5 to 10 cm above the wound, on the heart side, and at least 2.5 cm away from the elbow joint. Three steps below: firm direct pressure first; if not enough, a tourniquet between the wound and the heart; tighten until the bleeding stops and write down the time."
+    alt: "A painting of a forearm on deck planks, the rain-gear sleeve rolled to the elbow, a wound on the forearm and a tourniquet with its windlass rod between the wound and the elbow. Marks show 5 to 10 cm above the wound and at least 2.5 cm above the joint, and a tag with the time written on it. Steps: pressure first; if not enough, a tourniquet; tighten until bleeding stops and write down the time."
 source_ids: [fa-redcross-fa-cpr-2025, fa-tc-tp13008]
 review_status: needs_expert_review
 ---

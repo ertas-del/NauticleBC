@@ -27,7 +27,7 @@ figures:
     alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
   - id: fa-hypothermia-stages
     caption: "Hypothermia: mild, moderate, severe"
-    alt: "Three columns. Mild: cold, shivering, clumsy; give a high-calorie drink, no standing or walking for 30 minutes. Moderate: stops shivering and moving, breathing may be abnormal; nothing by mouth, call for help, handle gently. Severe: unresponsive; check breathing up to 60 seconds, CPR if not breathing. For all: horizontal, gentle, insulated, heat to the chest, never rub the skin."
+    alt: "A painting of a casualty lying flat in a bunk, wrapped in a sleeping bag, heat packs on the chest, a mug on the shelf. Three columns: mild, shivering, give a high-calorie drink, no walking for 30 minutes; moderate, stops shivering, nothing by mouth; severe, unresponsive, check breathing up to 60 seconds, CPR if not breathing. For all: horizontal, gentle, insulated, heat to the chest, never rub."
 source_ids: [fa-redcross-fa-cpr-2025, sea-c-csbc-1-10-1, pcoc-c-redcross-cold, fa-redcross-mbfa-course]
 review_status: needs_expert_review
 ---

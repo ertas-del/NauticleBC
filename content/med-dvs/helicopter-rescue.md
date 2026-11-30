@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: med-heli-hoist
     caption: "Getting ready for a helicopter hoist"
-    alt: "A top view of a vessel with a hoist area circled at the stern, about 16 m radius, and a note to slow but keep steerageway. A checklist: radio watch on Ch 16, Ch 70 DSC and 2182 kHz; secure loose gear and lower antennas; at night light the deck but never the helicopter; agree hand signals; patient warm and dry with papers, lifejacket not on until the SAR Tech has seen them. Two rules: let the line touch the deck first; never attach it to the vessel."
+    alt: "A painting of a yellow search and rescue helicopter hovering over the stern of a seiner, a SAR Tech on the hoist cable above a clear after deck. Two checklists: radio watch on 16, 70 and 2182 kHz; slow with steerageway; hoist area aft, 16 m radius; secure gear, lower antennas; light the deck but never the helicopter; hand signals; patient ready, lifejacket not on until seen. Two rules: line touches the deck first; never attach it to the vessel."
 source_ids: [med-notmar-d28a, med-sstl-dvs]
 review_status: needs_expert_review
 ---
