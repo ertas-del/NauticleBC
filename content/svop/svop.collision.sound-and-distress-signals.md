@@ -20,6 +20,9 @@ figures:
   - id: svop-sound-signals
     caption: "Sound signals card"
     alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [tp14692, tc-svop, colregs-canada]
 review_status: needs_expert_review
 ---
@@ -68,6 +71,8 @@ In or near restricted visibility, day or night:
 A vessel under 12 m that does not carry these must make some other efficient sound signal at intervals of not more than 2 minutes.
 
 ## Distress signals
+
+{{figure:colregs-distress-signals}}
 
 You may use these only when in grave and imminent danger and in need of help:
 

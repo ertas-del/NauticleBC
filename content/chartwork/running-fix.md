@@ -22,6 +22,10 @@ key_facts:
   - "When doubling the angle, the distance abeam is the distance at the second bearing multiplied by the sine of the second angle on the bow."
   - "The angle on the bow is the relative bearing from the ship's head; both short cuts need a steady course and speed between the bearings."
   - "Before advancing a bearing, convert it to true with the compass error for the ship's heading."
+figures:
+  - id: chartwork-running-fix
+    caption: "Running fix: advance the first line by the run"
+    alt: "A ship on course 090 at 10 knots. At 1012 a light is 45 degrees on the bow: the first line. At 1030 the light is abeam: the second line. The first line is moved 3.0 nautical miles east, the run in 18 minutes, and stays parallel. Where it crosses the second line is the running fix at 1030. Shortcuts: 45 degrees then abeam, the distance off abeam equals the run. Doubling the angle, the distance at the second bearing equals the run."
 source_ids: [chw-a-bowditch-2002-ch8-piloting, sixty-sailingissues-fixes, sixty-bcit-naut-1475]
 review_status: needs_expert_review
 ---
@@ -35,6 +39,8 @@ review_status: needs_expert_review
 Often you can see only one fixed object, such as a lighthouse on a headland. One bearing gives one line of position (LOP). If you wait, the ship moves, the bearing changes, and you can take another. The two lines come from different places and different times, but you know how far and in what direction you moved between them. So you ==advance the first line== by that run, and the second line crosses it at your position. That is a ==running fix==.
 
 ## The procedure
+
+{{figure:chartwork-running-fix}}
 
 1. Take the first bearing, convert it to true, note the time, and plot the LOP through the object.
 2. Keep a steady course and speed. Note the log or time.

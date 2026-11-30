@@ -23,6 +23,10 @@ key_facts:
   - An aircraft directs a ship to a casualty by circling the ship at least once, crossing low ahead of the ship's projected course while rocking its wings, then heading the way the ship should go.
   - When reporting a distress signal, give what you saw or heard, the bearing and the time, so the officer can log and plot it.
   - A distress signal must not be used for any purpose other than distress.
+figures:
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [bw-tp10936-ed2-html, colregs-canada, bw-ccg-ramn-2026-general, bw-watch-notmar-d29-aircraft, bw-watch-mca-life-saving-signals, bw-stcw-a-viii-2-review-stw40]
 review_status: needs_expert_review
 ---
@@ -57,6 +61,8 @@ Calling (DSC) alerts on VHF go out on ==channel 70==. A DSC alert is a digital c
 radios; the voice message follows on channel 16.
 
 ## Annex IV signals you may see or hear
+
+{{figure:colregs-distress-signals}}
 
 These are the signals the Collision Regulations list as meaning distress and need of assistance. The Annex IV lesson
 has the whole list; here are the ones a look-out is most likely to spot.

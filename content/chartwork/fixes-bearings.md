@@ -22,6 +22,10 @@ key_facts:
   - "Near a danger, take the corner of the cocked hat that is closest to the danger."
   - "A bearing of a floating buoy gives only an estimated position because the buoy swings on its mooring."
   - "Take the bearings quickly, one after another, and note the time of each, because the ship is moving."
+figures:
+  - id: chartwork-cross-bearing-fix
+    caption: "Cross bearings, the cocked hat and the angle of cut"
+    alt: "Left: a lighthouse bearing 330 true and a tower bearing 050 true. Each line runs from the object back toward the ship, and they cross at the 1430 fix. Right: three lines make a small triangle, the cocked hat. A rock lies near one corner, and that corner is circled: near danger, use the corner nearest it. Bottom: lines crossing at about 90 degrees are best for two, about 60 for three, and under 30 is poor."
 source_ids: [chw-a-bowditch-2002-ch8-piloting, chw-a-sailingissues-navcourse4, sixty-saferoceans-course-info]
 review_status: needs_expert_review
 ---
@@ -37,6 +41,8 @@ A single bearing of a charted object puts you on a straight line, a ==line of po
 A bearing is the direction ==from the ship to the object==. So the ship lies on the line through the object, on the side the bearing points away from: plot the line from the object ==back toward you== (the reciprocal, bearing ± 180°), and draw only the part near your DR.
 
 ## The procedure
+
+{{figure:chartwork-cross-bearing-fix}}
 
 1. **Choose objects.** Charted, fixed, and positively identified: lighthouses, beacons, prominent towers and steeples, tangents of steep land. Check each against the chart and your DR before you take a bearing. Mistaking one tower for another is the commonest cause of a wild fix.
 2. **Choose a good angle.** Two lines are best when they cross at about ==90°==. With three, about ==60°== between neighbouring lines (about 120° between the outer two) is best. Avoid ==less than about 30°==.

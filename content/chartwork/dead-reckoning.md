@@ -21,6 +21,10 @@ key_facts:
   - "Convert the compass course to true before laying it on the chart; DR courses are plotted in true."
   - "Label the plot: write the true course and the speed on each course line, and give each position its time in four figures and its type (fix, DR or EP)."
   - "The Master Limited chartwork competence includes determining position by dead reckoning allowing for wind, tides, currents and estimated speed."
+figures:
+  - id: chartwork-current-triangles
+    caption: "Current triangles: course to steer and the EP"
+    alt: "Top: course to steer. Track 090 from A. Current AC is 2 nm toward 040. An 8 nm arc from C cuts the track at D. CD is the course to steer, 101 true, and AD is 9.1 knots made good. Bottom: from a fix at 1000, steering 270 at 8 knots for 2 hours gives a DR. The current carries her 3 nm south, to the EP. Made good: 259 true at 8.1 knots. One arrowhead marks the water track, two the ground track, three the current."
 source_ids: [chw-a-bowditch-2019-ch9-dr, sixty-tp2293-2019-draft, sixty-bcit-naut-1475, chw-a-sailingissues-navcourse4]
 review_status: needs_expert_review
 ---
@@ -72,6 +76,8 @@ At 0900 the ship is at a fix of 49° 00.0′ N, 123° 30.0′ W. The helmsman st
 Check on the chart: join the 0900 position to the 1100 DR and measure. It should be 13.0 nm on 115° T, which agrees with the plane-sailing answer.
 
 ## Worked example 2: from DR to EP
+
+{{figure:chartwork-current-triangles}}
 
 You know, from tide tables and observation, that a current of ==1.0 knot is setting 090° T== (toward the east). From 0900 to 1100 is two hours, so the water has carried you ==2.0 nm toward 090°== (rate × time). Draw that line from the 1100 DR position and mark its end as the EP.
 

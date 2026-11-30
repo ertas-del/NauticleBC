@@ -16,6 +16,10 @@ key_facts:
   - "Distress signals include Mayday by radio, SOS, red flares and parachute rockets, orange smoke, flames, slowly raising and lowering outstretched arms, a square flag with a ball, and EPIRB signals."
   - "They are used only when a vessel or person is in grave and imminent danger and needs help."
   - "Using any of them for any other purpose is prohibited."
+figures:
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -29,6 +33,8 @@ Distress signals are listed in Annex IV of the collision regulations. A fishing 
 Use a distress signal only when you are in ==grave and imminent danger and need immediate assistance==. If help is needed but life is not in immediate danger, use an urgency call (Pan-Pan).
 
 ## The signals
+
+{{figure:colregs-distress-signals}}
 
 - A gun or other explosive signal fired at intervals of about a minute.
 - Continuous sounding with any fog-signalling apparatus.

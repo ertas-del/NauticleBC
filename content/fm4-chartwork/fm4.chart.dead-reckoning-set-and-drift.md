@@ -16,6 +16,10 @@ key_facts:
   - "DR position: plot the true course from the last fix and measure speed \u00d7 time along it."
   - "Estimated position (EP): DR position plus the effect of current (set and drift) and leeway."
   - "Course made good and speed over the ground are found from two fixes."
+figures:
+  - id: chartwork-current-triangles
+    caption: "Current triangles: course to steer and the EP"
+    alt: "Top: course to steer. Track 090 from A. Current AC is 2 nm toward 040. An 8 nm arc from C cuts the track at D. CD is the course to steer, 101 true, and AD is 9.1 knots made good. Bottom: from a fix at 1000, steering 270 at 8 knots for 2 hours gives a DR. The current carries her 3 nm south, to the EP. Made good: 259 true at 8.1 knots. One arrowhead marks the water track, two the ground track, three the current."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -60,6 +64,8 @@ Speed over ground: 16.5 ÷ 2 = 8.25 knots
 ```
 
 ## Course to steer allowing for current
+
+{{figure:chartwork-current-triangles}}
 
 To make good a track of 090°T against a current setting 180°T at 2 knots with a speed through the water of 8 knots, steer a little into the current (north of the track).
 
