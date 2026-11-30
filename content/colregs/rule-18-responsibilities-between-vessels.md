@@ -22,6 +22,10 @@ key_facts:
   - A WIG craft taking off, landing or in flight near the surface keeps well clear of all vessels; on the water surface she follows the Rules as a power-driven vessel.
   - A vessel trolling, or fishing with gear that does not restrict her manoeuvrability, is not a vessel engaged in fishing.
   - No Canadian paragraph was found in Rule 18 itself; Canadian Rules 9 and 15(b) change who keeps clear in some Canadian waters.
+figures:
+  - id: colregs-rule18-order
+    caption: "Rule 18: who keeps out of whose way"
+    alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy, colregs-steering-crc1416-pdf-2026]
 review_status: needs_expert_review
 ---
@@ -39,6 +43,8 @@ channel or a traffic separation scheme, the duty "not to impede" can apply to a 
 higher, and an ==overtaking vessel always keeps clear== whatever she is.
 
 ## The order
+
+{{figure:colregs-rule18-order}}
 
 From most privileged to least:
 

@@ -20,6 +20,9 @@ figures:
   - id: svop-night-lights
     caption: "What you see at night"
     alt: "Seven night views: a small power-driven vessel from ahead with an all-round white light over green and red sidelights, a larger power-driven vessel from her starboard side, a vessel at anchor with one all-round white light, a trawler with green over white, a vessel fishing in other ways with red over white, a vessel not under command with red over red, and a vessel restricted in her ability to manoeuvre with red, white, red. A note sums up the two fishing patterns."
+  - id: colregs-rule18-order
+    caption: "Rule 18: who keeps out of whose way"
+    alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -35,6 +38,8 @@ Fishing vessels get special treatment in the rules because their gear restricts 
 The rules define a ==vessel engaged in fishing== as any vessel fishing with ==nets, lines, trawls or other fishing apparatus which restrict manoeuvrability==. It does ==not include a vessel fishing with trolling lines or other fishing apparatus which do not restrict manoeuvrability==. A troller with lines out but free to manoeuvre is a power-driven vessel.
 
 ## Priority and duties
+
+{{figure:colregs-rule18-order}}
 
 - ==Power-driven vessels== and ==sailing vessels== must keep out of the way of a vessel engaged in fishing.
 - A ==vessel engaged in fishing==, when underway, must as far as possible keep out of the way of a ==vessel not under command== or a ==vessel restricted in her ability to manoeuvre==.

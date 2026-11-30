@@ -27,6 +27,15 @@ figures:
   - id: overtaking-situation
     caption: "Overtaking sector"
     alt: "A shaded sector behind a vessel, starting more than 22.5 degrees abaft her beam on either side. A vessel coming up from inside this sector is overtaking and keeps clear, passing on either side of the vessel ahead."
+  - id: colregs-tss
+    caption: "Traffic separation scheme: follow, join, cross"
+    alt: "Plan view of a scheme. Two traffic lanes run in opposite directions with a separation zone between them, and an inshore traffic zone along the coast. One ship follows its lane. One joins from the side at a small angle. One crosses on a heading at right angles. A fishing vessel works in the separation zone, and a vessel under 20 m uses the inshore zone. Fishing, small and sailing vessels must not impede lane traffic."
+  - id: colregs-rule18-order
+    caption: "Rule 18: who keeps out of whose way"
+    alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
+  - id: colregs-fog-alterations
+    caption: "Rule 19: turns to avoid in fog"
+    alt: "Your vessel in the middle of a circle split at the beam. For a radar contact forward of the beam on either side, don't turn to port; the usual answer is a turn to starboard or slowing down, except for a vessel you are overtaking. For a contact abeam or abaft on the starboard side, don't turn to starboard toward her. On the port side, don't turn to port. If you hear a fog signal forward of the beam, slow to steerage way and take all way off if needed."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -55,6 +64,8 @@ Keep ==as near to the outer limit of the channel on your starboard side== as is 
 
 ## Rule 10 Traffic separation schemes
 
+{{figure:colregs-tss}}
+
 Proceed in the ==appropriate lane== in the ==general direction of traffic flow==, keep clear of the separation line, and join or leave at the end of a lane or at a small angle. Cross at ==right angles== as far as practicable. ==Vessels under 20 m, sailing vessels and fishing vessels must not impede== the passage of vessels following a lane. Use the ==inshore traffic zone== only for local needs, with vessels under 20 m, sailing and fishing allowed to use it.
 
 ## Steering rules in sight of one another
@@ -74,9 +85,13 @@ Proceed in the ==appropriate lane== in the ==general direction of traffic flow==
 
 ## Rule 18 Responsibilities between vessels
 
+{{figure:colregs-rule18-order}}
+
 In general a power-driven vessel keeps out of the way of, in order: vessel not under command; vessel restricted in her ability to manoeuvre; vessel engaged in fishing; sailing vessel. A sailing vessel keeps out of the way of: vessel not under command; restricted in ability to manoeuvre; engaged in fishing. A vessel engaged in fishing keeps out of the way of a vessel not under command or restricted in ability to manoeuvre. Any vessel other than these should avoid impeding a vessel constrained by her draught.
 
 ## Rule 19 Restricted visibility
+
+{{figure:colregs-fog-alterations}}
 
 Proceed at a ==safe speed== with engines ready for immediate manoeuvre. When you detect another vessel by radar alone, decide if a close-quarters situation is developing. If so, take avoiding action in ample time. ==Avoid altering course to port== for a vessel forward of the beam (except when overtaking) and ==avoid altering toward== a vessel abeam or abaft the beam. If you hear a fog signal apparently forward of the beam and can't avoid a close-quarters situation, reduce speed to the minimum at which you can keep on course and, if necessary, take all way off.
 

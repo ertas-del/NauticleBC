@@ -21,6 +21,10 @@ key_facts:
   - If the action is an alteration of course, avoid, so far as possible, an alteration towards a vessel abeam or abaft the beam.
   - On hearing a fog signal apparently forward of the beam, or if a close-quarters situation forward of the beam cannot be avoided, reduce speed to the minimum at which you can keep your course, take all way off if necessary, and navigate with extreme caution until danger of collision is over.
   - The Rule 19(e) speed reduction does not apply where it has been determined that risk of collision does not exist.
+figures:
+  - id: colregs-fog-alterations
+    caption: "Rule 19: turns to avoid in fog"
+    alt: "Your vessel in the middle of a circle split at the beam. For a radar contact forward of the beam on either side, don't turn to port; the usual answer is a turn to starboard or slowing down, except for a vessel you are overtaking. For a contact abeam or abaft on the starboard side, don't turn to starboard toward her. On the port side, don't turn to port. If you hear a fog signal forward of the beam, slow to steerage way and take all way off if needed."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -59,6 +63,8 @@ speed to the minimum at which she can be kept on her course==. If necessary she 
 any event navigates with ==extreme caution until danger of collision is over==.
 
 ## Turning 19(d) into a picture
+
+{{figure:colregs-fog-alterations}}
 
 Think of the contact's relative bearing:
 

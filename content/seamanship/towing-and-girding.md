@@ -26,6 +26,10 @@ key_facts:
   - "A vessel designed and constructed for towing and of more than 5 GT must have two searchlights that together sweep 360 degrees (Navigation Safety Regulations, 2020, s. 121), unless it tows only to salvage logs."
   - "A tow of more than 200 m is shown by three masthead lights in a vertical line and, by day, a diamond shape."
   - "The TSB received reports of 26 girding situations that led to 21 capsizings between 2005 and 2018; in 2018 the tug George H. Ledcor girded and capsized on the Fraser River after the barge overtook it."
+figures:
+  - id: colregs-towing-lights
+    caption: "Towing lights and shapes"
+    alt: "Four panels. At night, a tug towing astern seen from her starboard side shows two white masthead lights in a vertical line when the tow is 200 m or less, and three when it is over 200 m, with a green sidelight; the tow shows a green sidelight. From astern the tug shows a yellow towing light above a white sternlight. By day, with a tow over 200 m, the tug and tow each show a black diamond. Never pass between a tug and her tow."
 source_ids: [sea-c-tc-ssb-16-2020, sea-c-tc-tp15491, sea-c-svr-xml, sea-c-nsr-xml, sea-c-profmariner-girding, sea-c-ccg-tp11637]
 review_status: needs_expert_review
 ---
@@ -113,6 +117,8 @@ The Small Vessel Regulations (SVR) have specific rules.
   includes towing loads (required for tugs over 5 GT), and a re-assessment after changes.
 
 ## Equipment and signals
+
+{{figure:colregs-towing-lights}}
 
 - ==Navigation Safety Regulations, 2020, s. 121==: a vessel designed and constructed for towing, of more than 5 GT,
   must have ==two searchlights== mounted to sweep ==360 degrees== together on an exclusive circuit, except a vessel that tows only to salvage logs.

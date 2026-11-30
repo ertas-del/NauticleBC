@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 704" width="720" height="704" role="img">
+<title>Towing lights (Rule 24)</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="704" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="704" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Towing lights (Rule 24)</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Count the white masthead lights in a line. Look for yellow over white from astern.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="310" height="212" rx="12" fill="#0b1f33"/>
+<text x="56" y="146" font-size="15.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Tow 200 m or less</text>
+<path d="M240,304 L310,304 L324,288 L234,288 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="268" y="270" width="28" height="18" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="284" y1="270" x2="284" y2="192" stroke="#33506e" stroke-width="2"/>
+<path d="M66,286 L158,286 L150,304 L74,304 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<path d="M158,292 Q200,306 236,294" fill="none" stroke="#5b7a99" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="284" cy="196" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="284" cy="196" r="6" fill="#ffffff"/>
+<circle cx="284" cy="218" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="284" cy="218" r="6" fill="#ffffff"/>
+<circle cx="302" cy="278" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="302" cy="278" r="6" fill="#22c55e"/>
+<circle cx="112" cy="276" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="112" cy="276" r="6" fill="#22c55e"/>
+<text x="56" y="172" font-size="14" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2 white in a line</text>
+<text x="56" y="190" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">starboard side shown</text>
+<text x="112" y="252" font-size="13" text-anchor="middle" fill="#9fb3c8" font-weight="bold" font-family="Liberation Sans">tow</text>
+<rect x="370" y="118" width="310" height="212" rx="12" fill="#0b1f33"/>
+<text x="386" y="146" font-size="15.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Tow over 200 m</text>
+<path d="M570,304 L640,304 L654,288 L564,288 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="598" y="270" width="28" height="18" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="614" y1="270" x2="614" y2="192" stroke="#33506e" stroke-width="2"/>
+<path d="M396,286 L488,286 L480,304 L404,304 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<path d="M488,292 Q530,306 566,294" fill="none" stroke="#5b7a99" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="614" cy="196" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="614" cy="196" r="6" fill="#ffffff"/>
+<circle cx="614" cy="218" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="614" cy="218" r="6" fill="#ffffff"/>
+<circle cx="614" cy="240" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="614" cy="240" r="6" fill="#ffffff"/>
+<circle cx="632" cy="278" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="632" cy="278" r="6" fill="#22c55e"/>
+<circle cx="442" cy="276" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="442" cy="276" r="6" fill="#22c55e"/>
+<text x="386" y="172" font-size="14" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3 white in a line</text>
+<text x="386" y="190" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">starboard side shown</text>
+<text x="442" y="252" font-size="13" text-anchor="middle" fill="#9fb3c8" font-weight="bold" font-family="Liberation Sans">tow</text>
+<rect x="40" y="346" width="310" height="212" rx="12" fill="#0b1f33"/>
+<text x="56" y="374" font-size="15.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Tug seen from astern</text>
+<path d="M160,532 L230,532 L240,502 L150,502 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="195" y1="502" x2="195" y2="402" stroke="#33506e" stroke-width="2"/>
+<circle cx="195" cy="458" r="13.200000000000001" fill="#facc15" opacity="0.22"/><circle cx="195" cy="458" r="6" fill="#facc15"/>
+<circle cx="195" cy="482" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="195" cy="482" r="6" fill="#ffffff"/>
+<text x="218" y="462" font-size="14" text-anchor="start" fill="#facc15" font-weight="bold" font-family="Liberation Sans">towing light</text>
+<text x="218" y="486" font-size="14" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">sternlight</text>
+<text x="56" y="400" font-size="14" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Yellow over white.</text>
+<rect x="370" y="346" width="310" height="212" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="386" y="374" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">By day, tow over 200 m</text>
+<path d="M570,532 L640,532 L654,516 L564,516 Z" fill="#cbd5e1" stroke="#334e68" stroke-width="1.5"/>
+<rect x="598" y="498" width="28" height="18" fill="#cbd5e1" stroke="#334e68" stroke-width="1.5"/>
+<line x1="614" y1="498" x2="614" y2="420" stroke="#334e68" stroke-width="2"/>
+<path d="M396,514 L488,514 L480,532 L404,532 Z" fill="#cbd5e1" stroke="#334e68" stroke-width="1.5"/>
+<path d="M488,520 Q530,534 566,522" fill="none" stroke="#52606d" stroke-width="1.5"/>
+<polygon points="614,428 623.6,440 614,452 604.4,440" fill="#111827"/>
+<polygon points="442,476 451.6,488 442,500 432.4,488" fill="#111827"/>
+<text x="670" y="400" font-size="14" text-anchor="end" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Diamond on tug and tow</text>
+<rect x="40" y="574" width="640" height="100" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="602" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tow length: from the tug&#x27;s stern to the after end of the tow.</text>
+<text x="60" y="626" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Pushing ahead or towing alongside: two masthead lights, no towing light.</text>
+<text x="60" y="650" font-size="15" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Never pass between a tug and her tow.</text>
+<text x="360" y="692" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>
