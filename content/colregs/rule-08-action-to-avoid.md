@@ -20,6 +20,10 @@ key_facts:
   - If necessary to avoid collision or allow more time, a vessel shall slacken speed or take all way off by stopping or reversing.
   - A vessel required not to impede another must take early action to leave sufficient sea room, and is not relieved of this when risk of collision exists.
   - The vessel whose passage is not to be impeded remains fully obliged to comply with the Steering and Sailing Rules when risk of collision exists.
+figures:
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
 source_ids: [colregs-canada]
 review_status: needs_expert_review
 ---
@@ -30,6 +34,8 @@ Rule 8 does not tell you who must give way. Other rules do that. Rule 8 tells yo
 must act. It applies in any condition of visibility.
 
 ## What the rule asks of you
+
+{{figure:colregs-steady-bearing}}
 
 In plain terms:
 

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 740" width="720" height="740" role="img">
+<title>Fishing close together (Annex II)</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="740" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="740" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Fishing close together (Annex II)</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Extra lights under the Rule 26 lights tell the next boat what the gear is doing.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="330" rx="12" fill="#0b1f33"/>
+<text x="60" y="146" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Trawlers 20 m or more (under 20 m: may show)</text>
+<text x="560" y="146" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Purse seiner</text>
+<line x1="140" y1="176" x2="140" y2="380" stroke="#33506e" stroke-width="2"/>
+<circle cx="140" cy="194" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="140" cy="194" r="6" fill="#22c55e" opacity="1"/>
+<circle cx="140" cy="222" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="140" cy="222" r="6" fill="#ffffff" opacity="1"/>
+<circle cx="140" cy="296" r="11.0" fill="#ffffff" opacity="0.22"/><circle cx="140" cy="296" r="5" fill="#ffffff" opacity="1"/>
+<circle cx="140" cy="324" r="11.0" fill="#ffffff" opacity="0.22"/><circle cx="140" cy="324" r="5" fill="#ffffff" opacity="1"/>
+<text x="140" y="410" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Shooting</text>
+<line x1="256" y1="176" x2="256" y2="380" stroke="#33506e" stroke-width="2"/>
+<circle cx="256" cy="194" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="256" cy="194" r="6" fill="#22c55e" opacity="1"/>
+<circle cx="256" cy="222" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="256" cy="222" r="6" fill="#ffffff" opacity="1"/>
+<circle cx="256" cy="296" r="11.0" fill="#ffffff" opacity="0.22"/><circle cx="256" cy="296" r="5" fill="#ffffff" opacity="1"/>
+<circle cx="256" cy="324" r="11.0" fill="#ef4444" opacity="0.22"/><circle cx="256" cy="324" r="5" fill="#ef4444" opacity="1"/>
+<text x="256" y="410" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Hauling</text>
+<line x1="372" y1="176" x2="372" y2="380" stroke="#33506e" stroke-width="2"/>
+<circle cx="372" cy="194" r="13.200000000000001" fill="#22c55e" opacity="0.22"/><circle cx="372" cy="194" r="6" fill="#22c55e" opacity="1"/>
+<circle cx="372" cy="222" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="372" cy="222" r="6" fill="#ffffff" opacity="1"/>
+<circle cx="372" cy="296" r="11.0" fill="#ef4444" opacity="0.22"/><circle cx="372" cy="296" r="5" fill="#ef4444" opacity="1"/>
+<circle cx="372" cy="324" r="11.0" fill="#ef4444" opacity="0.22"/><circle cx="372" cy="324" r="5" fill="#ef4444" opacity="1"/>
+<text x="372" y="410" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Fast on an</text>
+<text x="372" y="428" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">obstruction</text>
+<line x1="470" y1="160" x2="470" y2="436" stroke="#33506e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="560" y1="176" x2="560" y2="380" stroke="#33506e" stroke-width="2"/>
+<circle cx="560" cy="194" r="13.200000000000001" fill="#ef4444" opacity="0.22"/><circle cx="560" cy="194" r="6" fill="#ef4444" opacity="1"/>
+<circle cx="560" cy="222" r="13.200000000000001" fill="#ffffff" opacity="0.22"/><circle cx="560" cy="222" r="6" fill="#ffffff" opacity="1"/>
+<circle cx="560" cy="296" r="11.0" fill="#facc15" opacity="0.22"/><circle cx="560" cy="296" r="5" fill="#facc15" opacity="1"/>
+<circle cx="560" cy="324" r="11.0" fill="#facc15" opacity="0.08"/><circle cx="560" cy="324" r="5" fill="#facc15" opacity="0.35"/>
+<text x="560" y="410" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Hampered by gear</text>
+<text x="560" y="428" font-size="12.5" text-anchor="middle" fill="#9fb3c8" font-family="Liberation Sans">(may show)</text>
+<text x="578" y="300" font-size="12" text-anchor="start" fill="#facc15" font-weight="bold" font-family="Liberation Sans">flash</text>
+<text x="578" y="316" font-size="12" text-anchor="start" fill="#facc15" font-weight="bold" font-family="Liberation Sans">in turn,</text>
+<text x="578" y="332" font-size="12" text-anchor="start" fill="#facc15" font-weight="bold" font-family="Liberation Sans">1 second</text>
+<text x="116" y="212" font-size="12.5" text-anchor="end" fill="#9fb3c8" font-weight="bold" font-family="Liberation Sans">Rule 26</text>
+<text x="116" y="300" font-size="12.5" text-anchor="end" fill="#facc15" font-weight="bold" font-family="Liberation Sans">Annex II</text>
+<text x="116" y="318" font-size="12" text-anchor="end" fill="#9fb3c8" font-family="Liberation Sans">lower,</text>
+<text x="116" y="334" font-size="12" text-anchor="end" fill="#9fb3c8" font-family="Liberation Sans">dimmer</text>
+<rect x="40" y="464" width="640" height="196" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="492" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Canadian waters: whistle in any visibility</text>
+<text x="60" y="531" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Shooting</text>
+<rect x="260" y="520" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="324" y="520" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="388" y="520" width="14" height="14" rx="5" fill="#0f766e"/>
+<rect x="412" y="520" width="14" height="14" rx="5" fill="#0f766e"/>
+<text x="444" y="531" font-size="13" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">two prolonged, two short</text>
+<text x="60" y="565" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Hauling</text>
+<rect x="260" y="554" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="324" y="554" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="388" y="554" width="14" height="14" rx="5" fill="#0f766e"/>
+<text x="420" y="565" font-size="13" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">two prolonged, one short</text>
+<text x="60" y="599" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Fast on an obstruction</text>
+<rect x="260" y="588" width="14" height="14" rx="5" fill="#0f766e"/>
+<rect x="284" y="588" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="348" y="588" width="54" height="14" rx="5" fill="#0f766e"/>
+<rect x="412" y="588" width="14" height="14" rx="5" fill="#0f766e"/>
+<text x="444" y="599" font-size="13" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">one short, two prolonged, one short</text>
+<text x="60" y="636" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">In fog: 4 to 6 seconds after her fog signal (one prolonged, two short).</text>
+<rect x="40" y="676" width="640" height="40" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="702" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Pair trawling: searchlights at night; flag T by day in Canada. Give the gear a wide berth.</text>
+<text x="360" y="732" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

@@ -17,6 +17,10 @@ key_facts:
   - At anchor, a pilot vessel on duty adds the anchor lights or ball of Rule 30.
   - A pilot vessel not on pilotage duty shows the lights or shapes of a similar vessel of her length.
   - Rule 29 prescribes no day shape for a pilot vessel.
+figures:
+  - id: colregs-pilot-vessel
+    caption: "Rule 29: pilot vessel lights"
+    alt: "Four night views. A pilot vessel on duty shows all-round white over red at the masthead. Underway from the side she adds a sidelight; from astern, a sternlight; at anchor, an anchor light and no sidelights. For comparison, a fishing vessel shows red over white. On duty there is no masthead light and Rule 29 gives no day shape. Off duty she shows the normal lights of her length."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -26,6 +30,8 @@ review_status: needs_expert_review
 Pilot boats meet ships to put pilots aboard and take them off. They often manoeuvre close to large ships at speed, sometimes in the dark, so you need to recognise them.
 
 ## What the rule says
+
+{{figure:colregs-pilot-vessel}}
 
 A vessel ==engaged on pilotage duty== shows:
 

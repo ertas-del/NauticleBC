@@ -19,6 +19,10 @@ key_facts:
   - Only a power-driven vessel can be constrained by her draught (Rule 3).
   - Canadian modification - in Canadian waters of a roadstead, harbour, river, lake or inland waterway, no vessel may show three all-round red lights in a vertical line or a cylinder.
   - Other vessels (except NUC and RAM) should, if circumstances admit, avoid impeding the safe passage of a vessel constrained by her draught showing the Rule 28 signals.
+figures:
+  - id: colregs-rule18-order
+    caption: "Rule 18: who keeps out of whose way"
+    alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -42,6 +46,8 @@ In ==Canadian waters of a roadstead, harbour, river, lake or inland waterway==, 
 The Regulations do not define "inland waterway" for this purpose, and how the phrase applies to particular stretches of the BC coast is a question for your instructor or examiner. When in doubt, recognise the signal wherever you see it.
 
 ## What the signal asks of others
+
+{{figure:colregs-rule18-order}}
 
 Rule 18(d): any vessel other than one not under command or restricted in her ability to manoeuvre shall, if the circumstances of the case admit, ==avoid impeding the safe passage== of a vessel constrained by her draught that is showing the Rule 28 signals. The deep-draught vessel herself must navigate with particular caution.
 

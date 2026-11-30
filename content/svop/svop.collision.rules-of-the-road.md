@@ -36,6 +36,12 @@ figures:
   - id: colregs-narrow-channel
     caption: "Narrow channels: keep to starboard, don't impede"
     alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
+  - id: colregs-stand-on-stages
+    caption: "Rules 16 and 17: give-way and stand-on"
+    alt: "Top: the stand-on vessel's three stages as the range closes. 1, shall keep course and speed, to be predictable. 2, may act by her own manoeuvre alone once the give-way vessel is clearly not acting, after at least five short blasts. 3, shall act when collision can't be avoided by the give-way vessel alone. Bottom left: in a crossing, don't turn to port for a vessel on your port side; turn to starboard. Bottom right: the give-way vessel acts early, substantially, and keeps well clear."
+  - id: colregs-rule12-sailing
+    caption: "Rule 12: two sailing vessels"
+    alt: "Wind from the top. Left: two boats on different tacks converge. The one with her mainsail to starboard is on port tack and gives way; the one with her main to port is on starboard tack and stands on. Right: two boats on the same tack; the one to windward gives way to the one to leeward. Below: the three tests, including if unsure of the windward boat's tack, the port-tack boat keeps clear. Overtaking comes first, and a boat under engine is power-driven."
 source_ids: [tp14692, tc-svop, colregs-canada]
 review_status: needs_expert_review
 ---
@@ -87,6 +93,8 @@ Act ==early==, make a ==large enough== change for the other vessel to see, and k
 
 ## The stand-on vessel
 
+{{figure:colregs-stand-on-stages}}
+
 Keep course and speed. If the give-way vessel is clearly not acting, you may act on your own. If the collision cannot be avoided by the give-way vessel alone, you must act. Avoid turning to port for a vessel on your port side.
 
 ## Order of responsibility
@@ -105,6 +113,8 @@ A sailing vessel keeps clear of vessels not under command, restricted in their a
 A ==vessel engaged in fishing== means one using nets, lines or trawls that limit how she can manoeuvre. A boat trolling lines does not count.
 
 ## Sailing vessels
+
+{{figure:colregs-rule12-sailing}}
 
 - Wind on different sides: the vessel with the wind on the ==port== side gives way.
 - Wind on the same side: the ==windward== vessel gives way.

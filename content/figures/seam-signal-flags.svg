@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 980" width="720" height="980" role="img">
+<title>Single-letter signal flags</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="980" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="980" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Single-letter signal flags</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">One flag hoisted alone is a whole message. Learn them in groups.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<text x="40" y="136" font-size="16.5" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Danger: keep clear or help</text>
+<defs><clipPath id="flO50154"><path d="M50,154 H110 V196 H50 Z"/></clipPath></defs><g clip-path="url(#flO50154)"><polygon points="50.0,154.0 110.0,196.0 50.0,196.0" fill="#fcd116"/><polygon points="50.0,154.0 110.0,154.0 110.0,196.0" fill="#d62828"/></g>
+<path d="M50,154 H110 V196 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="148" x2="45" y2="204" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="181" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">O</text>
+<text x="146" y="181" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Man overboard</text>
+<defs><clipPath id="flJ376154"><path d="M376,154 H436 V196 H376 Z"/></clipPath></defs><g clip-path="url(#flJ376154)"><rect x="376.0" y="154.0" width="60.0" height="42.0" fill="#1f4fa3"/><rect x="376.0" y="168.0" width="60.0" height="14.0" fill="#ffffff"/></g>
+<path d="M376,154 H436 V196 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="148" x2="371" y2="204" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="181" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">J</text>
+<text x="472" y="172" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Fire with dangerous cargo,</text>
+<text x="472" y="190" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">or leaking it: keep well clear</text>
+<defs><clipPath id="flV50214"><path d="M50,214 H110 V256 H50 Z"/></clipPath></defs><g clip-path="url(#flV50214)"><rect x="50.0" y="214.0" width="60.0" height="42.0" fill="#ffffff"/><path d="M50,214 L110,256 M110,214 L50,256" stroke="#d62828" stroke-width="8.4"/></g>
+<path d="M50,214 H110 V256 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="208" x2="45" y2="264" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="241" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">V</text>
+<text x="146" y="241" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I require assistance</text>
+<defs><clipPath id="flW376214"><path d="M376,214 H436 V256 H376 Z"/></clipPath></defs><g clip-path="url(#flW376214)"><rect x="376.0" y="214.0" width="60.0" height="42.0" fill="#1f4fa3"/><rect x="386.8" y="221.6" width="38.4" height="26.9" fill="#ffffff"/><rect x="396.4" y="228.3" width="19.2" height="13.4" fill="#d62828"/></g>
+<path d="M376,214 H436 V256 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="208" x2="371" y2="264" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="241" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">W</text>
+<text x="472" y="241" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I require medical assistance</text>
+<defs><clipPath id="flY50274"><path d="M50,274 H110 V316 H50 Z"/></clipPath></defs><g clip-path="url(#flY50274)"><rect x="50.0" y="274.0" width="60.0" height="42.0" fill="#fcd116"/><path d="M-2,316 L40,274 L46.5,274 L4.5,316 Z" fill="#d62828"/><path d="M11,316 L53,274 L59.5,274 L17.5,316 Z" fill="#d62828"/><path d="M24,316 L66,274 L72.5,274 L30.5,316 Z" fill="#d62828"/><path d="M37,316 L79,274 L85.5,274 L43.5,316 Z" fill="#d62828"/><path d="M50,316 L92,274 L98.5,274 L56.5,316 Z" fill="#d62828"/><path d="M63,316 L105,274 L111.5,274 L69.5,316 Z" fill="#d62828"/><path d="M76,316 L118,274 L124.5,274 L82.5,316 Z" fill="#d62828"/><path d="M89,316 L131,274 L137.5,274 L95.5,316 Z" fill="#d62828"/><path d="M102,316 L144,274 L150.5,274 L108.5,316 Z" fill="#d62828"/><path d="M115,316 L157,274 L163.5,274 L121.5,316 Z" fill="#d62828"/></g>
+<path d="M50,274 H110 V316 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="268" x2="45" y2="324" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="301" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Y</text>
+<text x="146" y="301" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I am dragging my anchor</text>
+<defs><clipPath id="flU376274"><path d="M376,274 H436 V316 H376 Z"/></clipPath></defs><g clip-path="url(#flU376274)"><rect x="376.0" y="274.0" width="30.0" height="21.0" fill="#d62828"/><rect x="406.0" y="274.0" width="30.0" height="21.0" fill="#ffffff"/><rect x="376.0" y="295.0" width="30.0" height="21.0" fill="#ffffff"/><rect x="406.0" y="295.0" width="30.0" height="21.0" fill="#d62828"/></g>
+<path d="M376,274 H436 V316 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="268" x2="371" y2="324" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="301" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">U</text>
+<text x="472" y="301" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">You are running into danger</text>
+<defs><clipPath id="flL50334"><path d="M50,334 H110 V376 H50 Z"/></clipPath></defs><g clip-path="url(#flL50334)"><rect x="50.0" y="334.0" width="30.0" height="21.0" fill="#fcd116"/><rect x="80.0" y="334.0" width="30.0" height="21.0" fill="#111111"/><rect x="50.0" y="355.0" width="30.0" height="21.0" fill="#111111"/><rect x="80.0" y="355.0" width="30.0" height="21.0" fill="#fcd116"/></g>
+<path d="M50,334 H110 V376 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="328" x2="45" y2="384" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="361" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">L</text>
+<text x="146" y="361" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stop your vessel instantly</text>
+<defs><clipPath id="flF376334"><path d="M376,334 H436 V376 H376 Z"/></clipPath></defs><g clip-path="url(#flF376334)"><rect x="376.0" y="334.0" width="60.0" height="42.0" fill="#ffffff"/><polygon points="406.0,334.0 436.0,355.0 406.0,376.0 376.0,355.0" fill="#d62828"/></g>
+<path d="M376,334 H436 V376 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="328" x2="371" y2="384" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="361" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">F</text>
+<text x="472" y="352" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I am disabled:</text>
+<text x="472" y="370" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">communicate with me</text>
+<defs><clipPath id="flD50394"><path d="M50,394 H110 V436 H50 Z"/></clipPath></defs><g clip-path="url(#flD50394)"><rect x="50.0" y="394.0" width="60.0" height="42.0" fill="#fcd116"/><rect x="50.0" y="404.5" width="60.0" height="21.0" fill="#1f4fa3"/></g>
+<path d="M50,394 H110 V436 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="388" x2="45" y2="444" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="421" font-size="17" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">D</text>
+<text x="146" y="412" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Keep clear: I am</text>
+<text x="146" y="430" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">manoeuvring with difficulty</text>
+<text x="40" y="478" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">What she is doing, and talking</text>
+<defs><clipPath id="flA50496"><path d="M50,496 H110 L94.4,517.0 L110,538 H50 Z"/></clipPath></defs><g clip-path="url(#flA50496)"><rect x="50.0" y="496.0" width="30.0" height="42.0" fill="#ffffff"/><rect x="80.0" y="496.0" width="30.0" height="42.0" fill="#1f4fa3"/></g>
+<path d="M50,496 H110 L94.4,517.0 L110,538 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="490" x2="45" y2="546" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="523" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">A</text>
+<text x="146" y="514" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Diver down: keep well</text>
+<text x="146" y="532" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">clear at slow speed</text>
+<defs><clipPath id="flB376496"><path d="M376,496 H436 L420.4,517.0 L436,538 H376 Z"/></clipPath></defs><g clip-path="url(#flB376496)"><rect x="376.0" y="496.0" width="60.0" height="42.0" fill="#d62828"/></g>
+<path d="M376,496 H436 L420.4,517.0 L436,538 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="490" x2="371" y2="546" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="523" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">B</text>
+<text x="472" y="514" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Dangerous goods: loading,</text>
+<text x="472" y="532" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">discharging or carrying</text>
+<defs><clipPath id="flT50556"><path d="M50,556 H110 V598 H50 Z"/></clipPath></defs><g clip-path="url(#flT50556)"><rect x="50.0" y="556.0" width="20.0" height="42.0" fill="#d62828"/><rect x="70.0" y="556.0" width="20.0" height="42.0" fill="#ffffff"/><rect x="90.0" y="556.0" width="20.0" height="42.0" fill="#1f4fa3"/></g>
+<path d="M50,556 H110 V598 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="550" x2="45" y2="606" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="583" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">T</text>
+<text x="146" y="583" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Keep clear: pair trawling</text>
+<defs><clipPath id="flH376556"><path d="M376,556 H436 V598 H376 Z"/></clipPath></defs><g clip-path="url(#flH376556)"><rect x="376.0" y="556.0" width="30.0" height="42.0" fill="#ffffff"/><rect x="406.0" y="556.0" width="30.0" height="42.0" fill="#d62828"/></g>
+<path d="M376,556 H436 V598 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="550" x2="371" y2="606" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="583" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">H</text>
+<text x="472" y="583" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Pilot on board</text>
+<defs><clipPath id="flG50616"><path d="M50,616 H110 V658 H50 Z"/></clipPath></defs><g clip-path="url(#flG50616)"><rect x="50.0" y="616.0" width="10.5" height="42.0" fill="#fcd116"/><rect x="60.0" y="616.0" width="10.5" height="42.0" fill="#1f4fa3"/><rect x="70.0" y="616.0" width="10.5" height="42.0" fill="#fcd116"/><rect x="80.0" y="616.0" width="10.5" height="42.0" fill="#1f4fa3"/><rect x="90.0" y="616.0" width="10.5" height="42.0" fill="#fcd116"/><rect x="100.0" y="616.0" width="10.5" height="42.0" fill="#1f4fa3"/></g>
+<path d="M50,616 H110 V658 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="610" x2="45" y2="666" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="643" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">G</text>
+<text x="146" y="634" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I require a pilot.</text>
+<text x="146" y="652" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Fishing boats: hauling nets</text>
+<defs><clipPath id="flZ376616"><path d="M376,616 H436 V658 H376 Z"/></clipPath></defs><g clip-path="url(#flZ376616)"><polygon points="376.0,616.0 436.0,616.0 406.0,637.0" fill="#fcd116"/><polygon points="376.0,616.0 406.0,637.0 376.0,658.0" fill="#111111"/><polygon points="376.0,658.0 406.0,637.0 436.0,658.0" fill="#d62828"/><polygon points="436.0,616.0 436.0,658.0 406.0,637.0" fill="#1f4fa3"/></g>
+<path d="M376,616 H436 V658 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="610" x2="371" y2="666" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="643" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Z</text>
+<text x="472" y="634" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I require a tug.</text>
+<text x="472" y="652" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Fishing boats: shooting nets</text>
+<defs><clipPath id="flE50676"><path d="M50,676 H110 V718 H50 Z"/></clipPath></defs><g clip-path="url(#flE50676)"><rect x="50.0" y="676.0" width="60.0" height="21.0" fill="#1f4fa3"/><rect x="50.0" y="697.0" width="60.0" height="21.0" fill="#d62828"/></g>
+<path d="M50,676 H110 V718 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="670" x2="45" y2="726" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="703" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">E</text>
+<text x="146" y="703" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Altering course to starboard</text>
+<defs><clipPath id="flI376676"><path d="M376,676 H436 V718 H376 Z"/></clipPath></defs><g clip-path="url(#flI376676)"><rect x="376.0" y="676.0" width="60.0" height="42.0" fill="#fcd116"/><circle cx="406.0" cy="697.0" r="9.2" fill="#111111"/></g>
+<path d="M376,676 H436 V718 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="670" x2="371" y2="726" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="703" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">I</text>
+<text x="472" y="703" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Altering course to port</text>
+<defs><clipPath id="flP50736"><path d="M50,736 H110 V778 H50 Z"/></clipPath></defs><g clip-path="url(#flP50736)"><rect x="50.0" y="736.0" width="60.0" height="42.0" fill="#1f4fa3"/><rect x="70.0" y="750.0" width="20.0" height="14.0" fill="#ffffff"/></g>
+<path d="M50,736 H110 V778 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="730" x2="45" y2="786" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="763" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">P</text>
+<text x="146" y="754" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">In harbour: all aboard,</text>
+<text x="146" y="772" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">about to sail</text>
+<defs><clipPath id="flQ376736"><path d="M376,736 H436 V778 H376 Z"/></clipPath></defs><g clip-path="url(#flQ376736)"><rect x="376.0" y="736.0" width="60.0" height="42.0" fill="#fcd116"/></g>
+<path d="M376,736 H436 V778 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="730" x2="371" y2="786" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="763" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Q</text>
+<text x="472" y="763" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Healthy: request free pratique</text>
+<defs><clipPath id="flC50796"><path d="M50,796 H110 V838 H50 Z"/></clipPath></defs><g clip-path="url(#flC50796)"><rect x="50.0" y="796.0" width="60.0" height="8.9" fill="#1f4fa3"/><rect x="50.0" y="804.4" width="60.0" height="8.9" fill="#ffffff"/><rect x="50.0" y="812.8" width="60.0" height="8.9" fill="#d62828"/><rect x="50.0" y="821.2" width="60.0" height="8.9" fill="#ffffff"/><rect x="50.0" y="829.6" width="60.0" height="8.9" fill="#1f4fa3"/></g>
+<path d="M50,796 H110 V838 H50 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="45" y1="790" x2="45" y2="846" stroke="#52606d" stroke-width="2.5"/>
+<text x="124" y="823" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">C</text>
+<text x="146" y="823" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Yes</text>
+<defs><clipPath id="flN376796"><path d="M376,796 H436 V838 H376 Z"/></clipPath></defs><g clip-path="url(#flN376796)"><rect x="376.0" y="796.0" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="391.0" y="796.0" width="15.5" height="11.0" fill="#ffffff"/><rect x="406.0" y="796.0" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="421.0" y="796.0" width="15.5" height="11.0" fill="#ffffff"/><rect x="376.0" y="806.5" width="15.5" height="11.0" fill="#ffffff"/><rect x="391.0" y="806.5" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="406.0" y="806.5" width="15.5" height="11.0" fill="#ffffff"/><rect x="421.0" y="806.5" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="376.0" y="817.0" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="391.0" y="817.0" width="15.5" height="11.0" fill="#ffffff"/><rect x="406.0" y="817.0" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="421.0" y="817.0" width="15.5" height="11.0" fill="#ffffff"/><rect x="376.0" y="827.5" width="15.5" height="11.0" fill="#ffffff"/><rect x="391.0" y="827.5" width="15.5" height="11.0" fill="#1f4fa3"/><rect x="406.0" y="827.5" width="15.5" height="11.0" fill="#ffffff"/><rect x="421.0" y="827.5" width="15.5" height="11.0" fill="#1f4fa3"/></g>
+<path d="M376,796 H436 V838 H376 Z" fill="none" stroke="#334e68" stroke-width="1.5"/>
+<line x1="371" y1="790" x2="371" y2="846" stroke="#52606d" stroke-width="2.5"/>
+<text x="450" y="823" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">N</text>
+<text x="472" y="823" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">No</text>
+<rect x="40" y="862" width="640" height="74" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="890" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">E is starboard, I is port. D is difficulty, F is disabled.</text>
+<text x="60" y="914" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">G and Z: pilot and tug, but hauling and shooting nets among fishing boats.</text>
+<text x="360" y="962" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Check the current International Code of Signals.</text>
+</svg>

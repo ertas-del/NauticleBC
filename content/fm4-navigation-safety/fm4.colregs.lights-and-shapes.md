@@ -30,6 +30,12 @@ figures:
   - id: colregs-towing-lights
     caption: "Towing lights and shapes"
     alt: "Four panels. At night, a tug towing astern seen from her starboard side shows two white masthead lights in a vertical line when the tow is 200 m or less, and three when it is over 200 m, with a green sidelight; the tow shows a green sidelight. From astern the tug shows a yellow towing light above a white sternlight. By day, with a tow over 200 m, the tug and tow each show a black diamond. Never pass between a tug and her tow."
+  - id: colregs-light-ranges
+    caption: "Rule 22: minimum visibility of lights"
+    alt: "Bars of minimum range in nautical miles. 50 m or more: masthead 6, sidelight 3, sternlight, towing and all-round lights 3. 12 m to under 50 m: masthead 5, or 3 if under 20 m; the others 2. Under 12 m: masthead 2, sidelight 1, the others 2. Only the small-vessel sidelight drops to 1 mile. In Canada a special or blue flashing light is 2 miles. These are minimum design ranges, not a promise."
+  - id: colregs-annex2-fishing
+    caption: "Annex II: fishing close together"
+    alt: "Night lights. Trawlers of 20 m or more show the Rule 26 green over white, and below them, lower and dimmer: two white when shooting, white over red when hauling, two red when the net is fast on an obstruction. A purse seiner, red over white, may show two yellow lights flashing in turn every second when hampered by her gear. In Canadian waters the whistle signals are two prolonged two short for shooting, two prolonged one short for hauling, and one short two prolonged one short when fast."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -50,6 +56,8 @@ Lights and shapes tell other vessels what you are and what you are doing. Under 
 - ==Flashing light==: a light flashing at regular intervals at a frequency of 120 flashes or more per minute.
 
 ## Visibility of lights
+
+{{figure:colregs-light-ranges}}
 
 | | Masthead | Side | Stern | Towing | All-round |
 |---|---|---|---|---|---|
@@ -80,6 +88,8 @@ Sidelights and sternlight. Under 20 m: a combined ==tricolour== at the masthead 
 ## Fishing vessels (Rule 26)
 
 {{figure:svop-night-lights}}
+
+{{figure:colregs-annex2-fishing}}
 
 - ==Trawling== (dragging a trawl): two all-round lights in a vertical line, ==green over white==, or a shape of ==two cones apex together== (a basket may be used if under 20 m). A ==masthead light abaft and higher== than the green light is shown if 50 m or more, and optionally if less.
 - ==Fishing other than trawling==: two all-round lights, ==red over white==, or the two-cone shape.
