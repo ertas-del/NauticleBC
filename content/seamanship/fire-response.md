@@ -25,6 +25,10 @@ key_facts:
   - "A passenger-carrying vessel of not more than 6 m with an enclosed engine space must have provision to discharge an extinguisher into the engine space without opening the primary access, unless it has a fixed system (SVR s. 415)."
   - "A non-pleasure vessel over 6 m with an enclosed engine space needs a fixed fire extinguishing system or a provision for direct discharge (SVR s. 741), and must have a fire alarm panel and detectors in the engine and accommodation spaces (SVR s. 740)."
   - "A fire or explosion on board a ship other than a pleasure craft must be reported to the Transportation Safety Board: the available facts as soon as possible by the quickest means and the rest within 30 days (TSB Regulations, s. 3)."
+figures:
+  - id: svmo-extinguishers
+    caption: "Extinguisher types and PASS"
+    alt: "Four extinguishers with the fire classes they suit. Water: A only, never on oil or electrical fires. Foam: A and B, not on live electrics. Dry chemical: B and C, many also A, check the label, messy and corrosive. CO2: B and C, no residue, takes the oxygen so take care in small spaces. Classes: A solids, B oil and fuel, C live electrical. Below, PASS: pull the pin, aim at the base, squeeze, sweep side to side."
 source_ids: [sea-c-ccg-tp11637, sea-c-tc-template-fire, sea-c-tc-tp14070, sea-c-svr-xml, sea-c-tsb-regs-xml]
 review_status: needs_expert_review
 ---
@@ -90,6 +94,8 @@ The Small Vessel Regulations (SVR) build the engine-space response into the vess
   usual exceptions (s. 742).
 
 ## Extinguishers by length (SVR s. 414)
+
+{{figure:svmo-extinguishers}}
 
 | Length | Portable extinguishers |
 |---|---|

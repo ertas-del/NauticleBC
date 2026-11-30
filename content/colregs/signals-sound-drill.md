@@ -19,6 +19,10 @@ key_facts:
   - "Overtaking signals start with two prolonged; the agreement signal alternates prolonged and short (prolonged, short, prolonged, short)."
   - "Hearing a fog signal apparently forward of the beam (risk of collision not ruled out): cut speed to the minimum for steerage, take all way off if needed, and navigate with extreme caution."
   - "Continuous sounding of a horn, or SOS (three short, three prolonged, three short), means distress."
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [colregs-canada, colregs-signals-crc1416-2008-copy, colregs-signals-sor-2014-17]
 review_status: needs_expert_review
 ---
@@ -42,6 +46,8 @@ you a sound and asks what it is and what you should do.
 5. **Is it distress?** A ==continuous== horn, or ==SOS== (three short, three prolonged, three short), means distress.
 
 ## Decoder
+
+{{figure:svop-sound-signals}}
 
 | You hear | Where | It is |
 |---|---|---|

@@ -21,6 +21,10 @@ key_facts:
   - "Vertical clearance now = charted clearance + (height of the HHWLT level - present height of tide), because the water is lower than the level the clearance is measured from."
   - "Chart soundings in metres are shown in metres and decimetres up to 21 m and whole metres beyond that."
   - "Check the chart title for the units and datums; heights and depths on old charts may be in fathoms and feet."
+figures:
+  - id: svop-chart-datum
+    caption: "Chart datum, charted depth and height of tide"
+    alt: "Side view of the sea bed. Charted depth is measured down from chart datum. A rock that uncovers has a drying height measured up from chart datum. Height of tide is measured up from chart datum to the water level. Depth of water is charted depth plus height of tide. A boat shows its draught and the clearance under its keel."
 source_ids: [chs-vertical-datum-chart-references, chw-a-chs-chart1-2022-pdf, chw-a-bowditch-2019-ch4-charts, sixty-chs-chart1]
 review_status: needs_expert_review
 ---
@@ -39,6 +43,8 @@ A chart number means nothing until you know what it is measured from. There are 
 In Canada, chart datum in tidal waters is ==lower low water, large tide (LLWLT)==, an older name for which is ==lowest normal tide (LNT)==. It is a low level chosen so that the water ==seldom falls below it==. Notice **seldom**: it can. A strong wind, high pressure or a river in low flow can pull the water below datum, so real depth may be less than charted. The chart title always states the datums, so read it.
 
 ## The three heights you add to the chart
+
+{{figure:svop-chart-datum}}
 
 Tide tables give a ==height of tide above chart datum==. That is why they combine so easily with chart numbers:
 

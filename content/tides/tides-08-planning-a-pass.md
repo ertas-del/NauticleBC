@@ -23,6 +23,10 @@ key_facts:
   - "Slack is predicted, not guaranteed: strong wind can advance or delay it considerably, and secondary stations are less precise."
   - "Have a plan if you miss the window: a safe waiting place and the time of the next slack, which is hours away."
   - "Recompute the ETA at each fix; if it falls outside the window, switch to the waiting plan."
+figures:
+  - id: svop-wind-against-tide
+    caption: "Wind against current makes steep, breaking seas"
+    alt: "Two scenes side by side. On the left, the wind and the current both flow the same way, and the waves are long and low with a boat sitting level. On the right, the wind blows against the current, and the waves are short, steep and breaking with a boat pitching. A note says to cross when wind and current go the same way."
 source_ids: [chw-c-chs-tct-vol6-2026, rmet-ubc-10d-tides-currents, rmet-predictwind-wind-against-current, noaa-tides-currents-faq, dfo-tides-and-tidal-streams-chapter, chw-c-vimarina-seymour-narrows]
 review_status: needs_expert_review
 ---
@@ -88,6 +92,8 @@ What if the speed made good is lower than planned?
 At 6.5 knots she is still inside the window (1539, seven minutes after slack). At 5.5 knots she is at 1609, ==outside the window==, and the stream is already over 2.0 knots and building. So the plan can tolerate a drop to about 6 knots (the slowest speed that still reaches the pass by 1552) but no more. Say that out loud, and give it a check: at 1400 take a fix; recompute the ETA from the speed made good; if the ETA is later than 1552, do not carry on into the pass. Go to the waiting plan instead.
 
 ## Step 6: wind against the stream
+
+{{figure:svop-wind-against-tide}}
 
 Suppose the forecast is a north-east wind of 20 knots, and the flood sets toward the north-east. The ebb, which runs before slack, flows with the wind. The flood, after slack, flows against it. Moving water shortens and steepens waves, and a stream against the wind makes a steep, confused sea. A turning tide can also build seas with no change in the wind.
 

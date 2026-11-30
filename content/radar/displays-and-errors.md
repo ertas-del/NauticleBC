@@ -25,6 +25,10 @@ key_facts:
   - Side-lobe echoes form arcs or a broken arc beside a large target at the same range, mostly at short range.
   - A shadow or blind sector behind a mast or funnel can hide a small near target while a larger distant one still shows.
   - Metal targets and targets broadside to the radar return stronger echoes than wood, fibreglass or end-on targets.
+figures:
+  - id: svop-radar-screen
+    caption: "Parts of a head-up radar picture"
+    alt: "A round radar screen with your boat at the centre and the heading line pointing up, with range rings every 2 nautical miles out to 6. A dashed electronic bearing line and a dashed variable range marker cross at a moving target echo 3.4 miles off. Land shows as a large solid echo, rain as a fuzzy patch, and sea clutter as speckles around the boat. Knobs below are labelled range, gain, sea clutter, rain clutter, tuning and brilliance."
 source_ids: [renav-bowditch-2002-ch13-radar, renav-nga-pub310-ch4, renav-raymarine-radar-settings, renav-raymarine-false-echoes, renav-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -41,6 +45,8 @@ which way the screen is oriented and how motion is being shown, you will misread
 every target. Then there is a second problem: radar can lie. A good radar user learns the standard lies by name.
 
 ## Orientation: which way is up?
+
+{{figure:svop-radar-screen}}
 
 **Head-up.** The top of the screen is always the ship's heading. Bearings read from the screen are ==relative bearings==.
 It needs no compass input, but it is ==not stabilised==: when the ship yaws or alters course, the whole picture swings,

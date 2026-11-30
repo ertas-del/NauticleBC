@@ -23,6 +23,10 @@ key_facts:
   - Lines, winches and fittings must never be loaded beyond their safe working load.
   - A stopper (a short line hitched to the mooring line, often with a rolling hitch) holds the load while the main line is moved.
   - Under the Navigation Safety Regulations, a VHF listening watch starts 15 minutes before a vessel is underway, and vessels listed in Schedule 4 make a navigation safety call 15 minutes before and again immediately before leaving a berth.
+figures:
+  - id: svop-mooring-lines
+    caption: "Mooring lines and what each one stops"
+    alt: "A boat seen from above lies alongside a dock with fenders between hull and dock. The bow line runs forward from the bow and the forward spring runs forward from midships; both stop the boat moving astern. The stern line runs aft from the stern and the aft spring runs aft from midships; both stop it moving ahead. Two breast lines go straight across and hold the bow and stern in close."
 source_ids: [bw-tp10936-ed2-html, sea-b-wikipedia-mooring, bw-watch-mca-mgn592-mooring, sea-a-usace-marlinspike-seamanship, sea-a-jutsum-knots-bends-splices, bw-mohs-sor-2010-120, bw-nsr-2020-sor-2020-216]
 review_status: needs_expert_review
 ---
@@ -46,6 +50,8 @@ words mean==, and ==where you stand==.
 - Use a ==stopper== to take the load off a line while you move it.
 
 ## The six lines
+
+{{figure:svop-mooring-lines}}
 
 Picture a ship alongside a wharf, bow to the left of the page:
 

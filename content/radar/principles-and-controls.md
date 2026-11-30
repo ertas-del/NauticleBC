@@ -24,6 +24,10 @@ key_facts:
   - Rule 7(b) requires proper use of radar, including long-range scanning for early warning and radar plotting or equivalent systematic observation.
   - Rule 6(b) adds radar factors to safe speed, including the radar's limitations and the chance that small vessels, ice and floating objects are not detected in time.
   - EBL measures bearing and VRM measures range; both are moved onto an echo to read it.
+figures:
+  - id: svop-radar-screen
+    caption: "Parts of a head-up radar picture"
+    alt: "A round radar screen with your boat at the centre and the heading line pointing up, with range rings every 2 nautical miles out to 6. A dashed electronic bearing line and a dashed variable range marker cross at a moving target echo 3.4 miles off. Land shows as a large solid echo, rain as a fuzzy patch, and sea clutter as speckles around the boat. Knobs below are labelled range, gain, sea clutter, rain clutter, tuning and brilliance."
 source_ids: [renav-nsr-2020-xml, renav-crc1416-xml, renav-bowditch-2002-ch13-radar, renav-nga-pub310-ch4, renav-timezero-radar-controls, renav-raymarine-radar-sensitivity, renav-raymarine-radar-settings, renav-timezero-arpa-target]
 review_status: needs_expert_review
 ---
@@ -82,6 +86,8 @@ navigational marks, and a transponder's response. Required equipment must also b
 condition== (s. 5(2)), so a defective required radar is a legal problem as well as a safety one.
 
 ## What the screen shows
+
+{{figure:svop-radar-screen}}
 
 Most displays are a plan position indicator (PPI). **Own ship is at the centre.** A bright line from the centre is the
 ==heading marker==. Distance from the centre is range, and ==range rings== at equal steps help you estimate it. Two

@@ -24,6 +24,13 @@ key_facts:
   - "A manually activated EPIRB, a PLB or a DSC handheld must be worn by the person in charge of the navigational watch or stowed ready for abandonment (NSR 2020, s. 209(4)), and an EPIRB or PLB must be registered with the Canadian Beacon Registry (s. 228)."
   - "Cold water gives about 1 minute of cold shock (control breathing, keep the airway clear), about 10 minutes of useful movement and about 1 hour before hypothermia leads to unconsciousness."
   - "Crew must be able to don the immersion suits or anti-exposure suits carried (Fire and Boat Drills Regulations, s. 26), where those Regulations apply."
+figures:
+  - id: svmo-liferaft-launch
+    caption: "Launching and boarding a liferaft"
+    alt: "Six numbered steps: check the painter is made fast; throw the raft clear and pull the painter to inflate it; board dry from the vessel if you can, or by the ramp or ladder; cut the painter when ordered and get clear; close the canopy, take roll and stream the sea anchor; keep the EPIRB on, flares ready and look for survivors."
+  - id: pcoc-cold-water
+    caption: "Cold water 1-10-1, HELP and huddle"
+    alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
 source_ids: [sea-c-tc-template-abandon, sea-c-tc-tp14070, sea-c-svr-xml, sea-c-nsr-xml, sea-c-csbc-1-10-1, sea-c-fbdr-xml, sea-c-tc-template-fire, sea-c-tc-template-water]
 review_status: needs_expert_review
 ---
@@ -64,6 +71,8 @@ painter is what inflates it (general). Why you cast off: a sinking or capsizing 
 
 ## Life rafts and the rules
 
+{{figure:svmo-liferaft-launch}}
+
 For a passenger-carrying vessel of up to 15 GT with 12 passengers or fewer (SVR Part 4):
 
 - ==Section 411==: she must carry life rafts with total capacity for all on board, ==unless== she is not more than ==8.5 m==,
@@ -89,6 +98,8 @@ Registry== and the registration updated within ==30 days== of a change (==s. 228
 (s. 244). Details are in `radio.epirb-sart-plb`.
 
 ## Cold water
+
+{{figure:pcoc-cold-water}}
 
 The Canadian Safe Boating Council's ==1-10-1 principle== describes cold-water immersion:
 

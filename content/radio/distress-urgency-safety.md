@@ -24,6 +24,10 @@ key_facts:
   - "SECURITE (said three times, followed by ALL STATIONS three times) announces an important navigational or meteorological warning; listeners shift to the announced working channel until satisfied it does not concern them."
   - "A card of instructions such as TP 9878 setting out the radio distress procedures must be displayed at the main operating position (NSR 2020 s. 214(a))."
   - "On receiving a distress signal the master must proceed with all speed to render assistance and inform the persons in distress or the sender if possible; if not proceeding, the master enters the reason in the official log book (Canada Shipping Act, 2001 s. 131)."
+figures:
+  - id: svop-mayday-card
+    caption: "Mayday card: what to say"
+    alt: "A numbered card to read aloud on VHF channel 16, after pressing the DSC distress button if fitted: Mayday three times, this is the boat's name three times and call sign, Mayday and the boat's name, position, what is wrong, help needed, number of people on board, other useful information, then over, and listen."
 source_ids: [rmet-nsr-2020-xml, rmet-ramn-general, rmet-csa-2001-xml]
 review_status: needs_expert_review
 ---
@@ -45,6 +49,8 @@ Radio calls for help have three levels. Each has a fixed spoken form so that any
 All three go out on ==Channel 16== (or 2182 kHz on MF). If a DSC alert has been sent, the voice call follows it on 16.
 
 ## The distress call and message
+
+{{figure:svop-mayday-card}}
 
 A mayday has two parts, the **call** and the **message**.
 

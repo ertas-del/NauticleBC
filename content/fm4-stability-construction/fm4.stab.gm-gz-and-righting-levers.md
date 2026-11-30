@@ -16,6 +16,10 @@ key_facts:
   - "GM = KM \u2212 KG."
   - "GZ = GM \u00d7 sin \u03b8 for small angles (up to about 10 to 15 degrees)."
   - "Moment of statical stability (righting moment) = displacement \u00d7 GZ."
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -25,6 +29,8 @@ review_status: needs_expert_review
 The calculations in SCS 1 are short. They need the right formula, careful units and a clear layout. Learn them one at a time.
 
 ## Sketch of a heeled vessel
+
+{{figure:svop-stability-gm}}
 
 Draw the vessel heeled to one side. Mark ==G== (weight acting down), ==B== moved toward the low side (buoyancy acting up), and ==M== above G on the centreline. Drop a perpendicular from G to the line through B. The distance between the two lines is ==GZ==. The weight acts through G and the buoyancy through B, and together they form the righting couple.
 

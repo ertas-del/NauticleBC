@@ -21,6 +21,10 @@ key_facts:
   - An accommodation ladder is a portable flight of steps down the ship's side.
   - Weathertight means water will not penetrate the ship in any sea conditions; weathertight fittings resist water pressure from outside only.
   - Watertight fittings must resist water pressure from both sides.
+figures:
+  - id: svop-boat-terms
+    caption: "Parts of a boat and the directions on board"
+    alt: "A small workboat drawn from the side and from above. Side view: bow at the front, stern and transom at the back, gunwale along the top edge, the waterline, freeboard measured from the waterline up to the deck edge, draught measured from the waterline down to the bottom of the keel, and length overall. Top view: port on the left and starboard on the right when facing forward, forward and aft arrows, beam across the widest part, and amidships in the middle."
 source_ids: [sea-a-wikipedia-nautical-glossary, sea-a-wartsila-weathertight, bw-tp10936-ed2-html]
 review_status: needs_expert_review
 ---
@@ -38,6 +42,8 @@ review_status: needs_expert_review
   conditions== but only needs to resist pressure from ==outside==.
 
 ## Directions and positions
+
+{{figure:svop-boat-terms}}
 
 Picture a ship seen from above with a line down the middle from bow to stern. That line is the **centreline**.
 

@@ -24,6 +24,10 @@ key_facts:
   - "Canadian waters of a roadstead, harbour, river, lake or inland waterway: a power-driven vessel leaving a dock or berth sounds one prolonged blast (limited ferry exception)."
   - "Canadian waters of a roadstead, harbour, river, lake or inland waterway: agreement may be reached by bridge-to-bridge radiotelephone instead of whistle signals; if no agreement, whistle signals are exchanged and prevail."
   - The Great Lakes Basin has its own Canadian manoeuvring signal paragraphs; they do not apply on the BC coast.
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [colregs-canada, colregs-signals-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -34,6 +38,8 @@ Rule 34 is the signal rule for vessels that ==can see each other==. Fog signals 
 the two up is one of the most common exam and oral errors.
 
 ## Manoeuvring signals
+
+{{figure:svop-sound-signals}}
 
 When vessels are ==in sight of one another==, a ==power-driven vessel underway== that manoeuvres as the Rules allow
 or require shows it on her whistle:

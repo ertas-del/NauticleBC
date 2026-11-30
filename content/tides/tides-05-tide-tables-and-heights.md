@@ -21,6 +21,10 @@ key_facts:
   - The rule of twelfths is a rough approximation that assumes a smooth rise or fall of about six hours; it is not for close decisions.
   - Depth of water = charted depth + height of tide; water under the keel = depth of water minus draught.
   - Tide tables are astronomical predictions; wind, air pressure and river flow can make the real height differ.
+figures:
+  - id: chartwork-rule-of-twelfths
+    caption: "Rule of twelfths: how a six-hour tide rises"
+    alt: "A tide curve from low water 0.5 metres at 10:00 to high water 4.7 metres at 16:00. Bars show the rise in each hour: 1, 2, 3, 3, 2 and 1 twelfths of the range. Worked example: the range is 4.2 metres, two hours after low water the tide has risen 3 twelfths, 1.05 metres, so the height is 1.55 metres."
 source_ids: [chs-tide-current-tables-vol5, ubc-atsc113-tide-current-tables, noaa-tide-predictions-help, wikipedia-tide-table, wikipedia-rule-of-twelfths, chs-vertical-datum-chart-references, noaa-tides-currents-glossary, noaa-tides-currents-faq, noaa-tides-tutorial-othereffects]
 review_status: needs_expert_review
 ---
@@ -76,6 +80,8 @@ becomes 4.0 x 0.85 = **3.4 m**. Do exactly what your publication's instructions 
 difference.
 
 ## Finding the height at a time between high and low water
+
+{{figure:chartwork-rule-of-twelfths}}
 
 You often need the height at a time that is not listed, for example when you will cross a shoal. The water does not rise
 at a steady speed. It starts slowly, speeds up in the middle of the rise, and slows again near high water. So

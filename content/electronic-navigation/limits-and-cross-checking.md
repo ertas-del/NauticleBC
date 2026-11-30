@@ -24,6 +24,10 @@ key_facts:
   - In the published bulk-carrier case, the watchkeeper did not check the ship's position for more than 15 minutes after a series of course changes and missed the visual grounding alarm.
   - Charts and publications required under the NSR must be corrected from Notices to Mariners and navigational warnings before being used to plan and execute a voyage (NSR s. 146).
   - The master must display the route on a chart referred to in s. 142(1)(a) and plot and monitor the vessel's position throughout the voyage on that chart (NSR s. 144(3)).
+figures:
+  - id: svop-gps-cross-check
+    caption: "GPS: heading or COG, and what to cross-check"
+    alt: "Three parts. A boat points north with heading 000 degrees, but a current from the west makes its course over ground 020 degrees. A sample GPS screen shows position, speed over ground, course over ground, waypoint and cross-track error. Four tiles show what to cross-check the GPS with: the chart and visual marks, the depth sounder, radar ranges and bearings, and the compass. A note says to set the GPS datum to the chart's datum and that accuracy is about 10 metres."
 source_ids: [renav-nsr-2020-xml, renav-crc1416-xml, renav-bowditch-2017-ch5-ecdis, renav-nautinst-jamming-spoofing, renav-nautinst-ecdis-grounding, renav-gps-gov-accuracy, renav-tp10936-html]
 review_status: needs_expert_review
 ---
@@ -59,6 +63,8 @@ position== throughout the voyage on a chart referred to in s. 142(1)(a). Check w
 the under-100 GT exception in s. 142(3).
 
 ## Where each aid fails, and the cross-check
+
+{{figure:svop-gps-cross-check}}
 
 | Aid | Typical way it misleads | Quick independent check |
 |---|---|---|

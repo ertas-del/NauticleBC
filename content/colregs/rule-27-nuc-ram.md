@@ -22,6 +22,13 @@ key_facts:
   - Mine clearance is three all-round green lights or three balls, meaning it is dangerous to approach within 1000 m.
   - Vessels under 12 m, except those engaged in diving operations, are not required to show the Rule 27 lights and shapes.
   - Rule 27 signals are not distress signals.
+figures:
+  - id: svop-night-lights
+    caption: "What you see at night"
+    alt: "Seven night views: a small power-driven vessel from ahead with an all-round white light over green and red sidelights, a larger power-driven vessel from her starboard side, a vessel at anchor with one all-round white light, a trawler with green over white, a vessel fishing in other ways with red over white, a vessel not under command with red over red, and a vessel restricted in her ability to manoeuvre with red, white, red. A note sums up the two fishing patterns."
+  - id: svop-day-shapes
+    caption: "Day shapes"
+    alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -33,6 +40,10 @@ These are the vessels that cannot get out of your way. Under Rule 18 almost ever
 Recall the difference from Rule 3: ==not under command== is caused by an ==exceptional circumstance== (engine or steering failure). ==Restricted in ability to manoeuvre== is caused by the ==nature of her work==.
 
 ## Not under command (NUC)
+
+{{figure:svop-night-lights}}
+
+{{figure:svop-day-shapes}}
 
 - ==two all-round red lights in a vertical line==, where they can best be seen;
 - by day, ==two balls== (or similar shapes) in a vertical line;

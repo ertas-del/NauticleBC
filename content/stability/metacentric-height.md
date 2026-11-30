@@ -21,6 +21,10 @@ key_facts:
   - A very large GM is not ideal; it gives violent snap rolling that strains the vessel, loads and people.
   - A vessel with a negative GM will not rest upright; it settles at an angle of loll, and may flop from side to side or capsize.
   - Anything that raises KG (top weight, ice, burning low fuel, slack tanks) cuts GM by the amount of the rise, for the same KM.
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [sixty-fao-ftp517-stability, stab-fao-ftp517-ch6-example, stab-mt4241-stability-trim, stab-wikipedia-metacentric-height, stab-wartsila-intact-criteria]
 review_status: needs_expert_review
 ---
@@ -34,6 +38,8 @@ review_status: needs_expert_review
 GM is the single most useful stability number you can know: it is the gap between the centre of gravity G and the metacentre M. It tells you whether the vessel is stable, and, when it is, how strongly it fights to stay upright. This lesson is mostly arithmetic, so work through the examples with a pencil.
 
 ## GM = KM - KG
+
+{{figure:svop-stability-gm}}
 
 From the last lesson, K is the keel, G is the centre of gravity and M is the metacentre. Heights are measured up from the keel. The gap between G and M is therefore the difference of two heights:
 

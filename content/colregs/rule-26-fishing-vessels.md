@@ -23,6 +23,13 @@ key_facts:
   - "Annex II (trawlers 20 m or more): two white = shooting nets, white over red = hauling, two red = net fast on an obstruction."
   - Annex II purse seiners may show two yellow lights in a vertical line flashing alternately every second when hampered by their gear.
   - Canadian modification - in Canadian waters and fishing zones, a vessel pair trawling shows flag "T" at the foremast by day.
+figures:
+  - id: svop-night-lights
+    caption: "What you see at night"
+    alt: "Seven night views: a small power-driven vessel from ahead with an all-round white light over green and red sidelights, a larger power-driven vessel from her starboard side, a vessel at anchor with one all-round white light, a trawler with green over white, a vessel fishing in other ways with red over white, a vessel not under command with red over red, and a vessel restricted in her ability to manoeuvre with red, white, red. A note sums up the two fishing patterns."
+  - id: svop-day-shapes
+    caption: "Day shapes"
+    alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -56,6 +63,10 @@ Annex I places the outlying gear light on the fishing vessel itself, 2 to 6 m ho
 A vessel ==not engaged in fishing== must ==not== show these lights or shapes. She shows the lights for a vessel of her length.
 
 ## Memory aids
+
+{{figure:svop-night-lights}}
+
+{{figure:svop-day-shapes}}
 
 - ==Green over white, trawling at night.==
 - ==Red over white, fishing at night.== (A common extra: "red over white, fishing all night.")

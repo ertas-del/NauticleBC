@@ -24,6 +24,10 @@ key_facts:
   - "The master must report any discharge or anticipated discharge that is prohibited, or that is excused under s. 5 for safety, accident, net loss or damage reasons, as soon as it occurs or is anticipated, to a marine safety inspector or a marine communications and traffic services officer in waters under Canadian jurisdiction (VPDCR s. 132)."
   - "The report gives the identity of every vessel involved, the date, time and location, the nature and estimated quantity of the pollutant, and the assistance and salvage measures used; supplementary reports are made when further information is essential to protect the marine environment (VPDCR s. 132(5) and (8))."
   - "Contravening the pollution provisions is an offence liable on summary conviction to a fine of up to $1,000,000, up to 18 months in prison, or both; whether the discharge was reported is a factor the court may weigh (CSA 2001 s. 191(2) and (4)(d))."
+figures:
+  - id: svop-spill-response
+    caption: "Spill: stop, contain, report"
+    alt: "Four numbered steps for a spill: stop the source if it is safe, contain it with absorbents, report it right away to the Coast Guard through MCTS on VHF channel 16 or by phone, and follow instructions. When you report, give your position, what was spilled, about how much and what you are doing. Never use detergent on a spill unless told to, and never throw plastic overboard."
 source_ids: [regs-a-csa-2001, regs-a-vpdcr-2012]
 review_status: needs_expert_review
 ---
@@ -65,6 +69,8 @@ Where the regulations allow garbage to be discharged (Section II waters and beyo
 Sewage must pass through a marine sanitation device and meet a ==fecal coliform limit of 250 per 100 mL==, or ==14 per 100 mL in a designated sewage area== (VPDCR s. 96(1)(a) and (b)). A small vessel (under 400 GT, certified for no more than 15 persons) in Section I or II waters, but not in inland waters or a designated area, has further options: treated sewage at least ==1 nautical mile from shore==, or, with no treatment required, at least ==3 nautical miles from shore while en route at the fastest feasible speed== (s. 96(1)(e)), with extra steps if the water is less than 6 nautical miles wide. The treated-sewage options must leave no visible solids, film, sheen or discolouration (s. 96(2)), and the other options must leave no visible solids on the shoreline (s. 96(3)). Greywater (sinks, showers, laundry, dishwashers) must not leave ==solids or a sheen== (s. 131.1(4)).
 
 ## Reporting
+
+{{figure:svop-spill-response}}
 
 The master must ==report any discharge or anticipated discharge== that is prohibited, or that is excused for safety, accident, net loss or damage (VPDCR s. 132(1)). The report is made ==as soon as it occurs or is anticipated==, or as soon as feasible if the master is busy saving lives, securing the vessel or limiting damage (s. 132(3)). In waters under Canadian jurisdiction the report goes to a ==marine safety inspector or a marine communications and traffic services officer== (s. 132(7)); in practice the VHF call to MCTS is how a small vessel does this. It states who, when and where, what and how much, and what has been done (s. 132(5)), and further essential information follows in a supplementary report (s. 132(8)). If the owner or authorized representative is ashore and knows no report was made, they must make it immediately (s. 132(4)). The penalty on summary conviction is up to ==$1,000,000 or 18 months or both==, and whether the discharge was reported is something the court may weigh (CSA 2001 s. 191(2) and (4)(d)).
 

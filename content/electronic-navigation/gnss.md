@@ -24,6 +24,10 @@ key_facts:
   - If a chart uses an older horizontal datum, GNSS positions must be adjusted using that chart's Horizontal Datum note, so always check the note.
   - Jamming degrades or denies GNSS and spoofing replaces the signal with false ones that can offset the position slowly without an alarm.
   - Cross-check a GNSS position regularly against radar ranges, visual bearings and depth.
+figures:
+  - id: svop-gps-cross-check
+    caption: "GPS: heading or COG, and what to cross-check"
+    alt: "Three parts. A boat points north with heading 000 degrees, but a current from the west makes its course over ground 020 degrees. A sample GPS screen shows position, speed over ground, course over ground, waypoint and cross-track error. Four tiles show what to cross-check the GPS with: the chart and visual marks, the depth sounder, radar ranges and bearings, and the compass. A note says to set the GPS datum to the chart's datum and that accuracy is about 10 metres."
 source_ids: [renav-nsr-2020-xml, renav-gps-gov-accuracy, renav-chs-notmar-g45, renav-nautinst-jamming-spoofing]
 review_status: needs_expert_review
 ---
@@ -102,6 +106,8 @@ The Nautical Institute's advice is simple: cross-check often, use every source o
 skills, and do not rely on the absence of an alarm.
 
 ## Cross-checking in practice
+
+{{figure:svop-gps-cross-check}}
 
 After each GNSS position, compare it with something independent: a radar range to a headland, a visual bearing, the depth
 on the echo sounder against the chart. If the GNSS says you are 0.8 nm off a headland and the radar says 0.5 nm, you have a

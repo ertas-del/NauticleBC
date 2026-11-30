@@ -16,6 +16,10 @@ key_facts:
   - A "whistle" is any sound signalling appliance able to make the prescribed blasts and meeting Annex III.
   - Every whistle signal in the Rules is a pattern of short and prolonged blasts, so getting the lengths right is what makes a signal readable.
   - Rule 32 is the start of Part D, Sound and Light Signals (Rules 32 to 37), with Annexes III and IV.
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [colregs-canada, colregs-signals-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -27,6 +31,8 @@ other signal depends on it. If you cannot tell a short blast from a prolonged on
 manoeuvring signal.
 
 ## What the rule defines
+
+{{figure:svop-sound-signals}}
 
 - **Whistle.** Any ==sound signalling appliance capable of producing the prescribed blasts== that complies with
   Annex III. It does not have to look like a whistle. A horn, an air horn or an electric horn counts if it meets

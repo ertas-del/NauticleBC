@@ -24,6 +24,10 @@ key_facts:
   - A racon is a transponder that makes a mark show as a Morse-coded signal or radial line on the screen.
   - A radar SART answers 9 GHz X-band radar only and shows as a line of 12 dots, becoming arcs and then circles as the rescuer approaches.
   - Radar supports the look-out and never replaces sight and hearing (Rule 5).
+figures:
+  - id: svop-radar-screen
+    caption: "Parts of a head-up radar picture"
+    alt: "A round radar screen with your boat at the centre and the heading line pointing up, with range rings every 2 nautical miles out to 6. A dashed electronic bearing line and a dashed variable range marker cross at a moving target echo 3.4 miles off. Land shows as a large solid echo, rain as a fuzzy patch, and sea clutter as speckles around the boat. Knobs below are labelled range, gain, sea clutter, rain clutter, tuning and brilliance."
 source_ids: [renav-tp10936-html, renav-crc1416-xml, renav-bowditch-2002-ch13-radar, renav-nga-pub310-ch4, renav-raymarine-radar-settings, renav-timezero-radar-controls, renav-wiki-sart]
 review_status: needs_expert_review
 ---
@@ -40,6 +44,8 @@ The Bridge Watch Rating course says you must ==understand the display informatio
 to know what you are looking at, what is likely to be missing, and how to describe a danger quickly.
 
 ## Reading the screen
+
+{{figure:svop-radar-screen}}
 
 A standard radar screen is a plan view with ==own ship at the centre==. You will see:
 

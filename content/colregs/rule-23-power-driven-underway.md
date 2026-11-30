@@ -22,6 +22,13 @@ key_facts:
   - Canadian modification - the under-7 m option does not apply to Canadian power-driven vessels in any waters, or to any power-driven vessel in Canadian waters of a roadstead, harbour, river, lake or inland waterway.
   - "Annex I: on vessels of 20 m or more, the after masthead light is at least 4.5 m higher than the forward one, and the two are at least half the vessel's length apart (need not exceed 100 m)."
   - "Annex I: a masthead light or all-round white light carried with sidelights must be at least 1 m higher than the sidelights."
+figures:
+  - id: svop-light-arcs
+    caption: "Where each navigation light shows"
+    alt: "Top view of a power-driven vessel with coloured wedges for each light. Masthead light, white, 225 degrees from right ahead to 22.5 degrees abaft the beam on each side. Starboard sidelight, green, 112.5 degrees on the starboard side. Port sidelight, red, 112.5 degrees on the port side. Stern light, white, 135 degrees centred on right astern."
+  - id: pcoc-pleasure-craft-lights
+    caption: "Lights your boat must show at night"
+    alt: "Night views from above. A power boat under 12 m shows a masthead light, sidelights and a stern light, or one all-round white light and sidelights. A sailboat under sail shows sidelights and a stern light, or under 20 m one tricolour lantern at the masthead; with the engine on it shows power lights. A kayak keeps a flashlight ready. At anchor, one all-round white light."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -31,6 +38,8 @@ review_status: needs_expert_review
 This is the light set you will see most often at night: ferries, tugs running light, water taxis, workboats and pleasure boats under power.
 
 ## What the rule asks of you
+
+{{figure:svop-light-arcs}}
 
 A ==power-driven vessel underway== shows:
 
@@ -45,6 +54,8 @@ Extra lights for special craft:
 - A ==WIG craft== (wing-in-ground), only when ==taking off, landing and in flight near the surface==, adds a ==high-intensity all-round flashing red light==.
 
 ## Small power-driven vessels
+
+{{figure:pcoc-pleasure-craft-lights}}
 
 - **Under 12 m:** instead of the full set, she may show an ==all-round white light and sidelights==. If centreline fitting is impracticable, the white light may be off the centreline, provided the sidelights are in one combined lantern on the centreline or as nearly as practicable in the same fore and aft line as the white light.
 - **Under 7 m and maximum speed not more than 7 knots (international text):** she may show ==only an all-round white light==, with sidelights if practicable.

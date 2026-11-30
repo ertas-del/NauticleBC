@@ -23,6 +23,13 @@ key_facts:
   - "In the U.S. crane code used as the example, hoist is: forearm vertical, index finger up, small circles; lower is finger pointing down, small circles."
   - In that code, stop is one arm extended to the side, palm down, swung back and forth, and emergency stop is both arms doing the same.
   - In that code, dog everything is hands held together at waist level, and swing is the index finger pointing in the direction of the swing.
+figures:
+  - id: svmo-windlass
+    caption: "Windlass, brake and chain stopper"
+    alt: "Side view of a bow. A motor drives the windlass gypsy, or wildcat, which grips the chain; a brake band holds the gypsy. The chain runs over a chain stopper to the hawse and the anchor, and down from the gypsy into the chain locker. Three steps: lower the anchor to the bottom, pay out chain as the vessel backs away, then brake on, stopper on and take the load off the windlass. Heave in while driving slowly up to the anchor."
+  - id: svop-winch-signals
+    caption: "Hand signals for winch and crane work"
+    alt: "Four figures show winch and crane hand signals. Raise is a vertical forearm with a finger pointing up making small circles. Lower is an arm pointing down with a finger pointing down making small circles. Stop is one arm held level, palm down, moved side to side, and emergency stop is both arms out, palms down, moved side to side."
 source_ids: [bw-tp10936-ed2-html, sea-b-wikipedia-windlass, bw-mohs-sor-2010-120, bw-tackle-crc-1494, sea-b-osha-crane-hand-signals]
 review_status: needs_expert_review
 ---
@@ -45,6 +52,8 @@ are in the Maritime Occupational Health and Safety Regulations (MOHS). The exam-
 - Never exceed the ==SWL==; never leave equipment ==unattended== unless secured.
 
 ## The machines
+
+{{figure:svmo-windlass}}
 
 | Machine | What it is | Typical use |
 |---|---|---|
@@ -89,6 +98,8 @@ drum, wear the PPE your ship requires, never reach across a running wire, tag ou
 being repaired, and report any unusual noise, leak or brake slip.
 
 ## Hand signals
+
+{{figure:svop-winch-signals}}
 
 In Canada the ==employer's code== is the one that applies on your ship. Many ships also follow a published standard.
 The signals below come from the United States federal crane standard (OSHA Appendix A). They are U.S. construction
