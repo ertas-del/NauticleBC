@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: med-dvs-pathway
     caption: "MED DVS: when you need what"
-    alt: "A timeline of sea time: day 1, familiarization and safety training before any duty; any time, the free CCOHS fatigue e-course; by 6 months, the MED certificate. Below: DVS is for fishing vessels, workboats and passenger vessels in Canadian waters and replaced MED A1 and A2; SDV-BS, once A3, is for smaller vessels; the certificate is issued once the school has the fatigue course certificate."
+    alt: "A painting of a seiner alongside a float with a seabag and an immersion suit bag. A timeline of sea time: day 1, familiarization before any duty; any time, the free CCOHS fatigue e-course; by 6 months, the MED certificate. DVS is for fishing vessels, workboats and passenger vessels and replaced MED A1 and A2; SDV-BS, once A3, is for smaller vessels."
 source_ids: [med-sstl-dvs, med-bcit-dvs, med-saferoceans-dvs, med-tc-tp4957-2025, med-tc-ssb-01-2026, regs-a-mpr-2007]
 review_status: needs_expert_review
 ---

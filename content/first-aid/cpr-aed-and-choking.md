@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: fa-cpr-numbers
     caption: "Adult CPR by the numbers"
-    alt: "Three large numbers: 100 to 120 compressions a minute, at least 5 cm deep, 30 compressions to 2 breaths. A note that compression-only CPR is acceptable for an adult. Below, five AED steps: turn it on; bare and dry the chest, pads 2.5 cm from a pacemaker; follow the prompts; stand clear and shock if told; restart compressions. On deck, get the casualty out of the water first."
+    alt: "A painting of a rescuer kneeling on deck giving chest compressions, shoulders over straight arms, with an AED case open beside the casualty. Three numbers: 100 to 120 a minute, at least 5 cm deep, 30 compressions to 2 breaths. Five AED steps: turn it on; bare and dry the chest, pads 2.5 cm from a pacemaker; follow prompts; stand clear and shock if told; restart compressions."
 source_ids: [fa-redcross-fa-cpr-2025, fa-tc-tp13008, fa-redcross-mbfa-course]
 review_status: needs_expert_review
 ---
