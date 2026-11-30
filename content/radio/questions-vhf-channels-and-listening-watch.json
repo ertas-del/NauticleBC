@@ -7,7 +7,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "When must the continuous listening watch begin?",
@@ -31,7 +33,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "The watch may end when the vessel is:",
@@ -55,7 +59,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A vessel is outside a BC traffic zone. Which channel is the listening watch kept on?",
@@ -79,7 +85,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Inside a traffic zone the watch channel is:",
@@ -103,7 +111,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "What does 'appropriate VHF channel' mean in NSR 2020 Part 2?",
@@ -127,7 +137,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What must be true of the radio during the watch?",
@@ -151,7 +163,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "When may the continuous watch be interrupted?",
@@ -175,7 +189,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "A tug is anchored in a narrow tideway. The master thinks she may be a hazard to passing ships. What does MPR s. 254 require?",
@@ -199,7 +215,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A person keeping the watch who is not in charge of the deck watch hears something that affects safe navigation. They must:",
@@ -223,7 +241,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "What are the call signs of the BC MCTS centres?",
@@ -248,7 +268,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "A vessel with a NAVTEX receiver must also:",

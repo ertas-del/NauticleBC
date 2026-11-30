@@ -1,0 +1,319 @@
+{
+  "module": "radio",
+  "questions": [
+    {
+      "id": "radio.radiotelephone-procedure.q01",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Why must a first call to an MCTS centre be made on Channel 16?",
+      "options": [
+        "Channel 16 has the longest range",
+        "MCTS centres do not monitor working channels",
+        "Working channels are only for DSC",
+        "It is cheaper to call on 16"
+      ],
+      "correct_index": 1,
+      "explanation": "RAMN says initial calls go directly on Channel 16 because the MCTS centres do not monitor working frequencies.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q02",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "You have made contact with another vessel on Channel 16 for a routine chat. What next?",
+      "options": [
+        "Carry on talking on 16",
+        "Switch to Channel 70",
+        "Agree a working channel and move to it",
+        "End the call and phone them"
+      ],
+      "correct_index": 2,
+      "explanation": "Channel 16 is only for distress, urgency and safety traffic and calling. Once in contact, move to a working channel.",
+      "source_ids": [
+        "roc-ramn-2026-procedures",
+        "roc-tc-safe-boating-guide-2026"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q03",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What may you NOT do on Channel 70?",
+      "options": [
+        "Talk by voice",
+        "Send a DSC distress alert",
+        "Receive a DSC call",
+        "Send a DSC routine call"
+      ],
+      "correct_index": 0,
+      "explanation": "Channel 70 is for digital selective calling only. Voice is not allowed on it.",
+      "source_ids": [
+        "roc-tc-safe-boating-guide-2026"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q04",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "In a routine call, how many times do you say the name of the station you are calling?",
+      "options": [
+        "Once",
+        "Three times",
+        "Twice",
+        "As many times as it takes"
+      ],
+      "correct_index": 1,
+      "explanation": "RAMN's call format is the name of the station called spoken three times, then THIS IS and your own station's name.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q05",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What does OVER mean?",
+      "options": [
+        "The conversation is finished",
+        "Wait for me",
+        "I have received all of your message",
+        "My transmission is ended and I expect a response"
+      ],
+      "correct_index": 3,
+      "explanation": "OVER hands the channel to the other station and asks for a reply.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q06",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What does OUT mean?",
+      "options": [
+        "This conversation is ended and no response is expected",
+        "Repeat your last message",
+        "Change to a working channel",
+        "I am about to spell a word"
+      ],
+      "correct_index": 0,
+      "explanation": "OUT closes the conversation. Since OVER asks for a reply and OUT refuses one, you never say both.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q07",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What does ROGER mean?",
+      "options": [
+        "I will comply",
+        "Wait until you hear from me",
+        "I have received all of your last transmission",
+        "Please say that again"
+      ],
+      "correct_index": 2,
+      "explanation": "In RAMN's list of practical terms, ROGER means I have received all of your last transmission. It does not mean I agree or I will comply.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q08",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A station replies STAND BY. What should you do?",
+      "options": [
+        "Call again at once",
+        "Wait until you hear further from them",
+        "Switch off your radio",
+        "Move to Channel 70"
+      ],
+      "correct_index": 1,
+      "explanation": "STAND BY means wait until you hear further from me.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q09",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "You give the wrong position in a message. Which procedure word introduces the right one?",
+      "options": [
+        "ROGER",
+        "OUT",
+        "STAND BY",
+        "CORRECTION"
+      ],
+      "correct_index": 3,
+      "explanation": "CORRECTION means an error has been made in this transmission, and the correct version follows.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q10",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "In the phonetic alphabet, which word stands for the letter J?",
+      "options": [
+        "Juliett",
+        "Jupiter",
+        "Jack",
+        "Jolly"
+      ],
+      "correct_index": 0,
+      "explanation": "The spelling table runs ALFA to ZULU; J is Juliett, spelled with two t's in the official table.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q11",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Put these in order of priority, highest first.",
+      "options": [
+        "Urgency, distress, safety, routine",
+        "Distress, urgency, safety, routine",
+        "Safety, urgency, distress, routine",
+        "Distress, safety, urgency, routine"
+      ],
+      "correct_index": 1,
+      "explanation": "Distress has absolute priority; urgency comes before everything except distress; then safety; then routine traffic.",
+      "source_ids": [
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radiotelephone-procedure.q12",
+      "lesson_id": "radio.radiotelephone-procedure",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "You want to talk to a boat about a mile away. Which power setting should you start on?",
+      "options": [
+        "25 W, so you are sure to be heard",
+        "Whatever the last person left it on",
+        "1 W, going up only if you are not heard",
+        "Power does not matter on VHF"
+      ],
+      "correct_index": 2,
+      "explanation": "Except in distress, a radio must not use more power than needed for clear communication (NSR 2020 s. 245). Start low.",
+      "source_ids": [
+        "rmet-nsr-2020-xml",
+        "roc-icom-vhf-range-power"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

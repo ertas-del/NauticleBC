@@ -1,0 +1,295 @@
+{
+  "module": "radio",
+  "questions": [
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q01",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Under the Radiocommunication Act, what is it an offence to send knowingly?",
+      "options": [
+        "A routine call on Channel 16",
+        "A false or fraudulent distress signal or call",
+        "A SECURITE call",
+        "A DSC test call"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 9(1)(a) forbids knowingly sending a false or fraudulent distress signal, message or call. An accidental alert must be cancelled at once.",
+      "source_ids": [
+        "roc-radiocommunication-act-s9-s10"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q02",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Someone keeps holding their transmit button down to block a working channel on purpose. Which rule does this break?",
+      "options": [
+        "No interfering with or obstructing radiocommunication without lawful excuse",
+        "No use of Channel 70 for voice",
+        "The phonetic alphabet rule",
+        "None; it is just bad manners"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 9(1)(b) forbids interfering with or obstructing any radiocommunication without lawful excuse.",
+      "source_ids": [
+        "roc-radiocommunication-act-s9-s10"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q03",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "You overhear another skipper's private call about where they are fishing. What does the Act say?",
+      "options": [
+        "You may pass it on freely",
+        "You may pass it on to your own crew only",
+        "You may not intercept it and then use or divulge it unless the sender or intended receiver allows it",
+        "You must report it to the coast guard"
+      ],
+      "correct_index": 2,
+      "explanation": "Section 9(2) forbids intercepting a radiocommunication and then using or divulging it without permission. Public broadcasts are not covered (s. 9(3)).",
+      "source_ids": [
+        "roc-radiocommunication-act-s9-s10"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q04",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "What is the maximum fine for an individual convicted of knowingly sending a false distress call?",
+      "options": [
+        "$500",
+        "$1,000",
+        "$100,000",
+        "$5,000, with up to a year in prison, or both"
+      ],
+      "correct_index": 3,
+      "explanation": "Section 10(1): up to $5,000 or up to one year in prison or both for an individual, and each day can be a separate offence.",
+      "source_ids": [
+        "roc-radiocommunication-act-s9-s10"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q05",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Under the Radiocommunication Regulations, whom may you let operate the vessel's radio?",
+      "options": [
+        "Anyone on board",
+        "Only a person who holds a radio operator certificate",
+        "Only the owner",
+        "Anyone over 16"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 33 requires a certificate to operate maritime radio, and s. 34 allows you to let another person operate it only if they have one.",
+      "source_ids": [
+        "pcoc-c-radio-regs-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q06",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A fishing vessel works only in BC waters and its radio uses only marine channels. Does it need a radio station licence?",
+      "options": [
+        "Yes, every vessel with a radio does",
+        "Only if it is over 20 m",
+        "No, it is exempt while it stays in Canadian waters",
+        "Only if it carries passengers"
+      ],
+      "correct_index": 2,
+      "explanation": "ISED says no licence is needed if the vessel is operated only in Canadian waters and the radio works only on maritime frequencies (Radiocommunication Regulations s. 15.2).",
+      "source_ids": [
+        "roc-ised-maritime-service",
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q07",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "The same vessel takes a trip into Alaskan waters. What changes?",
+      "options": [
+        "Nothing",
+        "It needs a radio station licence",
+        "The crew need new certificates",
+        "It must change its MMSI"
+      ],
+      "correct_index": 1,
+      "explanation": "Leaving Canadian waters takes the vessel out of the licence exemption, so a station licence is needed.",
+      "source_ids": [
+        "roc-ised-maritime-service",
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q08",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What does an MMSI identify?",
+      "options": [
+        "A vessel",
+        "A person",
+        "A radio channel",
+        "A coast guard centre only"
+      ],
+      "correct_index": 0,
+      "explanation": "An MMSI is a nine-digit number that identifies a vessel and is programmed into its DSC radio.",
+      "source_ids": [
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q09",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is an MI?",
+      "options": [
+        "A ship's call sign",
+        "A coast station's number",
+        "A licence number for the boat",
+        "A nine-digit number identifying a person, for a personal portable radio"
+      ],
+      "correct_index": 3,
+      "explanation": "An MI (Maritime Identity) identifies an individual, is not tied to a vessel, and may be used only in the maritime mobile service.",
+      "source_ids": [
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q10",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What does it cost to get an MMSI from ISED?",
+      "options": [
+        "$50",
+        "Nothing; there is no fee",
+        "$100 a year",
+        "It depends on the boat's size"
+      ],
+      "correct_index": 1,
+      "explanation": "ISED charges no fee to apply for an MMSI or MI.",
+      "source_ids": [
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q11",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A boat is sold with its DSC radio. What should happen to the MMSI?",
+      "options": [
+        "The radio must be wiped and left blank",
+        "The seller keeps the MMSI for their next boat",
+        "It stays the same; the new owner updates the contact details with ISED",
+        "The buyer must apply for a new MMSI"
+      ],
+      "correct_index": 2,
+      "explanation": "ISED says not to change the MMSI when the boat is sold with its radio; the buyer updates the contact information.",
+      "source_ids": [
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.radio-law-licences-and-mmsi.q12",
+      "lesson_id": "radio.radio-law-licences-and-mmsi",
+      "tickets": [
+        "roc-m",
+        "roc-mc",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "You buy a used boat from the United States with a DSC radio holding a US MMSI. What must you do before using it in Canada?",
+      "options": [
+        "Have it reprogrammed with a Canadian MMSI",
+        "Nothing, MMSIs work anywhere",
+        "Remove the radio",
+        "Get a station licence only"
+      ],
+      "correct_index": 0,
+      "explanation": "ISED says a radio programmed with a foreign MMSI may not be operated until it is changed to a Canadian MMSI.",
+      "source_ids": [
+        "roc-ised-mmsi-mi"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

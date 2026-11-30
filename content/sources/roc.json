@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "id": "roc-ised-ric16",
+      "title": "RIC-16: Professional Radio Operator Certificates, Issue 4",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/44",
+      "edition": "Issue 4, March 20, 2014 (page updated 2025-03-19); accessed 2026-11-30",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser (WebFetch). Supports: ROC-M delegated to Canadian Power and Sail Squadrons (CPS) from 1 September 2000 and issued by CPS; ROC-M mainly for pleasure boaters, no age or nationality restriction, valid for life with no renewal; ROC-MC for mariners on compulsorily fitted commercial ships in the North American A1 sea area, modelled on STCW Regulation IV/2; ROC-MC candidates 18 or older, no nationality restriction, valid for life; accredited bodies offer a challenge exam, a 14-hour abridged course (10 h training plus 4 h review and exam) or a 24-hour course over 3 or 4 days (20 h training plus 4 h review and exam); ISED issues the ROC-MC on the accredited body's application."
+    },
+    {
+      "id": "roc-ised-ric25-exam",
+      "title": "RIC-25: Syllabus for the Restricted Operator's Certificate, Maritime Commercial (ROC-MC): course and examination",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-25-syllabus-restricted-operators-certificate-maritime-commercial-roc-mc",
+      "edition": "Issue 3, April 2008, Annex A updated April 2025; accessed 2026-11",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser (WebFetch). Supports: syllabus parts A (maritime mobile service basics: procedures, communication types, station types, channels, VHF propagation, publications including RAMN, electrical and RF safety), B (GMDSS: VHF DSC as the primary alerting method, MMSI, sea area A1, watch on DSC and Ch 16), C (ship station equipment, controls and testing, DSC categories, logs, false alert cancellation, survival craft radios, NAVTEX), D (distress, urgency and safety procedures, relay, on-scene communications, routine DSC calls); written and practical examination; pass mark 70 percent; challenge exam of about 1 hour written and at least 15 minutes practical; a candidate scoring under 50 percent waits 30 days before trying again; minimum age 18; certificate valid for life."
+    },
+    {
+      "id": "roc-ccg-college-roc-mc",
+      "title": "Canadian Coast Guard College course 112: Restricted Operator's Certificate, Maritime Commercial (ROC-MC)",
+      "publisher": "Canadian Coast Guard College",
+      "url": "https://www.ccg-gcc.gc.ca/college/officer-training-formation-officier/marine-navigation-courses-cours-navigation-maritime/roc-112-cro-eng.html",
+      "edition": "Accessed 2026-11",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports only that a full ROC-MC course is about 24 hours of instruction, as in RIC-16."
+    },
+    {
+      "id": "roc-ramn-2026-procedures",
+      "title": "Radio Aids to Marine Navigation 2026, Part 4: General: radiotelephone procedures, priority, DSC test calls, MMSI",
+      "publisher": "Canadian Coast Guard",
+      "url": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/general.html",
+      "edition": "RAMN 2026; accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser (WebFetch) in two parts. Supports: s. 4.1.1.1 initial calls go directly on Ch 16 (or 2182 kHz) because MCTS centres do not monitor working frequencies, and Ch 16 and 2182 kHz are only for distress, urgency and safety communications and calling; s. 4.1.1.2 call format (name of the station called spoken three times, THIS IS, own name, OVER) and Table 4-4 practical terms OVER, OUT, ROGER, STAND BY, CORRECTION with their meanings; s. 4.1.1.3 letter spelling table ALFA to ZULU for call signs and hard words; distress has absolute priority and urgency has priority over everything except distress (4.1.2.3, 4.1.3); s. 4.2.1.7 DSC equipment must be programmed with the correct MMSI; s. 4.2.1.8 CCG VHF-DSC equipment automatically acknowledges a DSC test call within seconds; Canadian MMSI examples begin with 316; s. 4.3.12 refers licensing and MMSI questions to ISED."
+    },
+    {
+      "id": "roc-radiocommunication-act-s9-s10",
+      "title": "Radiocommunication Act (R.S.C. 1985, c. R-2), sections 9, 9.1 and 10",
+      "publisher": "Department of Justice Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/page-3.html",
+      "edition": "Current to 2026-11-12; accessed 2026-11-30",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via an automated summariser that quoted the text. Supports: s. 9(1)(a) no person shall knowingly send a false or fraudulent distress signal, message or call; s. 9(1)(b) no person shall without lawful excuse interfere with or obstruct any radiocommunication; s. 9(2) no person shall intercept and make use of, or intercept and divulge, a radiocommunication except as permitted by the originator or intended receiver (broadcasting excepted, s. 9(3)); s. 9.1 fine up to $25,000 or up to one year in prison or both for an individual who breaks s. 9(2); s. 10(1) fine up to $5,000 or up to one year in prison or both for an individual who breaks s. 9(1)(a) or (b), up to $25,000 for a corporation; s. 10(3) each day is a separate offence."
+    },
+    {
+      "id": "roc-ised-maritime-service",
+      "title": "Maritime service (radio authorizations)",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radio-authorizations/maritime-service",
+      "edition": "Modified 2025-01-30; accessed 2026-11-30",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: no ship station licence is needed if the boat is operated only in Canadian waters and the radio works only on maritime mobile or marine radio navigation frequencies (Radiocommunication Regulations s. 15.2); you need a radio operator certificate to operate a radio on a marine vessel; ISED issues nine-digit MMSIs (vessel) and MIs (individual)."
+    },
+    {
+      "id": "roc-ised-mmsi-mi",
+      "title": "Maritime Mobile Service Identities (MMSIs) and Maritime Identities (MIs)",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/438",
+      "edition": "Modified 2021-04-08; accessed 2026-11-30",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: an MMSI is a nine-digit number that identifies a vessel and is programmed into a digital maritime radio; an MI is a nine-digit number that identifies an individual, for a personal portable radio, not tied to a vessel, used only in the maritime mobile service; no fee to apply; no radio licence needed to apply for an MMSI if staying in Canadian waters, but one is needed when leaving them; when a boat is sold with its radio, do not change the MMSI, the buyer updates the contact information; a radio programmed with a foreign MMSI cannot be operated until it is changed to a Canadian MMSI; each lifeboat or craft with its own radio needs its own MMSI."
+    },
+    {
+      "id": "roc-tc-safe-boating-guide-2026",
+      "title": "Safe Boating Guide: Safety Tips and Requirements for Pleasure Craft (TP 511E), marine radio communications",
+      "publisher": "Transport Canada",
+      "url": "https://tc.canada.ca/sites/default/files/2026-05/boating_guide_2026_en_acc.pdf",
+      "edition": "TP 511E (03/2026); accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser, pp. 48 to 51. Supports: VHF is generally the best way to send a distress alert; all VHF operators need an ROC-M, delegated to CPS in 2000; Ch 16 is for emergencies and calling only, move to a working channel once in contact; Ch 70 is DSC only and voice is not allowed; connect a DSC radio to GPS so the position goes with the alert; a cell phone is not a substitute for a marine radio for a distress call (may lose reception, fails when wet, does not alert nearby vessels); never send a distress signal unless in a real emergency, false signals are illegal under the Criminal Code; MMSI and MI are nine-digit numbers from ISED."
+    },
+    {
+      "id": "roc-raymarine-operating-rules",
+      "title": "Ray90 / Ray91 Installation and Operation Instructions: General radio operating rules",
+      "publisher": "Raymarine (radio manufacturer)",
+      "url": "https://docs.raymarine.com/81377/en-US/latest/GeneralRadioOperatingRules-603C269E.html",
+      "edition": "Document 81377 Rev 10; accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Manufacturer-level evidence only, read via an automated summariser. Supports the common operating courtesies: identify your station on every call, transmit only with the master's authority, no false distress calls, do not switch off until distress or urgency traffic you are part of is over, no unnecessary transmissions, no profanity, marine channels only, no music, keep conversations confidential."
+    },
+    {
+      "id": "roc-icom-vhf-range-power",
+      "title": "Icom marine radio guide: What is VHF?",
+      "publisher": "Yachting Monthly / Icom (provider page)",
+      "url": "https://www.ybw.com/icoms-marine-radio-guide/what-is-vhf/",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Provider-level evidence only, read via an automated summariser. Supports: VHF is roughly line of sight ('if you can see it you can talk to it'); a higher antenna lets the radio reach further; fixed sets have at least two power settings, 1 W and 25 W; more power uses more battery; start on low power and work up; handhelds typically transmit about 5 W or less."
+    },
+    {
+      "id": "roc-westmarine-vhf-fixed",
+      "title": "West Marine West Advisor: Selecting a VHF fixed mount radio",
+      "publisher": "West Marine (retailer)",
+      "url": "https://www.westmarine.com/WestAdvisor/Selecting-a-VHF-Fixed-Mount-Radio",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Retailer-level evidence only, read via an automated summariser. Supports: marine VHF is line of sight; antenna height is the biggest single factor in range; fixed sets transmit up to 25 W with a 1 W low-power setting; receiver performance depends on good coax and corrosion-free connections; DSC needs a registered MMSI and a GPS connection or built-in GPS."
+    },
+    {
+      "id": "roc-wiki-marine-vhf",
+      "title": "Marine VHF radio (encyclopedia article, Wikiwand mirror of Wikipedia)",
+      "publisher": "Wikipedia contributors",
+      "url": "https://www.wikiwand.com/en/Marine_VHF_radio",
+      "edition": "Accessed 2026-11-30",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Background only, read via an automated summariser. Supports: transmit power 1 to 25 W; antennas are vertically polarized and should be upright; ranges from about 5 nm between small-boat aerials near sea level to about 60 nm between aerials on tall ships and hills; ship-to-ship is simplex on one frequency and the sets cannot receive while transmitting; a fixed set has steadier power, higher power and a better antenna than a handheld."
+    }
+  ]
+}

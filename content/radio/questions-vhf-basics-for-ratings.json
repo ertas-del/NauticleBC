@@ -7,7 +7,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "Which VHF channel is reserved for distress, urgency, safety and calling?",
@@ -31,7 +33,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "What is Channel 70 used for?",
@@ -56,7 +60,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A tug skipper wants to call a Coast Guard centre for the first time. Why should the first call be on Channel 16?",
@@ -80,7 +86,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "Which word announces a message of grave and imminent danger needing immediate assistance?",
@@ -104,7 +112,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "On the BC coast, which channel carries the continuous marine broadcast of weather and warnings?",
@@ -129,7 +139,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A vessel is in BC waters outside a traffic zone. Which channel do the regulations name for a navigation safety call?",
@@ -153,7 +165,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What is the minimum radio operator certificate needed to operate a marine radio in Canada?",
@@ -178,7 +192,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A vessel has a VHF installation. Who on the deck watch must hold an appropriate radio operator certificate?",
@@ -203,7 +219,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "A DSC radio sends an alert that nobody can link to the vessel. What is the most likely fault?",
@@ -227,7 +245,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Except in distress, how much power may a radio installation radiate?",
@@ -251,7 +271,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "On lookout you hear 'PAN PAN, PAN PAN, PAN PAN' on Channel 16 from a vessel with engine failure. What do you do?",
@@ -275,7 +297,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which channel is the intership bridge-to-bridge navigation channel named in the Great Lakes entry of the regulations?",
@@ -300,7 +324,9 @@
       "tickets": [
         "bridge-watch-rating",
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which pairing of word and meaning is correct?",

@@ -6,7 +6,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "Under MPR s. 131, an applicant for Master, Limited (under 60 GT) must provide an appropriate radio operator certificate when:",
@@ -29,7 +31,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A 12 m tug (a towboat) works in sea area A1. Does NSR 2020 s. 204 require a VHF-DSC?",
@@ -52,7 +56,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which vessel is excused from the fixed VHF-DSC by s. 204(2)?",
@@ -75,7 +81,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "On a voyage other than a sheltered waters voyage with a compulsory VHF-DSC, what must the person in charge of the radio watch normally hold?",
@@ -98,7 +106,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "Which case allows an ROC-M instead of the ROC-MC under MPR s. 266(2)?",
@@ -121,7 +131,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What are the ROC-MC age, validity and pass mark?",
@@ -145,7 +157,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which items must be at the main operating position of the radio installation?",
@@ -168,7 +182,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which items does s. 214 require at the main operating position?",
@@ -191,7 +207,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which vessel needs a radio inspection certificate (s. 240)?",
@@ -214,7 +232,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "A 22 m vessel has a single VHF-DSC. Which extra items does NSR 2020 require?",
@@ -237,7 +257,9 @@
       "lesson_id": "radio.certificates-and-carriage",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Who may keep the listening watch or make a navigation safety call on the master's authority?",
