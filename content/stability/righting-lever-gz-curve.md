@@ -26,6 +26,9 @@ figures:
   - id: svop-stability-gm
     caption: "G, B, M and the righting arm"
     alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
+  - id: stab-gz-curve
+    caption: "Reading a GZ curve"
+    alt: "A curve of GZ in metres against heel angle. The initial slope, extended to 57.3 degrees, shows GM 0.63 m. Maximum GZ is 0.26 m at about 38 degrees. Dotted lines mark deck edge immersion at about 22 degrees and downflooding at 50. GZ falls to zero at 75 degrees, the angle of vanishing stability; the span from upright to there is the range of stability. The shaded area under the curve to 30 degrees is dynamic stability. Righting moment is GZ times displacement."
 source_ids: [stab-mt4241-stability-trim, stab-fao-ftp517-ch6-example, stab-wikipedia-metacentric-height, stab-ecfr-46cfr28-510]
 review_status: needs_expert_review
 ---
@@ -66,6 +69,8 @@ At 5 degrees GZ is 0.039 m and the moment 1.57 t.m; at 15 degrees, 0.117 m and 4
 A heeled vessel of 40 t has a measured GZ of 0.12 m. Righting moment = 40 x 0.12 = **4.8 t.m**. Same vessel, GZ only 0.06 m: 2.4 t.m. Halving GZ halves the push.
 
 ## The GZ curve
+
+{{figure:stab-gz-curve}}
 
 Plot GZ (up) against angle of heel (across) and you get the ==GZ curve==. Here is the Tern's curve as a table (invented), with GZ at each angle:
 

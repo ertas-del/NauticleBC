@@ -21,6 +21,10 @@ key_facts:
   - If circumstances admit, avoid anchoring in a narrow channel.
   - "Canadian addition: in a Canadian narrow channel, a barge or inconspicuous, partly submerged vessel or object must not be navigated, moored or anchored so as to impede safe passage."
   - "Canadian addition: two power-driven vessels meeting in a Canadian narrow channel with a current or tidal stream; the vessel going with the stream is stand-on and proposes the place of passage, and the vessel going against it keeps out of the way."
+figures:
+  - id: colregs-narrow-channel
+    caption: "Narrow channels: keep to starboard, don't impede"
+    alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
 source_ids: [colregs-canada]
 review_status: needs_expert_review
 ---
@@ -32,6 +36,8 @@ tighter the water is for the vessel in question, the more Rule 9 matters. The ru
 visibility.
 
 ## What the rule asks of you
+
+{{figure:colregs-narrow-channel}}
 
 **Keep to the starboard side.** A vessel going along a narrow channel or fairway keeps as near to the ==outer limit==
 on ==her starboard side== as is ==safe and practicable==. Those last words matter. A stiff crosswind, a bend, a

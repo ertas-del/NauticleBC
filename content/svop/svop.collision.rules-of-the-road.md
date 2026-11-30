@@ -30,6 +30,12 @@ figures:
   - id: colregs-rule18-order
     caption: "Rule 18: who keeps out of whose way"
     alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
+  - id: colregs-narrow-channel
+    caption: "Narrow channels: keep to starboard, don't impede"
+    alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
 source_ids: [tp14692, tc-svop, colregs-canada]
 review_status: needs_expert_review
 ---
@@ -56,6 +62,8 @@ Keep a ==proper lookout== at all times. Use sight, hearing and every available m
 Choose a speed that lets you act in time. Factors: visibility, traffic density, your ability to stop and turn, wind, sea and current, and nearby dangers. Slow down in poor visibility, in a crowded area and at night.
 
 ## Risk of collision
+
+{{figure:colregs-steady-bearing}}
 
 Watch the ==compass bearing== of an approaching vessel. If it stays the same while the distance falls, ==there is a risk of collision==. If in doubt, assume there is. Risk can exist even when the bearing changes, especially with a large vessel, a tow, or at close range.
 
@@ -102,6 +110,8 @@ A ==vessel engaged in fishing== means one using nets, lines or trawls that limit
 - Wind on the same side: the ==windward== vessel gives way.
 
 ## Narrow channels
+
+{{figure:colregs-narrow-channel}}
 
 Keep as near to the ==outer limit on your starboard side== as is safe. Vessels under 20 metres and sailing vessels must not impede a vessel that can only navigate safely inside the channel. Do not anchor in a channel.
 

@@ -23,6 +23,10 @@ key_facts:
   - A red sidelight means you are seeing the other vessel's port side; a green sidelight means her starboard side; both together mean she is heading towards you.
   - A sternlight only, with no sidelights, means you are looking at the vessel from astern, so she is heading away from you.
   - A steady compass bearing is judged on the compass bearing, so it stays steady if you alter course, even though the relative bearing changes.
+figures:
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
 source_ids: [bw-tp10936-ed2-html, bw-stcw-a-viii-2-review-stw40, bw-watch-amsa242-paras, colregs-canada, lights-crc1416-xml, bw-watch-navedtra-14067-pages]
 review_status: needs_expert_review
 ---
@@ -66,6 +70,8 @@ A look-out looks for danger and for people in need, so report:
 - land and other dangers to navigation.
 
 ## Steady bearing means danger
+
+{{figure:colregs-steady-bearing}}
 
 Two vessels collide only if they arrive at the same point at the same time. If another vessel is **closing** and
 her **bearing from you stays the same**, you are on a collision course. That is what Rule 7 means by a **steady

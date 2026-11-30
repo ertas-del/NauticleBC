@@ -17,6 +17,10 @@ key_facts:
   - Do not make assumptions on the basis of scanty information, especially scanty radar information.
   - If the compass bearing of an approaching vessel does not appreciably change, risk of collision is deemed to exist.
   - Risk may exist even when the bearing changes appreciably, particularly when approaching a very large vessel, a tow, or any vessel at close range.
+figures:
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
 source_ids: [colregs-canada]
 review_status: needs_expert_review
 ---
@@ -36,6 +40,8 @@ Rule 7 is about **deciding whether there is a risk of collision**. It asks you t
 The rule also notes that risk **may sometimes exist even when the bearing does change appreciably**, in particular when you approach a ==very large vessel==, a ==tow==, or ==any vessel at close range==.
 
 ## Plain-language explanation
+
+{{figure:colregs-steady-bearing}}
 
 Collision happens when two vessels reach the same point at the same time. If the other vessel is on a **steady bearing** from you while the **distance is closing**, she is staying in the same direction from you as she gets nearer, which means you are heading for the same spot. That is the classic warning. Bearing is useful because you can check it with a compass bearing from the bridge wing, a pelorus or a repeater, or from radar.
 
