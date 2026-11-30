@@ -20,6 +20,10 @@ key_facts:
   - A power-driven vessel acting under stage 2 in a crossing situation shall, if the circumstances admit, not alter course to port for a vessel on her own port side.
   - Rule 17 does not relieve the give-way vessel of her obligation to keep out of the way.
   - A vessel in sight of another that doubts whether the other is taking sufficient action shall immediately sound at least five short and rapid blasts (Rule 34(d)).
+figures:
+  - id: colregs-stand-on-stages
+    caption: "Rules 16 and 17: give-way and stand-on"
+    alt: "Top: the stand-on vessel's three stages as the range closes. 1, shall keep course and speed, to be predictable. 2, may act by her own manoeuvre alone once the give-way vessel is clearly not acting, after at least five short blasts. 3, shall act when collision can't be avoided by the give-way vessel alone. Bottom left: in a crossing, don't turn to port for a vessel on your port side; turn to starboard. Bottom right: the give-way vessel acts early, substantially, and keeps well clear."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -27,6 +31,8 @@ review_status: needs_expert_review
 # Rule 17: Action by stand-on vessel
 
 ## What it is
+
+{{figure:colregs-stand-on-stages}}
 
 Rule 17 tells the vessel that is **not** directed to keep out of the way what to do. It works in three stages as
 the range closes.

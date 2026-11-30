@@ -18,6 +18,10 @@ key_facts:
   - Rule 5 is in Section I of the Steering and Sailing Rules, so it applies in any condition of visibility.
   - Radar, AIS and electronic charts are among the available means, but they support looking and listening; they do not replace them.
   - A clear radar or AIS screen does not prove the water is clear; radar may miss small vessels and floating objects, and AIS shows only vessels that transmit.
+figures:
+  - id: bw-relative-bearings
+    caption: "Relative bearings and points"
+    alt: "A circle around a ship pointing up. Labels every 45 degrees from 000 dead ahead, clockwise: 045 broad on the starboard bow, 090 starboard beam, 135 broad on the starboard quarter, 180 dead astern, 225 broad on the port quarter, 270 port beam, 315 broad on the port bow. One point is 11 and a quarter degrees, four points 45, eight points 90."
 source_ids: [colregs-canada]
 review_status: needs_expert_review
 ---
@@ -65,6 +69,8 @@ Rule 8 (what do I do about it?). If you have not detected a vessel, you cannot j
 action.
 
 ## On the bridge
+
+{{figure:bw-relative-bearings}}
 
 You are on night watch crossing the Strait of Georgia in a 15 metre workboat. Visibility is good, AIS shows two ferries
 well clear, and the radar is on a long range scale. It would be easy to sit back and watch the screens.

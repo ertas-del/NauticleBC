@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 676" width="720" height="676" role="img">
+<title>Pilot vessel on duty (Rule 29)</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="676" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="676" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Pilot vessel on duty (Rule 29)</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">White over red, pilot ahead. Red over white is fishing.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="310" height="206" rx="12" fill="#0b1f33"/>
+<text x="56" y="146" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Pilot on duty, underway</text>
+<text x="56" y="166" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">starboard side</text>
+<path d="M135,308 L255,308 L269,290 L131,290 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="177.0" y="270" width="36.0" height="20" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="195.0" y1="270" x2="195.0" y2="198" stroke="#33506e" stroke-width="2"/>
+<circle cx="195" cy="212" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="195" cy="212" r="5.5" fill="#ffffff" opacity="1"/>
+<circle cx="195" cy="232" r="12.100000000000001" fill="#ef4444" opacity="0.22"/><circle cx="195" cy="232" r="5.5" fill="#ef4444" opacity="1"/>
+<circle cx="219" cy="278" r="12.100000000000001" fill="#22c55e" opacity="0.22"/><circle cx="219" cy="278" r="5.5" fill="#22c55e" opacity="1"/>
+<text x="217" y="224" font-size="12.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">white</text>
+<text x="217" y="240" font-size="12.5" text-anchor="start" fill="#fca5a5" font-weight="bold" font-family="Liberation Sans">over red</text>
+<rect x="370" y="118" width="310" height="206" rx="12" fill="#0b1f33"/>
+<text x="386" y="146" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Pilot on duty, from astern</text>
+<text x="386" y="166" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">sternlight shows</text>
+<path d="M481,290 L569,290 L555,308 L495,308 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="505" y="268" width="40" height="22" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="525" y1="268" x2="525" y2="198" stroke="#33506e" stroke-width="2"/>
+<circle cx="525" cy="212" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="525" cy="212" r="5.5" fill="#ffffff" opacity="1"/>
+<circle cx="525" cy="232" r="12.100000000000001" fill="#ef4444" opacity="0.22"/><circle cx="525" cy="232" r="5.5" fill="#ef4444" opacity="1"/>
+<circle cx="525" cy="282" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="525" cy="282" r="5.5" fill="#ffffff" opacity="1"/>
+<text x="547" y="224" font-size="12.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">white</text>
+<text x="547" y="240" font-size="12.5" text-anchor="start" fill="#fca5a5" font-weight="bold" font-family="Liberation Sans">over red</text>
+<rect x="40" y="340" width="310" height="206" rx="12" fill="#0b1f33"/>
+<text x="56" y="368" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Pilot on duty, at anchor</text>
+<text x="56" y="388" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">anchor light, no sidelights</text>
+<path d="M135,530 L255,530 L269,512 L131,512 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="177.0" y="492" width="36.0" height="20" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="195.0" y1="492" x2="195.0" y2="420" stroke="#33506e" stroke-width="2"/>
+<line x1="259" y1="512" x2="259" y2="468" stroke="#33506e" stroke-width="2"/>
+<circle cx="195" cy="434" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="195" cy="434" r="5.5" fill="#ffffff" opacity="1"/>
+<circle cx="195" cy="454" r="12.100000000000001" fill="#ef4444" opacity="0.22"/><circle cx="195" cy="454" r="5.5" fill="#ef4444" opacity="1"/>
+<circle cx="259" cy="470" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="259" cy="470" r="5.5" fill="#ffffff" opacity="1"/>
+<text x="173" y="446" font-size="12.5" text-anchor="end" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">white</text>
+<text x="173" y="462" font-size="12.5" text-anchor="end" fill="#fca5a5" font-weight="bold" font-family="Liberation Sans">over red</text>
+<rect x="370" y="340" width="310" height="206" rx="12" fill="#0b1f33"/>
+<text x="386" y="368" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Compare: fishing (not trawling)</text>
+<text x="386" y="388" font-size="12.5" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">red over white</text>
+<path d="M465,530 L585,530 L599,512 L461,512 Z" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<rect x="507.0" y="492" width="36.0" height="20" fill="#1e3a55" stroke="#33506e" stroke-width="1.5"/>
+<line x1="525.0" y1="492" x2="525.0" y2="420" stroke="#33506e" stroke-width="2"/>
+<circle cx="525" cy="434" r="12.100000000000001" fill="#ef4444" opacity="0.22"/><circle cx="525" cy="434" r="5.5" fill="#ef4444" opacity="1"/>
+<circle cx="525" cy="454" r="12.100000000000001" fill="#ffffff" opacity="0.22"/><circle cx="525" cy="454" r="5.5" fill="#ffffff" opacity="1"/>
+<circle cx="549" cy="500" r="12.100000000000001" fill="#22c55e" opacity="0.22"/><circle cx="549" cy="500" r="5.5" fill="#22c55e" opacity="1"/>
+<text x="547" y="446" font-size="12.5" text-anchor="start" fill="#fca5a5" font-weight="bold" font-family="Liberation Sans">red</text>
+<text x="547" y="462" font-size="12.5" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">over white</text>
+<rect x="40" y="568" width="640" height="64" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="594" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">On duty: no masthead light, and no day shape in Rule 29.</text>
+<text x="60" y="616" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Off duty, she shows the normal lights of a vessel her length.</text>
+<text x="360" y="660" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

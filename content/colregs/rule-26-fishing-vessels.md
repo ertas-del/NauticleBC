@@ -30,6 +30,9 @@ figures:
   - id: svop-day-shapes
     caption: "Day shapes"
     alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
+  - id: colregs-annex2-fishing
+    caption: "Annex II: fishing close together"
+    alt: "Night lights. Trawlers of 20 m or more show the Rule 26 green over white, and below them, lower and dimmer: two white when shooting, white over red when hauling, two red when the net is fast on an obstruction. A purse seiner, red over white, may show two yellow lights flashing in turn every second when hampered by her gear. In Canadian waters the whistle signals are two prolonged two short for shooting, two prolonged one short for hauling, and one short two prolonged one short when fast."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -73,6 +76,8 @@ A vessel ==not engaged in fishing== must ==not== show these lights or shapes. Sh
 - The fishing shape looks like an hourglass: two cones, points together.
 
 ## Fishing close to other fishing vessels (Annex II)
+
+{{figure:colregs-annex2-fishing}}
 
 These extra lights sit below the Rule 26 lights and are visible at least 1 mile, but less far than the main fishing lights.
 

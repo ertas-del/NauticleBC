@@ -16,6 +16,10 @@ key_facts:
   - Such a vessel uses or exhibits the signals described in Annex IV.
   - Annex IV prohibits using any distress signal except to indicate distress and need of assistance, and prohibits signals that could be confused with them.
   - Rule 36 (attracting attention) is for situations that are not distress; Rule 37 is for distress.
+figures:
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [colregs-canada, colregs-signals-crc1416-2008-copy, colregs-signals-sor-2014-17]
 review_status: needs_expert_review
 ---
@@ -26,6 +30,8 @@ Rule 37 is a single sentence. When a vessel is ==in distress and requires assist
 signals described in ==Annex IV==. The full list, and the Canadian additions, are in the Annex IV lesson.
 
 ## Reading the rule closely
+
+{{figure:colregs-distress-signals}}
 
 - **Both conditions matter.** The vessel must be in distress *and* need help. A vessel with a minor problem that she
   can handle herself is not in distress. If you need another vessel's attention but not rescue, Rule 36 covers it.

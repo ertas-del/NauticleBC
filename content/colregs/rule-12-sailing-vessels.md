@@ -19,6 +19,10 @@ key_facts:
   - The windward side is the side opposite to the one on which the mainsail is carried (largest fore-and-aft sail for a square-rigger).
   - Rule 13 overrides Rule 12; a sailing vessel that is overtaking keeps out of the way whatever her tack.
   - A sailboat motoring with sails up is a power-driven vessel, so Rule 12 does not apply to her.
+figures:
+  - id: colregs-rule12-sailing
+    caption: "Rule 12: two sailing vessels"
+    alt: "Wind from the top. Left: two boats on different tacks converge. The one with her mainsail to starboard is on port tack and gives way; the one with her main to port is on starboard tack and stands on. Right: two boats on the same tack; the one to windward gives way to the one to leeward. Below: the three tests, including if unsure of the windward boat's tack, the port-tack boat keeps clear. Overtaking comes first, and a boat under engine is power-driven."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -32,6 +36,8 @@ collision. It does not cover a sailing vessel meeting a power-driven vessel or a
 with by Rule 18 (and by Rule 13 if one is overtaking).
 
 ## The three tests
+
+{{figure:colregs-rule12-sailing}}
 
 1. **Different tacks.** When each has the wind on a different side, the vessel with the ==wind on the port side==
    keeps out of the way of the other. (Port tack gives way to starboard tack.)

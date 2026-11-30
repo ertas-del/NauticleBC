@@ -20,6 +20,9 @@ figures:
   - id: colregs-distress-signals
     caption: "Annex IV distress signals, and three look-alikes"
     alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
+  - id: seam-signal-flags
+    caption: "Single-letter signal flags"
+    alt: "Twenty-one code flags in two groups. Danger: O man overboard, J fire with dangerous cargo, V assistance, W medical assistance, Y dragging anchor, U you are running into danger, L stop instantly, F disabled, D manoeuvring with difficulty. Doing and talking: A diver down, B dangerous goods, T pair trawling, H pilot on board, G pilot or hauling nets, Z tug or shooting nets, E altering to starboard, I altering to port, P all aboard, Q free pratique, C yes, N no."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -35,6 +38,8 @@ The oral exam asks you to recognise and explain signals. Say your answer in a sh
 Name them clearly: ==Mayday== by radio, ==SOS==, ==red flares and parachute rockets==, ==orange smoke==, ==flames== on the vessel, ==raising and lowering outstretched arms==, a ==square flag with a ball==, ==continuous fog signal==, a ==gun== fired at intervals, the code signal ==NC==, ==EPIRB==, and a ==dye marker==. Say they are used ==only in grave and imminent danger==, and that misuse is prohibited.
 
 ## International Code of Signals: single letters
+
+{{figure:seam-signal-flags}}
 
 | Flag | Meaning |
 |---|---|

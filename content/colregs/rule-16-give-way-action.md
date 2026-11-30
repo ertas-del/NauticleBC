@@ -18,6 +18,10 @@ key_facts:
   - Substantial means a change of course and/or speed large enough to be readily apparent to the other vessel by eye or radar.
   - The aim is to keep well clear, not just to avoid contact.
   - Rule 16 sits in Section II, so it applies only to vessels in sight of one another.
+figures:
+  - id: colregs-stand-on-stages
+    caption: "Rules 16 and 17: give-way and stand-on"
+    alt: "Top: the stand-on vessel's three stages as the range closes. 1, shall keep course and speed, to be predictable. 2, may act by her own manoeuvre alone once the give-way vessel is clearly not acting, after at least five short blasts. 3, shall act when collision can't be avoided by the give-way vessel alone. Bottom left: in a crossing, don't turn to port for a vessel on your port side; turn to starboard. Bottom right: the give-way vessel acts early, substantially, and keeps well clear."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -37,6 +41,8 @@ Because it is in Section II, Rule 16 applies to vessels ==in sight of one anothe
 restricted visibility, Rule 19 applies instead.
 
 ## The three key words
+
+{{figure:colregs-stand-on-stages}}
 
 **Early.** Act while you still have time and room, well before the stand-on vessel has to wonder whether you
 have seen her. Rule 17 lets the stand-on vessel act on her own once it becomes apparent you are not taking

@@ -42,6 +42,9 @@ figures:
   - id: colregs-narrow-channel
     caption: "Narrow channels: keep to starboard, don't impede"
     alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
+  - id: colregs-stand-on-stages
+    caption: "Rules 16 and 17: give-way and stand-on"
+    alt: "Top: the stand-on vessel's three stages as the range closes. 1, shall keep course and speed, to be predictable. 2, may act by her own manoeuvre alone once the give-way vessel is clearly not acting, after at least five short blasts. 3, shall act when collision can't be avoided by the give-way vessel alone. Bottom left: in a crossing, don't turn to port for a vessel on your port side; turn to starboard. Bottom right: the give-way vessel acts early, substantially, and keeps well clear."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -85,6 +88,8 @@ Proceed in the ==appropriate lane== in the ==general direction of traffic flow==
 {{figure:crossing-situation}}
 
 {{figure:overtaking-situation}}
+
+{{figure:colregs-stand-on-stages}}
 
 - ==Rule 13 Overtaking==: a vessel more than 22.5° abaft the beam of the other is overtaking. The ==overtaking vessel keeps clear== until finally past.
 - ==Rule 14 Head-on==: two power-driven vessels meeting on reciprocal or nearly reciprocal courses, each ==alters to starboard== and passes port to port.

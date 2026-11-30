@@ -20,6 +20,10 @@ key_facts:
   - Canadian modification - in Canadian waters and fishing zones, a vessel pair trawling shows International Code flag "T" at the foremast by day.
   - "Canadian modification - in any visibility, Annex II trawlers and purse seiners sound: two prolonged + two short when shooting; two prolonged + one short when hauling; one short, two prolonged, one short when the gear is fast."
   - In or near restricted visibility, the Canadian fishing whistle signal is sounded 4 to 6 seconds after the Rule 35(c) fog signal (one prolonged and two short).
+figures:
+  - id: colregs-annex2-fishing
+    caption: "Annex II: fishing close together"
+    alt: "Night lights. Trawlers of 20 m or more show the Rule 26 green over white, and below them, lower and dimmer: two white when shooting, white over red when hauling, two red when the net is fast on an obstruction. A purse seiner, red over white, may show two yellow lights flashing in turn every second when hampered by her gear. In Canadian waters the whistle signals are two prolonged two short for shooting, two prolonged one short for hauling, and one short two prolonged one short when fast."
 source_ids: [annexes-crc1416-xml, lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -44,6 +48,8 @@ This lesson builds on the Rule 26 lesson; read that first.
 So the picture is always the same: the main fishing lights on top, the Annex II pair underneath and a little dimmer.
 
 ## Trawlers
+
+{{figure:colregs-annex2-fishing}}
 
 A trawler of ==20 m or more==, using bottom (demersal) or midwater (pelagic) gear, shows:
 

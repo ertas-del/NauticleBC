@@ -25,6 +25,10 @@ key_facts:
   - Flag T means "keep clear of me; I am engaged in pair trawling"; flag M "my vessel is stopped and making no way through the water"; flag X "stop carrying out your intentions and watch for my signals".
   - Flag C means "yes" and flag N means "no".
   - The phonetic alphabet spells J as Juliett, A as Alfa, W as Whiskey, Q as Quebec, X as X-ray and Z as Zulu.
+figures:
+  - id: seam-signal-flags
+    caption: "Single-letter signal flags"
+    alt: "Twenty-one code flags in two groups. Danger: O man overboard, J fire with dangerous cargo, V assistance, W medical assistance, Y dragging anchor, U you are running into danger, L stop instantly, F disabled, D manoeuvring with difficulty. Doing and talking: A diver down, B dangerous goods, T pair trawling, H pilot on board, G pilot or hauling nets, Z tug or shooting nets, E altering to starboard, I altering to port, P all aboard, Q free pratique, C yes, N no."
 source_ids: [bw-tp10936-ed2-html, sixty-csa-2001-xml, bw-nsr-2020-sor-2020-216, bw-nga-pub-102-ics, sea-b-nga-pub102-letters-phonetic]
 review_status: needs_expert_review
 ---
@@ -63,6 +67,8 @@ fishing practice. Learn them in groups, not alphabetically.
   Appendix 2 of the International Code of Signals, of a size suitable for signalling (Navigation Safety Regulations, s. 122).
 
 ## Single-letter signals: the meanings
+
+{{figure:seam-signal-flags}}
 
 All 26 letters except R are given in the source for this lesson. (The source summary had no row for R; ask your
 instructor, and do not rely on this lesson for it.)

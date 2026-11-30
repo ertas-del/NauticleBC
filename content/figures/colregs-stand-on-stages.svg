@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" width="720" height="730" role="img">
+<title>Give-way and stand-on (Rules 16 and 17)</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="730" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="730" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Give-way and stand-on (Rules 16 and 17)</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">As the range closes, the stand-on vessel goes from shall, to may, to shall.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="250" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="146" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Stand-on vessel, as the range closes</text>
+<rect x="56" y="166" width="196" height="160" rx="10" fill="#e6f4f1"/>
+<rect x="56" y="166" width="196" height="8" rx="4" fill="#0f766e"/>
+<circle cx="78" cy="202" r="13" fill="#0f766e"/>
+<text x="78" y="208" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="100" y="207" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Stand on</text>
+<text x="70" y="240" font-size="20" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">“shall”</text>
+<text x="70" y="272" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Keep course and speed.</text>
+<text x="70" y="291" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Be predictable.</text>
+<rect x="262" y="166" width="196" height="160" rx="10" fill="#fff7e0"/>
+<rect x="262" y="166" width="196" height="8" rx="4" fill="#d97706"/>
+<circle cx="284" cy="202" r="13" fill="#d97706"/>
+<text x="284" y="208" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306" y="207" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">May act alone</text>
+<text x="276" y="240" font-size="20" text-anchor="start" fill="#d97706" font-weight="bold" font-family="Liberation Sans">“may”</text>
+<text x="276" y="272" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">She is clearly not</text>
+<text x="276" y="291" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">acting. Sound at least</text>
+<text x="276" y="310" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">five short blasts.</text>
+<rect x="468" y="166" width="196" height="160" rx="10" fill="#fdecea"/>
+<rect x="468" y="166" width="196" height="8" rx="4" fill="#dc2626"/>
+<circle cx="490" cy="202" r="13" fill="#dc2626"/>
+<text x="490" y="208" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="512" y="207" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Must act</text>
+<text x="482" y="240" font-size="20" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">“shall”</text>
+<text x="482" y="272" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Collision can&#x27;t be</text>
+<text x="482" y="291" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">avoided by her alone.</text>
+<text x="482" y="310" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Best aid: turn, stop.</text>
+<line x1="170" y1="344" x2="660" y2="344" stroke="#52606d" stroke-width="2.5" marker-end="url(#ahg)"/>
+<text x="60" y="349" font-size="13.5" text-anchor="start" fill="#52606d" font-weight="bold" font-family="Liberation Sans">range closes</text>
+<rect x="40" y="384" width="330" height="300" rx="12" fill="#eef7fb" filter="url(#s)"/>
+<text x="60" y="412" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Crossing: the port-turn trap</text>
+<g transform="translate(230 590) rotate(0) scale(1.0)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/></g>
+<text x="254" y="640" font-size="13" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">You: stand-on</text>
+<g transform="translate(108 500) rotate(90) scale(0.9)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/></g>
+<text x="70" y="462" font-size="13" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Give-way, on</text>
+<text x="70" y="478" font-size="13" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">your port side</text>
+<path d="M126,500 Q190,500 206,548" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="150" y="532" font-size="12" text-anchor="end" fill="#dc2626" font-family="Liberation Sans">her turn</text>
+<path d="M222,552 Q200,520 168,512" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#ahr)"/>
+<path d="M176,500 l14,14 M190,500 l-14,14" stroke="#dc2626" stroke-width="3"/>
+<path d="M238,552 Q262,516 300,508" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+<text x="304" y="498" font-size="13" text-anchor="end" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">starboard</text>
+<text x="60" y="668" font-size="13" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Not to port for a vessel on your port side.</text>
+<rect x="386" y="384" width="294" height="300" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="406" y="412" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Give-way vessel (Rule 16)</text>
+<text x="406" y="448" font-size="16" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Early</text>
+<text x="406" y="470" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Act while there is room,</text>
+<text x="406" y="489" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">before she has to wonder.</text>
+<text x="406" y="522" font-size="16" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Substantial</text>
+<text x="406" y="544" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Big enough to see by eye</text>
+<text x="406" y="563" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">or on radar.</text>
+<text x="406" y="596" font-size="16" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Well clear</text>
+<text x="406" y="618" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">A safe passing distance,</text>
+<text x="406" y="637" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">checked until past.</text>
+<text x="406" y="668" font-size="13" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Rule 17 never removes her duty.</text>
+<text x="360" y="708" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

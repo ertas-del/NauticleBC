@@ -18,6 +18,10 @@ key_facts:
   - "An inconspicuous, partly submerged vessel or object being towed: white all-round light 3 miles."
   - Canadian modification - special flashing light and blue flashing light 2 miles.
   - The ranges are minimums in nautical miles (1 852 m), set by the intensity rules in Annex I section 8.
+figures:
+  - id: colregs-light-ranges
+    caption: "Rule 22: minimum visibility of lights"
+    alt: "Bars of minimum range in nautical miles. 50 m or more: masthead 6, sidelight 3, sternlight, towing and all-round lights 3. 12 m to under 50 m: masthead 5, or 3 if under 20 m; the others 2. Under 12 m: masthead 2, sidelight 1, the others 2. Only the small-vessel sidelight drops to 1 mile. In Canada a special or blue flashing light is 2 miles. These are minimum design ranges, not a promise."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -27,6 +31,8 @@ review_status: needs_expert_review
 Rule 22 sets how far away each light must be visible. The ranges are **minimums**, in nautical miles, and they depend on the length of the vessel.
 
 ## What the rule says (in plain terms)
+
+{{figure:colregs-light-ranges}}
 
 | Light | 50 m or more | 12 m to under 50 m | Under 12 m |
 |---|---|---|---|

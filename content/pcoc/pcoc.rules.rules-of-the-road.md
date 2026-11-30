@@ -44,6 +44,9 @@ figures:
   - id: colregs-narrow-channel
     caption: "Narrow channels: keep to starboard, don't impede"
     alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
+  - id: colregs-stand-on-stages
+    caption: "Rules 16 and 17: give-way and stand-on"
+    alt: "Top: the stand-on vessel's three stages as the range closes. 1, shall keep course and speed, to be predictable. 2, may act by her own manoeuvre alone once the give-way vessel is clearly not acting, after at least five short blasts. 3, shall act when collision can't be avoided by the give-way vessel alone. Bottom left: in a crossing, don't turn to port for a vessel on your port side; turn to starboard. Bottom right: the give-way vessel acts early, substantially, and keeps well clear."
 source_ids: [pcoc-b-crc1416-web, pcoc-b-tp511-2026, pcoc-b-svr-2010-part2, lights-crc1416-xml, pcoc-b-vorr-2008]
 review_status: needs_expert_review
 ---
@@ -67,6 +70,8 @@ Always go at a ==safe speed==: a speed at which you can stop or turn in time. Th
 Watch the other boat against a fixed point on your boat, or take a compass bearing. If the ==bearing does not change== while the boat gets closer, you are on a collision course. If you are not sure, assume there is a risk. Act ==early== and make your change ==big enough to be seen==. Slowing down or stopping is also good action.
 
 ## Who gives way?
+
+{{figure:colregs-stand-on-stages}}
 
 The ==give-way== boat keeps out of the way. It acts early and keeps well clear. The ==stand-on== boat keeps her ==course and speed==. But if a collision is close and the give-way boat does nothing, the stand-on boat must act too.
 
