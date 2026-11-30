@@ -120,8 +120,6 @@ fun LessonScreen(
                 )
             }
 
-            ExamFocusCard(keyFacts = lesson.keyFacts)
-
             if (lesson.objectives.isNotEmpty()) {
                 Text(
                     text = stringResource(R.string.lesson_objectives),
@@ -145,6 +143,9 @@ fun LessonScreen(
             HorizontalDivider()
 
             SourcesSection(sources)
+
+            // Exam focus sits at the end, next to the quiz, so the learner reviews it right before testing.
+            ExamFocusCard(keyFacts = lesson.keyFacts)
 
             LessonActions(
                 completed = progress.completed,

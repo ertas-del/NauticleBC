@@ -41,6 +41,10 @@ class ReadingPrefsTest {
         val question = items.first { it.text.startsWith("1. What ignites") }
         assertEquals(6000, question.pauseMs)
         assertTrue(items.last().text.contains("try the quiz"))
+        // Exam focus is read at the end, after the lesson and its questions, just before the quiz prompt.
+        val factAt = items.indexOfFirst { it.text == "Four strokes." }
+        assertTrue(factAt > items.indexOf(question))
+        assertEquals(items.lastIndex - 1, factAt)
         val long = MdText.speechItems("T", emptyList(), MarkdownParser.parse(("Sentence number one. ").repeat(100)), maxLength = 200)
         assertTrue(long.all { it.text.length <= 200 })
     }
