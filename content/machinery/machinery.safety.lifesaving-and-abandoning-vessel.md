@@ -2,7 +2,7 @@
 id: machinery.safety.lifesaving-and-abandoning-vessel
 title: "Lifesaving appliances and abandoning the vessel"
 module: machinery
-tickets: [svmo]
+tickets: [svmo, med-dvs]
 order: 440
 summary: "The lifesaving appliances carried on small vessels, how to check and maintain them, the engineer's duties in abandon-ship drills and emergencies, launching a liferaft, and staying alive in the water."
 objectives:

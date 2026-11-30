@@ -5,7 +5,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q01",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "The painter of a liferaft should be secured to:",
@@ -27,7 +28,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q02",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "A hydrostatic release on a liferaft:",
@@ -49,7 +51,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q03",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "On the abandon-ship alarm, the engineer normally:",
@@ -71,7 +74,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q04",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "When abandoning the vessel you should:",
@@ -93,7 +97,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q05",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "To board a liferaft, the best way is:",
@@ -115,7 +120,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q06",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "In cold water in a lifejacket, the HELP position is used to:",
@@ -137,7 +143,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q07",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "Survivors in a liferaft should:",
@@ -159,7 +166,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q08",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Expired flares should:",
@@ -181,7 +189,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q09",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "An EPIRB is used to:",
@@ -203,7 +212,8 @@
       "id": "machinery.safety.lifesaving-and-abandoning-vessel.q10",
       "lesson_id": "machinery.safety.lifesaving-and-abandoning-vessel",
       "tickets": [
-        "svmo"
+        "svmo",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "A station bill is:",

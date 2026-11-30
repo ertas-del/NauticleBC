@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "med-tc-tp4957-2025",
+      "title": "TP 4957E: Marine Emergency Duties Training Courses, 3rd edition (catalogue record)",
+      "publisher": "Transport Canada (Seafarer Certification), via Publications Canada",
+      "url": "https://publications.gc.ca/site/eng/9.956771/publication.html",
+      "edition": "3rd edition, September 2025 (first issued June 2007); catalogue T29-190/2025E-PDF; accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Only the catalogue record was read (via an automated summariser); the 235-page PDF could not be opened from this session. Supports only that TP 4957 is the Transport Canada standard for MED courses and that its current edition is the 3rd, revised September 2025. Course content in our lessons comes from the provider pages, which say their DVS course meets TP 4957."
+    },
+    {
+      "id": "med-sstl-dvs",
+      "title": "Survival Systems Training Ltd: Domestic Vessel Safety, MED DVS",
+      "publisher": "Survival Systems Training Ltd (Transport Canada recognized institution)",
+      "url": "https://www.sstl.com/training-sectors/marine/marine-international/domestic-vessel-safety-med-dvs/",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: DVS is for new entrants to small commercial and fishing vessels on domestic voyages, developed to meet the MPR minimum training in personal survival and firefighting; replaces MED A1 and A2; minimum 26 hours over three days; meets TP 4957E; leads to a Transport Canada certificate of completion; topics: principles of safety, hazards and emergencies, fire chemistry and extinguishing, alarm signals, muster lists and drills, lifesaving appliances and abandonment, survival factors in cold water, rescue by sea or air, distress signals, maintenance and inspection, passenger control; practical exercises: lifejacket and immersion suit in the water alone and in a group, helicopter strop hoist, climbing net, jumping in, lifebuoy throw and use, launching, boarding and righting a liferaft, portable extinguisher on a live fire, small-bore hose for boundary cooling."
+    },
+    {
+      "id": "med-bcit-dvs",
+      "title": "BCIT MEDI 1025: MED for Domestic Vessel Safety",
+      "publisher": "British Columbia Institute of Technology",
+      "url": "https://www.bcit.ca/courses/med-for-domestic-vessel-safety-medi-1025/",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: for seafarers on passenger vessels, workboats or fishing vessels on voyages in Canadian waters; replaces MED A1 and A2; prerequisites include a seafarer medical (or medical clearance) and the CCOHS Fatigue Management at Sea course; learning outcomes: identify hazards and emergencies and how to prevent them, assist in fires and abandonment, operate lifesaving and firefighting appliances, explain survival factors, recognize signalling devices, use rescue equipment, inspect and maintain emergency equipment and keep records, control and assist passengers and help with passenger drills."
+    },
+    {
+      "id": "med-saferoceans-dvs",
+      "title": "Safer Oceans: Domestic Vessel Safety (formerly MED A1/A2) and SDV-BS course pages",
+      "publisher": "Safer Oceans (training provider)",
+      "url": "https://saferoceans.arlo.co/w/courses/12-domestic-vessel-safety",
+      "edition": "Accessed 2026-11-30",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: a 4-day DVS course for masters and crew on near coastal Class 2 and sheltered waters voyages on passenger vessels of 15 GT or more or carrying more than 12 passengers, workboats of 15 GT or more, and fishing vessels; includes a pool exercise (liferaft, victim recovery, rescue equipment) and a live fire exercise; SDV-BS (formerly MED A3) is listed as the separate minimum safety course for smaller commercial vessels."
+    },
+    {
+      "id": "med-tc-ssb-01-2026",
+      "title": "Ship Safety Bulletin 01/2026: Mandatory fatigue management training (revised)",
+      "publisher": "Transport Canada",
+      "url": "https://tc.canada.ca/en/marine-transportation/marine-safety/ship-safety-bulletins/mandatory-fatigue-management-training-revised-ssb-no-01-2026",
+      "edition": "2026-03-25, replacing SSB 15/2025 of 2025-10-23; accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: Canadian seafarers enrolling in listed MED courses, including STCW Basic Safety, Domestic Vessel Safety and Small Non-Pleasure Domestic Vessel Basic Safety, must complete the CCOHS fatigue management e-course; it may be done after the MED course, but its certificate must reach the recognized institution before the MED certificate is issued; free for Canadian seafarers."
+    },
+    {
+      "id": "med-tc-tp10038",
+      "title": "TP 10038E: Small Fishing Vessel Safety Manual",
+      "publisher": "Transport Canada",
+      "url": "https://tc.canada.ca/sites/default/files/2024-12/TP10038e.pdf",
+      "edition": "03/2003 (file posted 2024-12); accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: an approved lifejacket for each person is mandatory on fishing vessels; try it on before an emergency and never wear clothing over it; before entering the water, secure it and hold the neck piece down with both hands (p. 63); put an immersion suit on like coveralls and practise before an emergency; enter the water feet first with arms crossed holding the shoulders (p. 64); to right a capsized raft grab the righting strap and pull, then spring back so it does not land on you; an inverted raft must be righted before boarding (pp. 65-66); store flares watertight, cool and dry; hold a hand flare downwind and clear of the vessel and do not look at it; parachute flares burn at least 40 seconds; flares valid 4 years from manufacture (pp. 68-69); HELP position alone, huddle in a group (pp. 88-89); crew should know their emergency duties in advance (p. 81); extinguishers inspected monthly and serviced yearly (p. 62)."
+    },
+    {
+      "id": "med-notmar-d28a",
+      "title": "Notices to Mariners, Annual Edition, Notice D28A: Helicopter evacuation procedures by Canadian Forces search and rescue helicopters",
+      "publisher": "Canadian Coast Guard",
+      "url": "https://www.notmar.gc.ca/publications/annual/section-d/d28a-en",
+      "edition": "Page modified 2025-02-27; accessed 2026-11-30",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via an automated summariser. Supports: keep a radio watch on Ch 16, Ch 70 DSC and 2182 kHz or the agreed frequency; reduce speed but keep steerageway and steer for the steadiest ride, with the helicopter ideally facing the wind; choose a hoist area (preferably aft, about 16 m radius) and secure loose gear, awnings, antennas, rigging and booms; at night light the pickup area and obstructions but do not shine lights at the helicopter; use hand signals because deck noise makes talking almost impossible; keep the patient warm and dry with documents in an envelope; have a lifejacket ready but do not put it on the patient until the SAR Tech has examined them; let the SAR Tech or line touch the deck first to discharge static; never connect any line or the hook from the helicopter to the vessel; tend a lowered line with moderate hand tension only; keep funnel gases clear of the hoist area."
+    }
+  ]
+}
