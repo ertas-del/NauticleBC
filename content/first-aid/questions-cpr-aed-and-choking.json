@@ -1,0 +1,215 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.cpr-aed-and-choking.q01",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What compression rate does adult CPR use?",
+      "options": [
+        "60 to 80 a minute",
+        "80 to 100 a minute",
+        "100 to 120 a minute",
+        "140 to 160 a minute"
+      ],
+      "correct_index": 2,
+      "explanation": "Push hard and fast at 100 to 120 compressions a minute.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q02",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How deep should adult chest compressions be?",
+      "options": [
+        "At least 5 cm",
+        "About 1 cm",
+        "About 2 cm",
+        "At least 10 cm"
+      ],
+      "correct_index": 0,
+      "explanation": "Adult compressions are at least 5 cm (2 inches) deep.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q03",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the adult CPR ratio of compressions to breaths?",
+      "options": [
+        "15 to 2",
+        "30 to 2",
+        "5 to 1",
+        "30 to 5"
+      ],
+      "correct_index": 1,
+      "explanation": "Give 30 compressions, then 2 breaths, and repeat.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q04",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "You cannot give rescue breaths to an adult. What does the Red Cross say?",
+      "options": [
+        "Do nothing until help comes",
+        "Only give breaths",
+        "Wait for an AED before starting",
+        "Compression-only CPR is acceptable"
+      ],
+      "correct_index": 3,
+      "explanation": "Compression-only CPR is acceptable for an adult if you are unable or unwilling to give breaths.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q05",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "What should happen between each compression?",
+      "options": [
+        "Pause for 5 seconds",
+        "Check for a pulse",
+        "Let the chest recoil",
+        "Give a breath"
+      ],
+      "correct_index": 2,
+      "explanation": "Push deeply and steadily, letting the chest come back up between compressions.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q06",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A crew member pulled from the sea needs the AED. What must you do first?",
+      "options": [
+        "Get them out of the water and dry the chest",
+        "Nothing, AEDs work in water",
+        "Put the pads over their wet clothes",
+        "Wait until they warm up"
+      ],
+      "correct_index": 0,
+      "explanation": "Move the person out of the water and dry the chest before attaching the pads.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q07",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "The AED says a shock is advised. What must you check before pressing the button?",
+      "options": [
+        "That the person is breathing",
+        "That no one is touching the person",
+        "That the pads are on the back",
+        "That the radio is off"
+      ],
+      "correct_index": 1,
+      "explanation": "Make sure nobody is touching the person, deliver the shock, then restart CPR with compressions.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q08",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "How far should AED pads be from an implanted pacemaker?",
+      "options": [
+        "Directly on top of it",
+        "At least 10 cm",
+        "It does not matter",
+        "At least 2.5 cm"
+      ],
+      "correct_index": 3,
+      "explanation": "Keep the pads at least 2.5 cm from a pacemaker.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q09",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A conscious adult is choking and cannot speak or cough. What does the Red Cross teach?",
+      "options": [
+        "Give water",
+        "Alternate two of back blows, abdominal thrusts and chest thrusts, up to 5 of each",
+        "Lie them down and start CPR at once",
+        "Wait for them to cough it out"
+      ],
+      "correct_index": 1,
+      "explanation": "Alternate any two of the three techniques, up to 5 of each, until the object comes out or the person becomes unresponsive.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.cpr-aed-and-choking.q10",
+      "lesson_id": "first-aid.cpr-aed-and-choking",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A choking adult becomes unresponsive. What do you do?",
+      "options": [
+        "Keep giving back blows standing up",
+        "Give a drink",
+        "Make sure help is called and start CPR with chest compressions",
+        "Put them in the recovery position"
+      ],
+      "correct_index": 2,
+      "explanation": "Once a choking person is unresponsive, call for help and begin CPR, starting with compressions.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

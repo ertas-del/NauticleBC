@@ -1,0 +1,216 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.marine-first-aid-overview.q01",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "How long is the Marine Basic First Aid course in TP 13008?",
+      "options": [
+        "8 hours",
+        "16 hours",
+        "31 hours",
+        "40 hours"
+      ],
+      "correct_index": 1,
+      "explanation": "TP 13008 sets Marine Basic First Aid at 16 hours of lectures, demonstrations and practical work. Marine Advanced First Aid is 31 hours.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q02",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these people does TP 13008 say needs Marine Basic First Aid?",
+      "options": [
+        "Only passengers",
+        "Only engineers",
+        "A candidate for a Master Limited certificate",
+        "Only people on unlimited voyages"
+      ],
+      "correct_index": 2,
+      "explanation": "It is for candidates for rating certificates or endorsements and Master or Chief Mate Limited certificates, and the designated first aider on sheltered waters or near coastal Class 2 voyages.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q03",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "On a near coastal Class 1 voyage, what first aid certificate does the person designated to give first aid need?",
+      "options": [
+        "Marine Advanced First Aid",
+        "Marine Basic First Aid",
+        "Any workplace first aid card",
+        "None"
+      ],
+      "correct_index": 0,
+      "explanation": "MPR s. 205(9): on an unlimited or near coastal Class 1 voyage the designated first aider needs Marine Advanced First Aid.",
+      "source_ids": [
+        "regs-a-mpr-2007"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q04",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How long is the Red Cross Marine Basic First Aid certificate valid?",
+      "options": [
+        "1 year",
+        "5 years",
+        "For life",
+        "3 years"
+      ],
+      "correct_index": 3,
+      "explanation": "Red Cross gives a 3-year certificate in Marine Basic First Aid and CPR/AED Level A, and says recertification is not permitted under federal rules.",
+      "source_ids": [
+        "fa-redcross-mbfa-course"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q05",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What are the first two things to do at any emergency on board?",
+      "options": [
+        "Give a drink and a blanket",
+        "Raise the alarm and make sure you are safe",
+        "Move the casualty and start CPR",
+        "Call home and write a report"
+      ],
+      "correct_index": 1,
+      "explanation": "TP 13008's general principles start with raising the alarm and putting your own safety first. A second casualty helps no one.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q06",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What should you always use when giving first aid to protect against infection?",
+      "options": [
+        "A barrier such as gloves",
+        "Hand cream",
+        "A life jacket",
+        "Nothing if the cut is small"
+      ],
+      "correct_index": 0,
+      "explanation": "Red Cross says always use some type of barrier device, such as gloves.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q07",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How should you take off used gloves?",
+      "options": [
+        "Pull them off by the fingertips with your bare hand",
+        "Rinse them and keep them on",
+        "Touching only the outside, turning them inside out",
+        "Cut them off with a knife"
+      ],
+      "correct_index": 2,
+      "explanation": "Remove gloves by touching only the outside surface, then wash your hands.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q08",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "How long should you wash your hands after giving first aid?",
+      "options": [
+        "5 seconds",
+        "At least 30 seconds",
+        "10 minutes",
+        "No need if you wore gloves"
+      ],
+      "correct_index": 1,
+      "explanation": "Wash for at least 30 seconds, or use an alcohol-based sanitizer if there is no water.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q09",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does first aid at sea often last longer than on land?",
+      "options": [
+        "Boats carry more bandages",
+        "Casualties heal slower at sea",
+        "First aiders at sea are less trained",
+        "Professional help may be hours away"
+      ],
+      "correct_index": 3,
+      "explanation": "At sea the vessel may be hours from a port, a rescue vessel or a helicopter, so the first aider may care for the casualty for a long time.",
+      "source_ids": [
+        "fa-tc-tp13008",
+        "fa-redcross-mbfa-course"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.marine-first-aid-overview.q10",
+      "lesson_id": "first-aid.marine-first-aid-overview",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which topic does TP 13008 leave mainly to the Marine Advanced First Aid course?",
+      "options": [
+        "Raising the alarm",
+        "Bleeding",
+        "Radio medical advice",
+        "Resuscitation"
+      ],
+      "correct_index": 2,
+      "explanation": "Radio medical advice, fractures, cold exposure, toxic hazards and drowning are advanced course topics in TP 13008.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "mock.marine-basic-first-aid-practice-1",
+  "title": "Marine Basic First Aid practice test",
+  "ticket": "marine-basic-first-aid",
+  "question_count": 40,
+  "time_limit_minutes": 45,
+  "pass_mark_percent": 75,
+  "blueprint": [
+    {
+      "module": "first-aid",
+      "count": 40
+    }
+  ],
+  "question_ids": [
+    "first-aid.bleeding-and-shock.q08",
+    "first-aid.burns-and-electrical-injuries.q02",
+    "first-aid.check-and-the-unconscious-casualty.q07",
+    "first-aid.cold-water-and-hypothermia.q08",
+    "first-aid.cpr-aed-and-choking.q04",
+    "first-aid.marine-first-aid-overview.q09",
+    "first-aid.spine-fractures-and-moving-casualties.q01",
+    "first-aid.sudden-illness-and-poisoning.q02",
+    "first-aid.bleeding-and-shock.q07",
+    "first-aid.burns-and-electrical-injuries.q01",
+    "first-aid.check-and-the-unconscious-casualty.q08",
+    "first-aid.cold-water-and-hypothermia.q06",
+    "first-aid.cpr-aed-and-choking.q09",
+    "first-aid.marine-first-aid-overview.q07",
+    "first-aid.spine-fractures-and-moving-casualties.q05",
+    "first-aid.sudden-illness-and-poisoning.q05",
+    "first-aid.bleeding-and-shock.q09",
+    "first-aid.burns-and-electrical-injuries.q07",
+    "first-aid.check-and-the-unconscious-casualty.q06",
+    "first-aid.cold-water-and-hypothermia.q01",
+    "first-aid.cpr-aed-and-choking.q10",
+    "first-aid.marine-first-aid-overview.q06",
+    "first-aid.spine-fractures-and-moving-casualties.q04",
+    "first-aid.sudden-illness-and-poisoning.q08",
+    "first-aid.bleeding-and-shock.q04",
+    "first-aid.burns-and-electrical-injuries.q06",
+    "first-aid.check-and-the-unconscious-casualty.q03",
+    "first-aid.cold-water-and-hypothermia.q03",
+    "first-aid.cpr-aed-and-choking.q02",
+    "first-aid.marine-first-aid-overview.q02",
+    "first-aid.spine-fractures-and-moving-casualties.q02",
+    "first-aid.sudden-illness-and-poisoning.q03",
+    "first-aid.bleeding-and-shock.q10",
+    "first-aid.burns-and-electrical-injuries.q10",
+    "first-aid.check-and-the-unconscious-casualty.q04",
+    "first-aid.cold-water-and-hypothermia.q10",
+    "first-aid.cpr-aed-and-choking.q03",
+    "first-aid.marine-first-aid-overview.q10",
+    "first-aid.spine-fractures-and-moving-casualties.q03",
+    "first-aid.sudden-illness-and-poisoning.q06"
+  ],
+  "notes": "Practice format, not the course test. Marine Basic First Aid is assessed by the course provider through written tests and practical demonstrations (TP 13008 section 11); we have not seen a provider's written test, so the question count, time limit and 75 per cent pass mark here are our own assumptions. A practice test cannot check the hands-on skills (CPR, AED, bandaging, moving a casualty) that the course assesses. Questions are original practice items, not Red Cross or other provider test questions. Study aid, not a navigation aid and not a first aid course.",
+  "source_ids": [
+    "fa-tc-tp13008",
+    "fa-redcross-mbfa-course"
+  ],
+  "review_status": "needs_expert_review"
+}

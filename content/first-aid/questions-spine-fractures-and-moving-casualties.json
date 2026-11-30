@@ -1,0 +1,215 @@
+{
+  "module": "first-aid",
+  "questions": [
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q01",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "Which of these should make you suspect a spinal injury?",
+      "options": [
+        "A small cut on the finger",
+        "A fall from a height",
+        "A nosebleed",
+        "A sore throat"
+      ],
+      "correct_index": 1,
+      "explanation": "Suspect a spinal injury after a high fall, a diving injury, or a strong blow to the head, jaw or torso.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q02",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How should you support the head of a person with a suspected neck injury who cannot hold it still?",
+      "options": [
+        "Straighten it, then let go",
+        "Put a pillow under it and sit them up",
+        "By hand, in the position you found it",
+        "Turn it to the side"
+      ],
+      "correct_index": 2,
+      "explanation": "Keep them as still as possible and support the head manually in the position found.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q03",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "What must you not do to a suspected pelvic injury?",
+      "options": [
+        "Press on the pelvis",
+        "Keep the person still",
+        "Call for medical help",
+        "Watch for shock"
+      ],
+      "correct_index": 0,
+      "explanation": "Do not put pressure on an injured pelvis.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q04",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you immobilize a suspected broken bone?",
+      "options": [
+        "Straighten it first",
+        "Leave it unsupported",
+        "Strap it tightly with no padding",
+        "In the position found, with a padded splint above and below the injury"
+      ],
+      "correct_index": 3,
+      "explanation": "Immobilize in the position found; the splint goes above and below the injury and is padded.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q05",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "hard",
+      "stem": "Before splinting, the foot below a broken leg is cold. What does that mean?",
+      "options": [
+        "Nothing; feet are often cold",
+        "Medical help is needed urgently",
+        "The splint should be shorter",
+        "Warm the foot with hot water"
+      ],
+      "correct_index": 1,
+      "explanation": "Check warmth and colour before and after immobilizing. Cold before splinting means calling for emergency help.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q06",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "easy",
+      "stem": "What does RICE stand for?",
+      "options": [
+        "Run, ice, carry, elevate",
+        "Rest, immobilize, cool, elevate",
+        "Rest, ignore, cover, exercise",
+        "Raise, inspect, clean, examine"
+      ],
+      "correct_index": 1,
+      "explanation": "Rest, immobilize, cool for up to 20 minutes in each hour, and elevate if it does not increase pain.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q07",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "How long should you cool an injured joint at a time?",
+      "options": [
+        "Up to 20 minutes in each hour",
+        "2 hours without a break",
+        "1 minute",
+        "Until it goes numb"
+      ],
+      "correct_index": 0,
+      "explanation": "Cool for 20 minutes of every hour.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q08",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "A crew member has collapsed at the bottom of a fish hold. Why must you not rush in?",
+      "options": [
+        "The hold may be slippery",
+        "The skipper may be angry",
+        "You might damage the catch",
+        "The air may be bad and you could become a second casualty"
+      ],
+      "correct_index": 3,
+      "explanation": "TP 13008 asks first aiders to recognize confined-space dangers. Do not enter unless the space is known to be safe.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q09",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which does TP 13008 include in rescue and transport of a casualty?",
+      "options": [
+        "Only helicopter winching",
+        "Only carrying by one person",
+        "Moving casualties alone or with help, with stretchers, chairs and improvised aids",
+        "Driving an ambulance"
+      ],
+      "correct_index": 2,
+      "explanation": "TP 13008 covers moving a casualty alone or with help using stretchers, chairs and improvised aids, and the procedures for pelvic and spinal injuries.",
+      "source_ids": [
+        "fa-tc-tp13008"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "first-aid.spine-fractures-and-moving-casualties.q10",
+      "lesson_id": "first-aid.spine-fractures-and-moving-casualties",
+      "tickets": [
+        "marine-basic-first-aid"
+      ],
+      "difficulty": "medium",
+      "stem": "Which situation calls for medical help for a suspected fracture?",
+      "options": [
+        "A bone poking through the skin",
+        "A bruised toe",
+        "A small scrape",
+        "A stiff shoulder after work"
+      ],
+      "correct_index": 0,
+      "explanation": "Call for help for thigh or pelvis injuries, a protruding bone, numbness or coldness below the injury, or if the person cannot be moved safely.",
+      "source_ids": [
+        "fa-redcross-fa-cpr-2025"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
