@@ -4,6 +4,7 @@ import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
@@ -30,43 +31,61 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /**
- * A picture inside a lesson, closed until the learner taps it so the lesson stays calm to read.
- * The drawing sits on a white panel in every theme, and its description is what TalkBack announces.
+ * A picture inside a lesson, shown open so the learner sees it while reading. It can be folded away,
+ * and its written description is one tap away. The drawing sits on a white panel in every theme,
+ * and its description is what TalkBack announces.
  */
 @Composable
 fun FigureCard(figure: Figure, modifier: Modifier = Modifier) {
-    var open by rememberSaveable(figure.id) { mutableStateOf(false) }
+    var open by rememberSaveable(figure.id) { mutableStateOf(true) }
+    var describe by rememberSaveable(figure.id + ":alt") { mutableStateOf(false) }
     OutlinedCard(modifier = modifier.fillMaxWidth()) {
-        Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            TextButton(onClick = { open = !open }) {
-                Text(
-                    text = stringResource(if (open) R.string.figure_hide else R.string.figure_show, figure.caption),
-                    style = MaterialTheme.typography.titleSmall,
-                )
-            }
-            if (open) {
-                val context = LocalContext.current
-                val bitmap by produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, figure.id) {
-                    value = withContext(Dispatchers.IO) {
-                        runCatching {
-                            context.applicationContext.assets.open("content/figures/${figure.id}.png")
-                                .use { BitmapFactory.decodeStream(it) }?.asImageBitmap()
-                        }.getOrNull()
-                    }
+        Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (!open) {
+                TextButton(onClick = { open = true }) {
+                    Text(
+                        text = stringResource(R.string.figure_show, figure.caption),
+                        style = MaterialTheme.typography.titleSmall,
+                    )
                 }
-                val loaded = bitmap
-                if (loaded != null) {
-                    Surface(color = Color.White, shape = MaterialTheme.shapes.small, modifier = Modifier.fillMaxWidth()) {
-                        Image(
-                            bitmap = loaded,
-                            contentDescription = figure.alt,
-                            contentScale = ContentScale.FillWidth,
-                            modifier = Modifier.fillMaxWidth().padding(4.dp),
-                        )
-                    }
-                    Text(text = figure.alt, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 8.dp))
-                } else {
-                    Text(text = stringResource(R.string.figure_missing), style = MaterialTheme.typography.bodyMedium)
+                return@Column
+            }
+            val context = LocalContext.current
+            val bitmap by produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, figure.id) {
+                value = withContext(Dispatchers.IO) {
+                    runCatching {
+                        context.applicationContext.assets.open("content/figures/${figure.id}.png")
+                            .use { BitmapFactory.decodeStream(it) }?.asImageBitmap()
+                    }.getOrNull()
+                }
+            }
+            val loaded = bitmap
+            if (loaded != null) {
+                Surface(color = Color.White, shape = MaterialTheme.shapes.small, modifier = Modifier.fillMaxWidth()) {
+                    Image(
+                        bitmap = loaded,
+                        contentDescription = figure.alt,
+                        contentScale = ContentScale.FillWidth,
+                        modifier = Modifier.fillMaxWidth().padding(4.dp),
+                    )
+                }
+            } else {
+                Text(text = stringResource(R.string.figure_missing), style = MaterialTheme.typography.bodyMedium)
+            }
+            Text(
+                text = figure.caption,
+                style = MaterialTheme.typography.titleSmall,
+                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+            )
+            if (describe) {
+                Text(text = figure.alt, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 8.dp))
+            }
+            Row {
+                TextButton(onClick = { describe = !describe }) {
+                    Text(stringResource(if (describe) R.string.figure_describe_hide else R.string.figure_describe))
+                }
+                TextButton(onClick = { open = false }) {
+                    Text(stringResource(R.string.figure_hide_short))
                 }
             }
         }
