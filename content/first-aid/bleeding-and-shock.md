@@ -21,6 +21,10 @@ key_facts:
   - "Signs of shock include anxiety or confusion, cool clammy skin, weakness, thirst, fast breathing, drowsiness, and nausea or vomiting."
   - "Care for shock: call for help, treat the cause, keep the person from getting chilled or overheated, and keep checking them."
   - "Always wear gloves when dealing with blood."
+figures:
+  - id: fa-tourniquet
+    caption: "Placing a tourniquet"
+    alt: "A drawing of an arm with a wound on the forearm. The tourniquet sits 5 to 10 cm above the wound, on the heart side, and at least 2.5 cm away from the elbow joint. Three steps below: firm direct pressure first; if not enough, a tourniquet between the wound and the heart; tighten until the bleeding stops and write down the time."
 source_ids: [fa-redcross-fa-cpr-2025, fa-tc-tp13008]
 review_status: needs_expert_review
 ---
@@ -51,6 +55,8 @@ and how to use slings to support an injured arm. For a ==nosebleed==, sit the pe
 and ==pinch the nostrils for 10 to 15 minutes==; if it keeps bleeding past 15 minutes they need medical help.
 
 ## When pressure is not enough: the tourniquet
+
+{{figure:fa-tourniquet}}
 
 If ==direct pressure does not control the bleeding== from an arm or leg, ==consider a tourniquet==.
 

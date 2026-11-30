@@ -20,6 +20,10 @@ key_facts:
   - "An unresponsive person who is not breathing normally needs CPR; one who is breathing normally goes in the recovery position."
   - "In the recovery position, support the head and roll the person as one unit, then check the ABCs again."
   - "An unconscious casualty is given nothing by mouth."
+figures:
+  - id: fa-check-call-care
+    caption: "Check, call, care"
+    alt: "A flowchart. 1 Check the scene: is it safe, what happened, how many hurt. 2 Check the person and call: tap and shout, call for help and the AED, open the airway, check breathing for 5 to 10 seconds. Breathing normally? Yes: recovery position, support the head, roll as one unit, recheck, nothing by mouth. No or gasping: start CPR, 30 compressions and 2 breaths, AED as soon as it arrives."
 source_ids: [fa-redcross-fa-cpr-2025, fa-tc-tp13008, fa-redcross-mbfa-course]
 review_status: needs_expert_review
 ---
@@ -55,6 +59,8 @@ Then the ==primary assessment==, in order:
 - **C, circulation.** Look for severe bleeding and for signs of shock such as pale, cool, clammy skin.
 
 ## 3. What the checks tell you
+
+{{figure:fa-check-call-care}}
 
 | What you find | What you do |
 |---|---|

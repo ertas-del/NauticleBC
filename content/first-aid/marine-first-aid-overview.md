@@ -20,6 +20,10 @@ key_facts:
   - "The first steps at any emergency: raise the alarm, and make sure you are safe before you help."
   - "Always use a barrier such as gloves when giving first aid, remove gloves touching only the outside, and wash your hands for at least 30 seconds."
   - "At sea, help is far away, so the first aider may have to look after the casualty for hours until a vessel, aircraft or port is reached."
+figures:
+  - id: fa-check-call-care
+    caption: "Check, call, care"
+    alt: "A flowchart. 1 Check the scene: is it safe, what happened, how many hurt. 2 Check the person and call: tap and shout, call for help and the AED, open the airway, check breathing for 5 to 10 seconds. Breathing normally? Yes: recovery position, support the head, roll as one unit, recheck, nothing by mouth. No or gasping: start CPR, 30 compressions and 2 breaths, AED as soon as it arrives."
 source_ids: [fa-tc-tp13008, fa-redcross-mbfa-course, fa-redcross-fa-cpr-2025, regs-a-mpr-2007]
 review_status: needs_expert_review
 ---
@@ -74,6 +78,8 @@ Red Cross says recertification is ==not permitted== under the federal rules, so 
 again. Other approved providers may differ; check with yours.
 
 ## The first moves at any emergency
+
+{{figure:fa-check-call-care}}
 
 Every emergency starts the same way:
 

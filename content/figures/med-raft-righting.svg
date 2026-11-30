@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 494" width="720" height="494" role="img">
+<title>Righting a capsized liferaft</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="494" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="494" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Righting a capsized liferaft</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">An upside-down raft must be righted before anyone boards it.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="204" height="300" rx="12" fill="#ffffff" filter="url(#s)"/>
+<clipPath id="rp0"><rect x="40" y="118" width="204" height="300" rx="12"/></clipPath><g clip-path="url(#rp0)">
+<rect x="40" y="118" width="204" height="300" fill="#f3f9fc"/>
+<rect x="40" y="300" width="204" height="118" fill="url(#sea)"/>
+<path d="M40,300 q17,-8 34,0 t34,0 t34,0 t34,0 t34,0 t34,0" fill="none" stroke="#2c7da0" stroke-width="2"/>
+<rect x="72" y="282" width="140" height="30" rx="15" fill="#f97316" stroke="#9a3412" stroke-width="2"/>
+<path d="M92,282 L182,282" stroke="#1f2933" stroke-width="3"/>
+<g transform="translate(132 278) rotate(0)"><circle cx="0" cy="-30" r="9" fill="#f5d6c4" stroke="#7c4a2d" stroke-width="1.5"/><rect x="-9" y="-21" width="18" height="26" rx="5" fill="#ea580c"/><line x1="-5" y1="5" x2="-7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/><line x1="5" y1="5" x2="7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/></g>
+<line x1="136" y1="262" x2="172" y2="282" stroke="#f5d6c4" stroke-width="4"/>
+</g>
+<text x="56" y="148" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">1  Climb onto the bottom</text>
+<text x="56" y="170" font-size="13" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Grab the righting strap.</text>
+<rect x="258" y="118" width="204" height="300" rx="12" fill="#ffffff" filter="url(#s)"/>
+<clipPath id="rp1"><rect x="258" y="118" width="204" height="300" rx="12"/></clipPath><g clip-path="url(#rp1)">
+<rect x="258" y="118" width="204" height="300" fill="#f3f9fc"/>
+<rect x="258" y="300" width="204" height="118" fill="url(#sea)"/>
+<path d="M258,300 q17,-8 34,0 t34,0 t34,0 t34,0 t34,0 t34,0" fill="none" stroke="#2c7da0" stroke-width="2"/>
+<g transform="rotate(-25 390 300)"><rect x="290" y="282" width="140" height="30" rx="15" fill="#f97316" stroke="#9a3412" stroke-width="2"/></g>
+<g transform="translate(400 266) rotate(-30)"><circle cx="0" cy="-30" r="9" fill="#f5d6c4" stroke="#7c4a2d" stroke-width="1.5"/><rect x="-9" y="-21" width="18" height="26" rx="5" fill="#ea580c"/><line x1="-5" y1="5" x2="-7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/><line x1="5" y1="5" x2="7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/></g>
+<line x1="378" y1="244" x2="330" y2="262" stroke="#1f2933" stroke-width="3"/>
+<path d="M310,230 Q360,190 400,214" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#ah)"/>
+</g>
+<text x="274" y="148" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">2  Lean back and pull</text>
+<text x="274" y="170" font-size="13" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Pull on the strap.</text>
+<rect x="476" y="118" width="204" height="300" rx="12" fill="#ffffff" filter="url(#s)"/>
+<clipPath id="rp2"><rect x="476" y="118" width="204" height="300" rx="12"/></clipPath><g clip-path="url(#rp2)">
+<rect x="476" y="118" width="204" height="300" fill="#f3f9fc"/>
+<rect x="476" y="300" width="204" height="118" fill="url(#sea)"/>
+<path d="M476,300 q17,-8 34,0 t34,0 t34,0 t34,0 t34,0 t34,0" fill="none" stroke="#2c7da0" stroke-width="2"/>
+<g transform="rotate(-80 588 300)"><rect x="518" y="282" width="140" height="30" rx="15" fill="#f97316" stroke="#9a3412" stroke-width="2"/><path d="M538,282 q60,-50 120,0" fill="#fdba74" stroke="#9a3412" stroke-width="2"/></g>
+<g transform="translate(646 300) rotate(-70)"><circle cx="0" cy="-30" r="9" fill="#f5d6c4" stroke="#7c4a2d" stroke-width="1.5"/><rect x="-9" y="-21" width="18" height="26" rx="5" fill="#ea580c"/><line x1="-5" y1="5" x2="-7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/><line x1="5" y1="5" x2="7" y2="26" stroke="#102a43" stroke-width="5" stroke-linecap="round"/></g>
+<line x1="628" y1="250" x2="668" y2="250" stroke="#dc2626" stroke-width="3" marker-end="url(#ahr)"/>
+</g>
+<text x="492" y="148" font-size="14.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">3  Spring back as it flips</text>
+<text x="492" y="170" font-size="13" text-anchor="start" fill="#627d98" font-family="Liberation Sans">So it doesn&#x27;t land on you.</text>
+<text x="360" y="446" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Board by the ladder or ramp, help the others in, close the canopy.</text>
+<text x="360" y="474" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

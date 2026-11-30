@@ -21,6 +21,10 @@ key_facts:
   - "Keep the patient warm and dry, with their documents in an envelope; have a lifejacket ready but do not put it on the patient until the SAR Tech has examined them."
   - "Let the SAR Tech or the lowered line touch the deck before you touch it, to discharge static electricity."
   - "Never attach the hoist hook or any line from the helicopter to the vessel."
+figures:
+  - id: med-heli-hoist
+    caption: "Getting ready for a helicopter hoist"
+    alt: "A top view of a vessel with a hoist area circled at the stern, about 16 m radius, and a note to slow but keep steerageway. A checklist: radio watch on Ch 16, Ch 70 DSC and 2182 kHz; secure loose gear and lower antennas; at night light the deck but never the helicopter; agree hand signals; patient warm and dry with papers, lifejacket not on until the SAR Tech has seen them. Two rules: let the line touch the deck first; never attach it to the vessel."
 source_ids: [med-notmar-d28a, med-sstl-dvs]
 review_status: needs_expert_review
 ---
@@ -48,6 +52,8 @@ you.
 - Keep ==exhaust and funnel gases== away from the hoist area.
 
 ## The hoist area
+
+{{figure:med-heli-hoist}}
 
 - Choose an open deck, ==preferably aft==, clear for about ==16 m (50 feet) around==.
 - ==Secure everything loose==: gear, tarps, awnings, buckets. The rotor wash will blow them about.
