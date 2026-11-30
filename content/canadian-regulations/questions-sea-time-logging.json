@@ -1,0 +1,306 @@
+{
+  "module": "canadian-regulations",
+  "questions": [
+    {
+      "id": "canadian-regulations.sea-time-logging.q01",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "What proves your sea service to the examiner?",
+      "options": [
+        "Your own phone log, printed out",
+        "Signed testimonials, plus discharge books or certificates of discharge",
+        "A letter from your union",
+        "Your income tax slips for the fishing season"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 110(2) asks for discharge books and any certificates of discharge, and testimonials with the required signatures and at least the Schedule 4 or 5 information. A personal log helps you fill those in but is not proof by itself.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q02",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "How long before the first exam must the examiner have your sea service documents?",
+      "options": [
+        "On the day of the exam",
+        "At least 2 weeks before",
+        "At least 3 months before",
+        "Within 30 days after the exam"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 110(2) says the documents go to the examiner at least two weeks before the first examination.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q03",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is NOT an item on a deck testimonial under Schedule 4?",
+      "options": [
+        "The vessel's official number and gross tonnage",
+        "Days underway and the type of watch",
+        "The rated generator capacity",
+        "The signature of the master or authorized representative"
+      ],
+      "correct_index": 2,
+      "explanation": "Rated generator capacity belongs to the engine testimonial (Schedule 5). A deck testimonial shows the vessel's details including official number and GT, days underway and watch length, and the master's signature.",
+      "source_ids": [
+        "seatime-mpr-schedule-4",
+        "seatime-mpr-schedule-5"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q04",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "A trip has 30 days underway on 14-hour watches. How many credited days is it?",
+      "options": [
+        "30",
+        "52.5",
+        "45",
+        "60"
+      ],
+      "correct_index": 2,
+      "explanation": "Hours are prorated only up to 12 in a calendar day, so each 14-hour day counts as 12 hours, which is 1.5 days. 30 × 1.5 = 45.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q05",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "You worked 16-hour days at sea. What do the 4 hours past 12 add to your sea time?",
+      "options": [
+        "Nothing; credit stops at 12 hours a day",
+        "Half a day each",
+        "They carry over to the next calendar day",
+        "They count double on fishing vessels"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 115(2) prorates service to a maximum of 12 hours for that calendar day. Extra hours earn nothing and do not carry over.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q06",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "A log shows 135 credited days. How many months of qualifying service is that?",
+      "options": [
+        "4.5",
+        "4.4",
+        "3.5",
+        "4.0"
+      ],
+      "correct_index": 0,
+      "explanation": "Months are credited days divided by 30 (s. 115(3)): 135 ÷ 30 = 4.5.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q07",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "How is service as a junior officer to the mate in charge of the deck watch credited toward a Master certificate?",
+      "options": [
+        "In full, with no limit",
+        "At two thirds of a day for each day, up to 9 months",
+        "At half a day, up to 6 months",
+        "It does not count at all"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 117 credits it at two thirds of a day for every day of actual sea service, up to a maximum of 9 months, for any Master or Mate certificate.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q08",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "A deckhand walked off a vessel after signing on to serve on her. What happens to the sea service already done on that vessel?",
+      "options": [
+        "It counts in full",
+        "It counts at two thirds",
+        "It is not counted toward any certificate",
+        "It counts only toward a fishing certificate"
+      ],
+      "correct_index": 2,
+      "explanation": "Section 118: service on a vessel the applicant deserted after agreeing to serve on her is not recognized for any certificate or endorsement.",
+      "source_ids": [
+        "seatime-mpr-ss110-118"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q09",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "For Fishing Master 4, how much of the 12 months of deck sea service may be on vessels that are not fishing vessels?",
+      "options": [
+        "None",
+        "Up to 3 months",
+        "All of it, if the vessels are over 6 m",
+        "Up to half, on vessels of 6 m or more"
+      ],
+      "correct_index": 3,
+      "explanation": "Section 142(2) lets up to half of the deck-duty service be on other vessels of 6 m or more. The rest must be on fishing vessels of 6 m or more.",
+      "source_ids": [
+        "seatime-mpr-s142"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q10",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "How does completing an approved training program change the sea time for Master 150 GT, Domestic?",
+      "options": [
+        "24 months becomes 12 months",
+        "It has no effect",
+        "12 months becomes 6 months",
+        "24 months becomes 18 months"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 129 asks for 24 months of deck duties on vessels of 5 GT or more, or 12 months after an approved training program.",
+      "source_ids": [
+        "pw-mpr-ss128-138"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q11",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the sea time for a Bridge Watch Rating without an approved training program?",
+      "options": [
+        "2 months of deck duties",
+        "6 months performing bridge watchkeeping duties",
+        "12 months on any vessel",
+        "1 month of bridge watchkeeping"
+      ],
+      "correct_index": 1,
+      "explanation": "The Bridge Watch Rating needs at least 6 months of sea service performing bridge watchkeeping duties, or at least 2 months after an approved training program in bridge watchkeeping.",
+      "source_ids": [
+        "bw-mpr-sor-2007-115"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "canadian-regulations.sea-time-logging.q12",
+      "lesson_id": "canadian-regulations.sea-time-logging",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svmo",
+        "fishing-master-4"
+      ],
+      "difficulty": "hard",
+      "stem": "An SVMO candidate has 2 months of qualifying service. What must at least 1 month of it be?",
+      "options": [
+        "Deck duties on a fishing vessel",
+        "Workshop time ashore",
+        "Sea service performing engine-room duties on motor vessels",
+        "Bridge watchkeeping"
+      ],
+      "correct_index": 2,
+      "explanation": "Section 151(1) asks for at least two months of qualifying service, of which at least 1 month is sea service as an engineer or rating performing engine-room duties on motor vessels.",
+      "source_ids": [
+        "seatime-mpr-s151"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
