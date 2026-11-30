@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ticket card icon: ticket_icon_bridge_watch. Line drawing, tinted at runtime. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:pathData="M12,14 H17 Q20,14 20,17 V27 Q20,30 17,30 H12 Q9,30 9,27 V17 Q9,14 12,14 Z" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M31,14 H36 Q39,14 39,17 V27 Q39,30 36,30 H31 Q28,30 28,27 V17 Q28,14 31,14 Z" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M8.5,34 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M27.5,34 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M20,22 H28" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M12.5,8 H16.5 Q18,8 18,9.5 V12.5 Q18,14 16.5,14 H12.5 Q11,14 11,12.5 V9.5 Q11,8 12.5,8 Z" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M31.5,8 H35.5 Q37,8 37,9.5 V12.5 Q37,14 35.5,14 H31.5 Q30,14 30,12.5 V9.5 Q30,8 31.5,8 Z" android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>
