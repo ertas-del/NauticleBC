@@ -36,6 +36,12 @@ figures:
   - id: colregs-fog-alterations
     caption: "Rule 19: turns to avoid in fog"
     alt: "Your vessel in the middle of a circle split at the beam. For a radar contact forward of the beam on either side, don't turn to port; the usual answer is a turn to starboard or slowing down, except for a vessel you are overtaking. For a contact abeam or abaft on the starboard side, don't turn to starboard toward her. On the port side, don't turn to port. If you hear a fog signal forward of the beam, slow to steerage way and take all way off if needed."
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
+  - id: colregs-narrow-channel
+    caption: "Narrow channels: keep to starboard, don't impede"
+    alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -50,6 +56,8 @@ The rules apply to ==all vessels== on the sea and connected navigable waters. No
 
 ## Look-out, safe speed, risk of collision
 
+{{figure:colregs-steady-bearing}}
+
 - ==Rule 5 Lookout==: maintain a proper look-out by sight and hearing and by all available means.
 - ==Rule 6 Safe speed==: a speed at which you can take proper and effective action and be stopped within a distance appropriate to the conditions. Factors include visibility, traffic density, manoeuvrability, wind, sea and current, nearby dangers, draught and radar limitations.
 - ==Rule 7 Risk of collision==: use all available means. If the compass bearing of an approaching vessel does not appreciably change, risk exists. Do not rely on scanty information. If in doubt, assume it exists.
@@ -59,6 +67,8 @@ The rules apply to ==all vessels== on the sea and connected navigable waters. No
 Action must be ==positive==, made in ==ample time== and with due regard to good seamanship. Alter course or speed enough to be ==readily apparent== to another vessel observing visually or by radar. Avoid a succession of small changes. If there is room, an alteration of course alone may be the most effective. Keep checking until the other vessel is ==finally past and clear==. You may slow down, stop or reverse to allow more time.
 
 ## Rule 9 Narrow channels
+
+{{figure:colregs-narrow-channel}}
 
 Keep ==as near to the outer limit of the channel on your starboard side== as is safe. ==Vessels under 20 m, sailing vessels and fishing vessels must not impede== a vessel that can only navigate safely within the channel. Don't cross a channel if it impedes a vessel that can only navigate inside it. Overtaking in a channel needs the signals in Rule 34. Sound ==one prolonged blast== approaching a bend. Avoid anchoring in a narrow channel.
 

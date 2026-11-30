@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700" role="img">
+<title>Narrow channels (Rule 9)</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="700" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="700" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Narrow channels (Rule 9)</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Keep to your starboard side. Don&#x27;t impede a vessel that can only use the channel.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="390" rx="12" fill="#efe3c6" filter="url(#s)"/>
+<path d="M190,508 L190,300 Q190,200 290,170 L680,170 L680,330 L380,330 Q350,340 350,380 L350,508 Z" fill="#bfe3f0"/>
+<path d="M270,508 L270,300 Q270,250 330,250 L680,250" fill="none" stroke="#7aa6bf" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="660" y="160" font-size="1" text-anchor="start" fill="#1f2933" font-family="Liberation Sans"></text>
+<g transform="translate(318 440) rotate(0) scale(0.9)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#ffffff" stroke="#102a43" stroke-width="2.5"/></g>
+<line x1="318" y1="400" x2="318" y2="372" stroke="#102a43" stroke-width="2.5" marker-end="url(#ahn)"/>
+<g transform="translate(228 400) rotate(180) scale(0.9)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#ffffff" stroke="#102a43" stroke-width="2.5"/></g>
+<line x1="228" y1="438" x2="228" y2="466" stroke="#102a43" stroke-width="2.5" marker-end="url(#ahn)"/>
+<text x="368" y="470" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Each keeps to her</text>
+<text x="368" y="488" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">starboard side</text>
+<g transform="translate(480 290) rotate(90) scale(1.0)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#e0e7ff" stroke="#3730a3" stroke-width="2.5"/></g>
+<text x="480" y="350" font-size="13" text-anchor="middle" fill="#3730a3" font-weight="bold" font-family="Liberation Sans">Can only use the channel</text>
+<g transform="translate(600 194) rotate(-90) scale(0.45)"><path d="M0,-34 C12,-22 13,-4 11,24 L-11,24 C-13,-4 -12,-22 0,-34 z" fill="#ffffff" stroke="#102a43" stroke-width="2.5"/></g>
+<text x="560" y="200" font-size="12.5" text-anchor="end" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Under 20 m</text>
+<path d="M232,236 q-14,-8 -20,-20 M224,248 q-24,-12 -32,-32" fill="none" stroke="#d97706" stroke-width="2.5"/>
+<text x="60" y="204" font-size="13.5" text-anchor="start" fill="#b45309" font-weight="bold" font-family="Liberation Sans">Bend: sound the</text>
+<text x="60" y="222" font-size="13.5" text-anchor="start" fill="#b45309" font-weight="bold" font-family="Liberation Sans">bend signal and</text>
+<text x="60" y="240" font-size="13.5" text-anchor="start" fill="#b45309" font-weight="bold" font-family="Liberation Sans">take extra care</text>
+<text x="60" y="470" font-size="13" text-anchor="start" fill="#7c5f28" font-weight="bold" font-family="Liberation Sans">Bank</text>
+<text x="660" y="470" font-size="13" text-anchor="end" fill="#7c5f28" font-weight="bold" font-family="Liberation Sans">Bank</text>
+<rect x="40" y="524" width="640" height="140" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="554" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Under 20 m, or sailing</text>
+<text x="240" y="554" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Don&#x27;t impede a vessel that can only use the channel.</text>
+<text x="60" y="582" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Fishing</text>
+<text x="240" y="582" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Don&#x27;t impede any vessel navigating in the channel.</text>
+<text x="60" y="610" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Crossing</text>
+<text x="240" y="610" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Don&#x27;t cross if it impedes a vessel limited to the channel.</text>
+<text x="60" y="638" font-size="14.5" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Overtaking</text>
+<text x="240" y="638" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Signal first. You still keep clear (Rule 13).</text>
+<text x="360" y="686" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

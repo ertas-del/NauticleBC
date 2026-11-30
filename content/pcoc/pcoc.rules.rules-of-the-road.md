@@ -38,6 +38,12 @@ figures:
   - id: svop-sound-signals
     caption: "Sound signals"
     alt: "Sound signal chart. A short blast is about 1 second and a prolonged blast 4 to 6 seconds. One short: altering course to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: I doubt your intentions. One prolonged: nearing a bend. In restricted visibility, one prolonged every 2 minutes for a power-driven boat making way, two prolonged when stopped."
+  - id: colregs-steady-bearing
+    caption: "Steady bearing: collision course or passing clear"
+    alt: "Two plan views with your vessel heading 090 and a target coming down from the north-east, at three times. Left: the compass bearing is 056 each time while the range closes, so the two meet: collision course. Right: the bearings are 006, 330 and 291, so she crosses astern. Below: use the compass bearing, not the relative one. Risk can exist even when the bearing changes, with a very large vessel, a tug and tow, or at close range."
+  - id: colregs-narrow-channel
+    caption: "Narrow channels: keep to starboard, don't impede"
+    alt: "A channel with a bend, seen from above. A vessel going up keeps to the right edge and one coming down keeps to the left: each to her own starboard side. A deep-draught ship in the bend can only use the channel. A small vessel under 20 m keeps out of her way. At the bend, sound the bend signal and take extra care. Below: under 20 m or sailing, fishing, crossing and overtaking duties."
 source_ids: [pcoc-b-crc1416-web, pcoc-b-tp511-2026, pcoc-b-svr-2010-part2, lights-crc1416-xml, pcoc-b-vorr-2008]
 review_status: needs_expert_review
 ---
@@ -55,6 +61,8 @@ Keep a ==proper lookout== at all times. Use your eyes and your ears, and any oth
 Always go at a ==safe speed==: a speed at which you can stop or turn in time. There is no single number. It depends on how far you can see, how much traffic there is, how fast your boat stops and turns, wind, waves and current, and nearby dangers. At night, bright shore lights can hide other boats. In fog, rain, smoke or darkness, ==slow is the only safe speed==. You are ==responsible for your wake== and any harm it causes. On BC lakes and rivers, the limit within ==30 m of shore== is ==10 km/h==, with some exceptions, such as towing a skier straight out from shore.
 
 ## Is there a risk of collision?
+
+{{figure:colregs-steady-bearing}}
 
 Watch the other boat against a fixed point on your boat, or take a compass bearing. If the ==bearing does not change== while the boat gets closer, you are on a collision course. If you are not sure, assume there is a risk. Act ==early== and make your change ==big enough to be seen==. Slowing down or stopping is also good action.
 
@@ -90,6 +98,8 @@ Between two sailboats, if the wind is on different sides, the boat with the ==wi
 The rules give canoes, kayaks and paddleboards no special place in this list. They are low and hard to see. A powerboat should slow down and give them room. Paddlers should wear bright colours and never assume they are seen.
 
 ## Narrow channels and large vessels
+
+{{figure:colregs-narrow-channel}}
 
 In a ==narrow channel==, keep to the ==starboard side==. A boat ==under 20 m==, or any sailboat, ==must not impede== a vessel that can only navigate safely inside the channel. Ferries, ships and tugs need a long way to stop. Never cross ahead of them, and ==never pass between a tug and its tow==. In Canada, a boat crossing a river keeps out of the way of a power-driven vessel going up or down it. In a narrow channel with a current, when two power-driven boats meet, the one going against the current keeps out of the way and waits.
 

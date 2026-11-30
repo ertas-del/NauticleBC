@@ -16,6 +16,10 @@ key_facts:
   - "TPC (tonnes per centimetre immersion) is the weight needed to sink the vessel one centimetre. Sinkage in cm = weight added \u00f7 TPC."
   - "Maximum fish load = load displacement \u2212 lightship \u2212 fuel \u2212 water \u2212 crew, stores and gear."
   - "A curve of statical stability plots GZ against heel angle. Its initial slope shows GM, and its peak shows maximum GZ and the angle at which it occurs."
+figures:
+  - id: stab-gz-curve
+    caption: "Reading a GZ curve"
+    alt: "A curve of GZ in metres against heel angle. The initial slope, extended to 57.3 degrees, shows GM 0.63 m. Maximum GZ is 0.26 m at about 38 degrees. Dotted lines mark deck edge immersion at about 22 degrees and downflooding at 50. GZ falls to zero at 75 degrees, the angle of vanishing stability; the span from upright to there is the range of stability. The shaded area under the curve to 30 degrees is dynamic stability. Righting moment is GZ times displacement."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -69,6 +73,8 @@ Then check the stability for that loading condition.
 Use the booklet's conditions to check adequate stability. If your loading ==matches or is safer== than a listed condition, you may rely on it. If not, you must ==recalculate== or ==change the loading==: reduce catch, lower weights, move fuel, or fill slack tanks. ==Recognise when your vessel does not meet the pre-calculated conditions== and fix it before sailing.
 
 ## Reading the curve
+
+{{figure:stab-gz-curve}}
 
 - ==Initial slope== = GM.
 - ==Maximum GZ== and the ==angle== at which it occurs.
