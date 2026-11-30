@@ -1,0 +1,86 @@
+{
+  "id": "mock.med-dvs-practice-1",
+  "title": "MED Domestic Vessel Safety practice test",
+  "ticket": "med-dvs",
+  "question_count": 44,
+  "time_limit_minutes": 60,
+  "pass_mark_percent": 70,
+  "blueprint": [
+    {
+      "module": "bridge-watch",
+      "count": 10
+    },
+    {
+      "module": "canadian-regulations",
+      "count": 2
+    },
+    {
+      "module": "first-aid",
+      "count": 2
+    },
+    {
+      "module": "machinery",
+      "count": 6
+    },
+    {
+      "module": "med-dvs",
+      "count": 12
+    },
+    {
+      "module": "seamanship",
+      "count": 12
+    }
+  ],
+  "question_ids": [
+    "bridge-watch.distress-recognition.q05",
+    "bridge-watch.distress-recognition.q08",
+    "bridge-watch.emergency-alarms-and-muster.q09",
+    "bridge-watch.emergency-alarms-and-muster.q07",
+    "bridge-watch.man-overboard.q02",
+    "bridge-watch.man-overboard.q05",
+    "bridge-watch.pyrotechnics-epirb-sart.q08",
+    "bridge-watch.pyrotechnics-epirb-sart.q09",
+    "bridge-watch.survival-craft-and-rescue-boats.q05",
+    "bridge-watch.survival-craft-and-rescue-boats.q09",
+    "canadian-regulations.crew-training-and-first-aid.q02",
+    "canadian-regulations.crew-training-and-first-aid.q10",
+    "first-aid.cold-water-and-hypothermia.q04",
+    "first-aid.cold-water-and-hypothermia.q05",
+    "machinery.safety.fire-and-watertight-equipment.q06",
+    "machinery.safety.fire-and-watertight-equipment.q02",
+    "machinery.safety.fire-hazards-and-storage.q07",
+    "machinery.safety.fire-hazards-and-storage.q09",
+    "machinery.safety.lifesaving-and-abandoning-vessel.q04",
+    "machinery.safety.lifesaving-and-abandoning-vessel.q03",
+    "med-dvs.dvs-course-overview.q01",
+    "med-dvs.dvs-course-overview.q08",
+    "med-dvs.dvs-course-overview.q02",
+    "med-dvs.dvs-course-overview.q06",
+    "med-dvs.helicopter-rescue.q02",
+    "med-dvs.helicopter-rescue.q01",
+    "med-dvs.helicopter-rescue.q04",
+    "med-dvs.helicopter-rescue.q06",
+    "med-dvs.survival-in-the-water-and-liferafts.q07",
+    "med-dvs.survival-in-the-water-and-liferafts.q08",
+    "med-dvs.survival-in-the-water-and-liferafts.q05",
+    "med-dvs.survival-in-the-water-and-liferafts.q09",
+    "seamanship.abandon-ship-cold-water.q07",
+    "seamanship.abandon-ship-cold-water.q01",
+    "seamanship.drills-and-emergency-procedures.q10",
+    "seamanship.drills-and-emergency-procedures.q04",
+    "seamanship.fire-response.q01",
+    "seamanship.fire-response.q02",
+    "seamanship.flooding-and-damage-control.q01",
+    "seamanship.flooding-and-damage-control.q07",
+    "seamanship.man-overboard-recovery.q03",
+    "seamanship.man-overboard-recovery.q10",
+    "seamanship.passenger-safety-management.q13",
+    "seamanship.passenger-safety-management.q11"
+  ],
+  "notes": "Practice format, not the course test. The DVS course is assessed by the recognized institution, mostly through practical exercises in the pool and on the fire ground; we have not seen its written test, so the question count, time limit and 70 per cent pass mark are our own assumptions. Questions are drawn from the MED DVS lessons and from the seamanship, bridge watch, machinery, regulations and first aid lessons tagged for MED DVS: 4 from each MED DVS lesson and 2 from each tagged lesson. They are original practice items, not Transport Canada or school test questions. Study aid, not a navigation aid.",
+  "source_ids": [
+    "med-tc-tp4957-2025",
+    "med-sstl-dvs"
+  ],
+  "review_status": "needs_expert_review"
+}

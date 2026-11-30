@@ -2,7 +2,7 @@
 id: seamanship.passenger-safety-management
 title: "Managing passengers"
 module: seamanship
-tickets: [master-limited-60gt, master-150gt-domestic]
+tickets: [master-limited-60gt, master-150gt-domestic, med-dvs]
 order: 310
 summary: "The master's control of passengers: the safety briefing and lifejacket demonstration, numbers and the persons-on-board report, authority over passengers and boarding, children, and passenger movement and stability."
 objectives:

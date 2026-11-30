@@ -5,7 +5,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q01",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "In 1-10-1, what does the first 1 stand for?",
@@ -26,7 +27,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q02",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "In 1-10-1, roughly how long does a person in cold water have before hypothermia makes them unconscious?",
@@ -47,7 +49,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q03",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "A crew member is in the water close alongside. What is the right order of rescue for an untrained person?",
@@ -68,7 +71,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q04",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Which signs fit mild hypothermia?",
@@ -89,7 +93,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q05",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "A rescued person has stopped shivering but has not been warmed. What does this suggest?",
@@ -111,7 +116,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q06",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Where should you apply heat to a hypothermic casualty?",
@@ -132,7 +138,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q07",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Who may be given a high-calorie drink?",
@@ -153,7 +160,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q08",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "After rescue, a person with mild hypothermia wants to walk to the cabin. What does the Red Cross advise?",
@@ -174,7 +182,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q09",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "A severely hypothermic person is unresponsive. How long do you check breathing for?",
@@ -195,7 +204,8 @@
       "id": "first-aid.cold-water-and-hypothermia.q10",
       "lesson_id": "first-aid.cold-water-and-hypothermia",
       "tickets": [
-        "marine-basic-first-aid"
+        "marine-basic-first-aid",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Which of these should you NOT do for a hypothermic casualty?",

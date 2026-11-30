@@ -1,0 +1,194 @@
+{
+  "module": "med-dvs",
+  "questions": [
+    {
+      "id": "med-dvs.helicopter-rescue.q01",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "Which radio channels do you watch during a helicopter evacuation, unless told otherwise?",
+      "options": [
+        "Channel 13 only",
+        "Channel 16, Channel 70 DSC and 2182 kHz",
+        "Channel 21B and 83B",
+        "Channel 68"
+      ],
+      "correct_index": 1,
+      "explanation": "Keep a continuous guard on Channel 16, Channel 70 DSC and 2182 kHz, or the agreed frequency.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q02",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "What should the vessel do with its speed during a hoist?",
+      "options": [
+        "Stop the engines completely",
+        "Go full ahead",
+        "Reduce speed but keep steerageway",
+        "Circle at speed"
+      ],
+      "correct_index": 2,
+      "explanation": "Reduce speed to ease the motion while keeping steerageway.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q03",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "Where is the preferred hoist area, and about how large?",
+      "options": [
+        "Aft, with about a 16 m radius clear",
+        "On the bow, 3 m across",
+        "On top of the wheelhouse",
+        "Anywhere, size does not matter"
+      ],
+      "correct_index": 0,
+      "explanation": "Choose a hoist area, preferably aft, with about a 16 m (50 ft) radius.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q04",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "At night, what must you never do with lights?",
+      "options": [
+        "Light the deck",
+        "Light obstructions",
+        "Point a searchlight up before the helicopter arrives",
+        "Shine a light at the helicopter"
+      ],
+      "correct_index": 3,
+      "explanation": "Shining lights at the helicopter blinds the pilot.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q05",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "Why use hand signals on deck during a hoist?",
+      "options": [
+        "Radios are banned",
+        "Deck noise makes talking almost impossible",
+        "It is faster to write",
+        "Signals are a legal requirement for all crew"
+      ],
+      "correct_index": 1,
+      "explanation": "Noise from the helicopter makes voice communication on deck nearly impossible.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q06",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "When should a lifejacket be put on the patient?",
+      "options": [
+        "Before the helicopter arrives",
+        "Never",
+        "Only after the SAR Tech has examined them",
+        "As soon as the patient is on deck"
+      ],
+      "correct_index": 2,
+      "explanation": "Have a lifejacket ready but do not put it on the patient until the SAR Tech has examined them.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q07",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "hard",
+      "stem": "Why must the SAR Tech or line touch the deck before you touch it?",
+      "options": [
+        "To discharge static electricity",
+        "To check the line is long enough",
+        "To mark the hoist area",
+        "To test the winch"
+      ],
+      "correct_index": 0,
+      "explanation": "Letting the line or SAR Tech touch the deck first discharges static and avoids a shock.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q08",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "What must you never do with the hoist hook or a line from the helicopter?",
+      "options": [
+        "Tend it by hand",
+        "Watch it",
+        "Wait for it to touch the deck",
+        "Attach it to the vessel"
+      ],
+      "correct_index": 3,
+      "explanation": "Never attach the hook or any line lowered from the helicopter to your vessel.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.helicopter-rescue.q09",
+      "lesson_id": "med-dvs.helicopter-rescue",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "What should go with the patient in an envelope?",
+      "options": [
+        "Their documents and medical record",
+        "Their fishing gear",
+        "The vessel's log book",
+        "Cash for the flight"
+      ],
+      "correct_index": 0,
+      "explanation": "Have documents such as ID, health insurance card and medical record ready in an envelope.",
+      "source_ids": [
+        "med-notmar-d28a"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

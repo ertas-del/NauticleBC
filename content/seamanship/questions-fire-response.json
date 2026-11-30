@@ -8,7 +8,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "What are the priorities at a fire on a vessel, in order?",
@@ -32,7 +33,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "easy",
       "stem": "Underway, someone sights a fire. Which action matches the Transport Canada procedure for the rest of the crew?",
@@ -56,7 +58,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "Which of these is a reason NOT to fight a fire with portable extinguishers?",
@@ -80,7 +83,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "What does PASS stand for when using a portable extinguisher?",
@@ -104,7 +108,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "A crew member has put out the flames on a cabin electrical fire with an extinguisher and wants to follow up with the hose to cool the wiring. What is the right call?",
@@ -128,7 +133,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "A fire starts in the engine space of a vessel underway. Which pair of actions does TP 14070 give for the master and crew?",
@@ -153,7 +159,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "Which set of portable extinguishers is required for a passenger-carrying vessel that is 14 m long, under SVR s. 414?",
@@ -177,7 +184,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "An engine space has a gross enclosed volume of 8 cubic metres. A CO2 extinguisher is to be used for direct discharge. What is the minimum CO2, and how quickly must it discharge?",
@@ -201,7 +209,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "A 5 m passenger-carrying vessel has an enclosed engine space and no fixed fire system. What does s. 415 require?",
@@ -225,7 +234,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "A 9 m non-pleasure vessel has an enclosed engine space. Which statement matches SVR ss. 740 and 741?",
@@ -249,7 +259,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "medium",
       "stem": "A fire occurs on a commercial tug. Which statement about reporting is correct?",
@@ -273,7 +284,8 @@
         "bridge-watch-rating",
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "med-dvs"
       ],
       "difficulty": "hard",
       "stem": "A skipper has two crew trapped forward behind a fire, and the engine-space fire is spreading. Which decision best matches the priorities and the master's role?",

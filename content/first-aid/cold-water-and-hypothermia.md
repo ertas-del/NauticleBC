@@ -2,7 +2,7 @@
 id: first-aid.cold-water-and-hypothermia
 title: "Cold water, hypothermia and the person pulled from the sea"
 module: first-aid
-tickets: [marine-basic-first-aid]
+tickets: [marine-basic-first-aid, med-dvs]
 order: 55
 summary: "What cold water does to the body in the first minute, the first ten minutes and the first hour, how to rescue without going in, how to recognize mild, moderate and severe hypothermia, and how to care for each."
 objectives:

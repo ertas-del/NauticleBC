@@ -1,0 +1,217 @@
+{
+  "module": "med-dvs",
+  "questions": [
+    {
+      "id": "med-dvs.dvs-course-overview.q01",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "Which old MED courses did Domestic Vessel Safety (DVS) replace?",
+      "options": [
+        "MED B1 and B2",
+        "MED A1 and A2",
+        "MED A3 only",
+        "STCW Basic Safety"
+      ],
+      "correct_index": 1,
+      "explanation": "DVS replaced the old MED A1 and A2 courses.",
+      "source_ids": [
+        "med-sstl-dvs",
+        "med-bcit-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q02",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "Which Transport Canada publication sets the standard for MED courses?",
+      "options": [
+        "TP 4957",
+        "TP 13008",
+        "TP 511",
+        "TP 10038"
+      ],
+      "correct_index": 0,
+      "explanation": "TP 4957, Marine Emergency Duties Training Courses; its 3rd edition came out in September 2025.",
+      "source_ids": [
+        "med-tc-tp4957-2025",
+        "med-sstl-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q03",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "What must every crew member receive before starting any duty on board?",
+      "options": [
+        "A Master's certificate",
+        "A radio certificate",
+        "On-board familiarization and safety training",
+        "A first aid certificate"
+      ],
+      "correct_index": 2,
+      "explanation": "MPR s. 205(1): familiarization and safety training before performing any duty.",
+      "source_ids": [
+        "regs-a-mpr-2007"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q04",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "On the vessels in the MPR s. 205(3) table, by when must crew needed for safe manning get their MED certificate?",
+      "options": [
+        "Before their first day",
+        "Within 5 years",
+        "Before applying for a Master's ticket",
+        "Before they have 6 months of sea service"
+      ],
+      "correct_index": 3,
+      "explanation": "They must obtain it before acquiring a total of 6 months of sea service.",
+      "source_ids": [
+        "regs-a-mpr-2007"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q05",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "Which online course must DVS students also complete under Ship Safety Bulletin 01/2026?",
+      "options": [
+        "CCOHS fatigue management at sea",
+        "WHMIS",
+        "Pleasure Craft Operator Card",
+        "ROC-M"
+      ],
+      "correct_index": 0,
+      "explanation": "SSB 01/2026 requires the free CCOHS fatigue management e-course for DVS, STCW Basic Safety, SDV-BS and other listed MED courses.",
+      "source_ids": [
+        "med-tc-ssb-01-2026"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q06",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "hard",
+      "stem": "You finish DVS but have not yet done the fatigue management e-course. What happens?",
+      "options": [
+        "You fail DVS",
+        "The MED certificate is not issued until the school has your fatigue course certificate",
+        "Nothing; it is optional",
+        "You must repeat DVS"
+      ],
+      "correct_index": 1,
+      "explanation": "The revised bulletin lets you do the e-course after MED training, but the certificate must reach the recognized institution before the MED certificate is issued.",
+      "source_ids": [
+        "med-tc-ssb-01-2026"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q07",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "What was SDV-BS formerly called?",
+      "options": [
+        "MED A1",
+        "MED B2",
+        "MED A3",
+        "STCW Basic Safety"
+      ],
+      "correct_index": 2,
+      "explanation": "Small (Non-Pleasure) Domestic Vessel Basic Safety, SDV-BS, used to be MED A3.",
+      "source_ids": [
+        "med-saferoceans-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q08",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "Which of these is a practical exercise on the DVS course?",
+      "options": [
+        "Steering by radar",
+        "Righting an upside-down liferaft",
+        "Taking a noon sight",
+        "Splicing wire"
+      ],
+      "correct_index": 1,
+      "explanation": "The practical part includes launching, boarding and righting a liferaft, among other exercises.",
+      "source_ids": [
+        "med-sstl-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q09",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "easy",
+      "stem": "Which of these is part of the DVS fire training?",
+      "options": [
+        "Putting out a live fire with a portable extinguisher",
+        "Designing a fixed CO2 system",
+        "Inspecting a boiler",
+        "Rewiring a panel"
+      ],
+      "correct_index": 0,
+      "explanation": "Students select and use a portable extinguisher on a live fire and use a small-bore hose for boundary cooling.",
+      "source_ids": [
+        "med-sstl-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "med-dvs.dvs-course-overview.q10",
+      "lesson_id": "med-dvs.dvs-course-overview",
+      "tickets": [
+        "med-dvs"
+      ],
+      "difficulty": "medium",
+      "stem": "Which DVS learning outcome deals with people who are not crew?",
+      "options": [
+        "Splicing",
+        "Chartwork",
+        "Engine overhaul",
+        "Controlling and assisting passengers in an emergency"
+      ],
+      "correct_index": 3,
+      "explanation": "BCIT lists controlling and assisting passengers and helping with passenger drills as an outcome.",
+      "source_ids": [
+        "med-bcit-dvs"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

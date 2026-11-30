@@ -2,7 +2,7 @@
 id: machinery.safety.fire-hazards-and-storage
 title: "Fire hazards in the engine room and safe storage of flammables"
 module: machinery
-tickets: [svmo]
+tickets: [svmo, med-dvs]
 order: 400
 summary: The fire triangle and fire classes, the usual ignition sources and fuels in an engine room, why gasoline vapour, oily rags and battery gas are dangerous, and how to store fuel, oils, paints and gas cylinders safely.
 objectives:
