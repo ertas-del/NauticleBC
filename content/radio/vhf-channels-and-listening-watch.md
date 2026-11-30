@@ -22,6 +22,10 @@ key_facts:
   - "The master and the person in charge of the deck watch must ensure the radiotelephone procedures in Division 3 are met (s. 242); anyone keeping the watch who is not the person in charge of the deck watch must pass on information affecting safe navigation without delay (s. 250(2))."
   - "Victoria MCTS (call sign VAK) and Prince Rupert MCTS (call sign VAJ) cover the BC coast; both operate 24 hours and in English only."
   - "A vessel with VHF, MF, MF/HF, NAVTEX or similar equipment must keep a continuous watch on the frequencies for maritime safety information appropriate to the time, position and equipment (s. 248)."
+figures:
+  - id: radio-vhf-watch
+    caption: "The VHF listening watch: when and which channel"
+    alt: "Top: open water, watch Channel 16; inside a VTS traffic zone, watch the sector's VTS channel; back to 16 on leaving. Middle: a timeline. The watch starts 15 minutes before the vessel is underway and may end only when she is secured and not a hazard to others. Bottom: Channel 70 for DSC alerts, 21B for the continuous broadcast; a turned-down set is not a watch. Victoria MCTS is VAK and Prince Rupert MCTS is VAJ."
 source_ids: [rmet-nsr-2020-xml, rmet-mpr-xml, rmet-ramn-part2-2024, rmet-ramn-general]
 review_status: needs_expert_review
 ---
@@ -44,6 +48,8 @@ NSR 2020 s. 252(1): a vessel that must carry a VHF under s. 204 keeps a ==contin
 If an anchored vessel might be a hazard, say in a narrow channel or close to a ferry track, the watch carries on. The MPR (s. 254) makes it the master's job to ensure it, in the master's opinion. This is a judgement the master must be ready to explain.
 
 ## Which channel
+
+{{figure:radio-vhf-watch}}
 
 The channel is in Schedule 4 of the NSR 2020. For a vessel in waters under Canadian jurisdiction, other than the Great Lakes:
 

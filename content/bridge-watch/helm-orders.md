@@ -22,6 +22,10 @@ key_facts:
   - "Finished with wheel: no more steering. Report if she does not answer the wheel: tell the officer at once."
   - Standard wheel orders use port and starboard, never left and right.
   - The master records the working language for navigation safety; English is used between a pilot and the bridge watchkeepers unless everyone shares another language.
+figures:
+  - id: bw-helm-orders
+    caption: "Helm orders: order, repeat, do it, report"
+    alt: "A loop of four steps: the OOW orders \"Port ten\", the helmsman repeats \"Port ten, sir\", puts 10 degrees of port rudder on, and reports \"Wheel is port ten\". The OOW listens and corrects at once. Beside it, a rudder fan under a ship: port to the left in red, starboard to the right in green, steps of 5 to 25 degrees, hard over often 35, midships straight aft. Below, five phrases: midships, ease to ten, meet her, steady, steady as she goes."
 source_ids: [bw-smcp-wheel-orders-copy, bw-imo-smcp-a918, bw-tp10936-ed2-html, bw-nsr-2020-sor-2020-216, bw-navedtra-14067-seaman, bw-stcw-table-a-ii-4]
 review_status: needs_expert_review
 ---
@@ -46,6 +50,8 @@ never met. A misheard "port" for "starboard" can put a ship aground. A repeat-ba
 seconds.
 
 ## The standard wheel orders
+
+{{figure:bw-helm-orders}}
 
 The SMCP list is short. Learn each phrase and its meaning.
 

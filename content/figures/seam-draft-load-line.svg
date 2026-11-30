@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 664" width="720" height="664" role="img">
+<title>Draft marks and the load line</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="664" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="664" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Draft marks and the load line</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Read the draft at the bottom of each figure. Never submerge the load line.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="300" height="420" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="148" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Metric draft marks</text>
+<text x="60" y="168" font-size="13" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Figures 10 cm high, 20 cm apart</text>
+<path d="M90,190 L250,190 L250,520 L160,520 Q110,450 90,190 Z" fill="#7f1d1d" opacity="0.18"/>
+<path d="M90,190 Q110,450 160,520" fill="none" stroke="#7f1d1d" stroke-width="3"/>
+<text x="190" y="500.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4M</text>
+<text x="190" y="500.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">4M</text>
+<text x="190" y="448.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="190" y="448.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">2</text>
+<text x="190" y="396.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4</text>
+<text x="190" y="396.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">4</text>
+<text x="190" y="344.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">6</text>
+<text x="190" y="344.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">6</text>
+<text x="190" y="292.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">8</text>
+<text x="190" y="292.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">8</text>
+<text x="190" y="240.0" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">5M</text>
+<text x="190" y="240.0" font-size="26" text-anchor="middle" fill="none" stroke="#111827" stroke-width="1.2" font-family="Liberation Sans" font-weight="bold">5M</text>
+<rect x="40" y="448.0" width="300" height="90.0" fill="#38bdf8" opacity="0.35"/>
+<line x1="40" y1="448.0" x2="340" y2="448.0" stroke="#0369a1" stroke-width="2.5"/>
+<text x="236" y="442.0" font-size="15" text-anchor="start" fill="#0369a1" font-weight="bold" font-family="Liberation Sans">4.20 m</text>
+<text x="236" y="426.0" font-size="12.5" text-anchor="start" fill="#627d98" font-family="Liberation Sans">4.30 m</text>
+<line x1="218" y1="422.0" x2="232" y2="422.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<rect x="356" y="118" width="324" height="420" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="376" y="148" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Load line marks</text>
+<text x="376" y="168" font-size="13" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Amidships, both sides</text>
+<line x1="376" y1="200" x2="664" y2="200" stroke="#334e68" stroke-width="5"/>
+<text x="376" y="194" font-size="12.5" text-anchor="start" fill="#627d98" font-weight="bold" font-family="Liberation Sans">Deck line</text>
+<circle cx="450" cy="330" r="34" fill="none" stroke="#102a43" stroke-width="4"/>
+<line x1="398" y1="330" x2="502" y2="330" stroke="#102a43" stroke-width="4"/>
+<text x="428" y="288" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">L</text>
+<text x="472" y="288" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">R</text>
+<line x1="560" y1="272" x2="560" y2="370" stroke="#102a43" stroke-width="3"/>
+<line x1="530" y1="272.4" x2="560" y2="272.4" stroke="#102a43" stroke-width="3"/>
+<text x="526" y="277.4" font-size="13.5" text-anchor="end" fill="#2563eb" font-weight="bold" font-family="Liberation Sans">TF</text>
+<line x1="530" y1="294.8" x2="560" y2="294.8" stroke="#102a43" stroke-width="3"/>
+<text x="526" y="299.8" font-size="13.5" text-anchor="end" fill="#2563eb" font-weight="bold" font-family="Liberation Sans">F</text>
+<line x1="560" y1="310.8" x2="590" y2="310.8" stroke="#102a43" stroke-width="3"/>
+<text x="596" y="315.8" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">T</text>
+<line x1="560" y1="330.0" x2="590" y2="330.0" stroke="#102a43" stroke-width="3"/>
+<text x="596" y="335.0" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">S</text>
+<line x1="560" y1="349.2" x2="590" y2="349.2" stroke="#102a43" stroke-width="3"/>
+<text x="596" y="354.2" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">W</text>
+<line x1="560" y1="368.4" x2="590" y2="368.4" stroke="#102a43" stroke-width="3"/>
+<text x="596" y="373.4" font-size="13.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">WNA</text>
+<text x="376" y="430" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Disc and line: the summer mark.</text>
+<text x="376" y="452" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Fresh water marks sit higher:</text>
+<text x="376" y="472" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">she floats deeper in fresh water.</text>
+<text x="376" y="496" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Letters beside the disc: who</text>
+<text x="376" y="516" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">assigned the marks.</text>
+<rect x="40" y="554" width="640" height="84" rx="12" fill="#fdf0ee" stroke="#f2c5bf" stroke-width="2"/>
+<text x="60" y="582" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Mean draft = (forward + aft) ÷ 2.  Trim = aft − forward.</text>
+<text x="60" y="608" font-size="14.5" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Submerging the load line: fine up to $500,000 for each centimetre.</text>
+<text x="360" y="658" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Use the ship&#x27;s own marks and certificates.</text>
+</svg>

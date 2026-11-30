@@ -21,6 +21,9 @@ figures:
   - id: svop-mayday-card
     caption: "Mayday card: what to say"
     alt: "A numbered card to read aloud on VHF channel 16, after pressing the DSC distress button if fitted: Mayday three times, this is the boat's name three times and call sign, Mayday and the boat's name, position, what is wrong, help needed, number of people on board, other useful information, then over, and listen."
+  - id: radio-vhf-watch
+    caption: "The VHF listening watch: when and which channel"
+    alt: "Top: open water, watch Channel 16; inside a VTS traffic zone, watch the sector's VTS channel; back to 16 on leaving. Middle: a timeline. The watch starts 15 minutes before the vessel is underway and may end only when she is secured and not a hazard to others. Bottom: Channel 70 for DSC alerts, 21B for the continuous broadcast; a turned-down set is not a watch. Victoria MCTS is VAK and Prince Rupert MCTS is VAJ."
 source_ids: [tp14692, tc-svop, bw-ccg-ramn-2026-general]
 review_status: needs_expert_review
 ---
@@ -39,6 +42,8 @@ Help is available, but it needs to be asked for in the right way. Know who to ca
 - ==Other vessels== nearby, including commercial vessels and other boaters.
 
 ## VHF channels
+
+{{figure:radio-vhf-watch}}
 
 - ==Channel 16== (156.8 MHz): distress, safety and calling. Keep a listening watch.
 - ==Channel 70==: digital selective calling (DSC) distress alerts.

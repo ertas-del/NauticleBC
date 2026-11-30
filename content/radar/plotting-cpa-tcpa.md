@@ -23,6 +23,10 @@ key_facts:
   - A target whose compass bearing stays almost steady while the range falls is on, or near, a collision course; risk of collision is deemed to exist if the bearing does not appreciably change.
   - The plot assumes both vessels hold course and speed, and any alteration by either vessel makes it invalid.
   - A fixed object plots a line parallel to own ship's course, running back past the centre, because only own ship is moving.
+figures:
+  - id: radar-cpa-plot
+    caption: "A six-minute radar plot: CPA and TCPA"
+    alt: "A head-up relative radar display with rings at 2, 4 and 6 nm and own ship at the centre. A target plotted at R, 6.0 nm bearing 045 relative, and six minutes later at M, 4.8 nm bearing 043. The line R to M, extended, is the DRM. Its closest point to the centre is the CPA, 0.83 nm on the port bow. RM is 1.21 nm, so relative speed is 12.1 knots, and TCPA is 23 minutes. The bearing moved only 2 degrees."
 source_ids: [renav-oceannavigator-rapid-plotting, renav-crc1416-xml, renav-timezero-arpa-target]
 review_status: needs_expert_review
 ---
@@ -41,6 +45,8 @@ what a radar plot gives you, and it is what Rule 7(b) means by ==radar plotting 
 sighting is scanty.
 
 ## The six-minute plot
+
+{{figure:radar-cpa-plot}}
 
 Work on a relative display (or a plotting sheet laid out like one), with own ship at the centre.
 

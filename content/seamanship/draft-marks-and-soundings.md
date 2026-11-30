@@ -23,6 +23,10 @@ key_facts:
   - Sounding is the height of liquid from the bottom of the tank to its surface; ullage is the empty space from the top of the tank down to the liquid surface.
   - A sounding pipe runs from the tank top, is capped, and is open at the bottom so the liquid inside matches the tank level; a sounding table turns the reading into a volume.
   - A vessel of 20 m or more on a voyage other than a sheltered waters voyage must carry a hand lead line at least 46 m long, clearly marked, with a lead of at least 3.2 kg that can be armed.
+figures:
+  - id: seam-draft-load-line
+    caption: "Draft marks and load line marks"
+    alt: "Left: metric draft marks on a bow, figures 10 cm high and 20 cm apart, labelled 4M, 2, 4, 6, 8, 5M. The water touches the bottom of the 2, so the draft is 4.20 m; at its top it would be 4.30 m. Right: the load line disc with a line through it at the summer mark, and a ladder of marks: TF and F above, then T, S, W and WNA. Mean draft is forward plus aft over two; trim is aft minus forward."
 source_ids: [bw-tp10936-ed2-html, bw-wiki-draft-hull, sixty-csa-2001-xml, sea-b-wikipedia-plimsoll-line, sea-b-marineinsight-sounding-ullage, bw-nsr-2020-sor-2020-216]
 review_status: needs_expert_review
 ---
@@ -43,6 +47,8 @@ TP 10936 lists ==draft marks==, ==load line== marks, and ==sounding== of tanks, 
 - ==Sounding== is liquid depth from the bottom; ==ullage== is empty space from the top.
 
 ## Draft marks
+
+{{figure:seam-draft-load-line}}
 
 The ==draft== is the depth of the hull below the waterline, measured vertically from the keel. Figures painted on both
 sides of the bow and stern (and often amidships) let you read it from alongside or from a boat.

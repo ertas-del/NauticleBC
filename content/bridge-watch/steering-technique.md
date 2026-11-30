@@ -21,6 +21,10 @@ key_facts:
   - Rudder effect is weaker with little water flowing past it; stopping the engine reduces the effect of the rudder.
   - Steering on a fixed object ahead or on a pair of range marks shows a drift off line sooner than steering by compass alone.
   - When a pair of marks is in line, the ship is on the line; when the marks open, alter course back toward the line.
+figures:
+  - id: bw-helm-orders
+    caption: "Helm orders: order, repeat, do it, report"
+    alt: "A loop of four steps: the OOW orders \"Port ten\", the helmsman repeats \"Port ten, sir\", puts 10 degrees of port rudder on, and reports \"Wheel is port ten\". The OOW listens and corrects at once. Beside it, a rudder fan under a ship: port to the left in red, starboard to the right in green, steps of 5 to 25 degrees, hard over often 35, midships straight aft. Below, five phrases: midships, ease to ten, meet her, steady, steady as she goes."
 source_ids: [bw-navedtra-14067-seaman, bw-tp10936-ed2-html, bw-smcp-wheel-orders-copy, bw-steer-mca-mgn-199, bw-ccg-aids-to-navigation-2023]
 review_status: needs_expert_review
 ---
@@ -59,6 +63,8 @@ off. The ship then swings back past the course. NAVEDTRA 14067 (a United States 
 helmsmen often use too much rudder and forget that the steering gear and the ship need time to answer.
 
 ## Making a turn
+
+{{figure:bw-helm-orders}}
 
 To alter course:
 
