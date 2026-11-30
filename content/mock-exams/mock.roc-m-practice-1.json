@@ -1,0 +1,52 @@
+{
+  "id": "mock.roc-m-practice-1",
+  "title": "ROC-M practice exam",
+  "ticket": "roc-m",
+  "question_count": 30,
+  "time_limit_minutes": 45,
+  "pass_mark_percent": 70,
+  "blueprint": [
+    {
+      "module": "radio",
+      "count": 30
+    }
+  ],
+  "notes": "Practice format, not the official exam. The ROC-M exam is set by the Canadian Power and Sail Squadrons and we have not seen its format, so the question count, time limit and 70 per cent pass mark here are our own assumptions, borrowed from the ROC-MC. The exam uses a fixed draw, spread evenly across the radio lessons tagged for the ROC-M. They are original practice items, not CPS or ISED exam questions. Study aid, not a navigation aid.",
+  "source_ids": [
+    "roc-ised-ric16",
+    "rmet-ised-roc-faq"
+  ],
+  "review_status": "needs_expert_review",
+  "question_ids": [
+    "radio.certificates-and-carriage.q10",
+    "radio.distress-urgency-safety.q05",
+    "radio.dsc-and-gmdss.q05",
+    "radio.epirb-sart-plb.q05",
+    "radio.false-alerts-and-records.q08",
+    "radio.radio-law-licences-and-mmsi.q12",
+    "radio.radiotelephone-procedure.q02",
+    "radio.roc-certificates-and-exam.q11",
+    "radio.vhf-basics-for-ratings.q05",
+    "radio.vhf-channels-and-listening-watch.q11",
+    "radio.vhf-set-range-and-power.q09",
+    "radio.certificates-and-carriage.q06",
+    "radio.distress-urgency-safety.q08",
+    "radio.dsc-and-gmdss.q06",
+    "radio.epirb-sart-plb.q08",
+    "radio.false-alerts-and-records.q02",
+    "radio.radio-law-licences-and-mmsi.q01",
+    "radio.radiotelephone-procedure.q07",
+    "radio.roc-certificates-and-exam.q10",
+    "radio.vhf-basics-for-ratings.q12",
+    "radio.vhf-channels-and-listening-watch.q05",
+    "radio.vhf-set-range-and-power.q10",
+    "radio.certificates-and-carriage.q02",
+    "radio.distress-urgency-safety.q06",
+    "radio.dsc-and-gmdss.q09",
+    "radio.epirb-sart-plb.q10",
+    "radio.false-alerts-and-records.q04",
+    "radio.radio-law-licences-and-mmsi.q07",
+    "radio.radiotelephone-procedure.q10",
+    "radio.roc-certificates-and-exam.q02"
+  ]
+}

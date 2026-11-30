@@ -1,0 +1,280 @@
+{
+  "module": "radio",
+  "questions": [
+    {
+      "id": "radio.roc-certificates-and-exam.q01",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "easy",
+      "stem": "Who issues the ROC-M certificate?",
+      "options": [
+        "Transport Canada",
+        "The Canadian Power and Sail Squadrons (CPS)",
+        "The Canadian Coast Guard",
+        "Any accredited marine school"
+      ],
+      "correct_index": 1,
+      "explanation": "ISED delegated the ROC-M to CPS from 1 September 2000, and CPS issues it. The ROC-MC is issued by ISED after an accredited body applies.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q02",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "easy",
+      "stem": "How long is an ROC-M or ROC-MC valid?",
+      "options": [
+        "5 years",
+        "10 years",
+        "Until age 65",
+        "For life, with no renewal"
+      ],
+      "correct_index": 3,
+      "explanation": "Both restricted marine certificates are valid for life and have no renewal requirement.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q03",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the minimum age to hold an ROC-MC?",
+      "options": [
+        "16",
+        "There is no minimum age",
+        "18",
+        "19"
+      ],
+      "correct_index": 2,
+      "explanation": "ROC-MC candidates must be 18 or older. The ROC-M has no age or nationality restriction.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q04",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "Which certificate has no age or nationality restriction?",
+      "options": [
+        "The ROC-M",
+        "The ROC-MC",
+        "Both have a minimum age of 18",
+        "Neither; both require Canadian citizenship"
+      ],
+      "correct_index": 0,
+      "explanation": "The ROC-M has no age or nationality restriction. The ROC-MC has no nationality restriction but needs the holder to be 18 or older.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q05",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "The ROC-MC is meant mainly for which mariners?",
+      "options": [
+        "Pleasure boaters on lakes",
+        "Crews of compulsorily fitted commercial vessels in sea area A1",
+        "Operators of MF and HF stations on ocean-going ships",
+        "Coast guard radio officers only"
+      ],
+      "correct_index": 1,
+      "explanation": "RIC-16 describes the ROC-MC as the certificate for mariners serving on compulsorily fitted commercial ships in the North American A1 sea area.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q06",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the pass mark for the ROC-MC exam?",
+      "options": [
+        "50 percent",
+        "60 percent",
+        "75 percent",
+        "70 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "The ROC-MC pass mark is 70 percent.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q07",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "How long is the full ROC-MC course, including review and exam?",
+      "options": [
+        "24 hours over 3 or 4 days",
+        "8 hours in one day",
+        "14 hours over two days",
+        "40 hours over a week"
+      ],
+      "correct_index": 0,
+      "explanation": "The full course is 24 hours over 3 or 4 days: 20 hours of training plus 4 hours of review and examination. The abridged course is 14 hours.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ccg-college-roc-mc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q08",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is NOT one of the ways an accredited body can offer the ROC-MC?",
+      "options": [
+        "A challenge exam",
+        "A 14-hour abridged course",
+        "An online self-declaration with no exam",
+        "A 24-hour full course"
+      ],
+      "correct_index": 2,
+      "explanation": "The options are a challenge exam, a 14-hour abridged course or a 24-hour full course. Every route ends in an exam.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q09",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "medium",
+      "stem": "The ROC-MC exam has which two parts?",
+      "options": [
+        "An oral and a swimming test",
+        "A written part and a practical part on a radio",
+        "A written part only",
+        "A practical part only"
+      ],
+      "correct_index": 1,
+      "explanation": "The ROC-MC is examined in writing and in a practical session on a VHF-DSC set.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q10",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "hard",
+      "stem": "On a vessel that must carry VHF-DSC, on a voyage other than a sheltered waters voyage, who must hold an ROC-MC?",
+      "options": [
+        "Every crew member",
+        "Only the owner",
+        "The person in charge of the radio watch",
+        "Nobody, if the master has an ROC-M"
+      ],
+      "correct_index": 2,
+      "explanation": "MPR s. 266 requires the person in charge of the radio watch to hold an ROC-MC in that case, with an exception for some Near Coastal Class 2 vessels.",
+      "source_ids": [
+        "rmet-mpr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q11",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "easy",
+      "stem": "Which certificate is the minimum for anyone operating a marine VHF in Canada?",
+      "options": [
+        "The ROC-M",
+        "No certificate is needed for VHF",
+        "A General Operator Certificate",
+        "A Small Vessel Operator Proficiency certificate"
+      ],
+      "correct_index": 0,
+      "explanation": "Anyone operating a marine radio in Canada needs at least an ROC-M; the ROC-MC also meets the requirement.",
+      "source_ids": [
+        "rmet-ised-roc-faq",
+        "roc-tc-safe-boating-guide-2026"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "radio.roc-certificates-and-exam.q12",
+      "lesson_id": "radio.roc-certificates-and-exam",
+      "tickets": [
+        "roc-m",
+        "roc-mc"
+      ],
+      "difficulty": "hard",
+      "stem": "A candidate on the ROC-MC challenge exam scores well under 50 percent. What does ISED's syllabus say happens?",
+      "options": [
+        "They may retake it the same day",
+        "They must take the full 24-hour course first",
+        "They lose the right to sit the exam for a year",
+        "They wait 30 days before trying again"
+      ],
+      "correct_index": 3,
+      "explanation": "RIC-25 describes a 30-day wait before another attempt for a candidate who scores under 50 percent. Confirm the current rule with your school.",
+      "source_ids": [
+        "roc-ised-ric16",
+        "roc-ised-ric25-exam"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 id: radio.false-alerts-and-records
 title: "Cancelling false alerts and the radio record"
 module: radio
-tickets: [master-limited-60gt, master-150gt-domestic]
+tickets: [master-limited-60gt, master-150gt-domestic, roc-m, roc-mc]
 order: 70
 summary: What to do at once after an accidental distress alert, what goes in the radio record, how long it is kept, how time is stated, and the daily, weekly and pre-voyage checks a radio operator must make.
 objectives:

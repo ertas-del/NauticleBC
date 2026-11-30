@@ -6,7 +6,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "A distress alert was sent by accident. What must be done?",
@@ -29,7 +31,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which is the correct set of cancel steps for a VHF DSC false alert (RAMN)?",
@@ -52,7 +56,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "In the cancel broadcast, how is the date and time of the original alert stated?",
@@ -75,7 +81,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "How long must the radio record be kept?",
@@ -98,7 +106,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A paper radio record must be kept:",
@@ -121,7 +131,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Who initials entries in the radio record?",
@@ -144,7 +156,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "What must be recorded about an inadvertent distress transmission?",
@@ -167,7 +181,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "How must a radio operator state the time on a domestic BC voyage in voice communications?",
@@ -190,7 +206,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "At sea, how often is a VHF installation assessed and tested?",
@@ -213,7 +231,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A radio has been out of service for 40 days. What must the operator do?",
@@ -236,7 +256,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What does s. 245 say about transmitter power?",
@@ -259,7 +281,9 @@
       "lesson_id": "radio.false-alerts-and-records",
       "tickets": [
         "master-limited-60gt",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "When must the radio equipment be confirmed to be in proper operating condition?",

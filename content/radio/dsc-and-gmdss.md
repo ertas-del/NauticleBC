@@ -2,7 +2,7 @@
 id: radio.dsc-and-gmdss
 title: "DSC, MMSI and GMDSS sea areas"
 module: radio
-tickets: [master-limited-60gt, master-150gt-domestic]
+tickets: [master-limited-60gt, master-150gt-domestic, roc-m, roc-mc]
 order: 50
 summary: How digital selective calling works, the MMSI that identifies your radio, the four DSC call categories, the sea areas A1 to A4 and what they mean for the equipment you carry, and how NAVTEX delivers weather and safety messages on the BC coast.
 objectives:

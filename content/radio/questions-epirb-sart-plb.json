@@ -7,7 +7,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "easy",
       "stem": "What frequency band do EPIRBs and PLBs use?",
@@ -30,7 +32,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What does a radar SART do?",
@@ -55,7 +59,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "How does a radar SART appear on a rescuer's radar within about 8 nautical miles?",
@@ -79,7 +85,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "A float-free EPIRB is required on:",
@@ -102,7 +110,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "A 10 m vessel on a near coastal Class 2 voyage may carry which of these instead of a float-free EPIRB?",
@@ -125,7 +135,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "Where must a manual EPIRB, PLB or DSC handheld used under s. 209(3) be kept?",
@@ -148,7 +160,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "How soon must a change be entered in the Canadian Beacon Registry?",
@@ -171,7 +185,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "How often must an EPIRB, PLB or SART be inspected and tested by a radio operator?",
@@ -194,7 +210,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "Which beacon is the primary alert device and which is secondary?",
@@ -218,7 +236,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "What does s. 208 require for one of the SARTs on board?",
@@ -241,7 +261,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "An EPIRB battery must be replaced when:",
@@ -264,7 +286,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "medium",
       "stem": "An EPIRB sends a 406 MHz signal to satellites. What is its 121.5 MHz signal for?",
@@ -288,7 +312,9 @@
       "tickets": [
         "master-limited-60gt",
         "fishing-master-4",
-        "master-150gt-domestic"
+        "master-150gt-domestic",
+        "roc-m",
+        "roc-mc"
       ],
       "difficulty": "hard",
       "stem": "Which is a requirement for a float-free EPIRB under s. 209(2)?",
