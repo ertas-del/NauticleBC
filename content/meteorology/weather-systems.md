@@ -24,6 +24,10 @@ key_facts:
   - "In a cold front passage in the Northern Hemisphere the wind veers (shifts clockwise), typically southwest to northwest, pressure rises sharply and temperature drops."
   - "On the BC coast winter lows arrive every 1 to 4 days, most form far out in the Pacific and are occluded by the time they reach the Gulf of Alaska and BC."
   - "The technical marine synopsis in the forecast gives the position and movement of the main lows, highs and fronts."
+figures:
+  - id: met-highs-lows
+    caption: "Highs, lows, Buys Ballot and the barometer"
+    alt: "A weather map. Around a low, wind turns anticlockwise and inward, with close isobars: cloud, rain, strong wind. Around a high, wind turns clockwise and outward, with isobars far apart: clear, light wind. Buys Ballot: with your back to the wind, the low is on your left. Barometer: falling means a low or front is coming; rising means a high and lighter wind. Average 101.3 kPa, highs near 103, lows near 100."
 source_ids: [rmet-ubc-9b-jetstreams, rmet-ubc-9f-anomalies, rmet-ubc-9g-onwater, rmet-ubc-11c-forecasting, rmet-skybrary-buys-ballot, rmet-nws-fronts, rmet-wiki-cold-front, rmet-eccc-pacific-products, rmet-eccc-guide-forecasts]
 review_status: needs_expert_review
 ---
@@ -37,6 +41,8 @@ review_status: needs_expert_review
 Weather on the BC coast is driven by big pressure patterns that move west to east off the Pacific. Learn three shapes and what each does to the wind and sky and you can read the forecast: **lows** (storms), **highs** (fair, light winds) and **fronts** (the edges between air masses). The technical marine synopsis in each forecast tells you where they are.
 
 ## Highs and lows
+
+{{figure:met-highs-lows}}
 
 Air moves from high pressure toward low pressure but the earth's spin turns it. In the ==Northern Hemisphere== the wind goes:
 

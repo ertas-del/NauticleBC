@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 712" width="720" height="712" role="img">
+<title>Spring and neap tides</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="712" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="712" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Spring and neap tides</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Sun and moon in line: big range. At right angles: small range. About a week apart.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="310" height="300" rx="12" fill="#0f1f35"/>
+<text x="56" y="146" font-size="18" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Spring tides</text>
+<text x="56" y="168" font-size="14" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">New or full moon: in a line</text>
+<line x1="106.0" y1="282.0" x2="114.0" y2="282.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="102.5" y1="295.0" x2="109.4" y2="299.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="93.0" y1="304.5" x2="97.0" y2="311.4" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="80.0" y1="308.0" x2="80.0" y2="316.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="67.0" y1="304.5" x2="63.0" y2="311.4" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="57.5" y1="295.0" x2="50.6" y2="299.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="54.0" y1="282.0" x2="46.0" y2="282.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="57.5" y1="269.0" x2="50.6" y2="265.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="67.0" y1="259.5" x2="63.0" y2="252.6" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="80.0" y1="256.0" x2="80.0" y2="248.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="93.0" y1="259.5" x2="97.0" y2="252.6" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="102.5" y1="269.0" x2="109.4" y2="265.0" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="80" cy="282" r="22" fill="#fcd34d" stroke="#f59e0b" stroke-width="2"/>
+<line x1="106" y1="282" x2="170" y2="282" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.7"/>
+<ellipse cx="230" cy="282" rx="62" ry="34" fill="#7cc4e4" opacity="0.55"/>
+<circle cx="230" cy="282" r="24" fill="#3b82f6"/><path d="M218,268 q8,4 4,12 q-6,6 2,12 M236,264 q6,8 12,6" fill="none" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
+<circle cx="154" cy="282" r="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M154,269 A13,13 0 0 0 154,295 Z" fill="#f8fafc"/>
+<circle cx="320" cy="282" r="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M320,269 A13,13 0 0 0 320,295 Z" fill="#f8fafc"/>
+<text x="154" y="316" font-size="13" text-anchor="middle" fill="#cbd5e1" font-weight="bold" font-family="Liberation Sans">new</text>
+<text x="320" y="316" font-size="13" text-anchor="middle" fill="#cbd5e1" font-weight="bold" font-family="Liberation Sans">full</text>
+<text x="56" y="400" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Highs higher, lows lower.</text>
+<text x="80" y="330" font-size="13" text-anchor="middle" fill="#fcd34d" font-weight="bold" font-family="Liberation Sans">Sun</text>
+<rect x="370" y="118" width="310" height="300" rx="12" fill="#0f1f35"/>
+<text x="386" y="146" font-size="18" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Neap tides</text>
+<text x="386" y="168" font-size="14" text-anchor="start" fill="#9fb3c8" font-family="Liberation Sans">Quarter moons: at right angles</text>
+<line x1="436.0" y1="282.0" x2="444.0" y2="282.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="432.5" y1="295.0" x2="439.4" y2="299.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="423.0" y1="304.5" x2="427.0" y2="311.4" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="410.0" y1="308.0" x2="410.0" y2="316.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="397.0" y1="304.5" x2="393.0" y2="311.4" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="387.5" y1="295.0" x2="380.6" y2="299.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="384.0" y1="282.0" x2="376.0" y2="282.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="387.5" y1="269.0" x2="380.6" y2="265.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="397.0" y1="259.5" x2="393.0" y2="252.6" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="410.0" y1="256.0" x2="410.0" y2="248.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="423.0" y1="259.5" x2="427.0" y2="252.6" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="432.5" y1="269.0" x2="439.4" y2="265.0" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="410" cy="282" r="22" fill="#fcd34d" stroke="#f59e0b" stroke-width="2"/>
+<line x1="436" y1="282" x2="500" y2="282" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.7"/>
+<ellipse cx="560" cy="282" rx="36" ry="46" fill="#7cc4e4" opacity="0.55"/>
+<circle cx="560" cy="282" r="24" fill="#3b82f6"/><path d="M548,268 q8,4 4,12 q-6,6 2,12 M566,264 q6,8 12,6" fill="none" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
+<circle cx="560" cy="200" r="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M560,187 A13,13 0 0 0 560,213 Z" fill="#f8fafc"/>
+<circle cx="560" cy="364" r="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M560,351 A13,13 0 0 0 560,377 Z" fill="#f8fafc"/>
+<text x="582" y="204" font-size="13" text-anchor="start" fill="#cbd5e1" font-weight="bold" font-family="Liberation Sans">quarter</text>
+<text x="582" y="368" font-size="13" text-anchor="start" fill="#cbd5e1" font-weight="bold" font-family="Liberation Sans">quarter</text>
+<text x="386" y="400" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">Highs lower, lows higher.</text>
+<text x="410" y="330" font-size="13" text-anchor="middle" fill="#fcd34d" font-weight="bold" font-family="Liberation Sans">Sun</text>
+<rect x="40" y="436" width="640" height="214" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="466" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">One lunar month, moon as seen from here</text>
+<circle cx="120" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="120" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="120" y="534" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">New</text>
+<rect x="106" y="556" width="28" height="64" rx="4" fill="#0f766e" opacity="0.85"/>
+<text x="144" y="593.0" font-size="14" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Spring</text>
+<text x="200" y="504" font-size="12.5" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">~1 week</text>
+<circle cx="280" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="280" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M280,486 A14,14 0 0 1 280,514 Z" fill="#f8fafc"/>
+<text x="280" y="534" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">First quarter</text>
+<rect x="266" y="590" width="28" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="304" y="610.0" font-size="14" text-anchor="start" fill="#2563eb" font-weight="bold" font-family="Liberation Sans">Neap</text>
+<text x="360" y="504" font-size="12.5" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">~1 week</text>
+<circle cx="440" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="440" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="440" cy="500" r="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="440" y="534" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Full</text>
+<rect x="426" y="556" width="28" height="64" rx="4" fill="#0f766e" opacity="0.85"/>
+<text x="464" y="593.0" font-size="14" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Spring</text>
+<text x="520" y="504" font-size="12.5" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">~1 week</text>
+<circle cx="600" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="600" cy="500" r="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M600,486 A14,14 0 0 0 600,514 Z" fill="#f8fafc"/>
+<text x="600" y="534" font-size="14" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Last quarter</text>
+<rect x="586" y="590" width="28" height="30" rx="4" fill="#2563eb" opacity="0.85"/>
+<text x="624" y="610.0" font-size="14" text-anchor="start" fill="#2563eb" font-weight="bold" font-family="Liberation Sans">Neap</text>
+<line x1="80" y1="620" x2="660" y2="620" stroke="#9fb3c8" stroke-width="2"/>
+<text x="660" y="640" font-size="12.5" text-anchor="end" fill="#627d98" font-family="Liberation Sans">bar = tidal range</text>
+<text x="60" y="640" font-size="12.5" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Exact days are in the tables.</text>
+<text x="360" y="686" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation. Not to scale.</text>
+</svg>

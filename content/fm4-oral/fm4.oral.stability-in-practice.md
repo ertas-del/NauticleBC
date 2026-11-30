@@ -20,6 +20,9 @@ figures:
   - id: svop-stability-gm
     caption: "G, B, M and the righting arm"
     alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
+  - id: stab-free-surface
+    caption: "Free surface: the slack tank"
+    alt: "A hull section with a half-full tank. Upright, the liquid is level and nothing moves. Heeled, the liquid stays level with the horizon, so a wedge runs to the low side and G acts as if it had risen: a virtual G, and a smaller effective GM. Below: one wide tank against the same tank split into three pens; because breadth is cubed, the effect falls to one ninth. Full or empty tanks have no free surface. Water on deck is the worst."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -39,6 +42,8 @@ The oral tests whether you can use stability in daily decisions, not only in cal
 - Allow for the effect on ==draft, list and trim== and on ==free surface== in tanks.
 
 ## Free surface
+
+{{figure:stab-free-surface}}
 
 A part-full tank or water on deck acts as if G rose. It reduces GM. ==Keep tanks full or empty== and clear water off the deck. Wide tanks are worst. A centreline division reduces the effect.
 

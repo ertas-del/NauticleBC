@@ -21,6 +21,10 @@ key_facts:
   - A tank that is completely full (pressed up) or completely empty has no free surface.
   - Fluid GM = solid GM - loss from free surface; stability should be judged on the fluid GM.
   - Water on deck and in the bilge has a free surface too; keep freeing ports and scuppers clear so water drains.
+figures:
+  - id: stab-free-surface
+    caption: "Free surface: the slack tank"
+    alt: "A hull section with a half-full tank. Upright, the liquid is level and nothing moves. Heeled, the liquid stays level with the horizon, so a wedge runs to the low side and G acts as if it had risen: a virtual G, and a smaller effective GM. Below: one wide tank against the same tank split into three pens; because breadth is cubed, the effect falls to one ninth. Full or empty tanks have no free surface. Water on deck is the worst."
 source_ids: [stab-swos-dca-4-3, stab-wikipedia-free-surface-effect, stab-wikipedia-metacentric-height, stab-mt4241-stability-trim]
 review_status: needs_expert_review
 ---
@@ -34,6 +38,8 @@ review_status: needs_expert_review
 A tank of fuel or fish that is solid keeps its weight in one place. A tank that is part full does not: the liquid runs to the low side when the vessel leans, and the weight goes with it. That makes the effect of the tank the same as a rise in G, even though no weight has been added and none has been moved by hand. Free surface is a quiet killer because the vessel looks fine until it is leaned.
 
 ## The picture
+
+{{figure:stab-free-surface}}
 
 Upright, a half-full tank is level. Heel the vessel and the liquid surface stays level with the horizon while the tank tilts, so a wedge of liquid moves from the high side to the low side. The weight of that wedge now pushes down on the low side, adding to the heeling, and so the righting lever is smaller than it should be. The vessel's G has not moved; the effect is as though G had risen, and so it is called a ==virtual rise of G==. The result is a ==smaller effective GM==, a slower return to upright, and a risk that gets worse in heavy seas, because the liquid in a tank tends to move out of step with the vessel and push the heel on.
 

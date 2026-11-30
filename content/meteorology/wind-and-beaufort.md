@@ -22,6 +22,10 @@ key_facts:
   - "Approximate wave heights: force 6 about 8 to 13 ft (2.4 to 4 m), force 8 about 18 to 25 ft (5.5 to 7.6 m), force 10 about 29 to 41 ft (8.8 to 12.5 m)."
   - "A master who meets winds of force 10 or more on the Beaufort scale for which no storm warning was received must give notice to nearby vessels and the prescribed authorities ashore (Canada Shipping Act, 2001 s. 112)."
   - "Significant wave height is the average of the highest one-third of the waves, and the maximum wave may be up to twice that."
+figures:
+  - id: met-beaufort
+    caption: "The Beaufort scale and wind warnings"
+    alt: "A chart of Beaufort forces 0 to 12 against mean wind in knots. Key forces: 4 moderate breeze 11 to 16 knots, 6 strong breeze 22 to 27, 8 gale 34 to 40, 10 storm 48 to 55. Shaded bands show Environment Canada warnings: strong wind 20 to 33 knots, gale 34 to 47, storm 48 to 63, hurricane force 64 and over. Gusts do not trigger a warning. One knot is 1.85 km/h."
 source_ids: [rmet-eccc-beaufort, rmet-ubc-8e-beaufort, rmet-ubc-8a-wave-formation, rmet-eccc-guide-forecasts, rmet-eccc-pacific-products, rmet-csa-2001-xml, rmet-eccc-warning-ch1]
 review_status: needs_expert_review
 ---
@@ -35,6 +39,8 @@ review_status: needs_expert_review
 Every weather question on a small vessel comes back to wind. The Beaufort scale is the short code that turns knots into force numbers and describes what the sea looks like. Forecasts, warnings, vessel limits and your own decisions all use it. Learn the key forces cold: **4, 6, 8 and 10**, and the rest follow.
 
 ## The scale
+
+{{figure:met-beaufort}}
 
 | Force | Name | Knots | Sea |
 |---|---|---|---|

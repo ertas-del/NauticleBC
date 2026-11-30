@@ -20,6 +20,9 @@ figures:
   - id: svop-wind-warnings
     caption: "Canadian marine wind warnings by wind speed"
     alt: "A colour scale of wind speed in knots. Under 20 knots there is no wind warning. A strong wind warning covers 20 to 33 knots, a gale warning 34 to 47 knots, a storm warning 48 to 63 knots, and a hurricane force wind warning 64 knots and over. In a small boat, delay or cancel the trip when a warning is out."
+  - id: met-highs-lows
+    caption: "Highs, lows, Buys Ballot and the barometer"
+    alt: "A weather map. Around a low, wind turns anticlockwise and inward, with close isobars: cloud, rain, strong wind. Around a high, wind turns clockwise and outward, with isobars far apart: clear, light wind. Buys Ballot: with your back to the wind, the low is on your left. Barometer: falling means a low or front is coming; rising means a high and lighter wind. Average 101.3 kPa, highs near 103, lows near 100."
 source_ids: [tp14692, tc-svop, rmet-eccc-guide-forecasts, sixty-ccg-ramn-part5-2024]
 review_status: needs_expert_review
 ---
@@ -62,6 +65,8 @@ Forecasts are ==predictions==, not guarantees. Reliability falls with time: the 
 Elsewhere on the coast, and in winter, no warning does not mean the wind is light: read the forecast wind speed itself. If a warning is out for your area and you are in a small boat, ==delay or cancel the trip==.
 
 ## The barometer
+
+{{figure:met-highs-lows}}
 
 A ==barometer== measures air pressure.
 
