@@ -45,7 +45,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk NauticleBC-alpha.apk
-          NOTES="Alpha build from ${GITHUB_SHA::7} ($(date -u +%Y-%m-%d)). Study aid only, not for navigation. Debug-signed: if an update will not install, uninstall the old version first."
+          NOTES="Alpha build from ${GITHUB_SHA::7} ($(date -u +%Y-%m-%d)). Study aid only, not for navigation. Signed with the same alpha key every time, so updates install over the old version."
           if gh release view alpha >/dev/null 2>&1; then
             gh release upload alpha NauticleBC-alpha.apk --clobber
             gh release edit alpha --notes "$NOTES" --prerelease

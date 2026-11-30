@@ -47,6 +47,7 @@ object Routes {
     const val CHARTS = "charts"
     const val ALMANAC = "almanac"
     const val SEA_TIME = "seatime"
+    const val ACCOUNT = "account"
     const val DUE = "due"
     const val ORAL_PATTERN = "oral/{$ARG_TICKET}"
 
@@ -104,7 +105,12 @@ fun NauticleApp() {
                     navController.navigate(Routes.ticket(it))
                 },
                 upgrades = bundle?.pathwaysFrom(ticketId).orEmpty(),
+                onOpenAccount = { navController.navigate(Routes.ACCOUNT) },
             )
+        }
+
+        composable(Routes.ACCOUNT) {
+            AccountScreen(onBack = { navController.popBackStack() })
         }
 
         composable(Routes.TICKETS) {
