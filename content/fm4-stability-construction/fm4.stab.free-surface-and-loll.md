@@ -16,6 +16,10 @@ key_facts:
   - "Free surface effect: liquid free to move acts as if G had risen. It reduces GM."
   - "Free surface correction: loss of GM = (i \u00d7 density of liquid) \u00f7 displacement, where i = length \u00d7 breadth\u00b3 \u00f7 12."
   - "Angle of loll comes from a negative GM. It can flop suddenly to the other side. Correct it by lowering G, carefully."
+figures:
+  - id: stab-free-surface
+    caption: "Free surface: the slack tank"
+    alt: "A hull section with a half-full tank. Upright, the liquid is level and nothing moves. Heeled, the liquid stays level with the horizon, so a wedge runs to the low side and G acts as if it had risen: a virtual G, and a smaller effective GM. Below: one wide tank against the same tank split into three pens; because breadth is cubed, the effect falls to one ninth. Full or empty tanks have no free surface. Water on deck is the worst."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -25,6 +29,8 @@ review_status: needs_expert_review
 Free surface is one of the biggest causes of fishing vessel capsizes. A part-full tank or a pound of fish and water can take away your stability.
 
 ## What it is
+
+{{figure:stab-free-surface}}
 
 When a tank is part full, the liquid moves to the low side as the vessel heels. The centre of gravity of the liquid shifts toward the low side too, which makes the vessel's overall G act as if it had ==risen==. The result is a ==virtual rise of G== and a ==loss of GM==. The effect depends on the tank's ==breadth, length and the density of the liquid==, not on how much liquid is in it, as long as it is slack.
 

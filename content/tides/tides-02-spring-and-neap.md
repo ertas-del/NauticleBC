@@ -21,6 +21,10 @@ key_facts:
   - A new or full moon at perigee gives an especially large spring range.
   - "When the moon is far north or south of the equator (high declination), the day's two highs, and two lows, differ more in height: the diurnal inequality."
   - Springs usually bring stronger tidal currents than neaps.
+figures:
+  - id: tides-spring-neap
+    caption: "Spring and neap tides"
+    alt: "Two night-sky panels. Spring tides: sun, moon and Earth in a line at new or full moon; the Earth's water bulge is long, so highs are higher and lows lower. Neap tides: the moon at right angles at the quarters; the bulge is smaller, so highs are lower and lows higher. Below, one lunar month: new moon spring, first quarter neap, full moon spring, last quarter neap, about a week apart. Bars show a big range at springs and a small one at neaps."
 source_ids: [noaa-tides-tutorial-variations, noaa-tides-tutorial-angle, noaa-tides-tutorial-cause, noaa-tides-currents-glossary, chs-tides-in-canadian-waters-2007, dfo-tides-and-tidal-streams-chapter]
 review_status: needs_expert_review
 ---
@@ -37,6 +41,8 @@ Each of them raises its own pair of bulges. What you see at the coast is the **s
 or partly cancel depends on where the sun and moon are relative to the Earth.
 
 ## Spring tides: sun and moon pulling together
+
+{{figure:tides-spring-neap}}
 
 At ==new moon== and at ==full moon==, the sun, Earth and moon sit roughly ==in a line==. The sun's bulges and the moon's
 bulges land on the same places, so they stack up. The result is the largest tides of the month:
