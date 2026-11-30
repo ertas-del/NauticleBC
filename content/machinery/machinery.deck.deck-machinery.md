@@ -21,6 +21,10 @@ key_facts:
   - "Stay clear of the bight of a line, never stand in line with a wire under strain and keep fingers and clothing away from drums and gypsies."
   - "Grease and check gears, clutches, brakes and guards regularly, and look at wire and rope for broken strands, kinks and wear."
   - "If the hydraulic reservoir of a deck machine is low, find the leak before topping up."
+figures:
+  - id: svmo-windlass
+    caption: "Windlass, brake and chain stopper"
+    alt: "Side view of a bow. A motor drives the windlass gypsy, or wildcat, which grips the chain; a brake band holds the gypsy. The chain runs over a chain stopper to the hawse and the anchor, and down from the gypsy into the chain locker. Three steps: lower the anchor to the bottom, pay out chain as the vessel backs away, then brake on, stopper on and take the load off the windlass. Heave in while driving slowly up to the anchor."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -66,6 +70,8 @@ Every machine has a way to hold and to release the load:
 Look for guards over gears and chain, an emergency stop, and a clearly marked safe working load on winches and cranes.
 
 ## Working with the anchor
+
+{{figure:svmo-windlass}}
 
 The engineer or deckhand will start the power, take the load on the windlass, release the brake and let the anchor out
 under control. A common sequence when anchoring is to lower the anchor until it touches bottom, then pay out chain as the

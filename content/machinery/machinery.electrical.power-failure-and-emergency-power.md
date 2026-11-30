@@ -17,6 +17,10 @@ key_facts:
   - "Tell the bridge at once. Check that emergency power has started and is supplying emergency services."
   - "Restart in order: standby generator, then essential services (steering, fuel and lube oil pumps, cooling), then propulsion."
   - "Find and fix the cause before returning to normal operation."
+figures:
+  - id: svmo-blackout-steps
+    caption: "Blackout: the nine steps"
+    alt: "Nine numbered cards: tell the bridge; check the emergency generator or batteries are carrying the load; make the space safe with lights and a way out; find the cause; reset or fix it only once you know why it tripped; start the standby or main generator; restore essentials first, steering, lube oil and fuel pumps and cooling water; restart the main engine when the bridge is ready; log it."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -41,6 +45,8 @@ The ==main electrical power== is lost: lights, pumps, steering and some alarms m
 The emergency generator should start ==automatically== and be tested regularly on load.
 
 ## Actions after a power failure
+
+{{figure:svmo-blackout-steps}}
 
 1. ==Tell the bridge== at once.
 2. Check that the ==emergency generator== or batteries are carrying the emergency loads.

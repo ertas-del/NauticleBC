@@ -25,7 +25,7 @@ key_facts:
 figures:
   - id: svmo-seacock-strainer
     caption: "Seacock and strainer"
-    alt: "A hull opening at the waterline. The seacock is the valve. A strainer with a basket sits after it. Close the seacock before you open the strainer, then open it again and check for leaks."
+    alt: "Cross-section of a hull below the waterline. A through-hull fitting with a seacock on the inside, a hose with double stainless clamps up to a strainer with a basket, then the raw water pump. Three steps to clean it: close the seacock, open the lid slowly and clean the basket and seal, then close the lid, open the seacock and check for leaks and flow."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---

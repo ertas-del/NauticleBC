@@ -23,6 +23,10 @@ key_facts:
   - "Quick-closing valves on fuel tanks and remote stops for fuel pumps and fans can be operated from outside the machinery space."
   - "A watertight closure keeps out water under pressure when compartments flood. A weathertight one keeps out only spray and weather. Keep watertight doors closed at sea unless in use."
   - "Test fire alarms, detectors and emergency stops regularly, and record the checks in the log."
+figures:
+  - id: svmo-extinguishers
+    caption: "Extinguisher types and PASS"
+    alt: "Four extinguishers with the fire classes they suit. Water: A only, never on oil or electrical fires. Foam: A and B, not on live electrics. Dry chemical: B and C, many also A, check the label, messy and corrosive. CO2: B and C, no residue, takes the oxygen so take care in small spaces. Classes: A solids, B oil and fuel, C live electrical. Below, PASS: pull the pin, aim at the base, squeeze, sweep side to side."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -34,6 +38,8 @@ need it. The syllabus asks you to ==know the fire and safety equipment in a mach
 what keeps the hull watertight.
 
 ## Portable extinguishers
+
+{{figure:svmo-extinguishers}}
 
 Match the extinguisher to the fire class from the last lesson.
 

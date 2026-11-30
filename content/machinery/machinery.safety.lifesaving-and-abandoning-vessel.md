@@ -17,6 +17,10 @@ key_facts:
   - "Lifejackets, lifebuoys, immersion suits, liferafts, flares and an EPIRB are the main lifesaving appliances. Check them regularly and keep them in date."
   - "In an abandon-ship emergency the engineer stops machinery and shuts off fuel and ventilation where safe, then goes to the muster station with a lifejacket or immersion suit."
   - "Board a liferaft dry if you can, stay with the raft, and keep the group together and warm."
+figures:
+  - id: svmo-liferaft-launch
+    caption: "Launching and boarding a liferaft"
+    alt: "Six numbered steps: check the painter is made fast; throw the raft clear and pull the painter to inflate it; board dry from the vessel if you can, or by the ramp or ladder; cut the painter when ordered and get clear; close the canopy, take roll and stream the sea anchor; keep the EPIRB on, flares ready and look for survivors."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -60,6 +64,8 @@ Regulations require ==fire and boat drills== at set intervals. A ==station bill=
 7. Be among the last to leave if ordered, but never at the cost of your life.
 
 ## Launching and boarding a liferaft
+
+{{figure:svmo-liferaft-launch}}
 
 1. Check the ==painter== is made fast to the vessel.
 2. Throw the raft over the side, clear of obstructions, and pull the painter to ==inflate== it.

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 652" width="720" height="652" role="img">
+<title>Blackout: what to do</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="652" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="652" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Blackout: what to do</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Tell the bridge, make it safe, find the cause, then restore in order.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40.0" y="118" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="146" r="14" fill="#102a43"/>
+<text x="66.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="152" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Tell the bridge</text>
+<text x="58.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">At once. They may need</text>
+<text x="58.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">to anchor or steer clear.</text>
+<rect x="258.0" y="118" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="146" r="14" fill="#102a43"/>
+<text x="284.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306.0" y="152" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Emergency power</text>
+<text x="276.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Check the emergency</text>
+<text x="276.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">generator or batteries</text>
+<text x="276.0" y="222" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">are carrying the load.</text>
+<rect x="476.0" y="118" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="146" r="14" fill="#102a43"/>
+<text x="502.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="524.0" y="152" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Make it safe</text>
+<text x="494.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Lights on, and a safe</text>
+<text x="494.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">way out of the space.</text>
+<rect x="40.0" y="256" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="284" r="14" fill="#102a43"/>
+<text x="66.0" y="290" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4</text>
+<text x="88.0" y="290" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Find the cause</text>
+<text x="58.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Overload, fuel, low oil,</text>
+<text x="58.0" y="340" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">cooling, governor or</text>
+<text x="58.0" y="360" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">a breaker fault.</text>
+<rect x="258.0" y="256" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="284" r="14" fill="#102a43"/>
+<text x="284.0" y="290" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">5</text>
+<text x="306.0" y="290" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Reset or fix it</text>
+<text x="276.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Only once you know</text>
+<text x="276.0" y="340" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">why it tripped.</text>
+<rect x="476.0" y="256" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="284" r="14" fill="#102a43"/>
+<text x="502.0" y="290" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">6</text>
+<text x="524.0" y="290" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Start a generator</text>
+<text x="494.0" y="320" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">The standby set, or the</text>
+<text x="494.0" y="340" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">main one if available.</text>
+<rect x="40.0" y="394" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="422" r="14" fill="#102a43"/>
+<text x="66.0" y="428" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">7</text>
+<text x="88.0" y="428" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Essentials first</text>
+<text x="58.0" y="458" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Steering, lube oil and</text>
+<text x="58.0" y="478" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">fuel pumps, cooling</text>
+<text x="58.0" y="498" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">water. Then the rest.</text>
+<rect x="258.0" y="394" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="422" r="14" fill="#102a43"/>
+<text x="284.0" y="428" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">8</text>
+<text x="306.0" y="428" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Main engine</text>
+<text x="276.0" y="458" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Restart when the bridge</text>
+<text x="276.0" y="478" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">is ready and services</text>
+<text x="276.0" y="498" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">are running.</text>
+<rect x="476.0" y="394" width="204.0" height="124" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="422" r="14" fill="#102a43"/>
+<text x="502.0" y="428" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">9</text>
+<text x="524.0" y="428" font-size="16.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Log it</text>
+<text x="494.0" y="458" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Write down what</text>
+<text x="494.0" y="478" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">happened and why.</text>
+<rect x="40" y="540" width="640" height="70" rx="12" fill="#fffbeb" stroke="#f5d48a" stroke-width="2"/>
+<text x="60" y="570" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Never reset a breaker that tripped until you know why.</text>
+<text x="60" y="594" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Resetting into a fault can start a fire or wreck the generator.</text>
+<text x="360" y="632" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a ship plan.</text>
+</svg>

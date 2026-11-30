@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: svmo-shaft-line
     caption: "Engine to propeller"
-    alt: "From the engine through a coupling and a gearbox, along the shaft, through the stern gland, to the propeller. Ahead and astern are selected in the gearbox. A packed gland should drip a little."
+    alt: "Side view of the drive line: engine, coupling, gearbox, thrust block, shaft, stern gland at the inboard end of the stern tube, and the propeller outside the hull. An arrow shows the propeller's thrust pushing forward. Notes: a packed gland should drip a few drops a minute when running; screwed down dry it burns the packing and scores the shaft; on many small boats the thrust bearing is in the gearbox."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---

@@ -18,6 +18,10 @@ key_facts:
   - "A voltmeter is connected in parallel (across the component). An ammeter is connected in series (in the circuit)."
   - "An ohmmeter is used only on a circuit that has been isolated and de-energised."
   - "Before working on electrical equipment: isolate, lock out and tag, then prove it dead with a meter."
+figures:
+  - id: svmo-meters
+    caption: "How the meters connect, and Ohm's law"
+    alt: "Three small circuits with a battery and a lamp. A voltmeter is connected across the lamp, in parallel. An ammeter is put into the wire, in series. An ohmmeter is used with the power switched off and the circuit isolated. Below, the Ohm's law triangle V over I and R: V equals I times R, I equals V divided by R, R equals V divided by I, and power P equals V times I. Examples: 12 volts across 4 ohms gives 3 amps; 24 volts at 10 amps is 240 watts."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -52,6 +56,8 @@ A kilowatt (kW) is 1 000 watts. The size of a diesel engine's alternator and the
 usually given in kW (or kVA on AC systems).
 
 ## Voltmeter
+
+{{figure:svmo-meters}}
 
 A voltmeter measures ==voltage==. Connect it ==in parallel==, across the component or supply you want to measure. Start
 on a high range and step down. On DC, observe polarity (red to positive). Never use a voltmeter on a range lower than

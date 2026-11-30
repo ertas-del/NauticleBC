@@ -24,6 +24,10 @@ key_facts:
   - "Engine-room fire: raise the alarm, stop fuel and ventilation, close openings, account for everyone, fight a small fire if safe, and use the fixed system on the master's order."
   - "After a suspected grounding, tell the master, check bilges, tanks, shaft and stern gland, and the cooling intake for blockage. Do not go astern or restart without the master's decision."
   - "An SVMO-R certificate is valid only on the named vessel (a passenger vessel under 750 kW)."
+figures:
+  - id: svmo-seven-emergencies
+    caption: "The seven engine-room emergencies"
+    alt: "A banner reads: tell the bridge first, then stay safe, find the cause, stop the damage, restore, record. Seven cards: low oil pressure, stop the engine if it does not come back; high coolant temperature, ease the load and check the sea water side; low coolant, stop and let it cool; high bilge alarm, check it is real and find the source; engine-room fire, alarm and stops, get out if too big; engine stops, the bridge may need to anchor; suspected grounding, the master decides."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
@@ -94,6 +98,8 @@ need to reduce speed. Acknowledge engine orders, repeat them, and log them. A sm
 save a big problem.
 
 ## The seven standard emergencies
+
+{{figure:svmo-seven-emergencies}}
 
 For each one, tell the bridge first, then use this order of thinking: stay safe, find the cause, stop the damage,
 restore, record.

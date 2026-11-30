@@ -24,7 +24,7 @@ key_facts:
 figures:
   - id: svmo-cooling-circuits
     caption: "Fresh water and sea water"
-    alt: "Two loops share a heat exchanger. Fresh water goes through the engine, the thermostat and a pump, and stays in the engine. Sea water comes from the seacock, through a strainer and an impeller pump, takes the heat in the exchanger, and goes overboard. Do not open a hot pressure cap."
+    alt: "Two loops meet at a heat exchanger. Fresh water: engine block and head, thermostat that opens when warm, heat exchanger, circulating pump, back to the engine, with a header tank and pressure cap. Sea water: seacock, strainer, raw water impeller pump, heat exchanger, then overboard, often through the exhaust. A warning says never open a hot pressure cap and check the strainer every round."
 source_ids: [tp14814e, tp2293-2016]
 review_status: needs_expert_review
 ---
