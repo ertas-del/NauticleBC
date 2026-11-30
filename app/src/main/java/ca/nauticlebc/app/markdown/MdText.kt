@@ -120,9 +120,10 @@ object MdText {
     }
 
     /**
-     * The lesson as a teacher might give it: the title, the key facts to listen for, then the lesson itself with
-     * a pause after each heading, paragraph, bullet and table row, and a longer silence after each "Check
-     * yourself" question so the learner can think. [maxLength] caps each spoken piece.
+     * The lesson as a teacher might give it: the title, then the lesson itself with a pause after each heading,
+     * paragraph, bullet and table row, a longer silence after each "Check yourself" question so the learner can
+     * think, and last the exam focus facts, just before the quiz (the same order as the screen).
+     * [maxLength] caps each spoken piece.
      */
     fun speechItems(
         title: String,
@@ -139,12 +140,6 @@ object MdText {
             pieces.forEachIndexed { i, piece -> items += SpeechItem(piece, if (i == pieces.lastIndex) pause else 280) }
         }
         add("Lesson: " + speakable(title).trimEnd('.') + ".", 1200)
-        val facts = keyFacts.map { speakable(it).trim() }.filter { it.isNotEmpty() }
-        if (facts.isNotEmpty()) {
-            add("First, the key facts to listen for.", 800)
-            facts.forEach { add(it.trimEnd('.') + ".", 900) }
-            add("Now, the lesson.", 1200)
-        }
         var inQuiz = false
         for (block in blocks) {
             when (block) {
@@ -174,6 +169,11 @@ object MdText {
                 }
                 MdBlock.Rule -> {}
             }
+        }
+        val facts = keyFacts.map { speakable(it).trim() }.filter { it.isNotEmpty() }
+        if (facts.isNotEmpty()) {
+            add("Exam focus. The key facts to know for the exam.", 800)
+            facts.forEach { add(it.trimEnd('.') + ".", 900) }
         }
         add("That is the end of the lesson. When you are ready, try the quiz.", 0)
         return items
