@@ -34,6 +34,9 @@ figures:
   - id: svmo-fire-triangle
     caption: "The fire triangle"
     alt: "A triangle with heat at the top and fuel and oxygen at the bottom corners. A fire needs all three. Take any one side away and the fire goes out."
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 review_status: needs_expert_review
 ---
 
@@ -42,6 +45,8 @@ review_status: needs_expert_review
 Things can go wrong fast on the water. Help may be far away. This lesson covers how to call for help, how to fight a small fire, what to do if you hit bottom, and what you owe other boaters.
 
 ## Distress signals
+
+{{figure:colregs-distress-signals}}
 
 These signals all mean ==I am in distress and need help==. You can use them alone or together:
 

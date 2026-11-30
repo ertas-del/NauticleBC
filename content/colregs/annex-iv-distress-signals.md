@@ -21,6 +21,10 @@ key_facts:
   - "Aids for identification from the air: orange canvas with a black square and circle (or other suitable symbol), and a dye marker."
   - "Canada (to be confirmed): a high-intensity white light flashing at regular intervals of 50 to 70 times a minute may be used as a distress signal in Canadian waters."
   - Using a distress signal for any purpose other than distress, or a signal that could be confused with one, is prohibited.
+figures:
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [colregs-canada, colregs-signals-sor-2014-17, colregs-signals-westcoastpaddler-strobe]
 review_status: needs_expert_review
 ---
@@ -32,6 +36,8 @@ on their own or together. The Canadian text of Annex IV was rewritten in 2014 to
 used in Canadian waters and to add modern radio alerts.
 
 ## The list, grouped
+
+{{figure:colregs-distress-signals}}
 
 **Sound**
 

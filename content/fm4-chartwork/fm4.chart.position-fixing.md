@@ -16,6 +16,10 @@ key_facts:
   - "Convert compass bearings to true before plotting. Plot the bearing from the mark, in the reciprocal direction."
   - "Two bearings fix best when they cross near 90 degrees. Three bearings form a cocked hat, which shows the error."
   - "Ranges (distances) from radar are more accurate than radar bearings."
+figures:
+  - id: chartwork-cross-bearing-fix
+    caption: "Cross bearings, the cocked hat and the angle of cut"
+    alt: "Left: a lighthouse bearing 330 true and a tower bearing 050 true. Each line runs from the object back toward the ship, and they cross at the 1430 fix. Right: three lines make a small triangle, the cocked hat. A rock lies near one corner, and that corner is circled: near danger, use the corner nearest it. Bottom: lines crossing at about 90 degrees are best for two, about 60 for three, and under 30 is poor."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -25,6 +29,8 @@ review_status: needs_expert_review
 Chart work for C/P 1 is practical: you plot positions, lay off courses and measure distances. These skills come up every day on deck.
 
 ## By two bearings
+
+{{figure:chartwork-cross-bearing-fix}}
 
 1. Take compass bearings of two marks at the same time.
 2. Convert each to ==true== (apply deviation and variation).

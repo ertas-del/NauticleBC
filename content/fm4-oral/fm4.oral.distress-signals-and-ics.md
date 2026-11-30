@@ -16,6 +16,10 @@ key_facts:
   - "Distress signals are used only for grave and imminent danger. Misuse is prohibited."
   - "Single-letter signals: A diver down, keep clear; O man overboard; V I require assistance; W I require medical assistance; Y I am dragging my anchor; L stop your vessel instantly."
   - "Fishing meanings: G I am hauling nets; Z I am shooting nets; P my nets have come fast upon an obstruction; T keep clear, I am pair trawling."
+figures:
+  - id: colregs-distress-signals
+    caption: "Annex IV distress signals, and three look-alikes"
+    alt: "Five cards. Sound: a gun about every minute, or a continuous fog horn. Fire and smoke: red star rockets, a red parachute or hand flare, orange smoke, flames on the vessel. Words and Morse: MAYDAY by radio, SOS by light or sound. Flags and arms: N over C, a square flag with a ball, arms raised and lowered. Radio and beacons: DSC on VHF 70, EPIRB, satellite alert, SART. Not distress: a white flare, five short blasts, one prolonged blast every 2 minutes."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -25,6 +29,8 @@ review_status: needs_expert_review
 The oral exam asks you to recognise and explain signals. Say your answer in a short, complete sentence, then give the reason or what you would do.
 
 ## Distress signals (collision regulations)
+
+{{figure:colregs-distress-signals}}
 
 Name them clearly: ==Mayday== by radio, ==SOS==, ==red flares and parachute rockets==, ==orange smoke==, ==flames== on the vessel, ==raising and lowering outstretched arms==, a ==square flag with a ball==, ==continuous fog signal==, a ==gun== fired at intervals, the code signal ==NC==, ==EPIRB==, and a ==dye marker==. Say they are used ==only in grave and imminent danger==, and that misuse is prohibited.
 

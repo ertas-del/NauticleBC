@@ -21,6 +21,10 @@ key_facts:
   - "To find the track and speed made good from a course steered: draw the course and speed vector from the start, add the current vector from its end; the line from the start to the end is the track and speed made good."
   - "ETA = distance along the track / speed made good, added to the departure time."
   - "If the cross-track part of the current is greater than the ship's speed, no course can hold the track."
+figures:
+  - id: chartwork-current-triangles
+    caption: "Current triangles: course to steer and the EP"
+    alt: "Top: course to steer. Track 090 from A. Current AC is 2 nm toward 040. An 8 nm arc from C cuts the track at D. CD is the course to steer, 101 true, and AD is 9.1 knots made good. Bottom: from a fix at 1000, steering 270 at 8 knots for 2 hours gives a DR. The current carries her 3 nm south, to the EP. Made good: 259 true at 8.1 knots. One arrowhead marks the water track, two the ground track, three the current."
 source_ids: [chw-a-bowditch-2019-ch9-dr, sixty-bcit-naut-1475, sixty-bowditch-2019-compass-conversions]
 review_status: needs_expert_review
 ---
@@ -36,6 +40,8 @@ A DR from the log says where you will go if the water is still. If the water is 
 The answer is a ==triangle of velocities==, drawn on the chart or on paper.
 
 ## The plot: course to steer
+
+{{figure:chartwork-current-triangles}}
 
 You know: the wanted ==track== (course over the ground, from the chart), the ==ship's speed through the water==, and the current's ==set== and ==rate==.
 

@@ -21,6 +21,10 @@ key_facts:
   - "The offset between a DR and a fix is the sum of all errors (current, leeway, steering error, compass error, log error); it cannot be separated into causes."
   - "To apply a known current: from the DR position draw the set direction for the drift distance; the end is the estimated position (EP)."
   - "Track made good is the direction from the last fix to the EP or later fix; speed made good is that distance divided by the elapsed time."
+figures:
+  - id: chartwork-current-triangles
+    caption: "Current triangles: course to steer and the EP"
+    alt: "Top: course to steer. Track 090 from A. Current AC is 2 nm toward 040. An 8 nm arc from C cuts the track at D. CD is the course to steer, 101 true, and AD is 9.1 knots made good. Bottom: from a fix at 1000, steering 270 at 8 knots for 2 hours gives a DR. The current carries her 3 nm south, to the EP. Made good: 259 true at 8.1 knots. One arrowhead marks the water track, two the ground track, three the current."
 source_ids: [chw-a-bowditch-2019-ch9-dr, sixty-bcit-naut-1475]
 review_status: needs_expert_review
 ---
@@ -69,6 +73,8 @@ The difference between a DR and a fix is the sum of ==everything the DR ignored=
 So treat "set and drift from DR and fix" as ==the effect to apply to the next DR==, not as proof of the current itself. Check the compass error and the log when the offset is larger than the tables suggest.
 
 ## Applying a known current
+
+{{figure:chartwork-current-triangles}}
 
 Sometimes you do know the current, from the Tide and Current Tables, a tidal stream atlas or an observed set. To predict where the ship will be:
 

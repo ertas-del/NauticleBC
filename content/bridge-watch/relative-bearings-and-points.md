@@ -23,6 +23,10 @@ key_facts:
   - Fine on the bow means close to dead ahead, and fine on the quarter means close to dead astern.
   - On the port side, a relative bearing is 360 minus the angle off the bow, so 2 points on the port bow is 360 - 22.5 = 337.5 degrees.
   - A true bearing is measured from true north and a compass bearing from compass north; a look-out normally reports relative bearings.
+figures:
+  - id: bw-relative-bearings
+    caption: "Relative bearings and points"
+    alt: "A circle around a ship pointing up. Labels every 45 degrees from 000 dead ahead, clockwise: 045 broad on the starboard bow, 090 starboard beam, 135 broad on the starboard quarter, 180 dead astern, 225 broad on the port quarter, 270 port beam, 315 broad on the port bow. One point is 11 and a quarter degrees, four points 45, eight points 90."
 source_ids: [bw-navedtra-14067-seaman, bw-watch-navedtra-14067-pages, bw-wiki-points-of-the-compass, bw-bowditch-compass-conversions, bw-tp10936-ed2-html]
 review_status: needs_expert_review
 ---
@@ -46,6 +50,8 @@ TP 10936, the Bridge Watch Rating course standard, asks for the look-out to repo
 so you need both.
 
 ## Relative bearing in degrees
+
+{{figure:bw-relative-bearings}}
 
 Picture the ship from above with the bow at the top. Count clockwise.
 
