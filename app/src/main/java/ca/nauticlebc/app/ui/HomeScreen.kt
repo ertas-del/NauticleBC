@@ -1,6 +1,9 @@
 package ca.nauticlebc.app.ui
 
+import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -59,25 +62,25 @@ private data class TicketCard(
     @StringRes val titleRes: Int,
     @StringRes val descRes: Int,
     @StringRes val coverRes: Int,
-    /** Accent colour for this ticket's stripe and coverage notice. */
-    val accent: Color,
+    /** Small line drawing shown on the ticket's card, tinted with the app's accent colour. */
+    @DrawableRes val iconRes: Int,
 )
 
 private val tickets = listOf(
     TicketCard("bridge-watch-rating", R.string.ticket_bridge_watch, R.string.ticket_bridge_watch_desc,
-        R.string.ticket_cover_bridge_watch, Color(0xFF2E6DA4)),
+        R.string.ticket_cover_bridge_watch, R.drawable.ticket_icon_bridge_watch),
     TicketCard("master-limited-60gt", R.string.ticket_master_limited, R.string.ticket_master_limited_desc,
-        R.string.ticket_cover_master_limited, Color(0xFF0B3C5D)),
+        R.string.ticket_cover_master_limited, R.drawable.ticket_icon_master_limited),
     TicketCard("master-150gt-domestic", R.string.ticket_master_150, R.string.ticket_master_150_desc,
-        R.string.ticket_cover_master_150, Color(0xFF5B3E96)),
+        R.string.ticket_cover_master_150, R.drawable.ticket_icon_master_150),
     TicketCard("svmo", R.string.ticket_svmo, R.string.ticket_svmo_desc,
-        R.string.ticket_cover_svmo, Color(0xFF8C6A32)),
+        R.string.ticket_cover_svmo, R.drawable.ticket_icon_svmo),
     TicketCard("fishing-master-4", R.string.ticket_fishing_master, R.string.ticket_fishing_master_desc,
-        R.string.ticket_cover_fishing_master, Color(0xFF1B7F8C)),
+        R.string.ticket_cover_fishing_master, R.drawable.ticket_icon_fishing_master),
     TicketCard("svop", R.string.ticket_svop, R.string.ticket_svop_desc,
-        R.string.ticket_cover_svop, Color(0xFFB4413A)),
+        R.string.ticket_cover_svop, R.drawable.ticket_icon_svop),
     TicketCard("pcoc", R.string.ticket_pcoc, R.string.ticket_pcoc_desc,
-        R.string.ticket_cover_pcoc, Color(0xFFC77A12)),
+        R.string.ticket_cover_pcoc, R.drawable.ticket_icon_pcoc),
 )
 
 /** Title string for a ticket id, or null when unknown. */
@@ -86,8 +89,24 @@ fun ticketTitleRes(ticketId: String): Int? = tickets.firstOrNull { it.id == tick
 /** What a ticket lets you do, or null when unknown. */
 fun ticketCoverRes(ticketId: String): Int? = tickets.firstOrNull { it.id == ticketId }?.coverRes
 
-/** Accent colour for a ticket, or null when unknown. */
-fun ticketAccent(ticketId: String): Color? = tickets.firstOrNull { it.id == ticketId }?.accent
+/** Card icon for a ticket, or null when unknown. */
+fun ticketIconRes(ticketId: String): Int? = tickets.firstOrNull { it.id == ticketId }?.iconRes
+
+/** Every ticket shares the app's accent colour, so the screens read as one set. */
+@Composable
+private fun ticketAccent(): Color = MaterialTheme.colorScheme.primary
+
+/** The ticket's line drawing, decorative (the title next to it says which ticket it is). */
+@Composable
+fun TicketIcon(ticketId: String, modifier: Modifier = Modifier) {
+    val res = ticketIconRes(ticketId) ?: return
+    Icon(
+        painter = painterResource(res),
+        contentDescription = null,
+        tint = ticketAccent(),
+        modifier = modifier,
+    )
+}
 
 /** Title string for a module id, falling back to the raw id for modules without a title. */
 fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
@@ -306,24 +325,18 @@ private fun HomeTicketCard(ticket: TicketCard, current: Boolean, onClick: () -> 
             onClickLabel = stringResource(R.string.module_open_action),
             onClick = onClick,
         ),
-        border = if (current) BorderStroke(2.dp, ticket.accent) else null,
+        border = if (current) BorderStroke(2.dp, ticketAccent()) else null,
     ) {
-        Column {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(8.dp)
-                    .background(ticket.accent),
-            )
-            Column(modifier = Modifier.padding(12.dp)) {
-                Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
-                if (current) {
-                    Text(
-                        stringResource(R.string.home_ticket_current),
-                        style = MaterialTheme.typography.labelLarge,
-                        color = ticket.accent,
-                    )
-                }
+        Column(modifier = Modifier.padding(12.dp)) {
+            TicketIcon(ticket.id, Modifier.size(36.dp))
+            Spacer(Modifier.height(8.dp))
+            Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
+            if (current) {
+                Text(
+                    stringResource(R.string.home_ticket_current),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = ticketAccent(),
+                )
             }
         }
     }
@@ -333,7 +346,7 @@ private fun HomeTicketCard(ticket: TicketCard, current: Boolean, onClick: () -> 
 @Composable
 fun TicketCoverNotice(ticketId: String, modifier: Modifier = Modifier) {
     val coverRes = ticketCoverRes(ticketId) ?: return
-    val accent = ticketAccent(ticketId) ?: MaterialTheme.colorScheme.primary
+    val accent = ticketAccent()
     Card(
         modifier = modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = accent.copy(alpha = 0.12f)),
@@ -347,12 +360,15 @@ fun TicketCoverNotice(ticketId: String, modifier: Modifier = Modifier) {
                     .background(accent),
             )
             Column(modifier = Modifier.padding(16.dp)) {
-                Text(
-                    stringResource(R.string.ticket_cover_title),
-                    style = MaterialTheme.typography.titleMedium,
-                    color = accent,
-                    modifier = Modifier.semantics { heading() },
-                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TicketIcon(ticketId, Modifier.padding(end = 8.dp).size(28.dp))
+                    Text(
+                        stringResource(R.string.ticket_cover_title),
+                        style = MaterialTheme.typography.titleMedium,
+                        color = accent,
+                        modifier = Modifier.semantics { heading() },
+                    )
+                }
                 Spacer(Modifier.height(4.dp))
                 Text(stringResource(coverRes), style = MaterialTheme.typography.bodyLarge)
                 Spacer(Modifier.height(6.dp))
@@ -402,15 +418,19 @@ fun TicketListScreen(
                             onClick = { onOpenTicket(ticket.id) },
                         ),
                 ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
-                        Text(stringResource(ticket.descRes), style = MaterialTheme.typography.bodyMedium)
-                        if (count != null) {
-                            Text(
-                                if (count == 0) stringResource(R.string.module_coming_soon)
-                                else stringResource(R.string.ticket_lesson_count, count),
-                                style = MaterialTheme.typography.labelMedium,
-                            )
+                    Row(modifier = Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                        TicketIcon(ticket.id, Modifier.size(36.dp))
+                        Spacer(Modifier.width(12.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
+                            Text(stringResource(ticket.descRes), style = MaterialTheme.typography.bodyMedium)
+                            if (count != null) {
+                                Text(
+                                    if (count == 0) stringResource(R.string.module_coming_soon)
+                                    else stringResource(R.string.ticket_lesson_count, count),
+                                    style = MaterialTheme.typography.labelMedium,
+                                )
+                            }
                         }
                     }
                 }
@@ -429,7 +449,7 @@ fun TicketListScreen(
 /** Home-screen nudge: the current ticket has a way up. Tapping opens the ticket, where the details are. */
 @Composable
 private fun UpgradeNotice(upgrades: List<Pathway>, onOpen: () -> Unit) {
-    val accent = ticketAccent(upgrades.first().to) ?: MaterialTheme.colorScheme.primary
+    val accent = ticketAccent()
     Card(
         modifier = Modifier
             .fillMaxWidth()
@@ -475,7 +495,7 @@ private fun pathwayKindTitle(kind: String): Int = when (kind) {
 @Composable
 fun PathwayCard(pathway: Pathway, headingRes: Int, onOpenTicket: ((String) -> Unit)?, modifier: Modifier = Modifier) {
     var open by rememberSaveable(pathway.id) { mutableStateOf(false) }
-    val accent = ticketAccent(pathway.to) ?: MaterialTheme.colorScheme.primary
+    val accent = ticketAccent()
     Card(
         modifier = modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = accent.copy(alpha = 0.10f)),
