@@ -2,8 +2,6 @@ package ca.nauticlebc.app.ui
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
-import androidx.compose.foundation.layout.size
-import androidx.compose.material3.Icon
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -62,25 +60,25 @@ private data class TicketCard(
     @StringRes val titleRes: Int,
     @StringRes val descRes: Int,
     @StringRes val coverRes: Int,
-    /** Small line drawing shown on the ticket's card, tinted with the app's accent colour. */
-    @DrawableRes val iconRes: Int,
+    /** Painting shown on the ticket's card, in the ticket list and on the ticket screen. */
+    @DrawableRes val artRes: Int,
 )
 
 private val tickets = listOf(
     TicketCard("bridge-watch-rating", R.string.ticket_bridge_watch, R.string.ticket_bridge_watch_desc,
-        R.string.ticket_cover_bridge_watch, R.drawable.ticket_icon_bridge_watch),
+        R.string.ticket_cover_bridge_watch, R.drawable.ticket_art_bridge_watch),
     TicketCard("master-limited-60gt", R.string.ticket_master_limited, R.string.ticket_master_limited_desc,
-        R.string.ticket_cover_master_limited, R.drawable.ticket_icon_master_limited),
+        R.string.ticket_cover_master_limited, R.drawable.ticket_art_master_limited),
     TicketCard("master-150gt-domestic", R.string.ticket_master_150, R.string.ticket_master_150_desc,
-        R.string.ticket_cover_master_150, R.drawable.ticket_icon_master_150),
+        R.string.ticket_cover_master_150, R.drawable.ticket_art_master_150),
     TicketCard("svmo", R.string.ticket_svmo, R.string.ticket_svmo_desc,
-        R.string.ticket_cover_svmo, R.drawable.ticket_icon_svmo),
+        R.string.ticket_cover_svmo, R.drawable.ticket_art_svmo),
     TicketCard("fishing-master-4", R.string.ticket_fishing_master, R.string.ticket_fishing_master_desc,
-        R.string.ticket_cover_fishing_master, R.drawable.ticket_icon_fishing_master),
+        R.string.ticket_cover_fishing_master, R.drawable.ticket_art_fishing_master),
     TicketCard("svop", R.string.ticket_svop, R.string.ticket_svop_desc,
-        R.string.ticket_cover_svop, R.drawable.ticket_icon_svop),
+        R.string.ticket_cover_svop, R.drawable.ticket_art_svop),
     TicketCard("pcoc", R.string.ticket_pcoc, R.string.ticket_pcoc_desc,
-        R.string.ticket_cover_pcoc, R.drawable.ticket_icon_pcoc),
+        R.string.ticket_cover_pcoc, R.drawable.ticket_art_pcoc),
 )
 
 /** Title string for a ticket id, or null when unknown. */
@@ -89,21 +87,21 @@ fun ticketTitleRes(ticketId: String): Int? = tickets.firstOrNull { it.id == tick
 /** What a ticket lets you do, or null when unknown. */
 fun ticketCoverRes(ticketId: String): Int? = tickets.firstOrNull { it.id == ticketId }?.coverRes
 
-/** Card icon for a ticket, or null when unknown. */
-fun ticketIconRes(ticketId: String): Int? = tickets.firstOrNull { it.id == ticketId }?.iconRes
+/** Painting for a ticket, or null when unknown. */
+fun ticketArtRes(ticketId: String): Int? = tickets.firstOrNull { it.id == ticketId }?.artRes
 
 /** Every ticket shares the app's accent colour, so the screens read as one set. */
 @Composable
 private fun ticketAccent(): Color = MaterialTheme.colorScheme.primary
 
-/** The ticket's line drawing, decorative (the title next to it says which ticket it is). */
+/** The ticket's painting, cropped to fill [modifier]. Decorative: the title beside it names the ticket. */
 @Composable
-fun TicketIcon(ticketId: String, modifier: Modifier = Modifier) {
-    val res = ticketIconRes(ticketId) ?: return
-    Icon(
+fun TicketArt(ticketId: String, modifier: Modifier = Modifier) {
+    val res = ticketArtRes(ticketId) ?: return
+    Image(
         painter = painterResource(res),
         contentDescription = null,
-        tint = ticketAccent(),
+        contentScale = ContentScale.Crop,
         modifier = modifier,
     )
 }
@@ -327,16 +325,17 @@ private fun HomeTicketCard(ticket: TicketCard, current: Boolean, onClick: () -> 
         ),
         border = if (current) BorderStroke(2.dp, ticketAccent()) else null,
     ) {
-        Column(modifier = Modifier.padding(12.dp)) {
-            TicketIcon(ticket.id, Modifier.size(36.dp))
-            Spacer(Modifier.height(8.dp))
-            Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
-            if (current) {
-                Text(
-                    stringResource(R.string.home_ticket_current),
-                    style = MaterialTheme.typography.labelLarge,
-                    color = ticketAccent(),
-                )
+        Column {
+            TicketArt(ticket.id, Modifier.fillMaxWidth().aspectRatio(16f / 10f))
+            Column(modifier = Modifier.padding(12.dp)) {
+                Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
+                if (current) {
+                    Text(
+                        stringResource(R.string.home_ticket_current),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = ticketAccent(),
+                    )
+                }
             }
         }
     }
@@ -360,15 +359,17 @@ fun TicketCoverNotice(ticketId: String, modifier: Modifier = Modifier) {
                     .background(accent),
             )
             Column(modifier = Modifier.padding(16.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    TicketIcon(ticketId, Modifier.padding(end = 8.dp).size(28.dp))
-                    Text(
-                        stringResource(R.string.ticket_cover_title),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = accent,
-                        modifier = Modifier.semantics { heading() },
-                    )
-                }
+                TicketArt(
+                    ticketId,
+                    Modifier.fillMaxWidth().aspectRatio(2.2f).clip(RoundedCornerShape(10.dp)),
+                )
+                Spacer(Modifier.height(12.dp))
+                Text(
+                    stringResource(R.string.ticket_cover_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = accent,
+                    modifier = Modifier.semantics { heading() },
+                )
                 Spacer(Modifier.height(4.dp))
                 Text(stringResource(coverRes), style = MaterialTheme.typography.bodyLarge)
                 Spacer(Modifier.height(6.dp))
@@ -419,7 +420,7 @@ fun TicketListScreen(
                         ),
                 ) {
                     Row(modifier = Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-                        TicketIcon(ticket.id, Modifier.size(36.dp))
+                        TicketArt(ticket.id, Modifier.width(88.dp).height(55.dp).clip(RoundedCornerShape(8.dp)))
                         Spacer(Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
