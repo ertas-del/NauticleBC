@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img">
+<title>Making a routine call</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="640" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="640" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Making a routine call</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">Call on 16, then move to a working channel to talk.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40.0" y="118" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="146" r="14" fill="#0f766e"/>
+<text x="66.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="88.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Their name ×3</text>
+<text x="58.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">“Pacific Rover, Pacific</text>
+<text x="58.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Rover, Pacific Rover”</text>
+<rect x="258.0" y="118" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="146" r="14" fill="#0f766e"/>
+<text x="284.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="306.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">THIS IS</text>
+<text x="276.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Say it before your</text>
+<text x="276.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">own vessel&#x27;s name.</text>
+<rect x="476.0" y="118" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="146" r="14" fill="#0f766e"/>
+<text x="502.0" y="152" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">3</text>
+<text x="524.0" y="152" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Your name</text>
+<text x="494.0" y="182" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">“...this is Sea Lark,</text>
+<text x="494.0" y="202" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Sea Lark”, call sign</text>
+<rect x="40.0" y="244" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="66.0" cy="272" r="14" fill="#0f766e"/>
+<text x="66.0" y="278" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">4</text>
+<text x="88.0" y="278" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Short message</text>
+<text x="58.0" y="308" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">“Channel one six”, or</text>
+<text x="58.0" y="328" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">what you want, briefly.</text>
+<rect x="258.0" y="244" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="284.0" cy="272" r="14" fill="#0f766e"/>
+<text x="284.0" y="278" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">5</text>
+<text x="306.0" y="278" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">OVER</text>
+<text x="276.0" y="308" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Hand them the channel</text>
+<text x="276.0" y="328" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">and wait for a reply.</text>
+<rect x="476.0" y="244" width="204.0" height="112" rx="12" fill="#ffffff" filter="url(#s)"/>
+<circle cx="502.0" cy="272" r="14" fill="#0f766e"/>
+<text x="502.0" y="278" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">6</text>
+<text x="524.0" y="278" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Move</text>
+<text x="494.0" y="308" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Agree a working channel,</text>
+<text x="494.0" y="328" font-size="14.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">switch, and talk there.</text>
+<rect x="40" y="374" width="640" height="190" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="60" y="404" font-size="17" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Procedure words</text>
+<text x="60" y="434" font-size="15" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">OVER</text>
+<text x="200" y="434" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I have finished; I expect a reply.</text>
+<text x="60" y="459" font-size="15" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">OUT</text>
+<text x="200" y="459" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Conversation ended; no reply expected.</text>
+<text x="60" y="484" font-size="15" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">ROGER</text>
+<text x="200" y="484" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I received all your last transmission.</text>
+<text x="60" y="509" font-size="15" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">STAND BY</text>
+<text x="200" y="509" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Wait until you hear from me.</text>
+<text x="60" y="534" font-size="15" text-anchor="start" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">CORRECTION</text>
+<text x="200" y="534" font-size="15" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">I made an error; the right version is...</text>
+<rect x="470" y="388" width="196" height="30" rx="8" fill="#fdecea"/>
+<text x="568" y="408" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Never “over and out”</text>
+<text x="360" y="592" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

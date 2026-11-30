@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" role="img">
+<title>Hypothermia: three stages</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="600" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="600" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Hypothermia: three stages</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">No shivering without rewarming is a warning, not a recovery.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="204" height="340" rx="12" fill="#fff7e0" filter="url(#s)"/>
+<rect x="40" y="118" width="204" height="10" rx="4" fill="#d97706"/>
+<text x="142" y="160" font-size="22" text-anchor="middle" fill="#d97706" font-weight="bold" font-family="Liberation Sans">Mild</text>
+<text x="58" y="194" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Signs</text>
+<text x="58" y="218" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Complains of cold</text>
+<text x="58" y="238" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Shivering</text>
+<text x="58" y="258" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Clumsy movement</text>
+<text x="58" y="316" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Care</text>
+<text x="58" y="340" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">High-calorie food or</text>
+<text x="58" y="360" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">warm sweet drink</text>
+<text x="58" y="380" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">No standing or walking</text>
+<text x="58" y="400" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">for 30 minutes</text>
+<rect x="258" y="118" width="204" height="340" rx="12" fill="#fff1e6" filter="url(#s)"/>
+<rect x="258" y="118" width="204" height="10" rx="4" fill="#ea580c"/>
+<text x="360" y="160" font-size="22" text-anchor="middle" fill="#ea580c" font-weight="bold" font-family="Liberation Sans">Moderate</text>
+<text x="276" y="194" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Signs</text>
+<text x="276" y="218" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stops shivering</text>
+<text x="276" y="238" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Stops moving</text>
+<text x="276" y="258" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Breathing may be</text>
+<text x="276" y="278" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">abnormal</text>
+<text x="276" y="316" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Care</text>
+<text x="276" y="340" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Nothing by mouth</text>
+<text x="276" y="360" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Call for help</text>
+<text x="276" y="380" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Handle very gently</text>
+<rect x="476" y="118" width="204" height="340" rx="12" fill="#fdecea" filter="url(#s)"/>
+<rect x="476" y="118" width="204" height="10" rx="4" fill="#dc2626"/>
+<text x="578" y="160" font-size="22" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">Severe</text>
+<text x="494" y="194" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Signs</text>
+<text x="494" y="218" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Unresponsive</text>
+<text x="494" y="316" font-size="14" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Care</text>
+<text x="494" y="340" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Check breathing for</text>
+<text x="494" y="360" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">up to 60 seconds</text>
+<text x="494" y="380" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Not breathing: CPR</text>
+<text x="494" y="400" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Call for help</text>
+<rect x="40" y="472" width="640" height="96" rx="12" fill="#eef7fb" filter="url(#s)"/>
+<text x="60" y="500" font-size="15.5" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">For everyone pulled from cold water</text>
+<text x="60" y="526" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Keep them horizontal. Handle gently. Insulate them, out of wind and wet.</text>
+<text x="60" y="547" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Heat to the upper trunk (chest). Never rub the skin.</text>
+<text x="360" y="588" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a substitute for a hands-on first aid course.</text>
+</svg>

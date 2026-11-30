@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img">
+<title>Check, call, care</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="720" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="720" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Check, call, care</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">The order for every casualty. Your own safety comes first.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="120" width="640" height="92" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="40" y="120" width="640" height="8" rx="4" fill="#0f766e"/>
+<text x="360.0" y="154" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">1  Check the scene</text>
+<text x="360.0" y="178" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Is it safe? What happened? How many are hurt?</text>
+<text x="360.0" y="197" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Moving gear, live wires, bad air in a hold, a breaking sea.</text>
+<line x1="360" y1="214" x2="360" y2="238" stroke="#102a43" stroke-width="3" marker-end="url(#ahn)"/>
+<rect x="40" y="244" width="640" height="92" rx="12" fill="#ffffff" filter="url(#s)"/>
+<rect x="40" y="244" width="640" height="8" rx="4" fill="#0f766e"/>
+<text x="360.0" y="278" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">2  Check the person, then CALL</text>
+<text x="360.0" y="302" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Tap and shout: “Are you okay?”  No answer: shout for help, send for the AED.</text>
+<text x="360.0" y="321" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Open the airway (head-tilt, chin-lift). Check breathing for 5 to 10 seconds.</text>
+<line x1="360" y1="338" x2="360" y2="362" stroke="#102a43" stroke-width="3" marker-end="url(#ahn)"/>
+<polygon points="360,368 470,412 360,456 250,412" fill="#fff7e0" stroke="#d97706" stroke-width="2"/>
+<text x="360" y="408" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Breathing</text>
+<text x="360" y="427" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">normally?</text>
+<path d="M250,412 L140,412 L140,486" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="196" y="402" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">Yes</text>
+<path d="M470,412 L580,412 L580,486" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#ahr)"/>
+<text x="524" y="402" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">No, or gasping</text>
+<rect x="40" y="494" width="300" height="150" rx="12" fill="#eef8f0" filter="url(#s)"/>
+<rect x="40" y="494" width="300" height="8" rx="4" fill="#16a34a"/>
+<text x="190.0" y="528" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Recovery position</text>
+<text x="190.0" y="552" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Support the head.</text>
+<text x="190.0" y="571" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Roll as one unit onto the side.</text>
+<text x="190.0" y="590" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Recheck the ABCs often.</text>
+<text x="190.0" y="609" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Nothing by mouth.</text>
+<rect x="380" y="494" width="300" height="150" rx="12" fill="#fdecea" filter="url(#s)"/>
+<rect x="380" y="494" width="300" height="8" rx="4" fill="#dc2626"/>
+<text x="530.0" y="528" font-size="16" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Start CPR</text>
+<text x="530.0" y="552" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Call for help and the AED.</text>
+<text x="530.0" y="571" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">30 compressions, 2 breaths.</text>
+<text x="530.0" y="590" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">AED as soon as it arrives.</text>
+<text x="530.0" y="609" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Keep going until relieved.</text>
+<text x="360" y="676" font-size="15" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Severe bleeding? Stop it as soon as you find it.</text>
+<text x="360" y="704" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not a substitute for a hands-on first aid course.</text>
+</svg>

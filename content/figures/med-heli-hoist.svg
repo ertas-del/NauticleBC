@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700" role="img">
+<title>Getting ready for a helicopter hoist</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="700" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="700" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Getting ready for a helicopter hoist</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">From Notices to Mariners D28A. The SAR Tech runs the deck once aboard.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="300" height="400" rx="12" fill="#eef7fb" filter="url(#s)"/>
+<text x="60" y="146" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Seen from above</text>
+<path d="M190,170 C230,200 234,260 230,470 L150,470 C146,260 150,200 190,170 z" fill="#ffffff" stroke="#102a43" stroke-width="2.5"/>
+<rect x="164" y="250" width="52" height="60" rx="6" fill="#cbd5e1" stroke="#102a43" stroke-width="1.5"/>
+<text x="190" y="284" font-size="11" text-anchor="middle" fill="#102a43" font-family="Liberation Sans">wheel-</text>
+<text x="190" y="298" font-size="11" text-anchor="middle" fill="#102a43" font-family="Liberation Sans">house</text>
+<circle cx="190" cy="410" r="62" fill="#16a34a" fill-opacity="0.12" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="190" y="404" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">hoist area</text>
+<text x="190" y="420" font-size="12" text-anchor="middle" fill="#16a34a" font-family="Liberation Sans">16 m</text>
+<text x="190" y="434" font-size="12" text-anchor="middle" fill="#16a34a" font-family="Liberation Sans">radius</text>
+<text x="220" y="186" font-size="13" text-anchor="start" fill="#627d98" font-weight="bold" font-family="Liberation Sans">bow</text>
+<text x="266" y="410" font-size="13" text-anchor="start" fill="#16a34a" font-weight="bold" font-family="Liberation Sans">stern:</text>
+<text x="266" y="426" font-size="13" text-anchor="start" fill="#16a34a" font-family="Liberation Sans">preferred</text>
+<text x="190" y="504" font-size="13" text-anchor="middle" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Slow, keep steerageway.</text>
+<rect x="356" y="118" width="324" height="400" rx="12" fill="#ffffff" filter="url(#s)"/>
+<text x="376" y="146" font-size="15" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Before it arrives</text>
+<text x="376" y="176" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Radio watch: Ch 16, Ch 70 DSC,</text>
+<text x="376" y="195" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">2182 kHz or as agreed.</text>
+<text x="376" y="214" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans"></text>
+<text x="376" y="233" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Secure loose gear, tarps, awnings.</text>
+<text x="376" y="252" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Lower antennas, rigging, booms.</text>
+<text x="376" y="271" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans"></text>
+<text x="376" y="290" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Night: light the deck and</text>
+<text x="376" y="309" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">obstructions. Never shine a</text>
+<text x="376" y="328" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">light at the helicopter.</text>
+<text x="376" y="347" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans"></text>
+<text x="376" y="366" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Agree hand signals: deck noise</text>
+<text x="376" y="385" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">drowns out voices.</text>
+<text x="376" y="404" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans"></text>
+<text x="376" y="423" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Patient warm and dry; papers in</text>
+<text x="376" y="442" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">an envelope; lifejacket ready</text>
+<text x="376" y="461" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">but not on until the SAR Tech</text>
+<text x="376" y="480" font-size="13.5" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">has seen them.</text>
+<rect x="40" y="532" width="640" height="132" rx="12" fill="#fdecea" filter="url(#s)"/>
+<text x="60" y="562" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">The two hoist-line rules</text>
+<circle cx="76" cy="596" r="13" fill="#dc2626"/>
+<text x="76" y="602" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">1</text>
+<text x="100" y="601" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Let the SAR Tech or the line touch the deck first. It discharges static.</text>
+<circle cx="76" cy="632" r="13" fill="#dc2626"/>
+<text x="76" y="638" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Liberation Sans">2</text>
+<text x="100" y="637" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Never attach the hook or any line from the helicopter to the vessel.</text>
+<text x="360" y="688" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

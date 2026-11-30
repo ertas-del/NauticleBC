@@ -21,6 +21,13 @@ key_facts:
   - "Keep a hypothermic person horizontal, handle them gently, insulate them, and apply heat to the upper trunk."
   - "Give a high-calorie food or drink only for mild hypothermia; give nothing by mouth for moderate or severe."
   - "A mildly hypothermic person should not stand or walk for at least 30 minutes."
+figures:
+  - id: pcoc-cold-water
+    caption: "Cold water 1-10-1, HELP and huddle"
+    alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
+  - id: fa-hypothermia-stages
+    caption: "Hypothermia: mild, moderate, severe"
+    alt: "Three columns. Mild: cold, shivering, clumsy; give a high-calorie drink, no standing or walking for 30 minutes. Moderate: stops shivering and moving, breathing may be abnormal; nothing by mouth, call for help, handle gently. Severe: unresponsive; check breathing up to 60 seconds, CPR if not breathing. For all: horizontal, gentle, insulated, heat to the chest, never rub the skin."
 source_ids: [fa-redcross-fa-cpr-2025, sea-c-csbc-1-10-1, pcoc-c-redcross-cold, fa-redcross-mbfa-course]
 review_status: needs_expert_review
 ---
@@ -36,6 +43,8 @@ find when you get them back on board. Red Cross lists cold injuries as one of th
 Marine Basic First Aid course; the advanced course goes further.
 
 ## 1-10-1
+
+{{figure:pcoc-cold-water}}
 
 The Canadian Safe Boating Council's ==1-10-1== rule:
 
@@ -57,6 +66,8 @@ The Red Cross order is ==talk, throw, reach==:
 ==Do not go into the water without water-rescue training==. A second person in the water is a second casualty.
 
 ## Hypothermia: three stages
+
+{{figure:fa-hypothermia-stages}}
 
 | Stage | What you see | Care |
 |---|---|---|

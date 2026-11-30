@@ -21,6 +21,10 @@ key_facts:
   - "Small Domestic Vessel Basic Safety (SDV-BS, formerly MED A3) is the separate, shorter course for smaller commercial vessels."
   - "DVS covers hazards and emergencies, fire chemistry and extinguishing, alarms, muster lists and drills, lifesaving appliances and abandoning, cold water survival, rescue by sea or air, distress signals, equipment checks and passenger control."
   - "The practical part includes lifejacket and immersion suit work in the water, righting and boarding a liferaft, a helicopter strop hoist, and putting out a live fire with a portable extinguisher."
+figures:
+  - id: med-dvs-pathway
+    caption: "MED DVS: when you need what"
+    alt: "A timeline of sea time: day 1, familiarization and safety training before any duty; any time, the free CCOHS fatigue e-course; by 6 months, the MED certificate. Below: DVS is for fishing vessels, workboats and passenger vessels in Canadian waters and replaced MED A1 and A2; SDV-BS, once A3, is for smaller vessels; the certificate is issued once the school has the fatigue course certificate."
 source_ids: [med-sstl-dvs, med-bcit-dvs, med-saferoceans-dvs, med-tc-tp4957-2025, med-tc-ssb-01-2026, regs-a-mpr-2007]
 review_status: needs_expert_review
 ---
@@ -40,6 +44,8 @@ Transport Canada sets the standard for every MED course in ==TP 4957==, Marine E
 current ==3rd edition== came out in ==September 2025==. Schools recognized by Transport Canada teach to it.
 
 ## When you need it
+
+{{figure:med-dvs-pathway}}
 
 The Marine Personnel Regulations set two steps:
 

@@ -28,6 +28,9 @@ figures:
   - id: svop-mayday-card
     caption: "Mayday card: what to say"
     alt: "A numbered card to read aloud on VHF channel 16, after pressing the DSC distress button if fitted: Mayday three times, this is the boat's name three times and call sign, Mayday and the boat's name, position, what is wrong, help needed, number of people on board, other useful information, then over, and listen."
+  - id: radio-priority-ladder
+    caption: "Order of priority on the radio"
+    alt: "Four stacked bands, highest first: 1 MAYDAY, distress, grave and imminent danger, absolute priority; 2 PAN PAN, urgency, very urgent message about the safety of a vessel or person; 3 SECURITE, safety, navigation or weather warnings; 4 routine traffic, never on Channel 16 for long."
 source_ids: [rmet-nsr-2020-xml, rmet-ramn-general, rmet-csa-2001-xml]
 review_status: needs_expert_review
 ---
@@ -90,6 +93,8 @@ The RAMN text does not make clear whether all three must apply together; treat t
 A DSC relay is not sent after receiving a DSC distress alert on VHF or MF. Distress alerts and relays are sent with the master's permission.
 
 ## PAN PAN and SECURITE
+
+{{figure:radio-priority-ladder}}
 
 PAN PAN is used for situations that are urgent but not grave and imminent: for example an engine failure in a dangerous place, or an injured person who needs medical advice (these examples are illustrative). The call is:
 

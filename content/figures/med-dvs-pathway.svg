@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img">
+<title>MED DVS: when you need what</title>
+<defs>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4eef7"/><stop offset="1" stop-color="#a9d8ea"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ahn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102a43"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="720" height="540" fill="url(#paper)"/>
+<rect x="0" y="0" width="10" height="540" fill="#0f766e"/>
+<text x="40" y="52" font-size="32" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">MED DVS: when you need what</text>
+<text x="40" y="82" font-size="18" text-anchor="start" fill="#627d98" font-family="Liberation Sans">On the vessels in the MPR s. 205 table. Check your safe manning document.</text>
+<line x1="40" y1="100" x2="680" y2="100" stroke="#d9e2ec" stroke-width="1.5"/>
+<rect x="40" y="118" width="640" height="200" rx="12" fill="#ffffff" filter="url(#s)"/>
+<line x1="80" y1="210" x2="650" y2="210" stroke="#102a43" stroke-width="4" marker-end="url(#ahn)"/>
+<text x="660" y="304" font-size="13.5" text-anchor="end" fill="#627d98" font-weight="bold" font-family="Liberation Sans">time at sea →</text>
+<circle cx="100" cy="210" r="12" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="100" y="180" font-size="16" text-anchor="middle" fill="#0f766e" font-weight="bold" font-family="Liberation Sans">Day 1</text>
+<text x="100" y="246" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Familiarization</text>
+<text x="100" y="265" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">and safety training</text>
+<text x="100" y="284" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">before any duty</text>
+<circle cx="360" cy="210" r="12" fill="#d97706" stroke="#ffffff" stroke-width="3"/>
+<text x="360" y="180" font-size="16" text-anchor="middle" fill="#d97706" font-weight="bold" font-family="Liberation Sans">Any time</text>
+<text x="360" y="246" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">Fatigue e-course</text>
+<text x="360" y="265" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">(CCOHS, free)</text>
+<circle cx="590" cy="210" r="12" fill="#dc2626" stroke="#ffffff" stroke-width="3"/>
+<text x="590" y="180" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold" font-family="Liberation Sans">6 months</text>
+<text x="590" y="246" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">MED certificate</text>
+<text x="590" y="265" font-size="13.5" text-anchor="middle" fill="#1f2933" font-family="Liberation Sans">held by now</text>
+<rect x="40" y="332" width="312" height="160" rx="12" fill="#eef7fb" filter="url(#s)"/>
+<text x="60" y="362" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">Which course?</text>
+<text x="60" y="390" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">DVS: fishing vessels, workboats,</text>
+<text x="60" y="412" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">passenger vessels in Canadian</text>
+<text x="60" y="434" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">waters (replaced MED A1/A2).</text>
+<text x="60" y="456" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">SDV-BS: smaller vessels (was A3).</text>
+<rect x="368" y="332" width="312" height="160" rx="12" fill="#fff7e0" filter="url(#s)"/>
+<text x="388" y="362" font-size="16" text-anchor="start" fill="#102a43" font-weight="bold" font-family="Liberation Sans">The certificate</text>
+<text x="388" y="390" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Issued once the school has</text>
+<text x="388" y="412" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">your fatigue course certificate.</text>
+<text x="388" y="434" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">Course: about 3 to 4 days,</text>
+<text x="388" y="456" font-size="14" text-anchor="start" fill="#1f2933" font-family="Liberation Sans">pool and live fire included.</text>
+<text x="360" y="522" font-size="14" text-anchor="middle" fill="#627d98" font-family="Liberation Sans">Study drawing. Not for navigation.</text>
+</svg>

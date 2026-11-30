@@ -22,6 +22,16 @@ key_facts:
   - "Store flares in a watertight container in a cool, dry place; they are valid for 4 years from manufacture."
   - "Hold a hand flare downwind and well clear of the vessel, and do not look at it."
   - "A parachute flare burns for at least 40 seconds."
+figures:
+  - id: pcoc-cold-water
+    caption: "Cold water 1-10-1, HELP and huddle"
+    alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
+  - id: med-raft-righting
+    caption: "Righting a capsized liferaft"
+    alt: "Three panels. 1: a person climbs onto the bottom of an upside-down raft and grabs the righting strap. 2: they lean back and pull, and the raft starts to lift. 3: as it flips over, they spring back into the water so it does not land on them. A note below: board by the ladder or ramp, help the others in, close the canopy."
+  - id: svmo-liferaft-launch
+    caption: "Launching and boarding a liferaft"
+    alt: "Six numbered steps: check the painter is made fast; throw the raft clear and pull the painter to inflate it; board dry from the vessel if you can, or by the ramp or ladder; cut the painter when ordered and get clear; close the canopy, take roll and stream the sea anchor; keep the EPIRB on, flares ready and look for survivors."
 source_ids: [med-tc-tp10038, med-sstl-dvs, sea-c-csbc-1-10-1, pcoc-c-redcross-cold, pcoc-c-tp511-2026]
 review_status: needs_expert_review
 ---
@@ -60,12 +70,18 @@ An immersion suit keeps you afloat and protects you from the cold, which is what
 
 ## Staying warm in the water
 
+{{figure:pcoc-cold-water}}
+
 - **Alone:** the ==HELP position== (Heat Escape Lessening Posture): arms crossed tight over the chest, knees drawn up.
   It protects the critical body areas and slows the loss of heat.
 - **In a group:** a ==huddle==, holding each other close, sides together. It saves heat and keeps people together.
 - Save your strength for reaching the raft, the boat or the other people.
 
 ## The liferaft
+
+{{figure:med-raft-righting}}
+
+{{figure:svmo-liferaft-launch}}
 
 A liferaft may inflate upside down. TP 10038 says an ==upside-down raft must be righted before boarding==:
 

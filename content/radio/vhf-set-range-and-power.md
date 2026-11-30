@@ -22,6 +22,10 @@ key_facts:
   - "A DSC radio needs its own MMSI programmed in and a GPS feed (or built-in GPS) so a distress alert carries the vessel's position."
   - "Coast guard VHF-DSC stations automatically acknowledge a DSC test call within seconds, so a test call checks the DSC side without using Channel 16."
   - "A cell phone is not a substitute for a marine radio for a distress call: it may lose signal, can fail when wet, and does not alert nearby vessels."
+figures:
+  - id: radio-vhf-range
+    caption: "Why antenna height beats power"
+    alt: "Two side views. Left: two small boats with low antennas on either side of the curve of the earth; the dashed line between them is blocked. Right: a vessel with a tall mast has a clear line to a coast station on a hill. Below: start on 1 W, use 25 W only if not heard, handhelds give about 5 W, full power in distress; keep the whip upright, check the coax, keep calls short."
 source_ids: [roc-icom-vhf-range-power, roc-westmarine-vhf-fixed, roc-wiki-marine-vhf, rmet-nsr-2020-xml, roc-ramn-2026-procedures, roc-tc-safe-boating-guide-2026, roc-ised-ric25-exam]
 review_status: needs_expert_review
 ---
@@ -38,6 +42,8 @@ around it. Most of that comes down to three things: the ==antenna height==, the 
 ==DSC side== is set up.
 
 ## How far VHF reaches
+
+{{figure:radio-vhf-range}}
 
 VHF radio travels roughly in ==straight lines==. Radio guides put it as "if you can see it, you can talk to it". Once
 the other antenna drops below the horizon, the ==curve of the earth blocks the signal==, and mountains and islands

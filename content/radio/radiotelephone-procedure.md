@@ -23,6 +23,16 @@ key_facts:
   - "Call signs and hard words are spelled with the phonetic alphabet, ALFA for A through ZULU for Z."
   - "Distress has absolute priority over all other traffic; urgency comes next, then safety, then everything else."
   - "Start on low power (1 W) and use only as much power as clear communication needs (NSR 2020 s. 245)."
+figures:
+  - id: radio-call-format
+    caption: "Making a routine call"
+    alt: "Six numbered steps: say their name three times; THIS IS; your own name and call sign if any; a short message; OVER; then agree a working channel and move. Below, the procedure words OVER, OUT, ROGER, STAND BY and CORRECTION with their meanings, and a warning: never say over and out."
+  - id: radio-phonetic-alphabet
+    caption: "The phonetic alphabet"
+    alt: "A grid of 26 cards, A Alfa through Z Zulu, with Alfa and Juliett highlighted for their spelling. A note shows LARK spoken as Lima Alfa Romeo Kilo."
+  - id: radio-priority-ladder
+    caption: "Order of priority on the radio"
+    alt: "Four stacked bands, highest first: 1 MAYDAY, distress, grave and imminent danger, absolute priority; 2 PAN PAN, urgency, very urgent message about the safety of a vessel or person; 3 SECURITE, safety, navigation or weather warnings; 4 routine traffic, never on Channel 16 for long."
 source_ids: [roc-ramn-2026-procedures, rmet-ramn-general, roc-tc-safe-boating-guide-2026, rmet-nsr-2020-xml, roc-icom-vhf-range-power, roc-raymarine-operating-rules]
 review_status: needs_expert_review
 ---
@@ -49,6 +59,8 @@ station, ==agree a working channel and move==. Do the talking there.
 Channel 70 is the digital selective calling (DSC) channel. ==Voice is not allowed on Channel 70==.
 
 ## The shape of a call
+
+{{figure:radio-call-format}}
 
 A routine call has a fixed order:
 
@@ -81,6 +93,8 @@ You say OVER or OUT, never both. "Over and out" asks for a reply and refuses one
 
 ## The phonetic alphabet
 
+{{figure:radio-phonetic-alphabet}}
+
 When a letter might be misheard, such as in a call sign, a vessel name or a place name, ==spell it with the phonetic
 alphabet==:
 
@@ -97,6 +111,8 @@ alphabet==:
 Note the spellings ==Alfa== (not Alpha) and ==Juliett== (two t's) in the official table.
 
 ## Order of priority
+
+{{figure:radio-priority-ladder}}
 
 Some traffic must always come first:
 
