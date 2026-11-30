@@ -340,7 +340,7 @@
     <string name="pathway_open_ticket">Open %1$s</string>
     <string name="home_upgrade_title">Ready to move up?</string>
     <string name="home_upgrade_line">%1$s: see what carries over</string>
-    <string name="ticket_cover_check">Always check your own certificate and Transport Canada for the exact limits.</string>
+    <string name="ticket_cover_check">Always check your own certificate and the issuing authority (Transport Canada, or ISED for radio) for the exact limits.</string>
     <string name="today_almanac">Nautical almanac</string>
     <string name="today_almanac_note">Invented Sun page, for a higher ticket. Not for navigation.</string>
     <string name="almanac_screen_title">Nautical almanac</string>
@@ -497,4 +497,20 @@
     <string name="seatime_t_sign_deck">Signature of master or authorized representative, certifying the information is correct</string>
     <string name="seatime_t_sign_engine">Signatures of chief engineer and of master or authorized representative, certifying the information is correct</string>
     <string name="seatime_t_footer">Draft made with NauticleBC, a study aid. It follows the items in Marine Personnel Regulations Schedule 4 (deck) or 5 (engine). Use the current Transport Canada form; the master checks, completes and signs it.</string>
+
+    <!-- Radio, first aid and safety tickets -->
+    <string name="ticket_roc_m">ROC-M radio</string>
+    <string name="ticket_roc_m_desc">Restricted Operator Certificate, Maritime: VHF radio for pleasure craft</string>
+    <string name="ticket_cover_roc_m">Lets you operate a marine VHF radio, including DSC, on a pleasure craft. The Canadian Power and Sail Squadrons issue it for ISED. There is no age limit and it is good for life. Crew on commercial vessels that must carry a radio need the ROC-MC instead.</string>
+    <string name="ticket_roc_mc">ROC-MC radio</string>
+    <string name="ticket_roc_mc_desc">Restricted Operator Certificate, Maritime Commercial: VHF and DSC on working vessels</string>
+    <string name="ticket_cover_roc_mc">For crew who run the VHF and DSC radio on commercial vessels that must carry one, within range of coast VHF stations (Sea Area A1). Course and exam at an ISED-accredited school, 70 percent to pass, and you must be 18. Good for life, and it covers pleasure craft too.</string>
+    <string name="ticket_first_aid">Marine Basic First Aid</string>
+    <string name="ticket_first_aid_desc">The first aid course for mariners: CPR, bleeding, burns, cold and more</string>
+    <string name="ticket_cover_first_aid">Transport Canada\'s first aid standard for mariners, with CPR. Certificates such as the Master Limited &lt; 60 GT need it. The real course is hands-on and in person: this ticket helps you study for it and keep it fresh. Marine Advanced First Aid comes next.</string>
+    <string name="ticket_med_dvs">MED: Domestic Vessel Safety</string>
+    <string name="ticket_med_dvs_desc">Marine Emergency Duties basic safety for domestic vessels</string>
+    <string name="ticket_cover_med_dvs">Transport Canada\'s basic safety course for crew on domestic vessels: fire prevention and firefighting, lifejackets and immersion suits, survival craft, abandoning the vessel and staying alive in cold water. The real course has hands-on drills: this ticket helps you study and refresh. STCW Basic Safety comes later.</string>
+    <string name="module_first_aid">Marine first aid</string>
+    <string name="module_med_dvs">MED: basic safety</string>
 </resources>

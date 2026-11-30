@@ -79,6 +79,14 @@ private val tickets = listOf(
         R.string.ticket_cover_svop, R.drawable.ticket_art_svop),
     TicketCard("pcoc", R.string.ticket_pcoc, R.string.ticket_pcoc_desc,
         R.string.ticket_cover_pcoc, R.drawable.ticket_art_pcoc),
+    TicketCard("roc-m", R.string.ticket_roc_m, R.string.ticket_roc_m_desc,
+        R.string.ticket_cover_roc_m, R.drawable.ticket_art_roc_m),
+    TicketCard("roc-mc", R.string.ticket_roc_mc, R.string.ticket_roc_mc_desc,
+        R.string.ticket_cover_roc_mc, R.drawable.ticket_art_roc_mc),
+    TicketCard("marine-basic-first-aid", R.string.ticket_first_aid, R.string.ticket_first_aid_desc,
+        R.string.ticket_cover_first_aid, R.drawable.ticket_art_first_aid),
+    TicketCard("med-dvs", R.string.ticket_med_dvs, R.string.ticket_med_dvs_desc,
+        R.string.ticket_cover_med_dvs, R.drawable.ticket_art_med_dvs),
 )
 
 /** Title string for a ticket id, or null when unknown. */
@@ -135,6 +143,8 @@ fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "m150-chartwork" -> R.string.module_m150_chartwork
     "m150-meteorology" -> R.string.module_m150_meteorology
     "m150-oral" -> R.string.module_m150_oral
+    "first-aid" -> R.string.module_first_aid
+    "med-dvs" -> R.string.module_med_dvs
     else -> null
 }
 
