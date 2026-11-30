@@ -22,6 +22,10 @@ key_facts:
   - "True to compass needs the deviation for the compass heading, which you do not yet know; estimate it, then check it against the card."
   - "Directions are written in three figures; add 360 if a result is negative and subtract 360 if it exceeds 360."
   - "Relative bearing = true bearing minus true heading (add 360 if negative)."
+figures:
+  - id: svop-compass-tvmdc
+    caption: "True, variation, magnetic, deviation, compass"
+    alt: "A ladder from True through Variation to Magnetic, then Deviation to Compass, with the rule for each direction: going from compass to true, add easterly errors and subtract westerly ones, and the opposite going down. A worked example runs down the side."
 source_ids: [sixty-bowditch-2019-compass-conversions, bw-bowditch-compass-conversions, chw-a-sailingissues-navcourse4]
 review_status: needs_expert_review
 ---
@@ -39,6 +43,8 @@ Charts are drawn in true. Compasses read in compass. Between the two sits a chai
 - ==Compass error== is the two together: ==compass error = variation + deviation==, adding easterly values and treating westerly ones as negative. It joins True and Compass in one step.
 
 ## The one rule that does the work
+
+{{figure:svop-compass-tvmdc}}
 
 Think about which way the card sits. An ==easterly error== swings the compass card clockwise, so the number at the lubber line is ==smaller than true==. A ==westerly error== makes the compass read ==larger than true==. From that:
 

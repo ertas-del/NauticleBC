@@ -21,6 +21,10 @@ key_facts:
   - "Compass to true: add easterly error, subtract westerly error. True to compass: the opposite (subtract easterly, add westerly)."
   - "Gyro error is named east or west and is applied the same way: gyro heading plus easterly error, or minus westerly error, gives true."
   - "Deviation is not printed on charts because it belongs to the individual ship, her trim and loading, her heading and the compass position; it is read from the ship's deviation card or curve."
+figures:
+  - id: svop-compass-tvmdc
+    caption: "True, variation, magnetic, deviation, compass"
+    alt: "A ladder from True through Variation to Magnetic, then Deviation to Compass, with the rule for each direction: going from compass to true, add easterly errors and subtract westerly ones, and the opposite going down. A worked example runs down the side."
 source_ids: [bw-bowditch-compass-conversions, bw-nsr-2020-sor-2020-216, bw-steer-wiki-gyrocompass]
 review_status: needs_expert_review
 ---
@@ -70,6 +74,8 @@ the word). Westerly is then the opposite. Use whichever phrase works for you, bu
 and the rule above: **easterly error means the compass reads low, so going from compass to true you must add**.
 
 ## The chain T V M D C
+
+{{figure:svop-compass-tvmdc}}
 
 Remember the order of the five headings: ==True, Variation, Magnetic, Deviation, Compass== (a common phrase is "True
 Virgins Make Dull Company"). Going **left to right** is true to compass. Going **right to left** is compass to true.

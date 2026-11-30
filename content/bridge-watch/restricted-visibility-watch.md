@@ -23,6 +23,10 @@ key_facts:
   - A vessel at anchor rings the bell rapidly for about 5 seconds at intervals of not more than 1 minute.
   - On hearing a fog signal apparently forward of the beam, a vessel reduces speed to the minimum at which she can keep her course, and navigates with extreme caution.
   - Radar helps the look-out in restricted visibility, but small vessels and floating objects may not show, and hearing and sight remain essential.
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [bw-watch-amsa242-paras, sixty-amsa-242-watchkeeping, colregs-canada, bw-mca-mgn-137]
 review_status: needs_expert_review
 ---
@@ -57,6 +61,8 @@ The consequences on the bridge: the officer slows down, tells the engine room to
 go astern or stop.
 
 ## Fog signals
+
+{{figure:svop-sound-signals}}
 
 Rule 35 requires sound signals in or near an area of restricted visibility, by day and by night. The ones every rating
 should know:

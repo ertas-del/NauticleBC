@@ -23,6 +23,13 @@ key_facts:
   - "Day shapes: one ball anchored; two balls NUC; three balls in a vertical line aground; ball-diamond-ball RAM; cylinder constrained by draught; diamond tow over 200 m."
   - "Day shapes: two cones apexes together fishing; one cone apex up outlying fishing gear; one cone apex down motor-sailing."
   - Three all-round green lights (or three balls) at the foremast head and fore yard ends is mine clearance - stay more than 1000 m off.
+figures:
+  - id: svop-night-lights
+    caption: "What you see at night"
+    alt: "Seven night views: a small power-driven vessel from ahead with an all-round white light over green and red sidelights, a larger power-driven vessel from her starboard side, a vessel at anchor with one all-round white light, a trawler with green over white, a vessel fishing in other ways with red over white, a vessel not under command with red over red, and a vessel restricted in her ability to manoeuvre with red, white, red. A note sums up the two fishing patterns."
+  - id: svop-day-shapes
+    caption: "Day shapes"
+    alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -41,6 +48,8 @@ On the exam and on the bridge you will be given a set of lights or shapes, often
 Then confirm with radar and compass bearings before you act.
 
 ## The all-round light combinations
+
+{{figure:svop-night-lights}}
 
 | What you see (top to bottom) | She is... |
 |---|---|
@@ -78,6 +87,8 @@ The pairs red/white, white/red and green/white are easy to mix up in the dark. A
 - **A single all-round white light low down:** could be a small power-driven vessel under 12 m seen from astern, a small vessel at anchor, or one of the white lights of a log tow or barge. Watch for more lights and use radar.
 
 ## Day shapes
+
+{{figure:svop-day-shapes}}
 
 | Shape (top to bottom) | Meaning |
 |---|---|

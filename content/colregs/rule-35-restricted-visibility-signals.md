@@ -25,6 +25,10 @@ key_facts:
   - "Pilot vessel on pilotage duty may add four short as an identity signal."
   - "Under 12 m need not give the Rule 35 signals, and 12-20 m need not give the bell signals, but either must then make some other efficient sound signal at intervals of not more than 2 minutes."
   - "Canadian waters of a roadstead, harbour, river, lake or inland waterway: a vessel under 12 m ordinarily used to push or pull, outside a recognized mooring, storage or booming area, sounds the 12 m-plus signals."
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [colregs-canada, colregs-signals-crc1416-2008-copy, colregs-signals-cultofsea-rule-35, colregs-signals-safety4sea-pov-fog-2018]
 review_status: needs_expert_review
 ---
@@ -38,6 +42,8 @@ Fog is common around Vancouver harbour and the Fraser River approaches in the la
 of Vancouver has reminded mariners of these signals. Know them cold.
 
 ## Vessels underway
+
+{{figure:svop-sound-signals}}
 
 | You are | Signal | Interval |
 |---|---|---|

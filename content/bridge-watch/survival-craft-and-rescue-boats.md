@@ -24,6 +24,13 @@ key_facts:
   - Crew must be able to don the immersion suits or anti-exposure suits carried on the vessel (s. 26).
   - A small passenger-carrying vessel (SVR Part 4) must carry life rafts for all persons on board unless it is not more than 8.5 m, on a sheltered waters voyage, or within two nautical miles of the shore of a river or lake (SVR s. 411).
   - If the water temperature is below 15 degrees Celsius and no life raft is carried, equipment or procedures must protect everyone from hypothermia or cold shock (SVR s. 403).
+figures:
+  - id: pcoc-cold-water
+    caption: "Cold water 1-10-1, HELP and huddle"
+    alt: "Three cards: 1 minute of cold shock, so control your breathing; 10 minutes of useful movement to get out or get safe; about an hour before you pass out from cold. Below, a person in a lifejacket floats in the HELP position, arms crossed and knees drawn up, beside three people huddled with chests together."
+  - id: svmo-liferaft-launch
+    caption: "Launching and boarding a liferaft"
+    alt: "Six numbered steps: check the painter is made fast; throw the raft clear and pull the painter to inflate it; board dry from the vessel if you can, or by the ramp or ladder; cut the painter when ordered and get clear; close the canopy, take roll and stream the sea anchor; keep the EPIRB on, flares ready and look for survivors."
 source_ids: [bw-steer-fbdr-sor-2010-83, bw-mpr-sor-2007-115, bw-steer-vcer-sor-2023-257, bw-svr-sor-2010-91, bw-steer-csbc-1-10-1, bw-tp10936-ed2-html]
 review_status: needs_expert_review
 ---
@@ -96,12 +103,16 @@ Under SVR Part 4 (passenger-carrying, not more than 15 gross tonnage, 12 passeng
 
 ## Why speed and care matter: cold water
 
+{{figure:pcoc-cold-water}}
+
 The Canadian Safe Boating Council describes the **1-10-1 principle**: about **1 minute** of cold shock (control your
 breathing), about **10 minutes** of useful movement (cold incapacitation), and about **1 hour** before hypothermia leads to
 unconsciousness. BC water is cold year-round. That is why a survival craft must be launched quickly and **correctly**, why
 crew practise donning immersion suits, and why a lifejacket worn from the start of an emergency can save a life.
 
 ## Survival at sea techniques
+
+{{figure:svmo-liferaft-launch}}
 
 TP 10936 lists survival at sea techniques for ratings, and the MED course teaches them. The sources read for this lesson
 do not cover specific techniques such as huddling to conserve heat or staying with the craft, so they are **not** listed as exam

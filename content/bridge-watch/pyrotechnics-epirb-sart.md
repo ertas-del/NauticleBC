@@ -25,6 +25,10 @@ key_facts:
   - The automatic release mechanism of an EPIRB is marked with a replacement date and replaced on or before it; EPIRB and PLB batteries are replaced after use, after inadvertent activation, after a failed test, or by the expiry date (s. 230); SART batteries are replaced by the expiry date (s. 231).
   - A radar SART answers 9 GHz (X-band) radar only and shows as a line of 12 dots, which become arcs and then full circles within about 1 nautical mile.
   - "After an accidental EPIRB activation, switch it from ON to ARMED/SAFE and contact the Canadian Mission Control Centre; keep the registration current so the alert is resolved quickly."
+figures:
+  - id: svop-lifesaving-gear
+    caption: "Lifejackets, suits, extinguishers and flares"
+    alt: "A lifejacket turns an unconscious person face up; a PFD has less buoyancy and counts only if worn and approved. An immersion suit is for abandoning ship and an anti-exposure work suit is worn while working. Four distress flares: Type A rocket parachute, Type B multi-star, Type C hand flare, all red, and Type D orange smoke for daytime only."
 source_ids: [bw-svr-sor-2010-91, bw-nsr-2020-sor-2020-216, bw-wiki-sart, bw-steer-ccg-notmar-d30-epirb, bw-tp10936-ed2-html]
 review_status: needs_expert_review
 ---
@@ -46,6 +50,8 @@ When a vessel is in distress, three families of equipment tell rescuers where it
 A rating must recognise each, know where they are stowed, and know the rules on life, testing and false alerts.
 
 ## Pyrotechnic distress signals
+
+{{figure:svop-lifesaving-gear}}
 
 The SVR (s. 1) defines a ==pyrotechnic distress signal== as one of four things:
 

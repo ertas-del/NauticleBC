@@ -24,6 +24,10 @@ key_facts:
   - "A passenger-carrying vessel needs a lifejacket for each person and a reboarding device unless the climb to reboard is 0.5 m or less, and throwing gear: a buoyant heaving line of at least 15 m up to 6 m, and a heaving line plus a lifebuoy on a 15 m buoyant line over 9 m to 12 m (SVR s. 409)."
   - "A person falling overboard from a ship other than a pleasure craft is a reportable marine occurrence, as is a death or serious injury from falling overboard (TSB Regulations, s. 3(1))."
   - "In cold water a person has about 1 minute of cold shock, about 10 minutes of useful movement and about 1 hour before hypothermia leads to unconsciousness, so the recovery must be quick."
+figures:
+  - id: svop-mob-recovery
+    caption: "Man overboard: first actions and the approach"
+    alt: "Six numbered cards: shout man overboard, point and keep watching, throw a lifebuoy, mark the position with the GPS MOB button, slow down and turn back, and call Mayday or Pan-Pan on the radio. One drawing shows the wheel turned toward the side the person fell from so the stern swings away. Another shows the boat coming in slowly into the wind with the person upwind, drifting away from them, in neutral when close."
 source_ids: [sea-c-tc-template-pob, sea-c-ccg-tp11637, sea-c-svr-xml, sea-c-tsb-regs-xml, sea-c-csbc-1-10-1, sea-c-csa-xml]
 review_status: needs_expert_review
 ---
@@ -44,6 +48,8 @@ also requires the master to ==render assistance to every person found at sea and
 `canadian-regulations.distress-assistance-collision`).
 
 ## The Transport Canada procedure
+
+{{figure:svop-mob-recovery}}
 
 Transport Canada's template for small vessels gives ten steps:
 

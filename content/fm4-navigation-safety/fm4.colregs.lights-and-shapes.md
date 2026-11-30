@@ -17,6 +17,16 @@ key_facts:
   - "Masthead light: white, over 225\u00b0 forward. Sidelights: green starboard and red port, each 112.5\u00b0. Sternlight: white, 135\u00b0 aft. All-round light: 360\u00b0."
   - "Trawling: green over white all-round lights. Fishing other than trawling: red over white. By day a shape of two cones apex together."
   - "Outlying gear more than 150 m: add an all-round white light, or a cone apex up in the direction of the gear."
+figures:
+  - id: svop-light-arcs
+    caption: "Where each navigation light shows"
+    alt: "Top view of a power-driven vessel with coloured wedges for each light. Masthead light, white, 225 degrees from right ahead to 22.5 degrees abaft the beam on each side. Starboard sidelight, green, 112.5 degrees on the starboard side. Port sidelight, red, 112.5 degrees on the port side. Stern light, white, 135 degrees centred on right astern."
+  - id: svop-night-lights
+    caption: "What you see at night"
+    alt: "Seven night views: a small power-driven vessel from ahead with an all-round white light over green and red sidelights, a larger power-driven vessel from her starboard side, a vessel at anchor with one all-round white light, a trawler with green over white, a vessel fishing in other ways with red over white, a vessel not under command with red over red, and a vessel restricted in her ability to manoeuvre with red, white, red. A note sums up the two fishing patterns."
+  - id: svop-day-shapes
+    caption: "Day shapes"
+    alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -26,6 +36,8 @@ review_status: needs_expert_review
 Lights and shapes tell other vessels what you are and what you are doing. Under NS 1 you need to recognise and apply them.
 
 ## Definitions
+
+{{figure:svop-light-arcs}}
 
 - ==Masthead light==: white, over an arc of ==225°== (from dead ahead to 22.5° abaft the beam on each side), showing forward.
 - ==Sidelights==: ==green on the starboard side, red on the port==, each over ==112.5°==.
@@ -62,6 +74,8 @@ Sidelights and sternlight. Under 20 m: a combined ==tricolour== at the masthead 
 
 ## Fishing vessels (Rule 26)
 
+{{figure:svop-night-lights}}
+
 - ==Trawling== (dragging a trawl): two all-round lights in a vertical line, ==green over white==, or a shape of ==two cones apex together== (a basket may be used if under 20 m). A ==masthead light abaft and higher== than the green light is shown if 50 m or more, and optionally if less.
 - ==Fishing other than trawling==: two all-round lights, ==red over white==, or the two-cone shape.
 - ==Outlying gear extending more than 150 m horizontally==: an all-round white light, or a cone apex up, in the direction of the gear.
@@ -75,6 +89,8 @@ Sidelights and sternlight. Under 20 m: a combined ==tricolour== at the masthead 
 - ==Restricted in ability to manoeuvre==: ==red, white, red== all-round lights vertically. By day, ==ball, diamond, ball==. Add masthead, side and sternlights if making way.
 
 ## Anchored and aground
+
+{{figure:svop-day-shapes}}
 
 - ==At anchor==: an all-round white light in the fore part (and a second lower aft if 50 m or more). By day, one ==black ball==. A vessel under 7 m not in or near a narrow channel need not show these.
 - ==Aground==: anchor lights plus two all-round ==red== lights in a vertical line. By day, ==three black balls==.

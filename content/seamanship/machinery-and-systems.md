@@ -23,6 +23,13 @@ key_facts:
   - Electrical components must be ignition-protected (SAE J1171 or UL 1500) unless the vessel burns only diesel, the component is isolated from fuel sources, or the gas-only compartment is open to the atmosphere (SVR s. 608).
   - A watertight compartment must have a means of pumping or access for bailing; a passenger-carrying vessel over 9 m needs a manual bilge pump, and up to 9 m a bailer or manual pump (SVR ss. 609 and 412).
   - Total failure of main or auxiliary machinery, or of propulsion, steering or deck machinery that threatens safety, is a marine occurrence that must be reported to the TSB (Transportation Safety Board Regulations, s. 3(1)(d)).
+figures:
+  - id: svop-fuelling-steps
+    caption: "Safe refuelling in nine steps"
+    alt: "Nine numbered cards show safe refuelling: power off and no flames, moor with passengers off, close hatches and ports, pad and spill kit ready, nozzle on the filler, fill slowly, wipe up spills. For inboard gasoline, open up and run the blower at least 4 minutes, then sniff the bilge before starting."
+  - id: svmo-bilge-system
+    caption: "The bilge system"
+    alt: "A hull divided into a fore hold, an engine room and an aft space. Each has a suction pipe ending in a strum box, with a non-return valve, joining a manifold to the bilge pump. The pump discharges overboard through the hull side with an overboard non-return valve. A float switch and high bilge alarm sit in the engine room. A warning says oily bilge water must never be pumped overboard."
 source_ids: [sea-c-svr-xml, sea-c-csa-xml, sea-c-tsb-regs-xml, sea-c-tc-tp14070]
 review_status: needs_expert_review
 ---
@@ -41,6 +48,8 @@ Small Vessel Regulations (SVR) Part 6, ==Critical Safety Requirements==, applies
 by the detailed construction rules of Part 7, and sets the floor. Part 4 and Part 5 add the pumps and bailers.
 
 ## Ventilation and the blower
+
+{{figure:svop-fuelling-steps}}
 
 Petrol (gasoline) vapour is heavier than air. It settles in the bilge of an engine space and one spark can make an
 explosion. SVR ==s. 603== says an enclosed gasoline engine space must have ==powered ventilation== added to its natural
@@ -74,6 +83,8 @@ compartment is open to the atmosphere or is an accommodation space. A master's p
 charger or heater in a bilge that can hold petrol vapour.
 
 ## Keeping water out and getting it out
+
+{{figure:svmo-bilge-system}}
 
 Two rules protect the hull from the water around it.
 

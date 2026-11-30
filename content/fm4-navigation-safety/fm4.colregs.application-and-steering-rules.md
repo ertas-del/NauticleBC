@@ -17,6 +17,16 @@ key_facts:
   - "Rule 5: keep a proper lookout by sight, hearing and all available means. Rule 6: proceed at a safe speed. Rule 7: use all means to decide if risk of collision exists. If in doubt, assume it does."
   - "Rule 8: action must be positive, in ample time, large enough to be seen, and held until the other vessel is finally past and clear."
   - "Rule 19: in restricted visibility, proceed at a safe speed with engines ready for immediate manoeuvre."
+figures:
+  - id: head-on-situation
+    caption: "Head-on: both alter to starboard"
+    alt: "Two power-driven vessels meeting nearly end on. Each sees the other's masthead lights in line and both sidelights. Both alter course to starboard so they pass port to port."
+  - id: crossing-situation
+    caption: "Crossing: the vessel with the other on her starboard side gives way"
+    alt: "Two power-driven vessels crossing. The vessel that has the other on her own starboard side keeps out of the way, avoids crossing ahead, and passes astern. The other vessel stands on."
+  - id: overtaking-situation
+    caption: "Overtaking sector"
+    alt: "A shaded sector behind a vessel, starting more than 22.5 degrees abaft her beam on either side. A vessel coming up from inside this sector is overtaking and keeps clear, passing on either side of the vessel ahead."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -48,6 +58,12 @@ Keep ==as near to the outer limit of the channel on your starboard side== as is 
 Proceed in the ==appropriate lane== in the ==general direction of traffic flow==, keep clear of the separation line, and join or leave at the end of a lane or at a small angle. Cross at ==right angles== as far as practicable. ==Vessels under 20 m, sailing vessels and fishing vessels must not impede== the passage of vessels following a lane. Use the ==inshore traffic zone== only for local needs, with vessels under 20 m, sailing and fishing allowed to use it.
 
 ## Steering rules in sight of one another
+
+{{figure:head-on-situation}}
+
+{{figure:crossing-situation}}
+
+{{figure:overtaking-situation}}
 
 - ==Rule 13 Overtaking==: a vessel more than 22.5° abaft the beam of the other is overtaking. The ==overtaking vessel keeps clear== until finally past.
 - ==Rule 14 Head-on==: two power-driven vessels meeting on reciprocal or nearly reciprocal courses, each ==alters to starboard== and passes port to port.

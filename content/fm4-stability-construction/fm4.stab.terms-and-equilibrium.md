@@ -16,6 +16,10 @@ key_facts:
   - "Displacement is the weight of the vessel, equal to the weight of the water it displaces. Deadweight is what the vessel carries. Lightship is the empty vessel."
   - "The vessel is stable when M is above G (positive GM), neutral when M and G coincide, and unstable when G is above M (negative GM)."
   - "A short, quick roll means a large GM (stiff). A long, slow roll means a small GM (tender)."
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -43,6 +47,8 @@ Stability is the ability of a vessel to return upright after being heeled. SCS 1
 - ==F (centre of flotation)==: the centre of the waterplane. The vessel trims about F.
 
 ## The righting lever
+
+{{figure:svop-stability-gm}}
 
 When a vessel heels, B moves toward the low side. The weight (acting down through G) and the buoyancy (acting up through B) form a couple. The horizontal distance between them is the ==righting lever GZ==. If GZ is positive, it pushes the vessel back upright. For small angles ==GZ = GM × sin θ==.
 

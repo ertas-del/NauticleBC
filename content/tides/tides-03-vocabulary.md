@@ -22,6 +22,10 @@ key_facts:
   - Slack water describes the stream (near zero as it turns); stand describes the height (barely changing near high or low water).
   - Flood is the stream toward the shore or up an inlet; ebb is the stream away from shore or down an inlet.
   - In tidal waters, charted heights and clearances are measured from a high-water level, not from chart datum.
+figures:
+  - id: svop-chart-datum
+    caption: "Chart datum, charted depth and height of tide"
+    alt: "Side view of the sea bed. Charted depth is measured down from chart datum. A rock that uncovers has a drying height measured up from chart datum. Height of tide is measured up from chart datum to the water level. Depth of water is charted depth plus height of tide. A boat shows its draught and the clearance under its keel."
 source_ids: [noaa-tides-currents-glossary, noaa-tides-tutorial-intro, noaa-tides-currents-faq, chs-vertical-datum-chart-references, ubc-atsc113-tide-current-tables]
 review_status: needs_expert_review
 ---
@@ -54,6 +58,8 @@ A falling tide is dropping toward LW. The time from LW to HW is the **duration o
 watching a post on a dock, the stand is when it seems to stop moving.
 
 ## The reference level: chart datum
+
+{{figure:svop-chart-datum}}
 
 A height is only useful if you know "height above what?" On Canadian charts and in Canadian tide tables, the
 reference is **chart datum**:

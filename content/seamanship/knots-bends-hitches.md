@@ -25,6 +25,10 @@ key_facts:
   - A cat's paw makes a temporary loop for hooking on a tackle block.
   - A fisherman's bend secures a hauling line to the ring of a kedge or a rope to a bucket.
   - The TP 10936 knot list has 25 items, including whippings and seizings.
+figures:
+  - id: svop-knots
+    caption: "Basic knots and their jobs"
+    alt: "Seven knot drawings in tan rope, each with its job. Bowline: a fixed loop that does not slip. Clove hitch: a quick hold on a post or rail. Round turn and two half hitches: secures a line to a ring or post under strain. Reef knot: joins two lines of the same size. Sheet bend: joins lines of different sizes. Figure-eight: a stopper knot. Cleat hitch: makes a line fast to a cleat."
 source_ids: [bw-tp10936-ed2-html, sea-a-jutsum-knots-bends-splices, sea-a-usace-marlinspike-seamanship]
 review_status: needs_expert_review
 ---
@@ -55,6 +59,8 @@ A knot reduces the strength of a rope at the bend, so ropes never carry as much 
 straight. (General seamanship; check with your instructor.)
 
 ## The knots you must know
+
+{{figure:svop-knots}}
 
 | Knot | Type | What it is for |
 |---|---|---|

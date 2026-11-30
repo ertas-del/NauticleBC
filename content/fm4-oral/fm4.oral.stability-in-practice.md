@@ -16,6 +16,10 @@ key_facts:
   - "Weights high raise G and reduce stability. Weights low improve it."
   - "Slack tanks reduce stability. Keep tanks full or empty."
   - "Use the booklet to check your loading condition before sailing."
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -25,6 +29,8 @@ review_status: needs_expert_review
 The oral tests whether you can use stability in daily decisions, not only in calculations. Explain with simple examples.
 
 ## Effect of weights
+
+{{figure:svop-stability-gm}}
 
 - ==Adding== a weight above G raises G and reduces GM. Below G lowers G.
 - ==Removing== a high weight lowers G. Removing a low weight raises G.

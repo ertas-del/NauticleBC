@@ -22,6 +22,10 @@ key_facts:
   - The downflooding angle is the heel at which an opening that cannot be closed weathertight goes under; a vessel should not be counted as stable beyond it.
   - Less freeboard brings the deck edge under sooner and shortens the useful part of the GZ curve.
   - A steady heeling force, such as wind, settles the vessel where the righting lever GZ equals the heeling lever.
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [stab-mt4241-stability-trim, stab-fao-ftp517-ch6-example, stab-wikipedia-metacentric-height, stab-ecfr-46cfr28-510]
 review_status: needs_expert_review
 ---
@@ -35,6 +39,8 @@ review_status: needs_expert_review
 GM tells you how strongly a vessel pushes back when it is leaned a **small** amount. The GZ curve tells you how it behaves over the **whole** range, up to the angle where it gives up. GM is the first step; the GZ curve is the full picture.
 
 ## GZ: the righting lever
+
+{{figure:svop-stability-gm}}
 
 Heel a vessel and B shifts toward the low side, while G stays put. Weight pulls down through G; buoyancy pushes up through the new B. These two parallel forces are a small distance apart, and that distance is the lever of a turning force. Drop a line from G to meet the buoyancy line at a right angle: the length of that line is ==GZ, the righting lever==. The turning effect is:
 

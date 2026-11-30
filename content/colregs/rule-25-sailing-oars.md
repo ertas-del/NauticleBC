@@ -21,6 +21,10 @@ key_facts:
   - A vessel under sail and also propelled by machinery shows by day a cone, apex downwards, forward where it can best be seen.
   - Canadian modification - in Canadian inland waters, a vessel under 12 m motor-sailing is not required to show the cone, but may.
   - A sailing vessel using her engine is a power-driven vessel and at night shows power-driven lights.
+figures:
+  - id: pcoc-pleasure-craft-lights
+    caption: "Lights your boat must show at night"
+    alt: "Night views from above. A power boat under 12 m shows a masthead light, sidelights and a stern light, or one all-round white light and sidelights. A sailboat under sail shows sidelights and a stern light, or under 20 m one tricolour lantern at the masthead; with the engine on it shows power lights. A kayak keeps a flashlight ready. At anchor, one all-round white light."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -30,6 +34,8 @@ review_status: needs_expert_review
 Sailing vessels are lit to look **different from power-driven vessels**: they show ==no masthead light==. If you see sidelights and a sternlight but no white masthead light, think "sail".
 
 ## What the rule asks of you
+
+{{figure:pcoc-pleasure-craft-lights}}
 
 - A ==sailing vessel underway== shows ==sidelights and a sternlight==.
 - On a sailing vessel ==under 20 m==, these may be ==combined in one lantern== (a tricolour) ==at or near the top of the mast==, where it can best be seen.

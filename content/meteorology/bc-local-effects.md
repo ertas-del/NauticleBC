@@ -24,6 +24,10 @@ key_facts:
   - "Swell is waves made by distant storms; a longer period means more energy, and local wind blowing on swell makes a confused sea."
   - "Wind against a tidal current shortens and steepens wind waves, giving choppy, confused seas worse than the wind alone suggests; a turning tide can build waves with no change in wind."
   - "Some passes that are impassable at peak flow can be navigable at slack water; Sechelt (Skookumchuk) Rapids can run up to 17.6 knots."
+figures:
+  - id: svop-wind-against-tide
+    caption: "Wind against current makes steep, breaking seas"
+    alt: "Two scenes side by side. On the left, the wind and the current both flow the same way, and the waves are long and low with a boat sitting level. On the right, the wind blows against the current, and the waves are short, steep and breaking with a boat pitching. A note says to cross when wind and current go the same way."
 source_ids: [rmet-ubc-10a-local-winds, rmet-ubc-10b-inflows-outflows, rmet-ubc-10e-upwelling-fog, rmet-ubc-8d-swell, rmet-ubc-10d-tides-currents, rmet-predictwind-wind-against-current, rmet-chs-pac200]
 review_status: needs_expert_review
 ---
@@ -76,6 +80,8 @@ Sea fog is nearly constant on summer mornings in some coastal regions, so August
 ==Swell== is a train of waves made by ==distant storms== that travels long distances. A swell with a ==longer period== has more energy and can break bigger: a 6 ft swell at 15 seconds can break as a 10 ft wave, whereas at 7 seconds it breaks near 6 ft. Local wind on top of swell makes a ==confused sea==. Direction is where the swell comes from. A vessel running parallel to the swell rolls heavily. PAC 200 notes strong gales are frequent in Queen Charlotte Sound and Hecate Strait, and heavy seas can break over Nahwitti Bar in a west gale.
 
 ## Wind against current
+
+{{figure:svop-wind-against-tide}}
 
 When wind and current run the same way, the sea is calmer. When they oppose, the moving water ==shortens and steepens== the wind waves into ==choppy, confused seas that feel worse than the wind alone suggests==. Trouble spots: headlands, bars, harbour entrances, narrow channels. A ==turning tide== can build waves with no change in wind, so they seem to arrive from nowhere. Fast currents in narrows form standing waves, eddies and whirlpools. Some passes that are impassable at the peak of the flow can be navigable at ==slack water==. The Sechelt (Skookumchuk) Rapids can run to ==17.6 knots==. Current tables give the slack times; see the tides module.
 

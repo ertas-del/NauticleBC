@@ -16,6 +16,10 @@ key_facts:
   - "One short blast: altering to starboard. Two short: altering to port. Three short: engines astern. Five or more short and rapid: doubt or danger."
   - "Fog: power-driven making way, one prolonged every 2 minutes. Stopped: two prolonged. Fishing, sailing, NUC, RAM, towing: one prolonged and two short."
   - "At anchor: bell rapidly for about 5 seconds every minute. A fishing vessel at anchor sounds the fishing signal instead."
+figures:
+  - id: svop-sound-signals
+    caption: "Sound signals card"
+    alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -29,6 +33,8 @@ Signals are how vessels share intentions, especially in fog. Know the signals an
 A ==short blast== lasts about one second. A ==prolonged blast== lasts four to six seconds. Vessels of 12 m or more need a whistle (and 20 m or more a bell). Smaller vessels must be able to make an efficient sound signal.
 
 ## Manoeuvring signals (vessels in sight of each other)
+
+{{figure:svop-sound-signals}}
 
 Whistle signals, which may be supplemented by a light signal:
 

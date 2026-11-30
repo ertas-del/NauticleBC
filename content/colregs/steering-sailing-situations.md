@@ -22,6 +22,16 @@ key_facts:
   - Stand-on sequence - keep course and speed, then doubt signal and may act (avoid a port turn for a crossing vessel on your port side), then must act.
   - Rule 19(d) - for a radar contact forward of the beam, do not turn to port (unless overtaking her); for one abeam or abaft, do not turn towards it.
   - Rule 19 never creates a stand-on vessel; both vessels act.
+figures:
+  - id: overtaking-situation
+    caption: "Overtaking sector"
+    alt: "A shaded sector behind a vessel, starting more than 22.5 degrees abaft her beam on either side. A vessel coming up from inside this sector is overtaking and keeps clear, passing on either side of the vessel ahead."
+  - id: crossing-situation
+    caption: "Crossing: the vessel with the other on her starboard side gives way"
+    alt: "Two power-driven vessels crossing. The vessel that has the other on her own starboard side keeps out of the way, avoids crossing ahead, and passes astern. The other vessel stands on."
+  - id: head-on-situation
+    caption: "Head-on: both alter to starboard"
+    alt: "Two power-driven vessels meeting nearly end on. Each sees the other's masthead lights in line and both sidelights. Both alter course to starboard so they pass port to port."
 source_ids: [colregs-canada, colregs-steering-crc1416-2008-copy]
 review_status: needs_expert_review
 ---
@@ -43,6 +53,10 @@ Use the same order every time:
 5. **Act like the rule says.** Give-way: Rule 16 and Rule 8. Stand-on: Rule 17.
 
 ## Drill 1: Overtaking or crossing? The 22.5 degree line
+
+{{figure:overtaking-situation}}
+
+{{figure:crossing-situation}}
 
 Work out the **relative bearing**: the other vessel's true bearing from you, minus your true heading. Add 360 if
 the answer is negative.
@@ -67,6 +81,8 @@ sidelight, so she is **not** overtaking. It is a ==crossing== situation, and she
 line. In doubt, ==assume you are overtaking== (Rule 13(c)) and keep clear.
 
 ## Drill 2: Head-on at night
+
+{{figure:head-on-situation}}
 
 You are a power-driven vessel. Dead ahead, closing, you see a white light above a red and a green, with a second
 white light higher and behind it, the two whites nearly in line.

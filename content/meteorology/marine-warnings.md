@@ -23,6 +23,10 @@ key_facts:
   - "Warnings are listed immediately after the area name, before the forecast text, with the keyword 'in effect'; on maps a warning is red, a watch yellow and an advisory grey."
   - "Wind warnings on the BC coast state whether the wind is associated with an outflow or an inflow."
   - "Ice warnings come from the Canadian Ice Service, not the Pacific forecast office."
+figures:
+  - id: svop-wind-warnings
+    caption: "Canadian marine wind warnings by wind speed"
+    alt: "A colour scale of wind speed in knots. Under 20 knots there is no wind warning. A strong wind warning covers 20 to 33 knots, a gale warning 34 to 47 knots, a storm warning 48 to 63 knots, and a hurricane force wind warning 64 knots and over. In a small boat, delay or cancel the trip when a warning is out."
 source_ids: [rmet-eccc-warning-ch1, rmet-ramn-part5-2024, rmet-eccc-pacific-products, rmet-ubc-11b-warnings, rmet-eccc-guide-forecasts]
 review_status: needs_expert_review
 ---
@@ -36,6 +40,8 @@ review_status: needs_expert_review
 A warning is the forecaster's way of saying "this is serious enough to change your plan." Learn the four wind levels with their numbers, then the few non-wind warnings that matter on the BC coast: freezing spray, squalls and waterspouts.
 
 ## Wind warnings
+
+{{figure:svop-wind-warnings}}
 
 Environment and Climate Change Canada (ECCC) issues four categories, based on the ==mean wind speed, excluding gusts==:
 

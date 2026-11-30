@@ -23,6 +23,10 @@ key_facts:
   - "Table times are standard time: add one hour in daylight saving time before you read a time off the table, and convert secondary-port corrections before you use the height."
   - "Tide tables are predictions from sun and moon; wind, pressure and river flow can change the actual height, so add a margin and look at the water."
   - "At anchor, take the depth at the lowest water expected while you are there for swinging room and the highest water for scope."
+figures:
+  - id: svop-chart-datum
+    caption: "Chart datum, charted depth and height of tide"
+    alt: "Side view of the sea bed. Charted depth is measured down from chart datum. A rock that uncovers has a drying height measured up from chart datum. Height of tide is measured up from chart datum to the water level. Depth of water is charted depth plus height of tide. A boat shows its draught and the clearance under its keel."
 source_ids: [chs-tide-current-tables-vol5, ubc-atsc113-tide-current-tables, chs-vertical-datum-chart-references, chw-a-chs-chart1-2022-pdf, noaa-tides-tutorial-othereffects, sixty-nauticalmind-cp1, wikipedia-rule-of-twelfths]
 review_status: needs_expert_review
 ---
@@ -38,6 +42,8 @@ Two lessons already give you the tools. Lesson 2 (chart datums) shows how charte
 One note for the exam. A study guide for the CP1 exam says tide calculations have not so far appeared on the paper. Treat that as a hint, not a promise. The oral examiner and a real passage will ask for them.
 
 ## The checklist
+
+{{figure:svop-chart-datum}}
 
 1. Choose the place and the clearance wanted.
 2. Work out the depth (or height) the tide must provide: ==tide needed = draught + wanted clearance − charted depth==.

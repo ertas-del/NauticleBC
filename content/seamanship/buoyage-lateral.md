@@ -21,6 +21,10 @@ key_facts:
   - Port bifurcation is green with a broad red band; starboard bifurcation is red with a broad green band; both show Fl(2+1) 6s or 10s.
   - Fairway buoy is red and white vertical stripes, spherical, red sphere topmark, white Mo(A) 6s or LFl 10s, passed on your port side.
   - Buoy positions on a chart are approximate and a buoy can be off station, so never rely on a buoy alone.
+figures:
+  - id: svop-lateral-buoys
+    caption: "Red right returning"
+    alt: "A channel seen from above, with an arrow from the open sea toward the harbour. Going in, green can-shaped port-hand buoys with odd numbers and green lights are on the left, and red cone-shaped starboard-hand buoys with even numbers and red lights are on the right."
 source_ids: [sea-a-ccg-atons-2023-html, bw-ccg-aids-to-navigation-2023, sixty-ccg-atons-2023, sea-a-chs-pac200-2025]
 review_status: needs_expert_review
 ---
@@ -66,6 +70,8 @@ sources I read did not give a single coast-wide rule such as "north is upstream"
 (Reviewer note: a certified instructor may give a BC coast-wide convention. This lesson does not claim one.)
 
 ## Port hand and starboard hand marks
+
+{{figure:svop-lateral-buoys}}
 
 | Feature | Port hand | Starboard hand |
 |---|---|---|

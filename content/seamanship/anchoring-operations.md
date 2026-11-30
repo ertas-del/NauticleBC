@@ -23,6 +23,13 @@ key_facts:
   - A dragging anchor shows as changing anchor bearings, a cable that jerks or leads differently, and jerks felt in the cable; the signal flag Y means "I am dragging my anchor".
   - To secure the anchor for sea, apply the windlass brake, fit the hawse pipe cover, secure the bow stopper and set the devil's claw with its bottle screw.
   - Small vessels must carry an anchor with at least 15 m of cable, rope or chain up to 9 m long, 30 m for over 9 m to 12 m, and 50 m over 12 m (pleasure craft and passenger-carrying vessels).
+figures:
+  - id: svmo-windlass
+    caption: "Windlass, brake and chain stopper"
+    alt: "Side view of a bow. A motor drives the windlass gypsy, or wildcat, which grips the chain; a brake band holds the gypsy. The chain runs over a chain stopper to the hawse and the anchor, and down from the gypsy into the chain locker. Three steps: lower the anchor to the bottom, pay out chain as the vessel backs away, then brake on, stopper on and take the load off the windlass. Heave in while driving slowly up to the anchor."
+  - id: svop-anchor-scope
+    caption: "Scope: length of rode against depth"
+    alt: "Side view of a boat at anchor, with the rode running from the bow to the anchor on the sea bed, the height from the bow roller to the sea bed (depth at high water plus bow height) and the length of rode marked. Scope is the length of rode divided by that height, usually 5 to 7 times, with chain or a chain leader."
 source_ids: [bw-tp10936-ed2-html, sea-b-seamanship-examiner-anchorwork, sea-b-maritimepage-anchor-chain, sea-b-nvic-4j6b-chain-markings, sea-b-dockwalk-chain-colour-code, sea-b-wikipedia-anchor, bw-watch-amsa242-paras, bw-watch-navedtra-14067-pages, sea-b-nga-pub102-letters-phonetic, sixty-svr-sor-2010-91-xml]
 review_status: needs_expert_review
 ---
@@ -45,6 +52,8 @@ emergency use. The exam-sized facts:
 - A ==dragging== anchor shows in changing bearings and a jerking cable; flag ==Y== means "I am dragging my anchor".
 
 ## The anchor and the cable
+
+{{figure:svmo-windlass}}
 
 **Parts of an anchor.** The ==shank== is the long central shaft. The ==flukes== (or arms) dig into the bottom. A
 ==stock== is a crosspiece on some anchors that makes the flukes turn and bite. On a stockless anchor the flukes
@@ -77,6 +86,8 @@ two shots are painted differently== as a warning that the end is near. Learn you
 anchor plan; a single worldwide scheme was not found in the sources read.
 
 ## Scope and rode
+
+{{figure:svop-anchor-scope}}
 
 **Scope** is the ratio of the length of cable you put out to the depth of water. Depth is measured from the
 ==hawse pipe== (where the cable leaves the ship), so it is the water depth plus the height of the hawse pipe above the water.

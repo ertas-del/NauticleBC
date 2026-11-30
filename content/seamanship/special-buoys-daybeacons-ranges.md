@@ -22,6 +22,10 @@ key_facts:
   - A range is two fixed daymarks, front and rear; when they line up you are on the range line.
   - A RACON is an active radar beacon that returns an identifiable signal; a radar reflector is a passive device that makes an aid show up better on radar.
   - Shore fog signals operate when visibility falls below 2 nautical miles; you cannot judge distance from a fog signal's loudness.
+figures:
+  - id: pcoc-private-buoys
+    caption: "White buoys with orange symbols"
+    alt: "Six white buoys seen on BC lakes and rivers. An orange diamond means hazard; a diamond with a cross means keep out; an orange circle with a number is a control buoy, such as a 10 km/h limit. An orange square gives information, white floats on a line mark a swim area, and a red flag with a white diagonal stripe means divers nearby."
 source_ids: [sea-a-ccg-atons-2023-html, bw-ccg-aids-to-navigation-2023, sixty-ccg-atons-2023]
 review_status: needs_expert_review
 ---
@@ -50,6 +54,8 @@ mainly aids to navigation: they tell you about something in the area. Examples:
   X topmark, and a different light: ==Fl(5)Y 20s== (a group of five yellow flashes every 20 seconds).
 
 ## White-and-orange marks
+
+{{figure:pcoc-private-buoys}}
 
 These carry information in the form of orange shapes and bands on white. They show a yellow light if lit (Fl 4s).
 

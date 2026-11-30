@@ -22,6 +22,10 @@ key_facts:
   - Flashing light flashes at regular intervals at 120 or more flashes per minute.
   - The masthead light arc (225) and sternlight arc (135) together cover 360 degrees, so from any direction you see one or the other.
   - Canadian definitions add a yellow special flashing light (50 to 70 flashes per minute, forward) and a blue flashing light (all-round, 50 to 70 flashes per minute).
+figures:
+  - id: svop-light-arcs
+    caption: "Where each navigation light shows"
+    alt: "Top view of a power-driven vessel with coloured wedges for each light. Masthead light, white, 225 degrees from right ahead to 22.5 degrees abaft the beam on each side. Starboard sidelight, green, 112.5 degrees on the starboard side. Port sidelight, red, 112.5 degrees on the port side. Stern light, white, 135 degrees centred on right astern."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -31,6 +35,8 @@ review_status: needs_expert_review
 Every later lights Rule is built from a small set of light types. Learn their **colour**, **arc** and **position** and most of Part C becomes a matter of adding them up.
 
 ## What the rule says (in plain terms)
+
+{{figure:svop-light-arcs}}
 
 | Light | Colour | Arc | Shines from and to |
 |---|---|---|---|

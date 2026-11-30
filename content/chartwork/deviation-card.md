@@ -21,6 +21,10 @@ key_facts:
   - "Compass error = variation + deviation (algebraic sum), with east positive and west negative."
   - "Deviation = compass error - variation; after a transit gives you the compass error, take away the variation to find the deviation."
   - "Keep magnets, electronics, steel tools and phones away from the compass; moving them can change deviation, so recheck the card after changes."
+figures:
+  - id: svop-compass-tvmdc
+    caption: "True, variation, magnetic, deviation, compass"
+    alt: "A ladder from True through Variation to Magnetic, then Deviation to Compass, with the rule for each direction: going from compass to true, add easterly errors and subtract westerly ones, and the opposite going down. A worked example runs down the side."
 source_ids: [sixty-bowditch-2019-compass-conversions, chw-a-nsr-2020-xml, sixty-nsr-2020-xml]
 review_status: needs_expert_review
 ---
@@ -38,6 +42,8 @@ Unlike variation, deviation belongs to the ship. It ==changes with the ship's he
 Once the compass has been adjusted (compensated) with correctors, small errors remain. These ==residual deviations== are measured on a series of headings and written on a ==deviation card== (a table) or drawn as a ==curve==. The Navigation Safety Regulations, 2020 require the table or curve to be on board, in the vicinity of the compass (s. 106(4)). At inspection the latest card, signed and dated by the master and a deck officer, must be shown (s. 132).
 
 ## Compass error again
+
+{{figure:svop-compass-tvmdc}}
 
 ==Compass error = variation + deviation==, adding east and treating west as negative. Variation comes from the chart. Deviation comes from the card. The conversion sums are in lesson 8.
 

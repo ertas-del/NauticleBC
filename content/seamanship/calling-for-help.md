@@ -24,6 +24,10 @@ key_facts:
   - "The master of a vessel receiving a distress signal from any source must proceed with all speed to render assistance and, if possible, inform the persons in distress or the sender; a search and rescue coordinator may direct vessels to take part (CSA 2001, ss. 130 and 131)."
   - "The master of a vessel in distress may requisition one or more of the vessels that answer the call to render assistance (CSA 2001, s. 131(3))."
   - "Using distress signals when help is not needed is against the law (TP 14070)."
+figures:
+  - id: svop-mayday-card
+    caption: "Mayday card: what to say"
+    alt: "A numbered card to read aloud on VHF channel 16, after pressing the DSC distress button if fitted: Mayday three times, this is the boat's name three times and call sign, Mayday and the boat's name, position, what is wrong, help needed, number of people on board, other useful information, then over, and listen."
 source_ids: [sea-c-nsr-xml, sea-c-svr-xml, sea-c-csa-xml, sea-c-tc-template-fire, sea-c-tc-template-water, sea-c-tc-template-abandon, sea-c-tc-tp14070, sea-c-boatingmag-sinking]
 review_status: needs_expert_review
 ---
@@ -83,6 +87,8 @@ in a ==location on shore known and readily available to search and rescue author
 with a responsible person ashore as well (see `canadian-regulations.svr-passenger-vessels`).
 
 ## Making the call and cancelling it
+
+{{figure:svop-mayday-card}}
 
 - Distress, urgency and safety calls are made according to ==articles 32 to 34== of the ITU Radio Regulations
   (NSR 2020 ==s. 243==). In practice: DSC distress alert, then voice on channel 16 (see the radio lessons).

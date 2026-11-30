@@ -21,6 +21,10 @@ key_facts:
   - "Reciprocal bearing: add or subtract 180 degrees (for example 047 degrees becomes 227 degrees, 310 degrees becomes 130 degrees)."
   - "Directions are measured clockwise from north in three figures: 007, 047, 310 degrees."
   - "Plane sailing: difference of latitude (minutes) = north-south distance in nm; departure = difference of longitude x cos(mean latitude); distance = square root of (dlat squared + departure squared); course = arctan(departure / dlat) named from the quadrant."
+figures:
+  - id: svop-latitude-longitude
+    caption: "Plotting a position from the chart scales"
+    alt: "A chart section with latitude scales on the left and right edges and longitude scales on the top and bottom edges. A marked position has dashed lines running across to the side scale, reading 48 degrees 14.5 minutes north, and down to the bottom scale, reading 123 degrees 27.0 minutes west. The position is written latitude first. A note says one minute of latitude equals one nautical mile, so measure distance on the side scale, never the longitude scale."
 source_ids: [chw-a-bowditch-2019-ch4-charts, chw-a-wikipedia-nautical-mile, sixty-bcit-naut-1475]
 review_status: needs_expert_review
 ---
@@ -42,6 +46,8 @@ Each degree is divided into ==60 minutes==. Positions on Canadian coastal work a
 So the latitude scale down the side of the chart is also your distance scale. The rule: ==measure distance on the latitude scale, level with the part of the chart you are working on==. Take the distance on the dividers, carry them across to the side scale at the same height on the chart, and read the minutes. On a Mercator chart the scale grows toward the north, so using a scale at a different latitude gives a wrong answer. Never use the longitude scale: a minute of longitude is a nautical mile only at the equator and gets shorter as you go north.
 
 ## Plotting a position
+
+{{figure:svop-latitude-longitude}}
 
 1. Lay the parallel rules along the nearest parallel of latitude, and walk them to the latitude you want (read on the side scale).
 2. Mark the latitude line lightly.

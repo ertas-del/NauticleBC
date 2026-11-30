@@ -21,6 +21,10 @@ key_facts:
   - A vessel under 12 m aground need not show the two red lights or the three balls.
   - "Annex I: when two anchor lights are carried, the forward one is at least 4.5 m above the after one."
   - Canadian modification - in Canadian inland waters, a barge or inconspicuous object at anchor need show no light inside a recognized mooring, storage or booming area that is not in or near a channel, fairway or where vessels normally navigate.
+figures:
+  - id: svop-day-shapes
+    caption: "Day shapes"
+    alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -30,6 +34,8 @@ review_status: needs_expert_review
 BC anchorages, booming grounds and log storage areas are full of vessels and objects that are not underway. Rule 30 tells you how they are lit, and the aground signal warns you that the water there is too shallow.
 
 ## At anchor
+
+{{figure:svop-day-shapes}}
 
 A vessel at anchor shows, where it can best be seen:
 

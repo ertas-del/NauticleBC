@@ -23,6 +23,10 @@ key_facts:
   - Single-letter flag O means "Man overboard".
   - "Small Vessel Regulations, Part 4 (passenger-carrying, 15 gross tonnage or less, 12 passengers or fewer): a buoyant heaving line of not less than 15 m is carried at every length (over 6 m up to 9 m, a lifebuoy on a 15 m buoyant line may replace it), over 9 m a lifebuoy is carried as well, and a reboarding device is needed unless the climb is 0.5 m or less."
   - In cold water the stages are cold shock (about 1 minute), cold incapacitation (about 10 minutes) and hypothermia (about 1 hour), so speed of recovery matters.
+figures:
+  - id: svop-mob-recovery
+    caption: "Man overboard: first actions and the approach"
+    alt: "Six numbered cards: shout man overboard, point and keep watching, throw a lifebuoy, mark the position with the GPS MOB button, slow down and turn back, and call Mayday or Pan-Pan on the radio. One drawing shows the wheel turned toward the side the person fell from so the stern swings away. Another shows the boat coming in slowly into the wind with the person upwind, drifting away from them, in neutral when close."
 source_ids: [bw-steer-marineinsight-mob, bw-steer-oow-mob, bw-steer-wiki-mob-turns, bw-nga-pub-102-ics, bw-svr-sor-2010-91, bw-steer-csbc-1-10-1, bw-tp10936-ed2-html]
 review_status: needs_expert_review
 ---
@@ -40,6 +44,8 @@ visible for only a short distance, and once lost it is very hard to find again. 
 therefore has two jobs: **raise the alarm** and **keep the person in view**.
 
 ## The first seconds (the person who sees it)
+
+{{figure:svop-mob-recovery}}
 
 1. ==Shout "Man overboard"== and call the **side**: "Man overboard, starboard side!" (or port). The side tells the
    helm which way to turn.

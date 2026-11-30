@@ -21,6 +21,10 @@ key_facts:
   - "Average speed over a passage is total distance divided by total time, not the average of the speeds."
   - "A log measures speed through the water; GNSS gives speed over the ground; the two differ by the current (and leeway) along the track."
   - "ETA is departure time plus the time to run, in the same time convention (24-hour clock, four figures)."
+figures:
+  - id: chartwork-dst-triangle
+    caption: "The distance, speed, time triangle"
+    alt: "A triangle with D on top and S and T underneath. Cover the letter you want: D equals S times T, S equals D divided by T, and T equals D divided by S, with distance in nautical miles, speed in knots and time in hours. Worked example: 18 nautical miles at 7.2 knots takes 2.5 hours, which is 2 hours 30 minutes."
 source_ids: [chw-a-bowditch-2019-ch9-dr, sixty-bcit-naut-1475]
 review_status: needs_expert_review
 ---
@@ -40,6 +44,8 @@ Everything in dead reckoning hangs on three quantities. A ==knot is one nautical
 Units must match: nautical miles, knots and hours. When time is in minutes, ==divide by 60==. So ==distance = speed × minutes ÷ 60==. It is wrong to say "knots per hour"; a knot already contains the hour.
 
 ## The six-minute rule
+
+{{figure:chartwork-dst-triangle}}
 
 Six minutes is a tenth of an hour. So ==the distance run in 6 minutes is the speed ÷ 10==: at 8 knots, 0.8 nm; at 9.5 knots, 0.95 nm. In 3 minutes it is the speed ÷ 20. One minute is a sixtieth of the speed: at 12 knots, 0.2 nm each minute. For anything else, use the formula.
 

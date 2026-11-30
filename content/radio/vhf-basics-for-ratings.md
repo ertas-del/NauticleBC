@@ -22,6 +22,10 @@ key_facts:
   - "The person in charge of the deck watch on a vessel with a VHF installation must hold an appropriate radio operator certificate (MPR s. 216(2)(a)(ii))."
   - "Every digital (DSC) radio must be programmed with the vessel's own nine-digit MMSI."
   - "Except in distress, a radio must not use more power than is needed for clear communication (NSR 2020 s. 245)."
+figures:
+  - id: svop-mayday-card
+    caption: "Mayday card: what to say"
+    alt: "A numbered card to read aloud on VHF channel 16, after pressing the DSC distress button if fitted: Mayday three times, this is the boat's name three times and call sign, Mayday and the boat's name, position, what is wrong, help needed, number of people on board, other useful information, then over, and listen."
 source_ids: [rmet-ramn-general, rmet-ramn-part2-2024, rmet-boated-vhf-channels, rmet-ised-roc-faq, rmet-mpr-xml, rmet-nsr-2020-xml]
 review_status: needs_expert_review
 ---
@@ -48,6 +52,8 @@ Why call on 16? The coast guard centres listen on Channel 16 and **do not monito
 On a BC passage the radio is normally set to Channel 16 outside a traffic zone, and to the traffic channel for that zone inside one. That watch, and when it must run, is the subject of the next radio lessons.
 
 ## MAYDAY, PAN PAN, SECURITE
+
+{{figure:svop-mayday-card}}
 
 Three words in front of a voice message tell every listener how urgent it is.
 

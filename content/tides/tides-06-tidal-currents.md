@@ -21,6 +21,10 @@ key_facts:
   - Seymour Narrows, Okisollo, Surge, Hole-in-the-Wall, Yuculta and Arran Rapids are named by DFO sources for very strong streams; one gives over 7 m/s (more than 13 knots) at Seymour Narrows.
   - Wind blowing against the tidal stream makes waves shorter and steeper, so the sea can become rough.
   - Current tables give stream speeds in knots, not heights; check the time standard and the daylight saving hour.
+figures:
+  - id: svop-wind-against-tide
+    caption: "Wind against current makes steep, breaking seas"
+    alt: "Two scenes side by side. On the left, the wind and the current both flow the same way, and the waves are long and low with a boat sitting level. On the right, the wind blows against the current, and the waves are short, steep and breaking with a boat pitching. A note says to cross when wind and current go the same way."
 source_ids: [noaa-tides-currents-faq, noaa-tides-currents-glossary, noaa-tides-tutorial-intro, dfo-tides-and-tidal-streams-chapter, chs-tides-in-canadian-waters-2007, ubc-atsc113-local-tides-currents, ubc-atsc113-tide-current-tables, predictwind-wind-against-current]
 review_status: needs_expert_review
 ---
@@ -90,6 +94,8 @@ the current tables use, as you do for the tide tables, and remember the daylight
 conventions can change from edition to edition. Follow the instructions in the current publication.
 
 ## Wind against the stream
+
+{{figure:svop-wind-against-tide}}
 
 When the wind blows ==against the stream==, the waves get ==shorter and steeper==, and the sea can turn from
 manageable to rough. This can be worst in channels and around headlands. A calm-looking channel with a bit of wind can

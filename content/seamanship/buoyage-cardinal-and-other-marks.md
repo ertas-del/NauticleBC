@@ -20,6 +20,10 @@ key_facts:
   - Memory aid for the groups - the number of flashes for East, South and West matches the clock face (3, 6, 9).
   - Isolated danger mark is black with one broad red band, two black spheres one above the other, white Fl(2) 5s or 10s.
   - An isolated danger mark sits on or over a small danger with navigable water all round it, so it can be passed on any side, at a safe distance.
+figures:
+  - id: svop-cardinal-buoys
+    caption: "Cardinal buoys around a danger"
+    alt: "A danger in the middle with four buoys around it. North: black over yellow, two cones pointing up, continuous quick flashes. East: black yellow black, cones base to base, three flashes. South: yellow over black, cones pointing down, six flashes and a long flash. West: yellow black yellow, cones point to point, nine flashes. Pass on the side the buoy is named for. All lights white."
 source_ids: [sea-a-ccg-atons-2023-html, bw-ccg-aids-to-navigation-2023, sixty-ccg-atons-2023]
 review_status: needs_expert_review
 ---
@@ -36,6 +40,8 @@ review_status: needs_expert_review
 - An ==isolated danger== mark is ==black with a red band==, ==two black spheres==, white ==Fl(2)==.
 
 ## Cardinal marks: the safe-water side
+
+{{figure:svop-cardinal-buoys}}
 
 Where lateral marks mark the *sides of a channel*, a cardinal mark marks a *position relative to a danger*. It sits on
 one of the four sides of a hazard (a shoal, wreck or reef) and tells you which side the **safe water** is.

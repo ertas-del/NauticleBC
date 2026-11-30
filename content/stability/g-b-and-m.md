@@ -21,6 +21,10 @@ key_facts:
   - K is the keel; KB, KG and KM are heights measured up from the keel; BM = I / V, where I is the second moment of area of the waterplane and V is the underwater volume.
   - For a rectangular waterplane, I = length x breadth cubed / 12, so doubling the beam makes I eight times larger and (because the volume only doubles) BM four times larger.
   - Raising KG is the most common cause of lost stability on small vessels.
+figures:
+  - id: svop-stability-gm
+    caption: "G, B, M and the righting arm"
+    alt: "Cross-section of a boat heeled over. G, the centre of gravity, is on the centreline. B, the centre of buoyancy, has moved toward the low side. Weight acts down through G and buoyancy up through B, and the distance between them, GZ, is the righting arm that brings the boat back up. M, the metacentre, is above G. A second view shows that raising weight moves G up toward M and shortens the righting arm."
 source_ids: [sixty-fao-ftp517-stability, stab-mt4241-stability-trim, stab-fao-ftp517-ch6-example, stab-wikipedia-metacentric-height]
 review_status: needs_expert_review
 ---
@@ -46,6 +50,8 @@ The water presses up on the hull. All those upward pushes add up to one force eq
 Here is the key idea. When the vessel is upright and still, the vessel's weight acts down through G and the buoyancy acts up through B, and the two are in line, one above the other. When the vessel heels, the underwater shape changes: on the low side more of the hull goes under, on the high side some comes out. The centre of that new shape moves toward the ==side that went down==. So ==B moves; G does not==. The upward force now acts a little to the low side of G.
 
 ## M: the metacentre
+
+{{figure:svop-stability-gm}}
 
 If you draw a vertical line up from the new B, it crosses the original centreline of the vessel at a point. For small angles of heel (up to roughly 10 to 15 degrees on many hulls) that point stays almost in the same place as the angle changes. It is called the ==transverse metacentre, M==. Think of M as the pivot point of a pendulum: as the vessel rolls, B swings along an arc whose centre is M. The distance from B up to M is ==BM==, and the height of M above the keel is ==KM==. So ==KM = KB + BM==.
 
