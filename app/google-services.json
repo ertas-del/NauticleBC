@@ -12,7 +12,20 @@
           "package_name": "ca.nauticlebc.app"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "855026110814-hab57i65ecd532eg4q4o33fkvf4dbmpr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ca.nauticlebc.app",
+            "certificate_hash": "180e7a17e67889f615e427a9f1fcc9c030a2abd1"
+          }
+        },
+        {
+          "client_id": "855026110814-d9fd56trmsahnui9pg4c98muf7pe8g81.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBuc1ZyD4ohrvYxpNPwfxV91bbs-GFWnHI"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855026110814-d9fd56trmsahnui9pg4c98muf7pe8g81.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
