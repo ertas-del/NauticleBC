@@ -27,6 +27,9 @@ figures:
   - id: svop-sound-signals
     caption: "Sound signals card"
     alt: "A card of whistle signals drawn as bars, short for about one second and long for four to six seconds. One short: altering to starboard. Two short: altering to port. Three short: operating astern propulsion. Five or more short: doubt or danger. One prolonged: nearing a bend. In restricted visibility, a power-driven vessel making way sounds one prolonged at least every two minutes, and one stopped in the water sounds two prolonged."
+  - id: colregs-fog-alterations
+    caption: "Rule 19: turns to avoid in fog"
+    alt: "Your vessel in the middle of a circle split at the beam. For a radar contact forward of the beam on either side, don't turn to port; the usual answer is a turn to starboard or slowing down, except for a vessel you are overtaking. For a contact abeam or abaft on the starboard side, don't turn to starboard toward her. On the port side, don't turn to port. If you hear a fog signal forward of the beam, slow to steerage way and take all way off if needed."
 source_ids: [bw-watch-amsa242-paras, sixty-amsa-242-watchkeeping, colregs-canada, bw-mca-mgn-137]
 review_status: needs_expert_review
 ---
@@ -100,6 +103,8 @@ Fog is when look-out matters most, and when sight helps least:
 from rain or sea, and it does not hear signals. In fog a look-out and a radar together do better than either alone.
 
 ## When you hear a fog signal ahead
+
+{{figure:colregs-fog-alterations}}
 
 Rule 19 says that on hearing a fog signal apparently ==forward of the beam==, or if a close-quarters situation ahead cannot be
 avoided, a vessel must ==reduce speed to the minimum at which she can keep her course==, take all way off if necessary, and

@@ -27,6 +27,9 @@ figures:
   - id: svop-day-shapes
     caption: "Day shapes"
     alt: "Black shapes hung in a vertical line: one ball for at anchor, two balls for not under command, ball diamond ball for restricted in ability to manoeuvre, three balls for aground, two cones with points together for fishing, and one cone point down for a sailing vessel also under engine."
+  - id: colregs-towing-lights
+    caption: "Towing lights and shapes"
+    alt: "Four panels. At night, a tug towing astern seen from her starboard side shows two white masthead lights in a vertical line when the tow is 200 m or less, and three when it is over 200 m, with a green sidelight; the tow shows a green sidelight. From astern the tug shows a yellow towing light above a white sternlight. By day, with a tow over 200 m, the tug and tow each show a black diamond. Never pass between a tug and her tow."
 source_ids: [tp2293-2016, mpr-sor-2007-115]
 review_status: needs_expert_review
 ---
@@ -62,6 +65,8 @@ Lights and shapes tell other vessels what you are and what you are doing. Under 
 - Under 20 m: sidelights may be combined in one lantern on the centreline.
 
 ## Towing and pushing
+
+{{figure:colregs-towing-lights}}
 
 - ==Two masthead lights== in a vertical line (three if the tow exceeds 200 m).
 - Sidelights and sternlight.

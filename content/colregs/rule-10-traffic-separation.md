@@ -23,6 +23,10 @@ key_facts:
   - A vessel engaged in fishing must not impede any vessel following a traffic lane; a vessel under 20 metres or a sailing vessel must not impede the safe passage of a power-driven vessel following a lane.
   - "Canadian addition: a power-driven vessel over 20 metres uses the recommended scheme by which it can safely reach its destination; compelling reasons for not doing so are recorded in the logbook."
   - "Canadian addition: a vessel fishing in or near a routing system in Canadian waters is exempt from the lane-direction, crossing and keep-clear requirements, but still must not impede vessels following a lane."
+figures:
+  - id: colregs-tss
+    caption: "Traffic separation scheme: follow, join, cross"
+    alt: "Plan view of a scheme. Two traffic lanes run in opposite directions with a separation zone between them, and an inshore traffic zone along the coast. One ship follows its lane. One joins from the side at a small angle. One crosses on a heading at right angles. A fishing vessel works in the separation zone, and a vessel under 20 m uses the inshore zone. Fishing, small and sailing vessels must not impede lane traffic."
 source_ids: [colregs-canada, notmar-a10-ship-routeing, fedreg-2010-juan-de-fuca-tss, chs-pac200-sailing-directions]
 review_status: needs_expert_review
 ---
@@ -36,6 +40,8 @@ It applies in any condition of visibility and ==does not relieve any vessel of i
 For example, give-way and stand-on duties still apply inside a lane.
 
 ## What the rule asks of you
+
+{{figure:colregs-tss}}
 
 **If you are using a scheme:**
 

@@ -22,6 +22,10 @@ key_facts:
   - An inconspicuous, partly submerged object under 25 m wide shows an all-round white light at each end; 25 m or wider adds lights at the extremities of its breadth; lights no more than 100 m apart; a diamond at the after end.
   - "Canadian modification: in Canadian inland waters, a log tow that cannot meet the international rule shows all-round white lights: one at each end if under 25 m wide (plus one at mid-length if over 100 m long), or one at each corner if 25 m or wider (plus one at the mid-point of each side if over 100 m long)."
   - "Canadian modification: in Canadian inland waters, a towed barge that cannot show sidelights and sternlight shows an all-round white light at each end; a group of barges may light each end of the group, plus a mid-point light if the group is over 100 m."
+figures:
+  - id: colregs-towing-lights
+    caption: "Towing lights and shapes"
+    alt: "Four panels. At night, a tug towing astern seen from her starboard side shows two white masthead lights in a vertical line when the tow is 200 m or less, and three when it is over 200 m, with a green sidelight; the tow shows a green sidelight. From astern the tug shows a yellow towing light above a white sternlight. By day, with a tow over 200 m, the tug and tow each show a black diamond. Never pass between a tug and her tow."
 source_ids: [lights-crc1416-xml]
 review_status: needs_expert_review
 ---
@@ -31,6 +35,8 @@ review_status: needs_expert_review
 Towing is everyday work on the BC coast: tugs with log tows and barges, chip scows, fuel barges and pushed equipment. A tow is long, slow and hard to stop, so the lights have to tell you **there is something on the end of that line**.
 
 ## Towing astern
+
+{{figure:colregs-towing-lights}}
 
 A power-driven vessel towing astern shows:
 

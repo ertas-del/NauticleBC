@@ -27,6 +27,9 @@ figures:
   - id: overtaking-situation
     caption: "Overtaking sector"
     alt: "A shaded sector behind a vessel, starting more than 22.5 degrees abaft her beam on either side. A vessel coming up from inside this sector is overtaking and keeps clear, passing on either side of the vessel ahead."
+  - id: colregs-rule18-order
+    caption: "Rule 18: who keeps out of whose way"
+    alt: "Seven rows from most to least privileged, with night lights and day shapes. 1 Not under command: two all-round red, two balls. 2 Restricted in ability to manoeuvre: red, white, red; ball, diamond, ball. 3 Constrained by draught: three all-round red, a cylinder; others avoid impeding her. 4 Engaged in fishing: red over white, trawler green over white; two cones points together. 5 Sailing. 6 Power-driven. 7 Seaplane or WIG craft. Rules 9, 10 and 13 come first."
 source_ids: [tp14692, tc-svop, colregs-canada]
 review_status: needs_expert_review
 ---
@@ -79,6 +82,8 @@ Act ==early==, make a ==large enough== change for the other vessel to see, and k
 Keep course and speed. If the give-way vessel is clearly not acting, you may act on your own. If the collision cannot be avoided by the give-way vessel alone, you must act. Avoid turning to port for a vessel on your port side.
 
 ## Order of responsibility
+
+{{figure:colregs-rule18-order}}
 
 In general a power-driven vessel keeps out of the way of:
 
