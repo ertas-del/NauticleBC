@@ -41,6 +41,9 @@ import ca.nauticlebc.app.account.AccountProblem
 import ca.nauticlebc.app.account.AccountRepository
 import ca.nauticlebc.app.account.AccountUser
 import ca.nauticlebc.app.account.Cloud
+import ca.nauticlebc.app.account.CloudSync
+import java.text.DateFormat
+import java.util.Date
 import kotlinx.coroutines.launch
 
 /** The optional account: sign in to keep study progress and the sea time log in the cloud. */
@@ -99,6 +102,7 @@ private fun SignedOut(repo: AccountRepository) {
         scope.launch {
             try {
                 block()
+                if (CloudSync.sync(context).localReplaced) (context as? Activity)?.recreate()
             } catch (e: AccountException) {
                 message = problemText(e.problem)
             } finally {
@@ -169,14 +173,49 @@ private fun SignedOut(repo: AccountRepository) {
 
 @Composable
 private fun SignedIn(repo: AccountRepository, user: AccountUser) {
+    val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    var busy by remember { mutableStateOf(false) }
+    var lastSynced by remember { mutableStateOf(CloudSync.lastSyncedAt(context)) }
+    var failed by remember { mutableStateOf(false) }
     InfoCard(
         stringResource(R.string.account_signed_in_title),
         stringResource(R.string.account_signed_in_as, user.email ?: user.name ?: user.uid),
     )
     Text(stringResource(R.string.account_signed_in_body), style = MaterialTheme.typography.bodyLarge)
+    Text(
+        if (lastSynced > 0L) stringResource(R.string.account_last_saved, DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(lastSynced)))
+        else stringResource(R.string.account_never_saved),
+        style = MaterialTheme.typography.bodyMedium,
+        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+    )
+    if (failed) {
+        Text(stringResource(R.string.account_save_failed), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
+    }
+    Button(
+        onClick = {
+            busy = true
+            failed = false
+            scope.launch {
+                val result = CloudSync.sync(context)
+                busy = false
+                failed = !result.ok
+                lastSynced = CloudSync.lastSyncedAt(context)
+                if (result.localReplaced) (context as? Activity)?.recreate()
+            }
+        },
+        enabled = !busy,
+        modifier = Modifier.fillMaxWidth(),
+    ) { Text(stringResource(if (busy) R.string.account_saving else R.string.account_save_now)) }
     OutlinedButton(
-        onClick = { scope.launch { repo.signOut() } },
+        onClick = {
+            scope.launch {
+                CloudSync.sync(context, pushOnly = true)
+                CloudSync.forget(context)
+                repo.signOut()
+            }
+        },
+        enabled = !busy,
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.account_sign_out)) }
     Text(stringResource(R.string.account_sign_out_note), style = MaterialTheme.typography.bodyMedium)
