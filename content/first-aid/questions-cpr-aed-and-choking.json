@@ -178,10 +178,10 @@
       "difficulty": "medium",
       "stem": "A conscious adult is choking and cannot speak or cough. What does the Red Cross teach?",
       "options": [
-        "Give water",
+        "Give sips of water to wash the object down",
         "Alternate two of back blows, abdominal thrusts and chest thrusts, up to 5 of each",
-        "Lie them down and start CPR at once",
-        "Wait for them to cough it out"
+        "Lie them down and start chest compressions at once",
+        "Wait, and let them try to cough it out on their own"
       ],
       "correct_index": 1,
       "explanation": "Alternate any two of the three techniques, up to 5 of each, until the object comes out or the person becomes unresponsive.",
@@ -199,10 +199,10 @@
       "difficulty": "medium",
       "stem": "A choking adult becomes unresponsive. What do you do?",
       "options": [
-        "Keep giving back blows standing up",
-        "Give a drink",
+        "Keep giving back blows with them propped up",
+        "Roll them over and give sips of water",
         "Make sure help is called and start CPR with chest compressions",
-        "Put them in the recovery position"
+        "Put them in the recovery position and wait for help"
       ],
       "correct_index": 2,
       "explanation": "Once a choking person is unresponsive, call for help and begin CPR, starting with compressions.",

@@ -14,11 +14,11 @@
       "stem": "In which conditions of visibility do the Rules in Section I (Rules 4 to 10) apply?",
       "options": [
         "Only in good visibility",
+        "In any condition of visibility",
         "Only in restricted visibility",
-        "Only at night, between sunset and sunrise",
-        "In any condition of visibility"
+        "Only at night, between sunset and sunrise"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Rule 4 says the Rules in Section I apply in any condition of visibility, whether it is clear daylight, darkness or fog.",
       "source_ids": [
         "colregs-canada"
@@ -62,11 +62,11 @@
       "stem": "When do the Rules in Section II (Rules 11 to 18) apply?",
       "options": [
         "In any condition of visibility",
-        "Only when vessels are in sight of one another",
         "Only when a vessel has a working radar",
-        "Only in narrow channels and fairways"
+        "Only in narrow channels and fairways",
+        "Only when vessels are in sight of one another"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Section II covers the conduct of vessels in sight of one another. In sight means one can be seen visually from the other. Section I applies in any visibility, and radar or channel width does not decide Section II.",
       "source_ids": [
         "colregs-canada"
@@ -85,12 +85,12 @@
       "difficulty": "medium",
       "stem": "In heavy fog you are tracking another vessel on radar only, and cannot see her. Which statement is correct?",
       "options": [
+        "Rule 19 governs, and Section I still applies too",
         "Section II governs, because radar counts as being in sight",
         "Only Section III applies, and Rules 5 to 10 no longer apply",
-        "Rule 19 governs, and Section I still applies too",
         "No Rules apply until seen"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Vessels are in sight only when seen visually, so Section II does not apply. Rule 19 deals with restricted visibility, and Section I applies in any condition of visibility, so it applies alongside Rule 19.",
       "source_ids": [
         "colregs-canada"
@@ -109,12 +109,12 @@
       "difficulty": "hard",
       "stem": "A trainee says, \"Rule 6 on safe speed is a bad-weather rule, so on a clear day I can ignore it.\" Which reply is best?",
       "options": [
-        "Incorrect: Rule 6 is in Section I, so it always applies",
         "Correct, because Rule 6 applies only in restricted visibility",
         "Correct, because safe speed matters only at night",
+        "Incorrect: Rule 6 is in Section I, so it always applies",
         "Incorrect, but only when other vessels are within one mile"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Rule 6 is in Section I, which Rule 4 says applies in any condition of visibility. Visibility is one of the factors in judging safe speed, but it does not decide whether the Rule applies. There is no distance trigger in Rule 6 either.",
       "source_ids": [
         "colregs-canada"
@@ -133,12 +133,12 @@
       "difficulty": "medium",
       "stem": "Which statement correctly describes Section III of the Steering and Sailing Rules?",
       "options": [
-        "Rule 19: vessels not in sight, in or near restricted visibility",
         "It is Rules 11 to 18, and applies only at night",
         "It is Rule 19, and applies to every vessel whenever it is foggy anywhere on the coast, even vessels in sight of each other",
+        "Rule 19: vessels not in sight, in or near restricted visibility",
         "It is Rules 4 to 10, and applies only in clear weather"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Section III is Rule 19, conduct of vessels in restricted visibility. It applies to vessels not in sight of one another when navigating in or near an area of restricted visibility. Vessels that can see each other use Section II (Rules 11 to 18), and Section I (Rules 4 to 10) applies in any condition of visibility, not only in clear weather.",
       "source_ids": [
         "colregs-canada"

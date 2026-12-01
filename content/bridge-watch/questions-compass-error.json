@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "Which statement about variation and deviation is correct?",
       "options": [
-        "Variation varies with place; deviation with the ship and heading",
         "Variation depends on the ship's heading; deviation depends on the place",
         "Both depend only on the place, so both are printed on the chart",
+        "Variation varies with place; deviation with the ship and heading",
         "Both are the same thing and are printed on every chart"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Variation is the angle between true and magnetic north and changes from place to place. Deviation is the angle between magnetic and compass north, caused by the iron and electrical gear in the ship, and it changes with her heading, trim and loading, so each ship keeps a deviation table or curve. The other options swap or merge the two.",
       "source_ids": [
         "bw-bowditch-compass-conversions"
@@ -58,12 +58,12 @@
       "difficulty": "easy",
       "stem": "What is the correct order of the five headings in the chain from true to compass?",
       "options": [
-        "True, Variation, Magnetic, Deviation, Compass",
         "True, Deviation, Magnetic, Variation, Compass",
+        "True, Variation, Magnetic, Deviation, Compass",
         "Compass, Variation, Magnetic, Deviation, True",
         "True, Magnetic, Variation, Compass, Deviation"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The order is True, Variation, Magnetic, Deviation, Compass (T V M D C). Variation sits between true and magnetic, deviation between magnetic and compass. The third option is the same order reversed, which is the compass to true direction but not the standard order of writing.",
       "source_ids": [
         "bw-bowditch-compass-conversions"
@@ -127,12 +127,12 @@
       "difficulty": "hard",
       "stem": "True heading 100, variation 10 degrees west, deviation 3 degrees east. What are the magnetic heading and the compass heading?",
       "options": [
-        "Magnetic 110, compass 107",
         "Magnetic 090, compass 093",
         "Magnetic 110, compass 113",
+        "Magnetic 110, compass 107",
         "Magnetic 107, compass 110"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "True to magnetic with westerly variation: add, 100 + 10 = 110. Magnetic to compass with easterly deviation: subtract, 110 - 3 = 107. Total error is 10 W + 3 E = 7 W, and true to compass adds westerly error: 100 + 7 = 107, which agrees.",
       "source_ids": [
         "bw-bowditch-compass-conversions"
@@ -197,12 +197,12 @@
       "difficulty": "medium",
       "stem": "Why is deviation not printed on a chart?",
       "options": [
-        "It belongs to each ship, so it comes from her deviation card",
         "It is the same everywhere on earth, so it is not needed",
+        "It belongs to each ship, so it comes from her deviation card",
         "It is the same as variation, which is already shown",
         "It is printed only in the tide tables for each port"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Deviation depends on the ship and the heading, not on the chart area, so each ship keeps a deviation table or curve near the compass. It is not the same as variation, and it does not appear on tide tables.",
       "source_ids": [
         "bw-bowditch-compass-conversions",
@@ -221,12 +221,12 @@
       "difficulty": "easy",
       "stem": "A ship has an easterly compass error. How does the compass reading compare with the true heading?",
       "options": [
-        "The compass reads lower than true",
         "The compass reads higher than true",
         "The compass reads the same as true",
+        "The compass reads lower than true",
         "It depends on the sign of the variation only"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "An easterly error rotates the card clockwise so smaller numbers sit at the lubber line: the compass reads low. A westerly error makes it read high.",
       "source_ids": [
         "bw-bowditch-compass-conversions"

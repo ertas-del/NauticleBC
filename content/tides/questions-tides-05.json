@@ -233,12 +233,12 @@
       "difficulty": "medium",
       "stem": "A strong onshore gale and very low air pressure have lasted for two days. How should you treat the predicted heights in the tide table?",
       "options": [
-        "As exact, because tide tables already include the weather",
         "As a baseline: wind and pressure shift it",
+        "As exact, because tide tables already include the weather",
         "As useless, because tide tables only work in calm weather",
         "As accurate only for diurnal tides"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Tide tables are astronomical predictions and do not include the weather. Strong winds, big changes in air pressure and heavy river flow can make the real height differ, sometimes by a lot. The table is still the starting point; you allow for the weather and look at what the water is actually doing.",
       "source_ids": [
         "noaa-tides-currents-faq",

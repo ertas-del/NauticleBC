@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "In which situation does the Navigation Safety Regulations, 2020, s. 133 require means for immediate changeover from autopilot to manual steering?",
       "options": [
-        "Heavy traffic, restricted visibility or other hazards",
         "Only when the vessel is alongside and the engines are on standby",
         "Only in open ocean at night, when the watch is short-handed",
-        "Only when the master is personally on the bridge"
+        "Only when the master is personally on the bridge",
+        "Heavy traffic, restricted visibility or other hazards"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Section 133(1) names high traffic density, restricted visibility and any other hazardous navigational situation. Open ocean at night is not named and is usually less hazardous; alongside, the autopilot is not used; and the master's presence does not change the requirement.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -35,12 +35,12 @@
       "difficulty": "easy",
       "stem": "The vessel is on autopilot in heavy fog. Who must ensure that a qualified helmsman is available at all times to take over steering?",
       "options": [
-        "The person in charge of the deck watch",
         "The helmsman himself, on his own account",
         "The chief engineer on duty below",
+        "The person in charge of the deck watch",
         "The shore manager for the vessel"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Section 133(2) puts this duty on the person in charge of the deck watch. The helmsman is the person who may be called on, but the duty to make him available is the officer's.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -58,12 +58,12 @@
       "difficulty": "medium",
       "stem": "Who must make, or supervise, a changeover from hand steering back to autopilot?",
       "options": [
-        "The person in charge of the deck watch, or under their supervision",
         "Only going to hand steering needs supervision; going back is the helmsman's call",
         "The helmsman alone, once he is happy with the course",
+        "The person in charge of the deck watch, or under their supervision",
         "The engineer on watch, from the engine control room"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Section 133(3) says every changeover, from the heading or track control system to manual steering and vice versa, must be made by or under the supervision of the person in charge of the deck watch. The 'only to hand steering' option misreads 'and vice versa'.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -81,12 +81,12 @@
       "difficulty": "medium",
       "stem": "How often must manual steering be tested, and when else?",
       "options": [
-        "Daily, and before areas needing special caution",
         "Once a week, and again only after repairs to the steering",
         "Once a month, and before every departure from port only",
-        "Only when the autopilot fails or gives an alarm"
+        "Only when the autopilot fails or gives an alarm",
+        "Daily, and before areas needing special caution"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Section 133(4) requires the test at least once a day and before the vessel enters any area demanding special caution, with the autopilot not in use. Weekly or monthly is too seldom, and waiting for a failure defeats the purpose of the test.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -127,12 +127,12 @@
       "difficulty": "medium",
       "stem": "You are asked to check that the autopilot is holding the course. Which action best does this?",
       "options": [
-        "Compare it with the compass or repeater and check the track",
         "Check only that the autopilot display shows the ordered heading",
+        "Compare it with the compass or repeater and check the track",
         "Switch the autopilot off to see whether the ship stays on course",
         "Ask the engine room to read off the rudder position"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "An independent comparison with the compass or gyro repeater, plus a look at the track, shows whether the autopilot is doing its job. The autopilot's own display could be wrong, switching it off is a changeover that needs the OOW, and the engine room has no rudder indicator.",
       "source_ids": [
         "bw-tp10936-ed2-html"
@@ -174,12 +174,12 @@
       "difficulty": "medium",
       "stem": "To which group of Canadian vessels do ss. 133 to 136 of the Navigation Safety Regulations, 2020 apply?",
       "options": [
-        "Vessels not subject to SOLAS Chapter V",
         "Only vessels of 10 000 gross tonnage or more",
         "Only pleasure craft on inland waters",
-        "Only foreign vessels in Canadian waters"
+        "Only foreign vessels in Canadian waters",
+        "Vessels not subject to SOLAS Chapter V"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "These sections are in Division 5, headed Additional Requirements: Vessels Not Subject to Chapter V of SOLAS. Division 5 does not apply to vessels covered by Division 2. Larger SOLAS vessels have equivalent duties through SOLAS itself.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -197,12 +197,12 @@
       "difficulty": "hard",
       "stem": "Scenario: the OOW says \"Take the wheel, I'm going to switch to hand steering.\" The helmsman says he cannot, because he has just come on deck from a rest and needs a few minutes. Visibility is falling and traffic is increasing. What is the problem?",
       "options": [
-        "A qualified helmsman should have been ready at all times",
         "There is no problem; the helmsman should only take the wheel in good weather",
+        "A qualified helmsman should have been ready at all times",
         "The helmsman, not the OOW, is responsible for being ready in time",
         "Manual steering is never allowed in restricted visibility anyway"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Section 133(2) makes the person in charge of the deck watch responsible for ensuring a qualified helmsman is available at all times in restricted visibility, high traffic or other hazardous situations. The OOW should have called the helmsman before conditions worsened. Manual steering is exactly what is expected in these conditions, not forbidden.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"

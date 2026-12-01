@@ -11,11 +11,11 @@
       "stem": "The order of events in a four-stroke engine is:",
       "options": [
         "Power, intake, compression, exhaust",
-        "Intake, compression, power, exhaust",
         "Exhaust, power, intake, compression",
+        "Intake, compression, power, exhaust",
         "Compression, intake, exhaust, power"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Memorise the cycle: suck, squeeze, bang, blow.",
       "source_ids": [
         "tp14814e",
@@ -34,10 +34,10 @@
       "options": [
         "A spark plug",
         "A pilot flame",
-        "Heat of compression",
-        "A glow pipe in every cylinder"
+        "A glow pipe in every cylinder",
+        "Heat of compression"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Air compressed hot enough ignites injected fuel.",
       "source_ids": [
         "tp14814e",
@@ -54,12 +54,12 @@
       "difficulty": "medium",
       "stem": "Valve lash is:",
       "options": [
-        "The number of valves per cylinder",
         "The clearance in the valve train",
+        "The number of valves per cylinder",
         "The strength of the valve springs",
         "The wear limit of the valve seat"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Correct lash ensures valves open and close properly.",
       "source_ids": [
         "tp14814e",
@@ -77,11 +77,11 @@
       "stem": "A carburettor is found on:",
       "options": [
         "Diesel engines with high-pressure fuel injection pumps",
-        "Gasoline engines, where it mixes air and fuel",
         "Electric propulsion motors and generators",
-        "Steam turbines, where it meters the steam"
+        "Steam turbines, where it meters the steam",
+        "Gasoline engines, where it mixes air and fuel"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Diesel engines inject fuel directly, with no carburettor.",
       "source_ids": [
         "tp14814e",
@@ -99,11 +99,11 @@
       "stem": "A diesel fuel injection pump:",
       "options": [
         "Cools the fuel before it reaches the injectors",
-        "Filters sea water out of the fuel supply",
         "Delivers metered high-pressure fuel at the right time",
+        "Filters sea water out of the fuel supply",
         "Starts the engine electrically from the battery"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Timing and quantity control engine power and efficiency.",
       "source_ids": [
         "tp14814e",
@@ -121,11 +121,11 @@
       "stem": "A spark plug ignition system is used on:",
       "options": [
         "Air compressors",
-        "Hydraulic rams",
         "Gasoline engines",
+        "Hydraulic rams",
         "Diesel engines in cold weather"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Diesel engines rely on heat of compression.",
       "source_ids": [
         "tp14814e",
@@ -142,12 +142,12 @@
       "difficulty": "medium",
       "stem": "In a two-stroke engine, scavenging means:",
       "options": [
-        "Blowing fresh air through to push out the burnt gas",
         "Cleaning carbon off the fuel injector nozzles",
         "Draining used oil from the crankcase sump",
+        "Blowing fresh air through to push out the burnt gas",
         "Cooling the pistons with a spray of sea water"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Scavenging clears the exhaust and refills the cylinder with fresh air, usually with a blower or pump.",
       "source_ids": [
         "tp14814e",
@@ -164,12 +164,12 @@
       "difficulty": "easy",
       "stem": "A turbocharger increases engine power by:",
       "options": [
+        "Using exhaust gas to drive a compressor for more air",
         "Cooling the exhaust so the engine runs cooler",
         "Adding more fuel from extra tanks under pressure",
-        "Increasing the stroke of the pistons at high engine speed",
-        "Using exhaust gas to drive a compressor for more air"
+        "Increasing the stroke of the pistons at high engine speed"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "More air lets more fuel be burned, so the engine makes more power.",
       "source_ids": [
         "tp14814e",
@@ -208,12 +208,12 @@
       "difficulty": "medium",
       "stem": "In a diesel engine, the speed is kept steady as load changes by the:",
       "options": [
+        "Governor, which adjusts the fuel delivered",
         "Throttle valve, which limits the air",
         "Thermostat, which holds the coolant temperature",
-        "Governor, which adjusts the fuel delivered",
         "Turbocharger, which matches air to load"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "A diesel has no air throttle. Output is controlled by how much fuel is injected.",
       "source_ids": [
         "tp14814e",

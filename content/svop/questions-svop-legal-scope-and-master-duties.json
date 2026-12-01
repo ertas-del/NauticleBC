@@ -98,10 +98,10 @@
       "difficulty": "medium",
       "stem": "A passenger is generally:",
       "options": [
-        "Only people who pay a fare",
-        "Anyone aboard other than the master, crew and people employed on the vessel's business",
-        "Only people over 16 years of age",
-        "Only people who are not family of the owner"
+        "Anyone who has paid a fare for the trip, and nobody else",
+        "Anyone aboard except the master, the crew and people on the vessel's business",
+        "Anyone over 16 years old who is not part of the crew",
+        "Anyone aboard who is not a member of the owner's family"
       ],
       "correct_index": 1,
       "explanation": "Passengers are those who are not crew or working on the vessel's business.",

@@ -57,12 +57,12 @@
       "difficulty": "easy",
       "stem": "Righting moment equals:",
       "options": [
-        "Displacement × GZ",
         "Freeboard × draught",
         "GM × KG at the angle",
-        "KM − KG at the angle"
+        "KM − KG at the angle",
+        "Displacement × GZ"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "In tonne-metres.",
       "source_ids": [
         "tp2293-2016",
@@ -128,10 +128,10 @@
       "options": [
         "Has no effect",
         "Increases KM only",
-        "Reduces GM",
-        "Increases GM"
+        "Increases GM",
+        "Reduces GM"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Weights high make a vessel tender.",
       "source_ids": [
         "tp2293-2016",
@@ -149,12 +149,12 @@
       "difficulty": "easy",
       "stem": "Lowering G normally:",
       "options": [
+        "Increases GM",
         "Reduces displacement",
         "Has no effect",
-        "Increases GM",
         "Reduces GM"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Weights low improve stability.",
       "source_ids": [
         "tp2293-2016",
@@ -173,11 +173,11 @@
       "stem": "In a sketch of a heeled vessel, the righting lever GZ is the:",
       "options": [
         "Vertical distance from B up to M",
+        "Horizontal gap: weight to buoyancy line",
         "Vertical distance from the keel up to G",
-        "Depth of the keel below the hull",
-        "Horizontal gap: weight to buoyancy line"
+        "Depth of the keel below the hull"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Z is the foot of the perpendicular from G.",
       "source_ids": [
         "tp2293-2016",
@@ -197,10 +197,10 @@
       "options": [
         "The chart, from the soundings",
         "The deck log for the trip",
-        "The stability booklet, for her displacement",
-        "The tide table for the port"
+        "The tide table for the port",
+        "The stability booklet, for her displacement"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "It depends on displacement.",
       "source_ids": [
         "tp2293-2016",

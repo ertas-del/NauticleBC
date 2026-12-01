@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "A ship's head swings to starboard. What happens to the reading at the lubber line of a magnetic compass?",
       "options": [
-        "They increase: the ship turns under the card",
         "The numbers decrease, because the card turns with the ship",
+        "They increase: the ship turns under the card",
         "The reading does not change until the swing stops",
         "The card spins with her"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The card tries to stay pointing in one direction and the ship turns under it, so a swing to starboard moves the lubber line over higher numbers. The card does not turn with the ship, and the reading changes continuously during the swing.",
       "source_ids": [
         "bw-navedtra-14067-seaman"
@@ -35,12 +35,12 @@
       "difficulty": "easy",
       "stem": "A new helmsman puts on a lot of rudder, sees the head moving the right way, takes the rudder off, and finds the ship still swinging past the course. What is the main cause?",
       "options": [
-        "She answers with a delay, so the swing carries on",
         "The rudder angle indicator is always wrong",
         "The compass card is stuck on its pivot",
-        "Hard rudder only works at slow speed"
+        "Hard rudder only works at slow speed",
+        "She answers with a delay, so the swing carries on"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "There is a lag between the rudder movement and the ship's swing, and the swing continues for some time. The cure is small rudder angles and anticipating the swing. The other options invent faults that are not the usual reason.",
       "source_ids": [
         "bw-navedtra-14067-seaman"
@@ -58,12 +58,12 @@
       "difficulty": "medium",
       "stem": "You are making a 30 degree alteration to starboard. When is the best time to check the swing (\"meet her\")?",
       "options": [
-        "Before the head reaches the new course",
         "Only after the head has passed the new course",
+        "Before the head reaches the new course",
         "As the rudder goes over",
         "Never, because the ship will stop swinging by itself"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Because the ship keeps swinging after the rudder is eased, the check has to begin before the new heading is reached. Checking only after passing it produces an overshoot and a second correction. Checking at the start would stop the turn from happening.",
       "source_ids": [
         "bw-navedtra-14067-seaman",
@@ -129,12 +129,12 @@
       "difficulty": "medium",
       "stem": "A vessel is passing close to another in a narrow channel and the engine is stopped. How is the rudder affected?",
       "options": [
-        "It is less effective, because there is less water flowing past it",
         "It is more effective, because the ship is slower",
         "It is unchanged, because rudder effect depends only on the wheel angle",
+        "It is less effective, because there is less water flowing past it",
         "It has no effect at all and cannot be used"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A rudder works from the flow of water over it, including the propeller wash. With the engine stopped the flow drops and the rudder is less effective. It does not drop to zero while the ship still has way on, and slow speed does not help it.",
       "source_ids": [
         "bw-steer-mca-mgn-199",
@@ -153,12 +153,12 @@
       "difficulty": "medium",
       "stem": "Why is steering on a mark or range ahead often better than steering by compass alone when a mark is available?",
       "options": [
-        "A sideways drift shows up at once against the mark",
         "The mark removes the need to read the rudder angle indicator",
         "A mark is never affected by tide or wind",
-        "The compass cannot be used in a channel"
+        "The compass cannot be used in a channel",
+        "A sideways drift shows up at once against the mark"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Current, tide and wind can set the ship sideways while the compass heading stays correct. Against a fixed mark or range you see the drift immediately. The rudder angle indicator is still needed, and the compass remains useful; the mark does not change tide or wind, it just shows their effect.",
       "source_ids": [
         "bw-tp10936-ed2-html",
@@ -178,12 +178,12 @@
       "difficulty": "medium",
       "stem": "You are steering toward a range. The front and rear marks, which were in line, now open. What does this tell you?",
       "options": [
-        "She is off the line; alter back toward it",
         "The ship is exactly on the line and no action is needed",
+        "She is off the line; alter back toward it",
         "The marks have been moved and the range is no longer valid",
         "The compass is in error"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Marks in line mean the ship is on the line; when they open, the ship has moved off it. Compass error does not move the marks relative to each other, and assuming the marks have moved ignores the obvious explanation, which is that you have moved.",
       "source_ids": [
         "bw-tp10936-ed2-html",
@@ -202,12 +202,12 @@
       "difficulty": "hard",
       "stem": "Scenario: you are steering toward a range with the rear mark appearing to the left of the front mark. Which statement is most likely to be correct, and what should you do?",
       "options": [
-        "You are to the left of the line; a small alteration to starboard brings you back",
         "You are to the right of the line; a small alteration to starboard brings you back",
         "You are on the line; hold your course",
+        "You are to the left of the line; a small alteration to starboard brings you back",
         "You are to the left of the line; a large alteration to port brings you back"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "By geometry the nearer mark shifts further across your view than the farther one when you move sideways, so the rear mark appears on the side you have strayed to. Rear mark left means you are left of the line, so alter to starboard, and use a small alteration so you do not overshoot. This geometric rule is a teaching aid; confirm with your instructor.",
       "source_ids": [
         "bw-tp10936-ed2-html",

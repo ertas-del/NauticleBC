@@ -157,10 +157,10 @@
       "difficulty": "hard",
       "stem": "When does a marine forecast state gusts?",
       "options": [
-        "Whenever the wind exceeds force 6",
-        "Only in gale and storm warnings",
+        "Whenever the mean wind is over force 6",
+        "Only inside gale and storm warnings",
         "When short rises of 10 knots or more over the mean are expected",
-        "Never; gusts are always left out"
+        "Never; gusts are left out of marine forecasts"
       ],
       "correct_index": 2,
       "explanation": "The guide states gusts for 10 knots or more above the mean, and warning categories use the mean wind only.",

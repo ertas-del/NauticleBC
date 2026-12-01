@@ -13,12 +13,12 @@
       "difficulty": "easy",
       "stem": "Rule 16 says a give-way vessel shall, so far as possible, take what kind of action?",
       "options": [
-        "Prompt and minimal action to stay on track",
         "Early and substantial action to keep well clear",
+        "Prompt and minimal action to stay on track",
         "Action only after the stand-on vessel signals",
         "Action to port so as to pass ahead of her"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The wording to remember is 'early and substantial action to keep well clear'. Minimal action is what the rule is written against. The give-way vessel does not wait for a signal, and the rule names no direction.",
       "source_ids": [
         "colregs-canada",
@@ -40,10 +40,10 @@
       "options": [
         "A vessel overtaking another",
         "A power-driven vessel with another power-driven vessel crossing on her starboard side",
-        "A power-driven vessel with a crossing power-driven vessel on her port side",
-        "A sailing vessel on port tack meeting one on starboard tack"
+        "A sailing vessel on port tack meeting one on starboard tack",
+        "A power-driven vessel with a crossing power-driven vessel on her port side"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "A power-driven vessel with the other crossing on her port side is the stand-on vessel under Rule 15 and follows Rule 17. The overtaking vessel, the vessel with the other on her starboard side, and the port-tack sailing vessel are all give-way vessels under Rule 16.",
       "source_ids": [
         "colregs-canada"
@@ -63,11 +63,11 @@
       "stem": "In Rule 16, what does 'substantial' action mean in practice?",
       "options": [
         "At least 30 degrees of course change, every time",
-        "Large enough to be readily apparent to her",
         "Any change that keeps the vessels from touching",
+        "Large enough to be readily apparent to her",
         "A reduction to half speed or less"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The Rules give no fixed number of degrees or speed. What counts is that the other vessel can see you have acted, which links to Rule 8's 'readily apparent'. Avoiding contact is not enough; the aim is to keep well clear.",
       "source_ids": [
         "colregs-canada"
@@ -134,12 +134,12 @@
       "difficulty": "hard",
       "stem": "In thick fog you detect, by radar only, a vessel on your starboard bow on a steady bearing. Does Rule 16 tell you what to do?",
       "options": [
-        "Yes; she is on your starboard side, so you are give-way and must act early and substantially",
         "No: it is in Section II, so Rule 19 governs",
+        "Yes; she is on your starboard side, so you are give-way and must act early and substantially",
         "No; in fog neither vessel needs to act until a fog signal is heard",
         "Yes, if she is power-driven"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Section II, including Rule 16, applies only when vessels are in sight of one another. A radar-only contact in fog is covered by Rule 19, which requires both vessels to act in ample time if a close-quarters situation or risk of collision is developing. Waiting for a fog signal is not what Rule 19 says.",
       "source_ids": [
         "colregs-canada"

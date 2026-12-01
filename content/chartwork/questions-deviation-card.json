@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "What is deviation?",
       "options": [
-        "Magnetic to compass north, from the ship's magnetism",
         "The angle between true north and magnetic north at a place",
         "The angle between the ship's head and her track over the ground",
-        "The yearly change in the charted variation"
+        "The yearly change in the charted variation",
+        "Magnetic to compass north, from the ship's magnetism"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Deviation comes from the ship's iron, equipment and electrical circuits. The angle between true and magnetic north is variation.",
       "source_ids": [
         "sixty-bowditch-2019-compass-conversions"
@@ -199,12 +199,12 @@
       "difficulty": "medium",
       "stem": "A deviation card has a heading column. What must you check before you enter it?",
       "options": [
-        "Compass or magnetic heading entry",
         "Whether it was printed in the current year",
+        "Compass or magnetic heading entry",
         "Whether the variation has been added to the column",
         "Whether it was drawn up in port"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Some cards are entered with the compass heading, some with the magnetic heading, and the card should say which. If deviation is large the choice changes the answer.",
       "source_ids": [
         "sixty-bowditch-2019-compass-conversions"
@@ -245,12 +245,12 @@
       "difficulty": "easy",
       "stem": "Where must the table or curve of residual deviations be kept, according to NSR 2020 s. 106(4)?",
       "options": [
-        "On board, in the vicinity of the compass",
         "In the owner's office",
         "Inside the binnacle lid only when the compass is being adjusted",
-        "In the Notices to Mariners folder"
+        "In the Notices to Mariners folder",
+        "On board, in the vicinity of the compass"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "The residual deviation table or curve must be available on board in the vicinity of the compass so the person steering and plotting can use it.",
       "source_ids": [
         "chw-a-nsr-2020-xml"

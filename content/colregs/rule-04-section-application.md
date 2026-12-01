@@ -60,3 +60,8 @@ On a clear afternoon you are crossing a busy channel with another vessel in plai
 2. Which Rules does Section II cover, and when does it apply?
 3. A vessel is detected on radar in thick fog and you cannot see her. Which section covers your actions towards her?
 4. Does Rule 6 stop applying when Rule 19 comes into play?
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 4 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

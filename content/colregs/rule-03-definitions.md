@@ -68,3 +68,8 @@ In Johnstone Strait you meet two vessels working fishing gear. One is a trawler 
 3. Is a vessel drifting with her engine stopped underway?
 4. When are two vessels deemed to be in sight of one another?
 5. Which vessels can be constrained by their draught?
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 3 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

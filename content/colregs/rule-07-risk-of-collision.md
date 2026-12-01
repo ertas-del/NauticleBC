@@ -70,3 +70,8 @@ At night you notice the red and white lights of a vessel about two points on you
 3. Name two situations where risk may exist even though the bearing is changing.
 4. Why is radar plotting or equivalent systematic observation preferred to a single glance at the screen?
 5. What does "scanty information" mean in practice?
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 7 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

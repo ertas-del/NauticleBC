@@ -206,15 +206,15 @@
         "svmo"
       ],
       "difficulty": "easy",
-      "stem": "A blackout is:",
+      "stem": "After a blackout, when is the main engine restarted?",
       "options": [
-        "A total loss of main electrical power",
-        "A broken navigation light bulb",
-        "A tripped bilge pump breaker",
-        "Low oil pressure on the generator"
+        "Straight away, before telling the bridge",
+        "Before the standby generator is started",
+        "Only once the vessel is back alongside",
+        "After essentials are restored and the bridge is ready"
       ],
-      "correct_index": 0,
-      "explanation": "Emergency power takes over.",
+      "correct_index": 3,
+      "explanation": "Tell the bridge, get emergency and then standby power on, restore steering, lube oil, fuel and cooling first, and restart the main engine when the bridge is ready.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

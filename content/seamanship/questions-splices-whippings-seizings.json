@@ -11,12 +11,12 @@
       "difficulty": "easy",
       "stem": "Which splice joins two ropes without increasing the diameter, so the rope can still run through a block?",
       "options": [
-        "Short splice",
         "Long splice",
+        "Short splice",
         "Eye splice",
         "Back splice"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "A long splice keeps the original diameter, so the rope still runs through a block. A short splice joins two ropes but is thicker and cannot pass through a block. An eye splice makes a loop and a back splice finishes an end.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -33,12 +33,12 @@
       "difficulty": "easy",
       "stem": "What is an eye splice used for?",
       "options": [
-        "To make a permanent loop at the end of a rope",
         "To join two ropes end to end without a knot",
         "To shorten a rope without cutting it",
-        "To stop a rope running out through a block"
+        "To stop a rope running out through a block",
+        "To make a permanent loop at the end of a rope"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "An eye splice makes a permanent loop at the rope's end. Joining two ropes is a short or long splice, shortening is done with a sheepshank, and stopping a rope running out is the job of a stopper knot.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -55,12 +55,12 @@
       "difficulty": "medium",
       "stem": "Why is a short splice not suitable for a rope that must run through a block?",
       "options": [
-        "It is far too weak to take the load of a running line",
         "The join ends up thicker than the rest of the rope",
+        "It is far too weak to take the load of a running line",
         "It can only be made in wire rope, not in fibre rope",
         "It unlays as soon as it gets wet and must be remade"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The short splice is strong but the overlapping strands make the join thicker, so it can jam in the block. A long splice keeps the diameter. The short splice is not weak and is made in fibre rope.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -99,12 +99,12 @@
       "difficulty": "medium",
       "stem": "Which list names the three-strand splices in TP 10936?",
       "options": [
-        "Short, long, cut, eye and back",
         "Reef, bowline, clove and rolling",
+        "Short, long, cut, eye and back",
         "Common, palm-and-needle and West Country",
         "Flat, round and racking"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "TP 10936 lists the short, long, cut, eye and back splices for three-strand rope, plus an eight-strand eye splice and a braided eye splice. The other lists are knots, whippings and seizing types.",
       "source_ids": [
         "bw-tp10936-ed2-html"
@@ -121,12 +121,12 @@
       "difficulty": "medium",
       "stem": "What is the purpose of a whipping?",
       "options": [
-        "To stop the rope end from fraying or unlaying",
         "To join two ropes together end to end",
         "To give the rope a decorative loop at the end",
-        "To make the end of the rope float in the water"
+        "To make the end of the rope float in the water",
+        "To stop the rope end from fraying or unlaying"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "A whipping is a tight wrap of twine that stops a rope's end fraying or unlaying. It joins nothing, and it has no effect on buoyancy.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -144,12 +144,12 @@
       "difficulty": "medium",
       "stem": "A hawser's end needs a whipping that will last for years. Which is the better choice than a common whipping?",
       "options": [
-        "A palm-and-needle whipping",
         "A reef knot tied in the end",
+        "A palm-and-needle whipping",
         "A sheepshank near the end",
         "Leaving the end unwhipped"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "A palm-and-needle whipping is sewn through the strands and is a more permanent way of securing a rope end than a common whipping. A reef knot or sheepshank is not a whipping, and an unwhipped end will unlay.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -211,12 +211,12 @@
       "difficulty": "medium",
       "stem": "Which of these is a recognised way of whipping a rope end, besides the common whipping?",
       "options": [
-        "West Country whipping",
         "Sheet bend whipping",
         "Cut-splice whipping",
+        "West Country whipping",
         "Eye-splice whipping"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "West Country whipping (a symmetric whipping made with half knots on alternate sides, finished with a reef knot) and American whipping (sometimes used for hawser ends) are both recognised alternatives to the common whipping, as is the palm-and-needle whipping. The other names are not whippings.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"

@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "Which of these is a rope family listed in the Bridge Watch Rating course standard?",
       "options": [
-        "Natural fibre, synthetic fibre, high-strength and wire",
         "Hemp, chain, cable and string",
-        "Laid, braided and knotted",
-        "Floating, sinking and neutral"
+        "Laid, braided, plaited and knotted",
+        "Natural fibre, synthetic fibre, high-strength and wire",
+        "Floating, sinking, neutral and stretch"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "TP 10936 lists natural fibre, synthetic fibre, modern high-strength rope and wire rope. Laid and braided describe construction, and floating or sinking is a property, not a family.",
       "source_ids": [
         "bw-tp10936-ed2-html"
@@ -36,11 +36,11 @@
       "stem": "Which common rope material floats?",
       "options": [
         "Nylon",
+        "Polypropylene",
         "Polyester",
-        "Manila",
-        "Polypropylene"
+        "Manila"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Polypropylene floats. It is also cheap but cuts skin and is damaged by sunlight. Nylon and polyester sink, and manila soaks up water and shrinks.",
       "source_ids": [
         "sea-a-usace-marlinspike-seamanship"
@@ -59,11 +59,11 @@
       "stem": "A nylon mooring line parts under heavy load. What is the main danger, and why?",
       "options": [
         "It sinks and fouls the propeller",
-        "It snaps back hard, as stretched nylon stores energy",
         "It melts and burns the crew",
-        "It becomes stiff and cannot be coiled"
+        "It becomes stiff and cannot be coiled",
+        "It snaps back hard, as stretched nylon stores energy"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Nylon stretches by up to about 40 per cent, so a loaded line holds a lot of stored energy. When it parts, the ends can whip back with great force. Stay out of the line of the pull. Nylon does sink, but the hazard asked about is snap-back, and it does not melt from the load alone.",
       "source_ids": [
         "sea-a-usace-marlinspike-seamanship",
@@ -107,11 +107,11 @@
       "stem": "What is the difference between breaking strength and safe working load (SWL)?",
       "options": [
         "They are the same figure",
-        "Breaking strength parts the rope; SWL is far lower, for use",
         "SWL parts the rope; breaking strength is the allowed load",
+        "Breaking strength parts the rope; SWL is far lower, for use",
         "SWL is only for wire; breaking strength only for fibre"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Breaking strength is the load at failure. SWL is set well below that so there is a margin for wear, shock and age. All ropes must be used within an SWL much less than their breaking strength, whatever their material.",
       "source_ids": [
         "sea-a-wikipedia-rope",
@@ -153,12 +153,12 @@
       "difficulty": "easy",
       "stem": "Which is correct care for rope?",
       "options": [
-        "Stow it wet and coiled tight so the fibres stay supple and soft",
         "Dry and clean it, guard it from chafe, replace worn line",
+        "Stow it wet and coiled tight so the fibres stay supple and soft",
         "Leave it in strong sunlight on deck so the UV kills any mould",
         "Leave the ends unwhipped so the strands can breathe and dry"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Good care means drying before stowing, keeping it clean and tidy, protecting it from abrasion, replacing worn line and whipping the ends. Strong sunlight damages polypropylene and other fibres, and unwhipped ends unlay.",
       "source_ids": [
         "sea-a-usace-marlinspike-seamanship"
@@ -177,11 +177,11 @@
       "stem": "How is ordinary three-strand rope laid, and what is a nine-strand cable-laid rope?",
       "options": [
         "Left-handed; three single braids laid up together right-handed",
-        "Right-handed; three hawser-laid ropes laid up left-handed",
         "Always braided; two hawser-laid ropes twisted together loosely",
-        "Right-handed; four strands laid around a central heart"
+        "Right-handed; four strands laid around a central heart",
+        "Right-handed; three hawser-laid ropes laid up left-handed"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Three-strand rope is hawser-laid, normally right-handed. Cable-laid rope has three hawser-laid ropes laid up the opposite way (left-handed), giving nine strands. Four strands around a heart is shroud-laid.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -199,12 +199,12 @@
       "difficulty": "medium",
       "stem": "A wire rope has developed a kink. What should you do?",
       "options": [
-        "Pull it straight with the winch, then carry on using it",
         "Treat it as unsafe and take the wire out of service",
+        "Pull it straight with the winch, then carry on using it",
         "Coat the kink with oil and keep using the wire as normal",
         "Cut it out and join the two ends again with a reef knot"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Once a kink forms no amount of strain takes it out, and the rope is unsafe to work. Straining it or oiling it does not restore it. Wire rope should be lubricated and checked for corrosion and kinks as routine.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -223,12 +223,12 @@
       "difficulty": "medium",
       "stem": "Which statement about braided rope is right?",
       "options": [
-        "Single braid is often 8 or 12 strands; double braid is core plus cover",
         "Braided rope is always three-stranded, like ordinary hawser-laid rope",
         "Braided rope can only be made from steel wire, never from fibres",
+        "Single braid is often 8 or 12 strands; double braid is core plus cover",
         "Braided rope kinks far more easily than laid rope of the same size"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Single braids typically have 8 or 12 strands, and double braid puts a braided core inside a braided cover. Braided rope is not limited to three strands or to wire, and it is less prone to kinking than laid rope.",
       "source_ids": [
         "sea-a-wikipedia-rope"

@@ -13,12 +13,12 @@
       "difficulty": "easy",
       "stem": "Which of these best describes what Rule 5 requires of a vessel's lookout?",
       "options": [
-        "Watching by sight only, since hearing is unreliable at sea",
         "By sight, hearing and all other means suited to conditions",
+        "Watching by sight only, since hearing is unreliable at sea",
         "Using radar whenever visibility is restricted, and nothing else",
         "Keeping watch only once another vessel has been sighted"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The rule asks for sight, hearing and all available means appropriate to the circumstances. Sight alone is not enough, radar is not limited to restricted visibility, and the lookout starts before any vessel is seen.",
       "source_ids": [
         "colregs-canada"
@@ -86,11 +86,11 @@
       "stem": "Your radar and AIS show no targets within six miles on a clear night. A deckhand suggests that nobody needs to look out of the windows for a while. Which reply best fits Rule 5?",
       "options": [
         "Agreed, because radar and AIS together are a proper lookout",
-        "Agreed, as long as the radar guard zone alarm is switched on",
         "Disagree: radar and AIS aid, not replace, the lookout",
+        "Agreed, as long as the radar guard zone alarm is switched on",
         "Disagree, but only over 20 m"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Rule 5 asks for a lookout by sight and hearing as well as by all available means. Radar and AIS are among those means, but they do not replace the eyes and ears: small craft and floating objects may not show on radar, and AIS shows only vessels that transmit. An alarm does not change this, and the duty applies to every vessel whatever her length.",
       "source_ids": [
         "colregs-canada"
@@ -134,11 +134,11 @@
       "stem": "A candidate says, \"Rule 5 matters mainly in fog. In clear weather the Section II rules take over and Rule 5 no longer applies.\" Which statement is correct?",
       "options": [
         "Correct, because Section II replaces Section I when vessels are in sight",
-        "Incorrect: Rule 5 is in Section I and always applies",
         "Correct, but only in daylight, when vessels can be seen",
-        "Incorrect: harbours only"
+        "Incorrect: harbours only",
+        "Incorrect: Rule 5 is in Section I and always applies"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 5 sits in Section I (Rules 4 to 10), which applies in any condition of visibility. Section II adds rules for vessels in sight of one another; it does not switch off the lookout. Daylight and location make no difference to the duty.",
       "source_ids": [
         "colregs-canada"

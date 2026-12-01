@@ -54,12 +54,12 @@
       "difficulty": "hard",
       "stem": "If the other vessel's bow plugs a hole in your hull after collision you should:",
       "options": [
+        "Keep it there until you can assess",
         "Abandon ship straight away",
         "Pull away at once to look at the damage",
-        "Keep it there until you can assess",
         "Go ahead on your engine to free her"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "It may be keeping you afloat.",
       "source_ids": [
         "tp2293-2016",
@@ -77,11 +77,11 @@
       "stem": "After a grounding you should first:",
       "options": [
         "Go full astern to get off at once",
-        "Check people and damage and sound the bilges",
         "Pump out the tanks to lighten her",
-        "Call the owner before doing anything"
+        "Call the owner before doing anything",
+        "Check people and damage and sound the bilges"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Also check the tide.",
       "source_ids": [
         "tp2293-2016",
@@ -99,11 +99,11 @@
       "stem": "When you abandon the vessel you should if possible:",
       "options": [
         "Take off your lifejacket so you can swim",
-        "Board the liferaft dry and stay with it",
         "Swim for shore if you can see the land",
+        "Board the liferaft dry and stay with it",
         "Split up so rescuers find someone sooner"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Stay together.",
       "source_ids": [
         "tp2293-2016",
@@ -144,10 +144,10 @@
       "options": [
         "Navigation only, while the owner looks after safety",
         "The paperwork and the crew list, and nothing else",
-        "Safety of life, the vessel and the environment",
-        "The catch and the fishing licence conditions"
+        "The catch and the fishing licence conditions",
+        "Safety of life, the vessel and the environment"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Plus compliance and reporting.",
       "source_ids": [
         "tp2293-2016",
@@ -165,11 +165,11 @@
       "stem": "A man overboard is best approached with the person:",
       "options": [
         "On the leeward side",
-        "Behind the propeller",
         "On the windward side",
+        "Behind the propeller",
         "In the wake"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The vessel drifts toward them.",
       "source_ids": [
         "tp2293-2016",

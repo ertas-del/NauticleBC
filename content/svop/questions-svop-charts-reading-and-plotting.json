@@ -33,11 +33,11 @@
       "stem": "One minute of latitude equals:",
       "options": [
         "One statute mile",
-        "One nautical mile",
         "One cable",
-        "One kilometre"
+        "One kilometre",
+        "One nautical mile"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "About 1852 metres.",
       "source_ids": [
         "tp14692",
@@ -54,12 +54,12 @@
       "difficulty": "easy",
       "stem": "Charted depths are measured from:",
       "options": [
-        "Chart datum",
         "The keel",
+        "Chart datum",
         "The bottom",
         "Mean sea level"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Add the tide height to find real depth.",
       "source_ids": [
         "tp14692",
@@ -77,11 +77,11 @@
       "stem": "Latitude is read from the:",
       "options": [
         "Top scale",
-        "Side scale",
         "Depth contours",
-        "Compass rose"
+        "Compass rose",
+        "Side scale"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Longitude uses the top or bottom.",
       "source_ids": [
         "tp14692",
@@ -120,12 +120,12 @@
       "difficulty": "medium",
       "stem": "Chart No. 1 is used to:",
       "options": [
-        "Plot a position from bearings",
         "Explain chart symbols and abbreviations",
+        "Plot a position from bearings",
         "Show the weather for the area",
         "Give the tide times and heights for each port"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "It is a reference booklet.",
       "source_ids": [
         "tp14692",
@@ -144,10 +144,10 @@
       "options": [
         "Be skipped if you know the area",
         "Be read only by the navigator",
-        "Be checked once a year",
-        "Be read before using the chart"
+        "Be read before using the chart",
+        "Be checked once a year"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "They contain warnings about hazards.",
       "source_ids": [
         "tp14692",
@@ -187,11 +187,11 @@
       "stem": "An old, uncorrected chart:",
       "options": [
         "Needs no corrections if it is kept dry",
+        "Can be dangerous and should be updated",
         "Is better than a new one, as it is tested",
-        "Is fine for coastal trips only",
-        "Can be dangerous and should be updated"
+        "Is fine for coastal trips only"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Use the latest edition and corrections.",
       "source_ids": [
         "tp14692",
@@ -208,12 +208,12 @@
       "difficulty": "medium",
       "stem": "Two bearings plotted from known objects:",
       "options": [
-        "Give your speed over ground",
         "Cross at your position",
+        "Give your speed over ground",
         "Show the set of the tide",
         "Give your course to steer"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "This is a position fix.",
       "source_ids": [
         "tp14692",

@@ -31,10 +31,10 @@
       "difficulty": "medium",
       "stem": "Before entering the water in a lifejacket, what should you hold?",
       "options": [
-        "Your nose",
+        "Your nose, pinched shut with one hand",
         "The neck piece, held down with both hands",
-        "A flare",
-        "The boat's rail"
+        "A lit hand flare, held above your head",
+        "The boat's rail, until you hit the water"
       ],
       "correct_index": 1,
       "explanation": "Secure the jacket and hold the neck piece down with both hands.",
@@ -158,10 +158,10 @@
       "difficulty": "medium",
       "stem": "How do you right a capsized liferaft?",
       "options": [
-        "Push it from below",
-        "Lift one end from the water",
+        "Push it up from below while treading water",
+        "Lift one end from the water with the painter",
         "Grab the righting strap, pull, and spring back as it flips",
-        "Cut a hole to let air out"
+        "Cut the canopy to let the air out, then flip it"
       ],
       "correct_index": 2,
       "explanation": "Grab the righting strap and pull, then spring backward so the raft does not land on you.",

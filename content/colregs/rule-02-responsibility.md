@@ -56,3 +56,8 @@ You are the give-way vessel in a crossing situation in a narrow BC passage, and 
 2. What two things can require a precaution beyond the written Rules?
 3. What is the only reason Rule 2(b) gives for departing from the Rules?
 4. Give an example of a precaution that ordinary practice of seamen might require but that no single Rule spells out.
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 2 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

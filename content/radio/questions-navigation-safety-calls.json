@@ -265,10 +265,10 @@
       "difficulty": "medium",
       "stem": "You make a call but you are not the person in charge of the deck watch. What does s. 250(2) require?",
       "options": [
-        "Nothing more, the call is enough",
+        "Nothing more; making the call is enough",
         "You tell the person in charge of the deck watch without delay",
-        "You repeat the call on Channel 70",
-        "You tell the master at handover"
+        "You repeat the same call on Channel 70 as well",
+        "You tell the master at the next watch handover"
       ],
       "correct_index": 1,
       "explanation": "Section 250(2). Also, a vessel in doubt about another vessel's actions or intentions must call (s. 253(1)(d)).",

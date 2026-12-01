@@ -52,9 +52,9 @@
       "difficulty": "medium",
       "stem": "When should you consider a tourniquet?",
       "options": [
-        "For every cut",
-        "Before trying direct pressure",
-        "For a nosebleed",
+        "For every cut that bleeds through its first dressing",
+        "Before trying direct pressure, to save time",
+        "For a nosebleed that lasts more than 10 minutes",
         "When direct pressure does not control bleeding from a limb"
       ],
       "correct_index": 3,
@@ -73,10 +73,10 @@
       "difficulty": "hard",
       "stem": "Where should a tourniquet be placed?",
       "options": [
-        "On the joint nearest the wound",
-        "Directly over the wound",
+        "On the nearest joint, so it grips the bone",
+        "Directly over the wound, to press on it",
         "5 to 10 cm above the wound and at least 2.5 cm above a joint",
-        "Anywhere on the limb"
+        "Below the wound, between it and the hand or foot"
       ],
       "correct_index": 2,
       "explanation": "Place it 5 to 10 cm above the injury and at least 2.5 cm above any joint.",
@@ -115,10 +115,10 @@
       "difficulty": "easy",
       "stem": "A fishhook is buried deep in a crew member's hand. What do you do with it?",
       "options": [
-        "Pull it out quickly",
+        "Pull it out quickly, then press on the wound",
         "Leave it in place and stabilize it with dressings",
-        "Push it through",
-        "Cut the skin around it"
+        "Push it on through, then cut off the barb",
+        "Cut the skin around it to free the barb"
       ],
       "correct_index": 1,
       "explanation": "Leave an impaled object in place and stabilize it without putting pressure on it.",
@@ -178,10 +178,10 @@
       "difficulty": "medium",
       "stem": "Which is part of the care for shock?",
       "options": [
-        "Keep the person from getting chilled or overheated, treat the cause, and keep checking them",
-        "Give an alcoholic drink",
-        "Make them walk around",
-        "Leave them alone to rest"
+        "Keep them from getting chilled or overheated, and keep checking them",
+        "Give a small drink of alcohol to settle them and warm them up",
+        "Walk them around the deck to keep the blood moving",
+        "Leave them alone to rest quietly and check back later"
       ],
       "correct_index": 0,
       "explanation": "Call for help, care for the cause, keep them from getting chilled or overheated, and give continual care.",
@@ -199,10 +199,10 @@
       "difficulty": "medium",
       "stem": "How do you care for a nosebleed?",
       "options": [
-        "Tilt the head well back",
+        "Tilt the head well back and pinch the bridge of the nose",
         "Sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes",
-        "Lie flat on the back",
-        "Blow the nose hard"
+        "Lie flat on the back with a cold cloth over the face",
+        "Blow the nose hard to clear the clot, then pack it with gauze"
       ],
       "correct_index": 1,
       "explanation": "Have the person sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes.",

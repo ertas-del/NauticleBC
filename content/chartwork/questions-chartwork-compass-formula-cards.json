@@ -13,12 +13,12 @@
       "difficulty": "easy",
       "stem": "What do the letters TVMDC stand for?",
       "options": [
-        "True, Variation, Magnetic, Deviation, Compass",
         "Time, Velocity, Magnetic, Distance, Course",
         "True, Vector, Mark, Deviation, Chart datum",
-        "Tide, Variation, Mark, Depth, Course made good"
+        "Tide, Variation, Mark, Depth, Course made good",
+        "True, Variation, Magnetic, Deviation, Compass"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Say them in order, from True down to Compass.",
       "source_ids": [
         "tp14692",
@@ -38,12 +38,12 @@
       "difficulty": "easy",
       "stem": "Going from True to Compass, East variation is:",
       "options": [
-        "Ignored",
         "Subtracted",
+        "Ignored",
         "Added twice",
         "Doubled"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "East is least, West is best.",
       "source_ids": [
         "tp14692",
@@ -64,11 +64,11 @@
       "stem": "Going from Compass to True, East error is:",
       "options": [
         "Squared",
-        "Added",
         "Ignored",
-        "Subtracted"
+        "Subtracted",
+        "Added"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Compass Add East gives True.",
       "source_ids": [
         "tp14692",
@@ -163,12 +163,12 @@
       "difficulty": "medium",
       "stem": "A compass reads 062° on a mark whose true bearing is 071°. The compass error is:",
       "options": [
-        "9° East",
         "None",
+        "9° East",
         "9° West",
         "133° East"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "True minus Compass = +9, so East.",
       "source_ids": [
         "tp14692",
@@ -215,10 +215,10 @@
       "options": [
         "On the title",
         "On the depth contours",
-        "On the tide table",
-        "On the compass rose"
+        "On the compass rose",
+        "On the tide table"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "The rose gives variation and its yearly change.",
       "source_ids": [
         "tp14692",
@@ -239,11 +239,11 @@
       "stem": "Deviation comes from:",
       "options": [
         "The barometer",
-        "Your deviation card",
         "The tide table",
+        "Your deviation card",
         "The chart's compass rose"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "It depends on the boat's own magnetism.",
       "source_ids": [
         "tp14692",

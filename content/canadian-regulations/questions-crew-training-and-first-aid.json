@@ -14,11 +14,11 @@
       "stem": "A new deckhand starts on a BC passenger boat today. When must they receive the on-board familiarization and safety training required by s. 205(1)?",
       "options": [
         "Before they complete 6 months of sea service",
-        "Before they start to perform any duty on board",
         "Only when the boat next goes outside sheltered waters",
+        "Before they start to perform any duty on board",
         "Within 30 days of starting"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Section 205(1) requires familiarization before anyone assigned a function starts to perform any duty. The 6-month limit is the separate deadline for the MED certificate.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -39,10 +39,10 @@
       "options": [
         "Before their first voyage outside sheltered waters",
         "On the first day of employment on board",
-        "Before acquiring a total of 6 months of sea service",
-        "Within 5 years of the date they first joined any vessel"
+        "Within 5 years of the date they first joined any vessel",
+        "Before acquiring a total of 6 months of sea service"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Section 205(3) sets the deadline at before acquiring a total of 6 months of sea service. The five-year figure applies to how recent a course must be when a certificate is issued.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -61,12 +61,12 @@
       "difficulty": "medium",
       "stem": "A skipper keeps the familiarization record for a 12 m boat that never travels more than 5 nautical miles from its home port. Where may the record be kept?",
       "options": [
-        "On board, or at the home port, since the vessel stays within 5 nautical miles of it",
         "Only at the authorized representative's head office, never on the vessel itself",
+        "On board, or at the home port, since the vessel stays within 5 nautical miles of it",
         "Only on board, because the home port option is only for vessels over 15 gross tonnage",
         "On the master's personal computer, wherever the master happens to be"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Section 206(2)(b) allows the record to be kept at the home port for a vessel that does not travel more than five nautical miles from it. Otherwise it is kept on board, and it must be available to a marine safety inspector.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -134,11 +134,11 @@
       "stem": "A passenger boat operates on a sheltered waters voyage. Which first aid certificate meets s. 205(9)?",
       "options": [
         "Marine advanced first aid only, as basic is not enough",
+        "Marine basic first aid or marine advanced first aid",
         "No certificate; first aid is a voluntary role",
-        "A physician's certificate, renewed every five years",
-        "Marine basic first aid or marine advanced first aid"
+        "A physician's certificate, renewed every five years"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Section 205(9)(a) accepts marine basic or marine advanced first aid on a sheltered waters or near coastal Class 2 voyage.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -181,12 +181,12 @@
       "difficulty": "hard",
       "stem": "An applicant completed their MED basic safety course 6 years ago and now applies for a certificate that requires an MED course. Under s. 103, what normally happens?",
       "options": [
+        "Only if a refresher within 5 years, or recent sea service with a drills testimonial, is shown",
         "It is issued if the applicant has 12 months of service at any time, however long ago it was",
         "It is issued because MED training stays valid for life once the course is passed",
-        "The applicant must repeat the full MED course in every case, as no refresher route exists",
-        "Only if a refresher within 5 years, or recent sea service with a drills testimonial, is shown"
+        "The applicant must repeat the full MED course in every case, as no refresher route exists"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Section 103(1) requires completion within the 5 years before the application date. Section 103(2) accepts a refresher within the 5 years, or at least 12 months of service within the 5 years, or at least 3 months in the preceding 12 months, supported for MED by a drills testimonial. A course taken for a certificate remains valid for life only if the course is not one of the exceptions, and MED is one of the exceptions.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -205,12 +205,12 @@
       "difficulty": "hard",
       "stem": "Who must ensure that familiarization and safety training are given to anyone assigned a function on board before they start any duty?",
       "options": [
-        "The master and the authorized representative",
         "Only the new crew member, before signing on",
+        "The master and the authorized representative",
         "Only a marine safety inspector on first visit",
         "The Minister of Transport, through the inspector"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Section 205(1) places the duty on the master and the authorized representative of the vessel.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -231,10 +231,10 @@
       "options": [
         "A list of local tides, currents and hazards for each route the vessel runs",
         "An oral briefing at the start of each season, given in person by the authorized representative",
-        "A copy of the vessel's registration and safety certificates for each new crew member",
-        "Written familiarization procedures covering equipment, operating instructions and assigned duties"
+        "Written familiarization procedures covering equipment, operating instructions and assigned duties",
+        "A copy of the vessel's registration and safety certificates for each new crew member"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Section 206(1) requires written instructions that set out the procedures by which each member of the complement, before being assigned any duty, becomes familiar with the equipment, the operating instructions and their assigned duties.",
       "source_ids": [
         "regs-a-mpr-2007"
@@ -253,12 +253,12 @@
       "difficulty": "medium",
       "stem": "Which of these is one of the three MED certificate types that appear in the table to s. 205(3)?",
       "options": [
+        "MED with respect to small non-pleasure vessel basic safety",
         "MED for senior officers in charge of a watch",
         "MED with respect to proficiency in fast rescue boats",
-        "MED with respect to advanced fire fighting on small vessels",
-        "MED with respect to small non-pleasure vessel basic safety"
+        "MED with respect to advanced fire fighting on small vessels"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "The table's columns are MED with respect to basic safety, small passenger vessel safety, and small non-pleasure vessel basic safety, plus the Pleasure Craft Operator Card in some rows. The other options are course or certificate names that appear elsewhere in the Marine Personnel Regulations but are not columns of that table.",
       "source_ids": [
         "regs-a-mpr-2007"

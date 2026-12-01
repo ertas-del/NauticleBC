@@ -13,12 +13,12 @@
       "difficulty": "easy",
       "stem": "The sun's gravitational pull on the Earth is much stronger than the moon's. Why is the moon still the main driver of ocean tides?",
       "options": [
+        "Tides come from the pull's difference across the Earth",
         "The moon is heavier than the sun, so its pull is stronger",
         "The sun's pull is blocked by the Earth during the night",
-        "Tides come from the pull's difference across the Earth",
         "The sun's gravity acts only on land and not on the ocean"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "The sun is much heavier but about 390 times farther away. Tides come from the difference in pull from one side of the Earth to the other, and that shrinks sharply with distance, so the sun's tidal effect is under half of the moon's. The moon is not heavier, the Earth does not block the sun's pull, and gravity acts on the ocean as it does on everything.",
       "source_ids": [
         "noaa-tides-tutorial-cause",
@@ -39,11 +39,11 @@
       "stem": "In the simple model of tides on a water-covered Earth, how many tidal bulges are there, and where are they?",
       "options": [
         "One bulge, on the side facing the moon",
-        "Two: one under the moon, one opposite",
         "Two bulges, both on the side facing the moon",
-        "Four bulges, spaced evenly around the Earth"
+        "Four bulges, spaced evenly around the Earth",
+        "Two: one under the moon, one opposite"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "The water on the near side is pulled toward the moon more than the Earth as a whole, and the water on the far side is pulled less, so it heaps up on the opposite side. That gives one bulge facing the moon and one facing away. The sun adds its own smaller pair, but the basic moon-driven picture has two.",
       "source_ids": [
         "noaa-tides-tutorial-gravity"
@@ -161,10 +161,10 @@
       "options": [
         "The moon's position cannot be predicted accurately",
         "Tide tables are required by law to be copied by hand each day",
-        "Land, basin shape and weather shift the local tide",
-        "The sun and moon have no real effect on the tide, which is mostly caused by wind"
+        "The sun and moon have no real effect on the tide, which is mostly caused by wind",
+        "Land, basin shape and weather shift the local tide"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "The two-bulge picture is a simplification. Land blocks the bulges, and each coast and basin responds in its own way, so local observation is needed. The moon's position can be predicted very well. Tide tables are not hand-copied by law, and wind changes the actual tide but is not its main cause.",
       "source_ids": [
         "noaa-tides-tutorial-cycles",
@@ -208,12 +208,12 @@
       "difficulty": "easy",
       "stem": "Which description of a tide is best?",
       "options": [
-        "Waves breaking on a beach as the wind pushes them ashore",
         "Regular rise and fall of the sea from moon and sun",
+        "Waves breaking on a beach as the wind pushes them ashore",
         "A current that always flows north along the coast",
         "A change in sea level caused only by rain and river outflow"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "A tide is the regular rise and fall of the sea surface, caused by gravity between the Earth, the moon and the sun. Wind waves, a fixed-direction current and rain or river outflow are different things, although weather can change the actual water level a little from the prediction.",
       "source_ids": [
         "noaa-tides-tutorial-intro"

@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "What is a transit in the sense used for finding compass error?",
       "options": [
-        "Two buoys on either side of a channel",
         "Two charted objects seen in line",
+        "Two buoys on either side of a channel",
         "The moment a heavenly body crosses the meridian",
         "A course made good over the ground"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "A transit is two fixed charted objects in line. The ship is on the line through them, and the line has a true bearing that can be read from the chart.",
       "source_ids": [
         "chw-a-bowditch-2002-ch8-piloting",
@@ -37,11 +37,11 @@
       "stem": "Why does a transit give the compass error without a fix?",
       "options": [
         "Because the compass is more accurate near the objects",
-        "Because the objects are always exactly north of the ship",
         "Its true bearing is fixed anywhere on the line",
+        "Because the objects are always exactly north of the ship",
         "Because a transit has no variation"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The bearing of the objects, seen from anywhere on their line, is the direction of the line. You compare that charted true bearing with the compass bearing and the difference is the compass error.",
       "source_ids": [
         "chw-a-bowditch-2002-ch8-piloting",
@@ -109,11 +109,11 @@
       "stem": "A transit has a true bearing of 215 degrees. The compass bearing is 199 degrees. The variation, corrected to this year, is 17 degrees E. What are the compass error and deviation?",
       "options": [
         "Compass error 16 degrees W, deviation 1 degree E",
-        "Compass error 16 degrees E, deviation 1 degree W",
         "Compass error 16 degrees E, deviation 33 degrees E",
+        "Compass error 16 degrees E, deviation 1 degree W",
         "Compass error 34 degrees E, deviation 17 degrees E"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Compass error = 215 - 199 = 16 E. Deviation = 16 - 17 = -1, so 1 W. The other options reverse the names or add the variation instead of subtracting it.",
       "source_ids": [
         "chw-a-bowditch-2002-ch8-piloting",
@@ -157,11 +157,11 @@
       "stem": "Looking from seaward, a front beacon and a rear tower are in line. Which direction is the true bearing of the transit?",
       "options": [
         "From the rear object toward the front one",
-        "From front to rear: your line of sight to both",
         "The course the ship is steering at the time",
+        "From front to rear: your line of sight to both",
         "The reciprocal of the direction from you toward the objects"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The ship sees the objects in the direction from the front mark toward the rear mark. Measuring the reverse gives a bearing 180 degrees out.",
       "source_ids": [
         "chw-a-bowditch-2002-ch8-piloting",

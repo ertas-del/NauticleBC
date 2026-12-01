@@ -13,12 +13,12 @@
       "difficulty": "easy",
       "stem": "A sailboat has her sails up and her engine running and in gear. Under the Rule 3 definitions, what is she?",
       "options": [
+        "Power-driven, as machinery propels her",
         "A sailing vessel, because her sails are hoisted",
         "Not under command",
-        "Power-driven, as machinery propels her",
         "A vessel restricted in her ability to manoeuvre"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "A sailing vessel is one under sail provided any propelling machinery is not being used. Once the engine is propelling her she is a power-driven vessel, even with the sails set.",
       "source_ids": [
         "colregs-canada"
@@ -39,10 +39,10 @@
       "options": [
         "A vessel lying at anchor in a sheltered bay",
         "A vessel made fast alongside a wharf",
-        "A vessel aground on a sandbar at low tide",
-        "One drifting, engine stopped, no anchor"
+        "One drifting, engine stopped, no anchor",
+        "A vessel aground on a sandbar at low tide"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Underway only means the vessel is not at anchor, not made fast to the shore and not aground. A drifting vessel meets that test even though she is not under power.",
       "source_ids": [
         "colregs-canada"
@@ -62,11 +62,11 @@
       "stem": "Two small boats are on the fishing grounds. Boat A is towing a net behind her. Boat B is trolling with lines that do not restrict her ability to manoeuvre. Which statement matches the definition of a vessel engaged in fishing?",
       "options": [
         "Both are vessels engaged in fishing, because both are fishing",
+        "Only A: her net restricts her; non-restricting trolling is excluded",
         "Neither is, because fishing boats are only defined by their size",
-        "Only Boat B is, because trolling lines count as the main fishing apparatus",
-        "Only A: her net restricts her; non-restricting trolling is excluded"
+        "Only Boat B is, because trolling lines count as the main fishing apparatus"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "The definition covers fishing with nets, lines, trawls or other apparatus that restrict manoeuvrability. A vessel using trolling lines or other gear that does not restrict her manoeuvrability is excluded, so Boat B is treated under whichever other category fits her.",
       "source_ids": [
         "colregs-canada"
@@ -86,11 +86,11 @@
       "stem": "Which description best fits a vessel restricted in her ability to manoeuvre?",
       "options": [
         "A vessel whose engine has broken down by exceptional circumstance",
-        "One whose work stops her manoeuvring as required, e.g. cable laying",
         "Any vessel that is moving slowly in poor visibility",
-        "Any vessel that is anchored in or near a channel"
+        "Any vessel that is anchored in or near a channel",
+        "One whose work stops her manoeuvring as required, e.g. cable laying"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "This category is based on the nature of the vessel's work, and a cable-laying vessel is one of the listed examples. An engine breakdown through exceptional circumstance is the not-under-command category. Slow speed and anchoring are not the test.",
       "source_ids": [
         "colregs-canada"
@@ -133,12 +133,12 @@
       "difficulty": "hard",
       "stem": "Which statement about a vessel constrained by her draught is correct?",
       "options": [
-        "It can be any vessel, including a sailing vessel, that dislikes shallow water",
         "Power-driven, and her draught severely limits deviating from course",
+        "It can be any vessel, including a sailing vessel, that dislikes shallow water",
         "It is any vessel that has stopped because she touched bottom",
         "It is a vessel whose work, such as dredging, limits her movement"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The definition applies only to a power-driven vessel, and the key is that the draught relative to the available water severely limits her ability to deviate. A vessel aground is a different situation, and work-related limits belong to restricted in her ability to manoeuvre.",
       "source_ids": [
         "colregs-canada"
@@ -158,11 +158,11 @@
       "stem": "A small cargo vessel loses her steering gear in open water and cannot keep out of the way of other vessels. Under Rule 3, which category fits her best?",
       "options": [
         "A vessel restricted in her ability to manoeuvre",
-        "A vessel not under command",
         "A vessel constrained by her draught",
+        "A vessel not under command",
         "A vessel engaged in fishing"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "A vessel not under command cannot manoeuvre as the Rules require because of some exceptional circumstance, and a steering failure is a classic example. Restricted in her ability to manoeuvre is about the nature of the vessel's work, constrained by her draught is about depth of water, and nothing here involves fishing gear.",
       "source_ids": [
         "colregs-canada"
@@ -182,11 +182,11 @@
       "stem": "Which of these is restricted visibility as Rule 3 defines it?",
       "options": [
         "A clear, dark night with no moon at all",
-        "Heavy rain that limits how far you can see",
         "Sun glare on the water at midday",
-        "A night when your radar is switched off"
+        "A night when your radar is switched off",
+        "Heavy rain that limits how far you can see"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Restricted visibility means visibility limited by fog, mist, falling snow, heavy rain, sandstorms or similar causes. Darkness alone, glare and the state of your own radar are not causes the definition names; they still matter for lookout and safe speed under Rules 5 and 6.",
       "source_ids": [
         "colregs-canada"

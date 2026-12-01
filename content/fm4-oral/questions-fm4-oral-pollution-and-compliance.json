@@ -10,12 +10,12 @@
       "difficulty": "easy",
       "stem": "When fuelling you should:",
       "options": [
-        "Use drip trays and fill slowly",
         "Fill to the top so no air is left",
         "Leave the nozzle on auto while you work",
+        "Use drip trays and fill slowly",
         "Fill fast, then wipe up any spill"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Stop before full.",
       "source_ids": [
         "tp2293-2016",
@@ -33,11 +33,11 @@
       "stem": "A pollution incident must be reported:",
       "options": [
         "At the end of the trip, in port",
+        "Immediately to the Coast Guard",
         "Only if it is more than a litre",
-        "Only if someone else saw it",
-        "Immediately to the Coast Guard"
+        "Only if someone else saw it"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Give position, type and amount.",
       "source_ids": [
         "tp2293-2016",
@@ -55,11 +55,11 @@
       "stem": "Plastic should:",
       "options": [
         "Be burned at sea",
-        "Never be thrown overboard",
         "Be thrown overboard at night",
-        "Be left on deck"
+        "Be left on deck",
+        "Never be thrown overboard"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Keep it for shore disposal.",
       "source_ids": [
         "tp2293-2016",
@@ -98,12 +98,12 @@
       "difficulty": "easy",
       "stem": "If you find a slick at sea you should:",
       "options": [
-        "Note the position and report it",
         "Spray detergent on it to break it up",
         "Leave it, as it will soon evaporate",
+        "Note the position and report it",
         "Drive through it to spread it thin"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "The Coast Guard coordinates the response.",
       "source_ids": [
         "tp2293-2016",
@@ -165,11 +165,11 @@
       "stem": "Lost fishing gear is:",
       "options": [
         "Legal to leave if it sinks",
-        "Harmless once it is waterlogged",
         "Pollution, to be prevented and reported",
+        "Harmless once it is waterlogged",
         "Good habitat for fish once it settles"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Take care of gear.",
       "source_ids": [
         "tp2293-2016",

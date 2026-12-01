@@ -77,11 +77,11 @@
       "stem": "A rapidly falling barometer means:",
       "options": [
         "A calm is coming",
+        "Strong winds and worse weather likely",
         "No change",
-        "Better weather",
-        "Strong winds and worse weather likely"
+        "Better weather"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Watch the trend.",
       "source_ids": [
         "tp14692",
@@ -100,10 +100,10 @@
       "options": [
         "Fog is certain",
         "A storm is coming",
-        "No change at all",
-        "The weather is improving"
+        "The weather is improving",
+        "No change at all"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "A rapid rise can still bring gusty wind.",
       "source_ids": [
         "tp14692",
@@ -121,11 +121,11 @@
       "stem": "Wind that backs and a falling barometer usually mean:",
       "options": [
         "Clearing weather",
+        "Worsening weather",
         "No change",
-        "Fog only",
-        "Worsening weather"
+        "Fog only"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "A low is approaching.",
       "source_ids": [
         "tp14692",
@@ -142,12 +142,12 @@
       "difficulty": "easy",
       "stem": "Marine forecasts are:",
       "options": [
+        "Less reliable the further ahead they look",
         "Exact and always correct",
         "Valid for weeks at a time",
-        "Unrelated to local conditions near the coast",
-        "Less reliable the further ahead they look"
+        "Unrelated to local conditions near the coast"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Update before leaving and while at sea.",
       "source_ids": [
         "tp14692",
@@ -165,11 +165,11 @@
       "stem": "You should get a marine forecast:",
       "options": [
         "Only after returning",
-        "Before leaving, and again while underway",
         "Only the night before",
+        "Before leaving, and again while underway",
         "Only for long trips"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Weather can change.",
       "source_ids": [
         "tp14692",
@@ -187,11 +187,11 @@
       "stem": "If a gale warning is out for your area and you have a small boat you should:",
       "options": [
         "Go and stay close to shore",
-        "Delay or cancel the trip",
         "Go faster to beat it",
-        "Fill the tanks and go"
+        "Fill the tanks and go",
+        "Delay or cancel the trip"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Don't gamble.",
       "source_ids": [
         "tp14692",

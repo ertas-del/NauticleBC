@@ -14,11 +14,11 @@
       "stem": "A power-driven vessel underway must keep out of the way of which group of vessels under Rule 18?",
       "options": [
         "Only vessels not under command",
-        "NUC, RAM, fishing and sailing vessels",
         "Any vessel larger than herself",
+        "NUC, RAM, fishing and sailing vessels",
         "Sailing vessels only, and only by day"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Rule 18(a) lists four: NUC, RAM, engaged in fishing, and sailing. Size has nothing to do with the order, and it applies by day and by night whenever the vessels are in sight of one another.",
       "source_ids": [
         "colregs-canada",
@@ -39,11 +39,11 @@
       "stem": "A sailing vessel under sail meets a vessel engaged in fishing with her net out, with risk of collision. Neither is overtaking. Who keeps out of the way?",
       "options": [
         "The fishing vessel, because sailing vessels are always stand-on",
-        "The sailing vessel",
         "Whichever has the other on her starboard side",
-        "Neither; both alter to starboard"
+        "Neither; both alter to starboard",
+        "The sailing vessel"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 18(b): a sailing vessel underway keeps out of the way of NUC, RAM and a vessel engaged in fishing. The starboard-side test is the crossing rule for two power-driven vessels, and 'both alter to starboard' is the power-driven head-on rule.",
       "source_ids": [
         "colregs-canada",
@@ -64,11 +64,11 @@
       "stem": "A vessel engaged in fishing, underway, meets a vessel restricted in her ability to manoeuvre. What does Rule 18 require of the fishing vessel?",
       "options": [
         "Nothing; fishing vessels are stand-on to everyone",
-        "So far as possible, keep out of the RAM vessel's way",
         "She keeps out of the way only if the RAM vessel is larger",
-        "She shall stop and recover her gear"
+        "She shall stop and recover her gear",
+        "So far as possible, keep out of the RAM vessel's way"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 18(c): a vessel engaged in fishing when underway shall, so far as possible, keep out of the way of NUC and RAM vessels. 'So far as possible' recognises her gear limits her, but the duty is real. Size is irrelevant, and the rule does not order her to recover gear.",
       "source_ids": [
         "colregs-canada",
@@ -113,12 +113,12 @@
       "difficulty": "medium",
       "stem": "Which vessels are NOT required to avoid impeding the safe passage of a vessel constrained by her draught showing the Rule 28 signals?",
       "options": [
-        "Sailing vessels and vessels engaged in fishing",
         "NUC and RAM vessels",
+        "Sailing vessels and vessels engaged in fishing",
         "Power-driven vessels under 20 metres",
         "Seaplanes taxiing on the water"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 18(d)(i) applies to any vessel other than a vessel not under command or a vessel restricted in her ability to manoeuvre. Sailing, fishing and small power-driven vessels must all, if the circumstances admit, avoid impeding a CBD vessel, and a seaplane must keep well clear of all vessels.",
       "source_ids": [
         "colregs-canada",
@@ -138,12 +138,12 @@
       "difficulty": "medium",
       "stem": "A floatplane is taxiing on the water toward a dock and a WIG craft is operating on the water surface nearby. Which statement about Rule 18 is correct?",
       "options": [
-        "Both are stand-on to all vessels because they are aircraft",
         "Seaplane keeps clear, then Part B; WIG on surface is power-driven",
+        "Both are stand-on to all vessels because they are aircraft",
         "The seaplane follows the Rules as a sailing vessel; the WIG craft is exempt",
         "Neither is covered by the Collision Regulations"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 18(e) has a seaplane on the water keep well clear and avoid impeding vessels, but once risk of collision exists she complies with Part B. Rule 18(f)(ii) treats a WIG craft on the water surface as a power-driven vessel. Neither is exempt or privileged.",
       "source_ids": [
         "colregs-canada",
@@ -188,11 +188,11 @@
       "stem": "Which Canadian provision can change who keeps clear between two power-driven vessels on the BC coast?",
       "options": [
         "A Canadian paragraph in Rule 18 making vessels under 20 metres keep clear of all larger vessels",
-        "Canadian Rule 9: the vessel with the stream stands on in a narrow channel",
         "A Canadian rule giving passenger ferries right of way everywhere",
+        "Canadian Rule 9: the vessel with the stream stands on in a narrow channel",
         "The Canadian Rule 13(e), which applies on all Canadian coasts"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The Canadian Rule 9 paragraph applies in Canadian waters of a narrow channel or fairway with a current or tidal stream. No Canadian paragraph was found in Rule 18 itself, there is no general ferry priority in the Rules, and Rule 13(e) applies only in the Great Lakes Basin.",
       "source_ids": [
         "colregs-canada",

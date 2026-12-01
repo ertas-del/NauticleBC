@@ -10,12 +10,12 @@
       "difficulty": "easy",
       "stem": "An outboard motor is:",
       "options": [
+        "An engine and propeller unit hung on the transom",
         "A sail drive through the hull",
         "A water jet pump in the hull",
-        "An engine and propeller unit hung on the transom",
         "An engine fixed inside the hull driving a propeller shaft"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "It steers by turning the whole unit.",
       "source_ids": [
         "tp14692",
@@ -32,12 +32,12 @@
       "difficulty": "medium",
       "stem": "A jet drive vessel has:",
       "options": [
+        "No propeller; steering needs water flowing out",
         "Steering that works best when stopped",
         "A very long shaft and a large, slow-turning propeller",
-        "No propeller; steering needs water flowing out",
         "Two rudders behind the jet nozzle"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Without thrust there is no steering.",
       "source_ids": [
         "tp14692",
@@ -55,11 +55,11 @@
       "stem": "Before starting an inboard gasoline engine you should:",
       "options": [
         "Switch off the battery switch",
+        "Run the bilge blower and check for fuel vapour",
         "Pump the bilge dry with the engine",
-        "Open the fuel valve fully and prime",
-        "Run the bilge blower and check for fuel vapour"
+        "Open the fuel valve fully and prime"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Vapour in the bilge can explode.",
       "source_ids": [
         "tp14692",
@@ -98,12 +98,12 @@
       "difficulty": "easy",
       "stem": "Low oil pressure on a running engine means you should:",
       "options": [
-        "Reduce power and stop the engine promptly",
         "Keep going and check it at the dock",
         "Add coolant to the expansion tank",
+        "Reduce power and stop the engine promptly",
         "Increase speed to raise the oil pressure again"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "An engine can be ruined in seconds without oil.",
       "source_ids": [
         "tp14692",
@@ -122,10 +122,10 @@
       "options": [
         "The fuel gauge reads full",
         "The radio and lights are on",
-        "Cooling water is coming out",
-        "The anchor is stowed"
+        "The anchor is stowed",
+        "Cooling water is coming out"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "No cooling water quickly overheats the engine.",
       "source_ids": [
         "tp14692",
@@ -144,10 +144,10 @@
       "options": [
         "Full ahead",
         "Any position",
-        "Neutral",
-        "Full astern"
+        "Full astern",
+        "Neutral"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "The engine should start in neutral.",
       "source_ids": [
         "tp14692",
@@ -164,12 +164,12 @@
       "difficulty": "medium",
       "stem": "A stern drive is:",
       "options": [
-        "An inboard engine driving a leg outside the transom",
         "A sail rig with an auxiliary motor",
+        "An inboard engine driving a leg outside the transom",
         "A water jet pump inside the hull",
         "An outboard with a long shaft"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "It combines an inboard engine with an outdrive.",
       "source_ids": [
         "tp14692",

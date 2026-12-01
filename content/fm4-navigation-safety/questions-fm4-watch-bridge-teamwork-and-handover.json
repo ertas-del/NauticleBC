@@ -11,12 +11,12 @@
       "difficulty": "easy",
       "stem": "Responsibility for the safety of navigation must be:",
       "options": [
-        "Clearly defined at all times",
         "Shared by the whole crew",
         "Left to whoever is at the helm",
+        "Clearly defined at all times",
         "Handed to the pilot when aboard"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Even with the master or a pilot aboard.",
       "source_ids": [
         "tp2293-2016",
@@ -35,11 +35,11 @@
       "stem": "Before taking over a watch you should know:",
       "options": [
         "The weather forecast and the expected time of arrival",
-        "The position, course, speed, hazards and traffic",
         "Only the course to steer and the autopilot setting",
+        "The position, course, speed, hazards and traffic",
         "The engine hours and fuel used since the last watch"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "And standing orders.",
       "source_ids": [
         "tp2293-2016",
@@ -58,11 +58,11 @@
       "stem": "If a manoeuvre is in progress at handover time:",
       "options": [
         "The handover goes ahead as scheduled",
+        "The handover is delayed until it is complete",
         "The incoming person takes over mid-turn",
-        "The outgoing person leaves on time",
-        "The handover is delayed until it is complete"
+        "The outgoing person leaves on time"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Don't hand over during an action.",
       "source_ids": [
         "tp2293-2016",
@@ -104,11 +104,11 @@
       "stem": "When a pilot is aboard, the master:",
       "options": [
         "May leave the bridge for the passage",
-        "Transfers all legal duty to the pilot",
         "Remains responsible for the vessel",
+        "Transfers all legal duty to the pilot",
         "Is responsible only for the crew"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The pilot advises.",
       "source_ids": [
         "tp2293-2016",
@@ -126,12 +126,12 @@
       "difficulty": "easy",
       "stem": "Mistakes and unclear situations should be:",
       "options": [
-        "Blamed on others",
         "Reported promptly",
+        "Blamed on others",
         "Kept quiet to avoid blame",
         "Fixed quietly by yourself"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "A reporting culture reduces repeats.",
       "source_ids": [
         "tp2293-2016",
@@ -149,12 +149,12 @@
       "difficulty": "easy",
       "stem": "Decisions should be verified using:",
       "options": [
+        "More than one source",
         "Your first impression",
         "The GPS alone",
-        "The autopilot display",
-        "More than one source"
+        "The autopilot display"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "GPS, radar, chart and depth.",
       "source_ids": [
         "tp2293-2016",
@@ -173,11 +173,11 @@
       "stem": "A relieving officer must be:",
       "options": [
         "Able to take over at once, straight from a lit cabin",
-        "Fit and alert, with eyes adjusted to the dark at night",
         "Free to learn the vessel's equipment during the watch",
-        "Rested, though the handover briefing can be skipped"
+        "Rested, though the handover briefing can be skipped",
+        "Fit and alert, with eyes adjusted to the dark at night"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Not impaired by fatigue.",
       "source_ids": [
         "tp2293-2016",
@@ -195,12 +195,12 @@
       "difficulty": "easy",
       "stem": "Tasks on a small crew should be:",
       "options": [
-        "Left until something goes wrong",
         "Allocated so nobody is overloaded",
+        "Left until something goes wrong",
         "All given to the most experienced hand",
         "Picked up by whoever happens to be free"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Look-out, steering and plotting need owners.",
       "source_ids": [
         "tp2293-2016",

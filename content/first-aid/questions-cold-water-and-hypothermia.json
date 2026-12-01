@@ -166,10 +166,10 @@
       "difficulty": "medium",
       "stem": "After rescue, a person with mild hypothermia wants to walk to the cabin. What does the Red Cross advise?",
       "options": [
-        "Let them walk to warm up",
-        "Make them jog on the spot",
-        "Keep them horizontal and do not let them stand or walk for at least 30 minutes",
-        "Sit them up in the wind"
+        "Let them walk to the cabin to get the blood moving",
+        "Have them jog on the spot to warm up faster",
+        "Keep them horizontal; no standing or walking for 30 minutes",
+        "Sit them up on deck in the wind to dry off"
       ],
       "correct_index": 2,
       "explanation": "Keep the person horizontal and avoid standing or walking for at least 30 minutes.",

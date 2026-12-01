@@ -186,9 +186,9 @@
       "difficulty": "hard",
       "stem": "Which regulation covers the discharge of oil, plastic and sewage?",
       "options": [
-        "The Radio Act and its rules",
-        "The Collision Regulations",
-        "The Small Vessel Regulations",
+        "The Radiocommunication Act and its regulations",
+        "The Collision Regulations and their annexes",
+        "The Small Vessel Regulations, Part 2",
         "The Vessel Pollution and Dangerous Chemicals Regulations"
       ],
       "correct_index": 3,

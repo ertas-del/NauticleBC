@@ -83,12 +83,12 @@
       "difficulty": "hard",
       "stem": "A vessel's only whistle is directional. What must be true of its sound abeam compared with ahead?",
       "options": [
-        "It may be silent abeam, as long as it is loud ahead",
         "Within 10 dB of on-axis, so abeam range is half or more",
+        "It may be silent abeam, as long as it is loud ahead",
         "It must be exactly as loud abeam as it is ahead",
         "It must be no more than 4 dB below the on-axis level in every direction"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Within 45 degrees of the axis a directional whistle may be no more than 4 dB below the prescribed level; in any other horizontal direction (such as abeam) no more than 10 dB below, so its range in any direction is at least half its forward range. As the only whistle it must point straight ahead.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -108,11 +108,11 @@
       "stem": "Your lookout on the bridge wing complains that your own whistle is deafening. Which Annex III requirement applies?",
       "options": [
         "The whistle should be mounted as low as possible to keep it away from the bridge",
-        "Max 110 dB(A) at listening posts, 100 if practicable",
         "No limit: louder is safer",
+        "Max 110 dB(A) at listening posts, 100 if practicable",
         "The whistle must be switched off whenever a lookout is posted"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Annex III places the whistle as high as practicable, partly to protect the crew's hearing, and limits the vessel's own signal at the listening posts to 110 dB(A), and so far as practicable 100 dB(A). The Canadian text defines listening posts as the bridge wings or the bow.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -131,11 +131,11 @@
       "stem": "A ship has one whistle forward and one aft, 150 m apart. Which statement is correct?",
       "options": [
         "They must sound together",
-        "Never sounded together; a combined system needs 100 m max",
         "Whistles more than 100 m apart count as a combined whistle system",
+        "Never sounded together; a combined system needs 100 m max",
         "Any two whistles on one vessel must differ in frequency by at least 100 Hz"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Whistles fitted more than 100 m apart must not be sounded simultaneously. A combined whistle system has whistles no more than 100 m apart, sounded together, differing by at least 10 Hz, and is treated as a single whistle. Rule 34 also says only one of two widely spaced whistles is used for manoeuvring and warning signals.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -155,11 +155,11 @@
       "stem": "You are fitting a bell to a 25 m vessel. Which specification meets Annex III?",
       "options": [
         "Mouth at least 200 mm, any material, striker at least 1 per cent of the bell's mass",
-        "300 mm+, corrosion-proof, 110 dB at 1 m, 3% striker, manual",
         "Mouth at least 300 mm, power striker only, no manual operation needed",
-        "Mouth at least 500 mm, giving at least 143 dB at 1 m"
+        "Mouth at least 500 mm, giving at least 143 dB at 1 m",
+        "300 mm+, corrosion-proof, 110 dB at 1 m, 3% striker, manual"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "A bell or gong must give at least 110 dB at 1 m, be corrosion-resistant with a clear tone, and on a vessel of 20 m or more have a mouth of at least 300 mm. The striker weighs at least 3 per cent of the bell. A power striker is recommended, but manual operation must remain possible. 143 dB is the whistle figure for vessels of 200 m or more.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -180,10 +180,10 @@
       "options": [
         "A 17 m vessel needs a 300 mm bell; approval is by the vessel's insurer",
         "An 11 m pleasure boat needs a whistle meeting the 20-75 m figures; approval is by the builder",
-        "17 m: no bell, 0.5 mile whistle; 11 m: other sound means; Minister approves",
-        "Vessels under 20 m are exempt from all of Rule 33 and Annex III"
+        "Vessels under 20 m are exempt from all of Rule 33 and Annex III",
+        "17 m: no bell, 0.5 mile whistle; 11 m: other sound means; Minister approves"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Rule 33 requires a bell only from 20 m, so the 300 mm bell size does not apply to a 17 m vessel, and Annex III gives about 0.5 mile as the typical whistle range under 20 m. Under 12 m no whistle or bell is required, but some other efficient means of sound signalling is. The appropriate Canadian authority for sound signal appliances is the Minister.",
       "source_ids": [
         "annexes-crc1416-xml"

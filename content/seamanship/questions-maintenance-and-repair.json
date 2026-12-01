@@ -166,9 +166,9 @@
       "stem": "A bosun asks you to freshen a non-metallic (fibreglass) portable ladder with a coat of paint. What is the correct response?",
       "options": [
         "Do not paint it; a non-metallic portable ladder must not be painted",
-        "Paint the rungs only, for grip",
-        "Paint it all over to protect it",
-        "Paint it only if it is under 2 m long"
+        "Paint the rungs only, with a grit paint for grip",
+        "Paint it all over to protect the fibreglass from UV",
+        "Paint it only if it is under 2 m long and not in use"
       ],
       "correct_index": 0,
       "explanation": "The Regulations say a non-metallic portable ladder must not be painted. The usual reason is that paint can hide cracks and damage, so the ladder cannot be inspected properly.",
