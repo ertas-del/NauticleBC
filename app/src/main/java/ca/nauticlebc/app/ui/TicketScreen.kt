@@ -26,7 +26,7 @@ private val MODULE_ORDER = listOf(
     "svop", "pcoc", "m150-overview", "m150-stability-construction", "m150-chartwork", "m150-ship-knowledge",
     "m150-meteorology", "m150-oral", "fm4-overview", "fm4-chartwork", "fm4-navigation-safety", "fm4-stability-construction", "fm4-oral",
     "first-aid", "med-dvs",
-)
+) + ca.nauticlebc.app.content.TicketSections.order
 
 /** Tickets with these subjects get the practice sums card. */
 private val DRILL_MODULES = setOf("chartwork", "fm4-chartwork", "svop")
@@ -88,7 +88,7 @@ fun TicketScreen(
                             style = MaterialTheme.typography.titleMedium,
                         )
                         Text(
-                            stringResource(R.string.ticket_lesson_count, count),
+                            androidx.compose.ui.platform.LocalContext.current.resources.getQuantityString(R.plurals.ticket_lesson_count, count, count),
                             style = MaterialTheme.typography.bodyMedium,
                         )
                     }

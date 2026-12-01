@@ -145,6 +145,11 @@ fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "m150-oral" -> R.string.module_m150_oral
     "first-aid" -> R.string.module_first_aid
     "med-dvs" -> R.string.module_med_dvs
+    "med-dvs.course" -> R.string.module_med_course
+    "med-dvs.fire" -> R.string.module_med_fire
+    "med-dvs.emergencies" -> R.string.module_med_emergencies
+    "med-dvs.survival" -> R.string.module_med_survival
+    "med-dvs.rescue" -> R.string.module_med_rescue
     else -> null
 }
 
@@ -444,7 +449,7 @@ fun TicketListScreen(
                             if (count != null) {
                                 Text(
                                     if (count == 0) stringResource(R.string.module_coming_soon)
-                                    else stringResource(R.string.ticket_lesson_count, count),
+                                    else androidx.compose.ui.platform.LocalContext.current.resources.getQuantityString(R.plurals.ticket_lesson_count, count, count),
                                     style = MaterialTheme.typography.labelMedium,
                                 )
                             }
