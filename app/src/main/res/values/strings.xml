@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">NauticleBc</string>
-    <string name="home_title">Marine ticket prep</string>
-    <string name="home_subtitle">British Columbia marine tickets: choose your ticket</string>
     <string name="module_colregs">Collision Regulations</string>
     <string name="module_colregs_desc">Rules of the road, lessons and drills</string>
     <string name="module_tides">Tides</string>
@@ -64,11 +62,11 @@
     <string name="module_fm4_overview">Ticket Guide and Exams</string>
     <string name="module_fm4_overview_desc">What the ticket allows and how to get it</string>
     <string name="module_fm4_chartwork">Chartwork and Pilotage 1</string>
-    <string name="module_fm4_chartwork_desc">C/P 1 exam: plotting, tides and pilotage</string>
+    <string name="module_fm4_chartwork_desc">Level 1 exam: plotting, tides and pilotage</string>
     <string name="module_fm4_navigation_safety">Navigation Safety 1</string>
-    <string name="module_fm4_navigation_safety_desc">NS 1 exam: collision rules and watchkeeping</string>
-    <string name="module_fm4_stability_construction">Stability and Construction 1</string>
-    <string name="module_fm4_stability_construction_desc">SCS 1 exam: stability sums and vessel construction</string>
+    <string name="module_fm4_navigation_safety_desc">Level 1 exam: collision rules and watchkeeping</string>
+    <string name="module_fm4_stability_construction">Ship Construction and Stability 1</string>
+    <string name="module_fm4_stability_construction_desc">Level 1 exam: stability sums and vessel construction</string>
     <string name="module_fm4_oral">Oral Exam: General Seamanship</string>
     <string name="module_fm4_oral_desc">General seamanship scenarios with model answers</string>
     <string name="reading_smaller">A\u2212</string>
@@ -85,8 +83,6 @@
     <string name="module_coming_soon">Coming soon</string>
     <string name="module_open_action">Open module</string>
     <string name="study_aid_notice">Study aid only. Not official training, not an approved course, and not for navigation. Always use current official publications at sea.</string>
-    <string name="content_status_loaded">%1$d lessons, %2$d questions loaded</string>
-    <string name="content_status_error">Content could not be loaded</string>
 
     <!-- Shared -->
     <string name="action_back">Back</string>
@@ -96,7 +92,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Module screen -->
-    <string name="module_screen_title">Lessons</string>
     <string name="module_empty">No lessons in this module yet.</string>
     <string name="lesson_open_action">Open lesson</string>
     <string name="progress_completed">Completed</string>
@@ -135,6 +130,10 @@
     <string name="md_highlight_spoken">highlighted, %1$s, end of highlight</string>
     <string name="exam_focus_title">Exam focus</string>
     <string name="exam_focus_hide">Hide</string>
+    <plurals name="exam_focus_fact_count">
+        <item quantity="one">%1$d key fact to know</item>
+        <item quantity="other">%1$d key facts to know</item>
+    </plurals>
     <string name="exam_focus_show">Show</string>
     <string name="exam_focus_state_expanded">Exam focus facts are shown</string>
     <string name="exam_focus_state_collapsed">Exam focus facts are hidden</string>
@@ -239,9 +238,6 @@
     <string name="chart_show_answer">Show answer</string>
     <string name="chart_hide_answer">Hide answer</string>
     <string name="chart_tolerance">(within %1$s)</string>
-    <string name="due_card_title">To go over</string>
-    <string name="due_card_count">%1$d questions to go over. A miss comes back until you get it right on two different days.</string>
-    <string name="due_card_clear">Nothing to go over. A question you miss will come back here.</string>
     <string name="due_screen_title">To go over</string>
     <string name="due_empty">Nothing is waiting. Miss a question in a quiz and it will come back tomorrow if you only got it right once.</string>
     <string name="mock_closed_banner">Closed book. You cannot change an answer or go back. The working is shown at the end, and only for the ones you missed.</string>
@@ -327,7 +323,7 @@
     <string name="ticket_master_150_desc">The first officer\'s ticket: any vessel up to 150 GT, not just one boat</string>
     <string name="ticket_cover_master_150">Master of a vessel up to 150 gross tonnage on domestic voyages. Unlike the 60 ton, it is not tied to one vessel. The exact voyage limits are printed on the certificate. This ticket is being built: the level 2 and level 3 lessons come next.</string>
     <string name="module_m150_overview">Ticket Guide and Exams</string>
-    <string name="module_m150_stability_construction">Stability and Construction 3</string>
+    <string name="module_m150_stability_construction">Ship Construction and Stability 3</string>
     <string name="module_m150_ship_knowledge">General Ship Knowledge 3</string>
     <string name="module_m150_chartwork">Chartwork and Pilotage 2</string>
     <string name="module_m150_meteorology">Meteorology 1</string>
@@ -555,4 +551,17 @@
     <string name="account_err_no_account">No account found. Check the email, or create an account.</string>
     <string name="account_err_recent">For safety, sign in again first, then try once more.</string>
     <string name="account_err_other">Something went wrong. Please try again.</string>
+    <string name="module_m150_overview_desc">What the ticket allows, sea time and the exams you sit</string>
+    <string name="module_m150_stability_construction_desc">Level 3 exam: stability sums, loading and hull construction</string>
+    <string name="module_m150_ship_knowledge_desc">Level 3 exam: ship systems, safety gear and deck work</string>
+    <string name="module_m150_chartwork_desc">Level 2 exam: passage planning, fixes, tides and currents</string>
+    <string name="module_m150_meteorology_desc">Level 1 exam: weather systems, forecasts and reading the sky</string>
+    <string name="module_m150_oral_desc">Seamanship scenarios for the examiner, with model answers</string>
+    <string name="module_first_aid_desc">Check, call, care: CPR, bleeding, burns, cold and moving casualties</string>
+    <string name="module_med_dvs_desc">The MED Domestic Vessel Safety course</string>
+    <string name="module_med_course_desc">Who needs MED, familiarization and your duties on board</string>
+    <string name="module_med_fire_desc">Fire hazards, extinguishers and fighting a fire on board</string>
+    <string name="module_med_emergencies_desc">Alarms, muster lists, drills, flooding and passengers</string>
+    <string name="module_med_survival_desc">Lifejackets, suits, liferafts and staying alive in cold water</string>
+    <string name="module_med_rescue_desc">Distress signals, man overboard and helicopter rescue</string>
 </resources>

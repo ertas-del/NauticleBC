@@ -115,6 +115,45 @@ fun TicketArt(ticketId: String, modifier: Modifier = Modifier) {
 }
 
 /** Title string for a module id, falling back to the raw id for modules without a title. */
+/** One-line description of a module for the ticket screen, or null if it has none. */
+fun moduleDescRes(moduleId: String): Int? = when (moduleId) {
+    "colregs" -> R.string.module_colregs_desc
+    "tides" -> R.string.module_tides_desc
+    "bridge-watch" -> R.string.module_bridge_watch_desc
+    "sixty-ton" -> R.string.module_sixty_ton_desc
+    "seamanship" -> R.string.module_seamanship_desc
+    "chartwork" -> R.string.module_chartwork_desc
+    "stability" -> R.string.module_stability_desc
+    "radio" -> R.string.module_radio_desc
+    "meteorology" -> R.string.module_meteorology_desc
+    "canadian-regulations" -> R.string.module_canadian_regulations_desc
+    "radar" -> R.string.module_radar_desc
+    "electronic-navigation" -> R.string.module_electronic_navigation_desc
+    "machinery" -> R.string.module_machinery_desc
+    "fishing" -> R.string.module_fishing_desc
+    "svop" -> R.string.module_svop_desc
+    "pcoc" -> R.string.module_pcoc_desc
+    "fm4-overview" -> R.string.module_fm4_overview_desc
+    "fm4-chartwork" -> R.string.module_fm4_chartwork_desc
+    "fm4-navigation-safety" -> R.string.module_fm4_navigation_safety_desc
+    "fm4-stability-construction" -> R.string.module_fm4_stability_construction_desc
+    "fm4-oral" -> R.string.module_fm4_oral_desc
+    "m150-overview" -> R.string.module_m150_overview_desc
+    "m150-stability-construction" -> R.string.module_m150_stability_construction_desc
+    "m150-ship-knowledge" -> R.string.module_m150_ship_knowledge_desc
+    "m150-chartwork" -> R.string.module_m150_chartwork_desc
+    "m150-meteorology" -> R.string.module_m150_meteorology_desc
+    "m150-oral" -> R.string.module_m150_oral_desc
+    "first-aid" -> R.string.module_first_aid_desc
+    "med-dvs" -> R.string.module_med_dvs_desc
+    "med-dvs.course" -> R.string.module_med_course_desc
+    "med-dvs.fire" -> R.string.module_med_fire_desc
+    "med-dvs.emergencies" -> R.string.module_med_emergencies_desc
+    "med-dvs.survival" -> R.string.module_med_survival_desc
+    "med-dvs.rescue" -> R.string.module_med_rescue_desc
+    else -> null
+}
+
 fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "colregs" -> R.string.module_colregs
     "tides" -> R.string.module_tides

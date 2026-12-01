@@ -87,9 +87,13 @@ fun TicketScreen(
                             if (moduleTitleRes != null) stringResource(moduleTitleRes) else module,
                             style = MaterialTheme.typography.titleMedium,
                         )
+                        moduleDescRes(module)?.let { desc ->
+                            Text(stringResource(desc), style = MaterialTheme.typography.bodyMedium)
+                        }
                         Text(
                             androidx.compose.ui.platform.LocalContext.current.resources.getQuantityString(R.plurals.ticket_lesson_count, count, count),
-                            style = MaterialTheme.typography.bodyMedium,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
                 }

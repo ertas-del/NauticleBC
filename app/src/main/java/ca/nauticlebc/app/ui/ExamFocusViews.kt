@@ -1,5 +1,6 @@
 package ca.nauticlebc.app.ui
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -14,7 +15,6 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -44,36 +44,49 @@ import kotlin.random.Random
 fun ExamFocusCard(keyFacts: List<String>, modifier: Modifier = Modifier) {
     val facts = remember(keyFacts) { ExamFocus.cleanFacts(keyFacts) }
     if (facts.isEmpty()) return
-    var expanded by rememberSaveable { mutableStateOf(true) }
+    // Minimized by default: one slim line at the end of the lesson; tap it to open the facts.
+    var expanded by rememberSaveable { mutableStateOf(false) }
     val stateText = stringResource(if (expanded) R.string.exam_focus_state_expanded else R.string.exam_focus_state_collapsed)
+    val countText = androidx.compose.ui.platform.LocalContext.current.resources
+        .getQuantityString(R.plurals.exam_focus_fact_count, facts.size, facts.size)
 
     Card(
         modifier = modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
     ) {
-        Column(modifier = Modifier.padding(start = 16.dp, end = 8.dp, top = 8.dp, bottom = 12.dp)) {
+        Column {
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable(
+                        onClickLabel = stringResource(if (expanded) R.string.exam_focus_hide else R.string.exam_focus_show),
+                        onClick = { expanded = !expanded },
+                    )
+                    .semantics(mergeDescendants = true) { stateDescription = stateText }
+                    .padding(horizontal = 16.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Text(
                     text = stringResource(R.string.exam_focus_title),
-                    style = MaterialTheme.typography.titleMedium,
-                    modifier = Modifier
-                        .weight(1f)
-                        .semantics { heading() },
+                    style = MaterialTheme.typography.titleSmall,
+                    modifier = Modifier.semantics { heading() },
                 )
-                TextButton(
-                    onClick = { expanded = !expanded },
-                    modifier = Modifier.semantics { stateDescription = stateText },
-                ) {
-                    Text(stringResource(if (expanded) R.string.exam_focus_hide else R.string.exam_focus_show))
-                }
+                Text(
+                    text = countText,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.weight(1f),
+                )
+                Text(
+                    text = stringResource(if (expanded) R.string.exam_focus_hide else R.string.exam_focus_show),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.primary,
+                )
             }
             if (expanded) {
                 Column(
-                    modifier = Modifier.padding(end = 8.dp),
+                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 12.dp),
                     verticalArrangement = Arrangement.spacedBy(6.dp),
                 ) {
                     for (fact in facts) {
