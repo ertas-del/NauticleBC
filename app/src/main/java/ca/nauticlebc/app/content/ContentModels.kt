@@ -25,7 +25,7 @@ data class ContentBundle(
     /** Only the lessons and questions that count towards [ticket]; an empty id keeps everything. */
     fun forTicket(ticket: String): ContentBundle =
         if (ticket.isEmpty()) this else copy(
-            lessons = lessons.filter { ticket in it.tickets },
+            lessons = TicketSections.regroup(ticket, lessons.filter { ticket in it.tickets }),
             questions = questions.filter { ticket in it.tickets },
             mockExams = mockExams.filter { it.ticket == ticket },
         )

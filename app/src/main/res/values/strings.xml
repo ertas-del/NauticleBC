@@ -7,9 +7,9 @@
     <string name="module_colregs_desc">Rules of the road, lessons and drills</string>
     <string name="module_tides">Tides</string>
     <string name="module_tides_desc">Why tides happen and how to use them</string>
-    <string name="module_bridge_watch">Bridge Watch Rating</string>
+    <string name="module_bridge_watch">Bridge Watchkeeping</string>
     <string name="module_bridge_watch_desc">Lookout, watchkeeping and bridge routine</string>
-    <string name="module_sixty_ton">Master Limited &lt; 60 GT</string>
+    <string name="module_sixty_ton">Ticket Guide and Exams</string>
     <string name="module_sixty_ton_desc">Pathway, requirements and exam guide</string>
     <string name="module_seamanship">Seamanship</string>
     <string name="module_seamanship_desc">Ropes, mooring, anchoring and deck work</string>
@@ -17,7 +17,7 @@
     <string name="module_chartwork_desc">Charts, compass, position fixing and passage planning</string>
     <string name="module_stability">Stability</string>
     <string name="module_stability_desc">Why vessels float, heel and capsize</string>
-    <string name="module_machinery">Machinery (SVMO)</string>
+    <string name="module_machinery">Engines and Machinery</string>
     <string name="module_machinery_desc">Engines, fuel, electrics and engine-room safety</string>
     <string name="module_radio">Marine Radio</string>
     <string name="module_radio_desc">VHF, DSC and distress procedures</string>
@@ -46,7 +46,10 @@
     <string name="ticket_svmo_desc">Everything for the SVMO ticket</string>
     <string name="ticket_fishing_master">Fishing Master 4</string>
     <string name="ticket_fishing_master_desc">Everything for the Fishing Master, Fourth Class ticket</string>
-    <string name="ticket_lesson_count">%1$d lessons</string>
+    <plurals name="ticket_lesson_count">
+        <item quantity="one">%1$d lesson</item>
+        <item quantity="other">%1$d lessons</item>
+    </plurals>
     <string name="ticket_empty">No lessons for this ticket yet.</string>
     <string name="module_fishing">Fishing Vessel Operations</string>
     <string name="module_fishing_desc">Fishing master subjects</string>
@@ -58,15 +61,15 @@
     <string name="ticket_pcoc_desc">Study for the PCOC boating test: the rules, the gear and staying safe</string>
     <string name="module_pcoc">PCOC Course</string>
     <string name="module_pcoc_desc">Everything on the PCOC boating test</string>
-    <string name="module_fm4_overview">FM4 Overview</string>
+    <string name="module_fm4_overview">Ticket Guide and Exams</string>
     <string name="module_fm4_overview_desc">What the ticket allows and how to get it</string>
-    <string name="module_fm4_chartwork">FM4 Chartwork and Pilotage</string>
+    <string name="module_fm4_chartwork">Chartwork and Pilotage 1</string>
     <string name="module_fm4_chartwork_desc">C/P 1 exam: plotting, tides and pilotage</string>
-    <string name="module_fm4_navigation_safety">FM4 Navigation Safety</string>
+    <string name="module_fm4_navigation_safety">Navigation Safety 1</string>
     <string name="module_fm4_navigation_safety_desc">NS 1 exam: collision rules and watchkeeping</string>
-    <string name="module_fm4_stability_construction">FM4 Stability and Construction</string>
+    <string name="module_fm4_stability_construction">Stability and Construction 1</string>
     <string name="module_fm4_stability_construction_desc">SCS 1 exam: stability sums and vessel construction</string>
-    <string name="module_fm4_oral">FM4 Oral Exam</string>
+    <string name="module_fm4_oral">Oral Exam: General Seamanship</string>
     <string name="module_fm4_oral_desc">General seamanship scenarios with model answers</string>
     <string name="reading_smaller">A\u2212</string>
     <string name="reading_bigger">A+</string>
@@ -323,12 +326,12 @@
     <string name="ticket_master_150">Master 150 GT, Domestic</string>
     <string name="ticket_master_150_desc">The first officer\'s ticket: any vessel up to 150 GT, not just one boat</string>
     <string name="ticket_cover_master_150">Master of a vessel up to 150 gross tonnage on domestic voyages. Unlike the 60 ton, it is not tied to one vessel. The exact voyage limits are printed on the certificate. This ticket is being built: the level 2 and level 3 lessons come next.</string>
-    <string name="module_m150_overview">Master 150 GT: the ticket</string>
+    <string name="module_m150_overview">Ticket Guide and Exams</string>
     <string name="module_m150_stability_construction">Stability and Construction 3</string>
     <string name="module_m150_ship_knowledge">General Ship Knowledge 3</string>
     <string name="module_m150_chartwork">Chartwork and Pilotage 2</string>
     <string name="module_m150_meteorology">Meteorology 1</string>
-    <string name="module_m150_oral">Master 150 GT oral</string>
+    <string name="module_m150_oral">Oral Exam: General Seamanship</string>
     <string name="pathway_moving_up">Moving up</string>
     <string name="pathway_how_to_get_here">How to get here</string>
     <string name="pathway_kind_carry">Carries straight over</string>
@@ -511,8 +514,13 @@
     <string name="ticket_med_dvs">MED: Domestic Vessel Safety</string>
     <string name="ticket_med_dvs_desc">Marine Emergency Duties basic safety for domestic vessels</string>
     <string name="ticket_cover_med_dvs">Transport Canada\'s basic safety course for crew on domestic vessels: fire prevention and firefighting, lifejackets and immersion suits, survival craft, abandoning the vessel and staying alive in cold water. The real course has hands-on drills: this ticket helps you study and refresh. STCW Basic Safety comes later.</string>
-    <string name="module_first_aid">Marine first aid</string>
-    <string name="module_med_dvs">MED: basic safety</string>
+    <string name="module_first_aid">Marine Basic First Aid</string>
+    <string name="module_med_dvs">Domestic Vessel Safety</string>
+    <string name="module_med_course">The Course and Your Duties</string>
+    <string name="module_med_fire">Fire Prevention and Firefighting</string>
+    <string name="module_med_emergencies">Alarms, Drills and Emergencies</string>
+    <string name="module_med_survival">Lifesaving Appliances and Survival</string>
+    <string name="module_med_rescue">Distress Signals and Rescue</string>
     <!-- Optional account -->
     <string name="account_action">Account</string>
     <string name="account_title">Your account</string>
