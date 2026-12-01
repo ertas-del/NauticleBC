@@ -34,12 +34,12 @@
       "difficulty": "easy",
       "stem": "Before plotting a compass bearing you must:",
       "options": [
+        "Convert it to true",
         "Add 100",
         "Leave it as it is",
-        "Convert it to true",
         "Convert to latitude"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Apply deviation and variation.",
       "source_ids": [
         "tp2293-2016",
@@ -58,11 +58,11 @@
       "stem": "A bearing line is drawn from:",
       "options": [
         "The nearest compass rose",
+        "The mark, in the reciprocal direction",
         "The centre of the chart",
-        "The boat, in the same direction",
-        "The mark, in the reciprocal direction"
+        "The boat, in the same direction"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "The line runs from the mark toward you.",
       "source_ids": [
         "tp2293-2016",
@@ -80,12 +80,12 @@
       "difficulty": "easy",
       "stem": "A cocked hat is:",
       "options": [
+        "A small triangle from three bearings",
         "A depth contour drawn around a shoal patch",
         "A type of hat worn on watch",
-        "A plotting instrument",
-        "A small triangle from three bearings"
+        "A plotting instrument"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Its size shows the error.",
       "source_ids": [
         "tp2293-2016",
@@ -103,12 +103,12 @@
       "difficulty": "medium",
       "stem": "Radar is generally more accurate for:",
       "options": [
+        "Range",
         "Bearing",
         "Tide",
-        "Colour",
-        "Range"
+        "Colour"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Use ranges where possible.",
       "source_ids": [
         "tp2293-2016",
@@ -127,11 +127,11 @@
       "stem": "A position from two distances is found by:",
       "options": [
         "Using the logbook entries",
+        "Drawing arcs where they cross",
         "Drawing one straight line between them",
-        "Using the tide table",
-        "Drawing arcs where they cross"
+        "Using the tide table"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Use the radius on the latitude scale.",
       "source_ids": [
         "tp2293-2016",
@@ -174,10 +174,10 @@
       "options": [
         "The chart title block",
         "The tide table for the area",
-        "The nearest compass rose or meridian",
-        "The depth contours running along the route"
+        "The depth contours running along the route",
+        "The nearest compass rose or meridian"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "It gives a true direction.",
       "source_ids": [
         "tp2293-2016",
@@ -197,10 +197,10 @@
       "options": [
         "Accept it as a precise fix",
         "Move the marks on the chart until it closes up",
-        "Ignore it and carry on",
-        "Treat it as poor; assume nearest danger"
+        "Treat it as poor; assume nearest danger",
+        "Ignore it and carry on"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Larger triangle means larger error.",
       "source_ids": [
         "tp2293-2016",

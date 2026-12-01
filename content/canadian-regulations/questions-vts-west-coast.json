@@ -412,9 +412,9 @@
       "stem": "Inside the Victoria traffic zone, which VHF channel does the NSR require for the listening watch and navigation safety calls?",
       "options": [
         "The zone's assigned VHF channel, set by Notices to Mariners or law",
-        "Channel 16, always, in every zone",
-        "Channel 13, as on the Great Lakes",
-        "Channel 6, the ship-to-ship channel"
+        "Channel 16, in every zone, as the only listening channel",
+        "Channel 13, the bridge-to-bridge channel used on the Great Lakes",
+        "Channel 6, the ship-to-ship safety channel used for SAR"
       ],
       "correct_index": 0,
       "explanation": "Schedule 4 item 2 of the Navigation Safety Regulations, 2020 puts a vessel in waters under Canadian jurisdiction (outside the Great Lakes) on Channel 16 outside a traffic zone and on the appropriate VHF channel inside one. A vessel that is reporting to a traffic centre need not make the departure and dredge-approach navigation safety calls.",

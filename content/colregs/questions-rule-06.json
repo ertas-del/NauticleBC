@@ -14,11 +14,11 @@
       "stem": "How does Rule 6 define a safe speed?",
       "options": [
         "A fixed maximum speed set for each size of vessel",
-        "Able to act effectively and stop in a suitable distance",
         "Half of the vessel's full speed in the conditions",
-        "The speed posted for the nearest harbour"
+        "The speed posted for the nearest harbour",
+        "Able to act effectively and stop in a suitable distance"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 6 gives no number. It defines safe speed by what it allows: effective action to avoid collision and stopping within a distance appropriate to the circumstances and conditions.",
       "source_ids": [
         "colregs-canada"
@@ -37,12 +37,12 @@
       "difficulty": "easy",
       "stem": "Which of these is one of the factors Rule 6 lists for every vessel when determining safe speed?",
       "options": [
+        "The state of visibility",
         "The colour of the vessel's hull",
         "The size of the crew's wages",
-        "The state of visibility",
         "The vessel's registered port"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "The state of visibility is the first factor on the list. The other options have nothing to do with the vessel's ability to avoid collision or stop.",
       "source_ids": [
         "colregs-canada"
@@ -86,11 +86,11 @@
       "stem": "Two vessels transit the same clear, empty channel at the same speed. One is a small, quick-turning workboat. The other is a heavily loaded vessel that takes a long distance to stop. Which statement fits Rule 6?",
       "options": [
         "Both have the same safe speed, because conditions are the same",
-        "The loaded vessel's may be lower: manoeuvrability counts",
         "The workboat's safe speed must be lower, because she is smaller",
-        "Safe speed applies only to the vessel with radar"
+        "Safe speed applies only to the vessel with radar",
+        "The loaded vessel's may be lower: manoeuvrability counts"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Safe speed is judged for each vessel. Manoeuvrability, with special reference to stopping distance and turning ability, differs between the two, so the vessel that needs more distance to stop may need to go slower in the same conditions.",
       "source_ids": [
         "colregs-canada"
@@ -133,12 +133,12 @@
       "difficulty": "medium",
       "stem": "At night you are approaching a city waterfront with bright shore lights behind the anchorage. Why does Rule 6 ask you to consider this when setting your speed?",
       "options": [
-        "Background light can hide other vessels' lights",
         "Shore lights mean you are in a harbour, where the speed limit is always 5 knots",
         "Bright lights improve visibility, so you may safely go faster",
+        "Background light can hide other vessels' lights",
         "It only matters by day"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Rule 6 lists, at night, the presence of background light such as from shore lights or back-scatter of your own lights. Other vessels' lights can be lost against that background, so you may detect them later and need more time. Rule 6 sets no fixed speed limit, and background light is a night-time factor.",
       "source_ids": [
         "colregs-canada"
@@ -181,12 +181,12 @@
       "difficulty": "hard",
       "stem": "Which of these is one of the extra factors Rule 6 lists only for vessels with operational radar?",
       "options": [
+        "Any constraints imposed by the radar range scale in use",
         "The vessel's draught in relation to the available depth of water",
         "The state of wind, sea and current",
-        "Any constraints imposed by the radar range scale in use",
         "Traffic density, including concentrations of fishing vessels"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "The radar factors include the radar's characteristics and limits, the constraints of the range scale in use, interference from sea state and weather, small targets that may not be detected, the number, location and movement of detected vessels, and a more exact assessment of visibility. Draught, wind, sea and current, and traffic density are factors for every vessel, with or without radar.",
       "source_ids": [
         "colregs-canada"

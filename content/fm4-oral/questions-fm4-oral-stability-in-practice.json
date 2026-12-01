@@ -11,11 +11,11 @@
       "stem": "Adding a weight high up on a vessel:",
       "options": [
         "Has no effect if it is small",
-        "Raises G and reduces stability",
         "Lowers G and adds stability",
+        "Raises G and reduces stability",
         "Raises GM and makes her stiff"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Keep weights low.",
       "source_ids": [
         "tp2293-2016",
@@ -32,12 +32,12 @@
       "difficulty": "medium",
       "stem": "A weight hanging from a boom acts as if it were:",
       "options": [
+        "At the point of suspension",
         "Stowed in the hold",
         "Sitting on the deck",
-        "At the point of suspension",
         "At the foot of the boom"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "G rises.",
       "source_ids": [
         "tp2293-2016",
@@ -56,10 +56,10 @@
       "options": [
         "Has no effect",
         "Increases GM",
-        "Raises KM",
-        "Reduces GM"
+        "Reduces GM",
+        "Raises KM"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Keep tanks full or empty.",
       "source_ids": [
         "tp2293-2016",
@@ -77,11 +77,11 @@
       "stem": "Before sailing you should compare your loading with:",
       "options": [
         "The tide table for the port",
-        "The booklet's pre-calculated conditions",
         "The last trip's catch log",
-        "The fuel receipts from the dock"
+        "The fuel receipts from the dock",
+        "The booklet's pre-calculated conditions"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Recalculate if not covered.",
       "source_ids": [
         "tp2293-2016",
@@ -99,11 +99,11 @@
       "stem": "A tender vessel:",
       "options": [
         "Rolls quickly and jerkily",
-        "Is always safe in a seaway",
         "Rolls slowly and leans a long way",
+        "Is always safe in a seaway",
         "Never leans in a turn"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "GM is small.",
       "source_ids": [
         "tp2293-2016",
@@ -121,11 +121,11 @@
       "stem": "Reducing freeboard:",
       "options": [
         "Improves stability by lowering G",
+        "Reduces reserve buoyancy and range of stability",
         "Lowers G and stiffens the vessel",
-        "Has no effect if the sea is calm",
-        "Reduces reserve buoyancy and range of stability"
+        "Has no effect if the sea is calm"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Don't overload.",
       "source_ids": [
         "tp2293-2016",
@@ -142,12 +142,12 @@
       "difficulty": "medium",
       "stem": "Stability tends to be worst on the return trip because:",
       "options": [
+        "Fuel is used and G has risen",
         "The tide is higher in the afternoon",
         "The catch is lighter than the gear",
-        "Fuel is used and G has risen",
         "The weather is calmer on the way in"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Low weights are gone.",
       "source_ids": [
         "tp2293-2016",
@@ -166,10 +166,10 @@
       "options": [
         "Is always safe if it is iced",
         "Increases freeboard and buoyancy",
-        "Raises G and can shift",
-        "Lowers G as it settles"
+        "Lowers G as it settles",
+        "Raises G and can shift"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Keep fish below in pens.",
       "source_ids": [
         "tp2293-2016",

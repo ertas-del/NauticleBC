@@ -14,11 +14,11 @@
       "stem": "At night a 25 m trawler working near other trawlers shows green over white, and below them two white lights in a vertical line. What is she doing?",
       "options": [
         "Hauling her nets",
-        "Shooting her nets",
         "Her net is fast on an obstruction",
-        "She is at anchor and not fishing"
+        "She is at anchor and not fishing",
+        "Shooting her nets"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Under Annex II, a trawler of 20 m or more shows two white lights in a vertical line when shooting her nets. White over red means hauling, and two red means the net is fast on an obstruction. The green over white above shows she is engaged in trawling, not anchored.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -38,11 +38,11 @@
       "stem": "You are skipper of a 16 m trawler fishing close to several other trawlers. What does Annex II say about the shooting, hauling and fast-gear lights for your vessel?",
       "options": [
         "You must show them, because you are fishing in close proximity",
-        "You may show them, but need not as you are under 20 m",
         "You may not show them; they are only for vessels of 50 m or more",
+        "You may show them, but need not as you are under 20 m",
         "You show them instead of your green over white lights"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The trawler signals are required for vessels of 20 m or more. A trawler under 20 m may show them. They are always in addition to, and below, the Rule 26 lights, never instead of them. The 50 m figure is the Rule 26 masthead light concession, not an Annex II limit.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -84,12 +84,12 @@
       "difficulty": "medium",
       "stem": "At night you see a vessel showing red over white all-round lights with two yellow lights in a vertical line below, flashing alternately about once a second. What is the most likely meaning?",
       "options": [
-        "A hovercraft operating in the non-displacement mode",
         "A purse seiner hampered by her fishing gear",
+        "A hovercraft operating in the non-displacement mode",
         "A vessel towing alongside",
         "A trawler whose net is fast on an obstruction"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Annex II lets a purse seiner show two yellow lights in a vertical line flashing alternately every second, with equal light and dark periods, only when she is hampered by her gear. The red over white identifies fishing other than trawling. An air-cushion vessel shows a single all-round flashing yellow light, and a trawler with fast gear shows two red under green over white.",
       "source_ids": [
         "annexes-crc1416-xml",
@@ -108,12 +108,12 @@
       "difficulty": "hard",
       "stem": "Two 30 m trawlers are pair trawling in Canadian waters. Which combination of signals is correct?",
       "options": [
-        "Night: each shines a searchlight forward and toward the other; day: flag T",
         "By night they show one searchlight between them pointed astern at the net; by day they fly flag \"B\"",
         "By night they show only the Rule 26 lights; by day each hoists a black ball",
-        "By night each shows two yellow flashing lights; by day each flies flag \"A\""
+        "By night each shows two yellow flashing lights; by day each flies flag \"A\"",
+        "Night: each shines a searchlight forward and toward the other; day: flag T"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Annex II requires each pair trawler of 20 m or more to shine a searchlight forward and in the direction of the other vessel at night, plus the trawler lights when shooting, hauling or fast. The Canadian modification adds flag \"T\" at the foremast by day in Canadian waters and fishing zones. Flag B is the Canadian dangerous goods signal, and the yellow lights belong to purse seiners.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -155,12 +155,12 @@
       "difficulty": "hard",
       "stem": "In fog in Canadian waters you hear one prolonged and two short blasts from a vessel ahead, and about five seconds later two prolonged and one short. What is the best reading?",
       "options": [
-        "A vessel intends to overtake you on your starboard side in a narrow channel",
         "A trawler or purse seiner is hauling her net or gear",
+        "A vessel intends to overtake you on your starboard side in a narrow channel",
         "A towed vessel is answering her tug's fog signal",
         "A power-driven vessel has stopped and is making no way"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "One prolonged and two short is the Rule 35(c) fog signal, which covers a vessel engaged in fishing. Under the Canadian modification to Annex II, in or near restricted visibility the fishing signal follows 4 to 6 seconds after it, and two prolonged and one short means hauling. The overtaking signal is only used by vessels in sight of each other, a manned towed vessel sounds one prolonged and three short, and a stopped power-driven vessel sounds two prolonged.",
       "source_ids": [
         "annexes-crc1416-xml"

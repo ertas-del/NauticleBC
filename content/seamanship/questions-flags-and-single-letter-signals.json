@@ -13,10 +13,10 @@
       "difficulty": "medium",
       "stem": "Under the Canada Shipping Act, 2001, when must the master of a Canadian vessel (not on the small vessel register) make sure the Canadian flag is flown?",
       "options": [
-        "Only on Canada Day",
+        "Only on Canada Day and other national holidays",
         "When signalled by a government vessel, and entering, leaving or in a port",
-        "Only when in Canadian waters at night",
-        "Never, since flying it is optional"
+        "Only when in Canadian waters between sunset and sunrise",
+        "Never, since flying the flag is always optional"
       ],
       "correct_index": 1,
       "explanation": "Section 64 requires the flag to be flown when signalled by a government vessel or a vessel under Canadian Forces command, and when entering or leaving, or while moored at or anchored in, a port. It is not limited to a holiday or to Canadian waters, and it is not optional.",

@@ -78,7 +78,7 @@ Map colours: ==red== for a warning, ==yellow== for a watch, ==grey== for an advi
 
 ## Where warnings appear
 
-In the regular forecast the warning is a headline ==immediately after the area name, before the forecast text==, using the keyword ==in effect==. In ECCC's online marine forecast, regions with warnings in effect show in red and you click through to the detail. Wind warnings on the BC coast state whether they are tied to an ==outflow== or an ==inflow==, a clue to where the wind will be strongest (next lessons). Ice warnings are issued by the ==Canadian Ice Service==.
+In the regular forecast the warning is a headline ==immediately after the area name, before the forecast text==, using the keyword ==in effect==. In ECCC's online marine forecast, regions with warnings in effect show in red and you tap through to the detail. Wind warnings on the BC coast state whether they are tied to an ==outflow== or an ==inflow==, a clue to where the wind will be strongest (next lessons). Ice warnings are issued by the ==Canadian Ice Service==.
 
 ## What you do with a warning
 

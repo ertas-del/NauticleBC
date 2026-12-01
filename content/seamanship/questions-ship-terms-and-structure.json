@@ -14,11 +14,11 @@
       "stem": "A crane is described as being \"abaft the beam\". Where is it?",
       "options": [
         "Toward the bow from the widest point of the ship",
-        "Toward the stern from the widest point of the ship",
         "On the centreline, directly over the keel of the ship",
-        "Outside the hull, hanging over the side at the waterline"
+        "Outside the hull, hanging over the side at the waterline",
+        "Toward the stern from the widest point of the ship"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Abaft means toward the stern relative to some object or point. Here the point is the beam (the widest part), so abaft the beam is behind it, toward the stern. Toward the bow would be \"forward of the beam\".",
       "source_ids": [
         "sea-a-wikipedia-nautical-glossary"
@@ -38,11 +38,11 @@
       "stem": "What does \"athwartships\" mean?",
       "options": [
         "Fore and aft, along the full length of the ship",
-        "Side to side, at right angles to the centreline",
         "Toward the bow, forward of the widest part of the hull",
+        "Side to side, at right angles to the centreline",
         "Halfway along the ship, at the midpoint of her length"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Athwartships is across the ship at right angles to the fore-and-aft centreline. Along the ship is fore and aft; halfway along is amidships.",
       "source_ids": [
         "sea-a-wikipedia-nautical-glossary"
@@ -62,11 +62,11 @@
       "stem": "Which pair is correctly matched?",
       "options": [
         "Outboard: toward the centreline; inboard: outside the hull of the ship",
-        "Amidships: right at the stern; aft: halfway along the length of the ship",
         "Beam: width at the widest point; amidships: halfway along the length",
+        "Amidships: right at the stern; aft: halfway along the length of the ship",
         "Port: the right side looking forward; starboard: the left side looking forward"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Beam is the maximum width and amidships is the middle. Outboard and inboard are the wrong way round in the first option, aft and amidships are confused in the second, and port is the left side, not the right.",
       "source_ids": [
         "sea-a-wikipedia-nautical-glossary"
@@ -86,11 +86,11 @@
       "stem": "A fitting must withstand water pressure from both sides of the door or hatch. Which word describes it?",
       "options": [
         "Weathertight",
-        "Watertight",
         "Splash-proof",
-        "Deck-proof"
+        "Deck-proof",
+        "Watertight"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Watertight fittings must resist pressure from either side. Weathertight fittings only need to resist pressure from the outside, enough to keep water out in any sea conditions. The other two words are not standard terms.",
       "source_ids": [
         "sea-a-wartsila-weathertight"
@@ -133,12 +133,12 @@
       "difficulty": "medium",
       "stem": "Which statement about bitts and bollards is right?",
       "options": [
-        "A bollard is only fitted ashore; bitts are only fitted on aircraft carriers",
         "Bitts and bollards are both posts on which lines are made fast",
+        "A bollard is only fitted ashore; bitts are only fitted on aircraft carriers",
         "A bollard is a pair of horizontal drums used for lifting cargo aboard",
         "Bitts and fairleads are the same fitting under two different names"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Both are posts to which lines are secured: bitts are a post or pair of posts, and a bollard is a substantial vertical pillar. A fairlead is a different fitting that guides a line, and cargo lifting is done by derricks or cranes.",
       "source_ids": [
         "sea-a-wikipedia-nautical-glossary"
@@ -182,11 +182,11 @@
       "stem": "The bosun says: \"Stow the fenders outboard of the rail, starboard side, abaft the accommodation.\" Where do the fenders go?",
       "options": [
         "Inside the rail on the left side, toward the bow from the accommodation",
-        "Outside the rail, right side, toward the stern from the accommodation",
         "On the centreline of the deck, close behind the accommodation block",
+        "Outside the rail, right side, toward the stern from the accommodation",
         "Outside the rail on the right side, toward the bow from the accommodation"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Outboard of the rail means outside it; starboard is the right side looking forward; abaft the accommodation means toward the stern from it. The other options get one of these three words wrong.",
       "source_ids": [
         "sea-a-wikipedia-nautical-glossary"

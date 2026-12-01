@@ -115,10 +115,10 @@
       "difficulty": "easy",
       "stem": "A person is unresponsive but breathing normally. What do you do?",
       "options": [
-        "Start CPR",
+        "Start CPR straight away, in case they stop",
         "Put them in the recovery position and keep checking",
-        "Give them water",
-        "Leave them on their back"
+        "Sit them up and give them a little water",
+        "Leave them flat on their back and go for help"
       ],
       "correct_index": 1,
       "explanation": "An unresponsive person who is breathing normally goes in the recovery position to keep the airway clear.",

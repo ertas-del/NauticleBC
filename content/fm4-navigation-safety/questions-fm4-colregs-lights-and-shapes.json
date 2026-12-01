@@ -82,10 +82,10 @@
       "options": [
         "Red over white all-round lights",
         "White over green all-round lights",
-        "Green over white all-round lights",
-        "Two all-round green lights"
+        "Two all-round green lights",
+        "Green over white all-round lights"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Plus sidelights and sternlight when making way.",
       "source_ids": [
         "tp2293-2016",
@@ -103,12 +103,12 @@
       "difficulty": "medium",
       "stem": "A vessel fishing other than trawling shows:",
       "options": [
-        "Red over white all-round lights",
         "Green over white all-round lights",
+        "Red over white all-round lights",
         "Two all-round red lights",
         "White over red all-round lights"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Or a two-cone shape by day.",
       "source_ids": [
         "tp2293-2016",
@@ -127,11 +127,11 @@
       "stem": "Outlying gear extending more than 150 m horizontally is shown by:",
       "options": [
         "An all-round red light or a cone apex down to the gear",
-        "An all-round white light or a cone apex up toward the gear",
         "A red flag by day and a flashing yellow light at night",
+        "An all-round white light or a cone apex up toward the gear",
         "An all-round green light or two cones points together"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "It warns others of the gear.",
       "source_ids": [
         "tp2293-2016",
@@ -173,11 +173,11 @@
       "stem": "Red, white, red all-round lights show a vessel:",
       "options": [
         "Not under command because of engine failure",
+        "Restricted in her ability to manoeuvre",
         "Engaged in trawling with gear fast",
-        "Constrained by her draught",
-        "Restricted in her ability to manoeuvre"
+        "Constrained by her draught"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "By day ball, diamond, ball.",
       "source_ids": [
         "tp2293-2016",
@@ -195,12 +195,12 @@
       "difficulty": "hard",
       "stem": "A vessel aground shows by day:",
       "options": [
-        "Three black balls",
         "One black diamond",
         "One black ball",
+        "Three black balls",
         "Two black balls in a line"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "At night, anchor lights plus two red lights.",
       "source_ids": [
         "tp2293-2016",

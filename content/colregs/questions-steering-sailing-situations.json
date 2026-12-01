@@ -38,11 +38,11 @@
       "stem": "You steer 010 degrees true in a power-driven vessel. A faster power-driven vessel bears 120 degrees true from you and is converging with a steady bearing. Who keeps out of the way?",
       "options": [
         "She does, because she is coming from abaft your beam and so is overtaking",
-        "You do: only 20 deg abaft the beam, so crossing",
         "Neither; both alter course to starboard",
-        "She does, because she is the faster vessel"
+        "She does, because she is the faster vessel",
+        "You do: only 20 deg abaft the beam, so crossing"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Relative bearing = 120 - 010 = 110 degrees, which is 20 degrees abaft the beam. The overtaking sector starts more than 22.5 degrees abaft the beam (112.5 relative), so this is a crossing. She is on your starboard side, so under Rule 15 you give way. Speed does not decide who gives way.",
       "source_ids": [
         "colregs-canada"
@@ -61,12 +61,12 @@
       "difficulty": "easy",
       "stem": "What is the first question to ask yourself in any encounter, before choosing an action?",
       "options": [
-        "Which of the two vessels is larger?",
         "Can I see her, or is she radar/AIS only?",
+        "Which of the two vessels is larger?",
         "Which of the two vessels is faster?",
         "Which vessel has been on her course longer?"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Whether the vessels are in sight of one another decides whether Section II (Rules 11 to 18) or Rule 19 applies, and so whether there is a stand-on vessel at all. Size, speed and how long a vessel has held her course do not decide the rule.",
       "source_ids": [
         "colregs-canada"
@@ -136,11 +136,11 @@
       "stem": "Put the stand-on vessel's duties in the right order as the range closes.",
       "options": [
         "May act; keep course and speed; must act",
-        "Keep course and speed; may act alone; must act",
         "Must act; may act; keep course and speed",
-        "Keep course and speed throughout, because the give-way vessel has the whole duty"
+        "Keep course and speed throughout, because the give-way vessel has the whole duty",
+        "Keep course and speed; may act alone; must act"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 17 moves from 'keep course and speed', to 'may act' once it is apparent the give-way vessel is not acting, to 'shall act' when collision cannot be avoided by the give-way vessel alone. Holding on throughout breaches the 'shall' stage.",
       "source_ids": [
         "colregs-canada",
@@ -161,11 +161,11 @@
       "stem": "In fog, with nothing in sight, a radar contact at 030 degrees relative is closing with a steady bearing. A close-quarters situation is developing. If you alter course, which is the usual choice?",
       "options": [
         "A bold alteration to port, to open the range faster",
-        "A bold alteration to starboard, plotted to check it works",
         "No alteration; in fog the other vessel is the one that must act",
+        "A bold alteration to starboard, plotted to check it works",
         "A series of small alterations to port"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The contact is forward of the beam, so Rule 19(d)(i) says avoid a turn to port. A bold, early starboard turn (Rule 8) is the usual action. There is no stand-on or give-way vessel in Rule 19, and small alterations are hard for the other vessel's radar to detect.",
       "source_ids": [
         "colregs-canada",
@@ -210,12 +210,12 @@
       "difficulty": "hard",
       "stem": "In clear weather a tug is overtaking your power-driven vessel from your starboard quarter. A fog bank closes in and you lose sight of her, though she is still on radar at 140 degrees relative and closing. What changes?",
       "options": [
-        "Nothing; she remains the overtaking vessel and you remain stand-on",
         "Rule 19 applies; no stand-on; avoid turning toward her",
+        "Nothing; she remains the overtaking vessel and you remain stand-on",
         "You must now give way to her because she is on your starboard side",
         "Both vessels must stop until the fog clears"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Once you are not in sight of one another in restricted visibility, Section II (including Rule 13 and Rule 17) no longer applies and Rule 19 governs. She is abaft your starboard beam, so Rule 19(d)(ii) says avoid altering towards her, that is, to starboard. The crossing rule needs the vessels to be in sight, and the Rules do not require both to stop.",
       "source_ids": [
         "colregs-canada",
@@ -236,11 +236,11 @@
       "stem": "In clear weather your power-driven vessel meets a seine boat with her net out, crossing from your port side with a steady bearing. Who keeps out of the way?",
       "options": [
         "She does, because she has you on her starboard side",
-        "You do: Rule 18, fishing vessel",
         "Both alter course to starboard",
+        "You do: Rule 18, fishing vessel",
         "She does, because she is smaller"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The crossing rule (Rule 15) applies only between two power-driven vessels. A seine boat with her net out is engaged in fishing, so Rule 18(a) applies and you keep out of the way, whichever side she is on. Size is not a factor.",
       "source_ids": [
         "colregs-canada",

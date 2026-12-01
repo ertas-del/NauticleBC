@@ -77,11 +77,11 @@
       "stem": "TP 10038 is the:",
       "options": [
         "Radar Operator Manual",
-        "Small Fishing Vessel Safety Manual",
         "Canadian Tide and Current Tables",
-        "Safe Boating Guide for pleasure craft"
+        "Safe Boating Guide for pleasure craft",
+        "Small Fishing Vessel Safety Manual"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "A Transport Canada guide.",
       "source_ids": [
         "tp2293-2016",
@@ -144,10 +144,10 @@
       "options": [
         "Used by the skipper only",
         "Kept locked out at sea",
-        "Covered to stop misuse",
-        "Known to all crew"
+        "Known to all crew",
+        "Covered to stop misuse"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Test it.",
       "source_ids": [
         "tp2293-2016",
@@ -164,12 +164,12 @@
       "difficulty": "medium",
       "stem": "A person working alone on deck should:",
       "options": [
-        "Work fast to finish before dark",
         "Tell someone and wear a lifejacket",
+        "Work fast to finish before dark",
         "Take off the PFD so it cannot snag",
         "Work without lights to save power"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Reduce the risk.",
       "source_ids": [
         "tp2293-2016",

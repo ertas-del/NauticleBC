@@ -36,10 +36,10 @@
       "difficulty": "easy",
       "stem": "Why does a VHF signal stop reaching a vessel far over the horizon?",
       "options": [
-        "VHF travels roughly in straight lines, and the curve of the earth blocks it",
-        "VHF only works at night",
-        "The coast guard blocks distant signals",
-        "Salt water absorbs all radio waves"
+        "VHF travels roughly in straight lines and the earth's curve blocks it",
+        "VHF works best at night and fades out in daylight",
+        "The coast guard blocks distant signals to keep channels clear",
+        "Salt water soaks up radio waves after a few miles"
       ],
       "correct_index": 0,
       "explanation": "VHF is roughly line of sight. When the other antenna is below the horizon, the earth's curve, or land, is in the way.",
@@ -131,10 +131,10 @@
       "difficulty": "medium",
       "stem": "Why can't you hear another station while you hold the transmit button?",
       "options": [
-        "The squelch is on",
-        "Ship-to-ship VHF uses one frequency for both directions (simplex)",
-        "The antenna switches off",
-        "Channel 16 is receive-only"
+        "The squelch closes while you transmit",
+        "Ship-to-ship VHF uses one frequency both ways (simplex)",
+        "The antenna switches off its receiving side",
+        "Channel 16 is set to receive-only on most sets"
       ],
       "correct_index": 1,
       "explanation": "Ship-to-ship VHF is simplex: one frequency, one talker at a time. Hold the button too long and you may miss a reply or a distress call.",
@@ -154,10 +154,10 @@
       "difficulty": "medium",
       "stem": "Compared with a fixed set, a typical handheld VHF has:",
       "options": [
-        "More power and a taller antenna",
-        "The same power and range",
-        "Less power (about 5 W or less) and a short antenna at head height",
-        "No Channel 16"
+        "More power and a taller antenna than a fixed set",
+        "The same power and range, in a smaller case",
+        "Less power (about 5 W or less) and a short antenna",
+        "No Channel 16 and no distress function at all"
       ],
       "correct_index": 2,
       "explanation": "Handhelds usually give about 5 W or less with a short antenna, so their range is much shorter than a fixed set with a masthead antenna.",
@@ -203,10 +203,10 @@
       "difficulty": "hard",
       "stem": "How can you check that your DSC works without a voice radio check on Channel 16?",
       "options": [
-        "Send a DSC test call to a coast guard station, which acknowledges it automatically",
-        "Press the distress button briefly",
-        "Call MAYDAY and then cancel it",
-        "Switch to Channel 70 and speak"
+        "Send a DSC test call to a coast station; it replies automatically",
+        "Press the distress button briefly, then cancel by voice",
+        "Call MAYDAY on Channel 16 and cancel it straight away",
+        "Switch to Channel 70 and ask for a radio check by voice"
       ],
       "correct_index": 0,
       "explanation": "RAMN says Coast Guard VHF-DSC equipment automatically acknowledges a DSC test call within seconds. Never test with a real distress alert.",
@@ -226,10 +226,10 @@
       "difficulty": "easy",
       "stem": "Why is a cell phone not a substitute for a marine radio in a distress?",
       "options": [
-        "Cell phones are not allowed on boats",
+        "Cell phones are banned on commercial vessels under way",
         "It does not alert nearby vessels, may lose signal and can fail when wet",
-        "Cell phones cannot call 911",
-        "It always costs money"
+        "Cell phones cannot reach 911 from on the water",
+        "A call to the coast guard by phone always costs money"
       ],
       "correct_index": 1,
       "explanation": "Transport Canada's Safe Boating Guide gives these reasons. The vessels around you are often the closest help, and a VHF reaches them all at once.",

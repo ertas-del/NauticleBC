@@ -39,12 +39,12 @@
       "difficulty": "medium",
       "stem": "A required flare was made on 1 March 2022. On which date does it expire under the Small Vessel Regulations?",
       "options": [
-        "1 March 2026",
         "1 March 2024",
         "1 March 2027",
-        "The date it was bought plus four years"
+        "The date it was bought plus four years",
+        "1 March 2026"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "A required pyrotechnic distress signal expires four years after its date of manufacture, so 1 March 2022 plus four years is 1 March 2026. The count starts at manufacture, not purchase.",
       "source_ids": [
         "bw-svr-sor-2010-91"
@@ -89,12 +89,12 @@
       "difficulty": "easy",
       "stem": "In which frequency band do an EPIRB and a PLB operate under the Navigation Safety Regulations, 2020?",
       "options": [
-        "The 406 MHz band",
         "The 121.5 MHz band",
         "9 GHz",
+        "The 406 MHz band",
         "156.8 MHz (VHF channel 16)"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "The regulations define both as operating in the 406 MHz band, which is the band Cospas-Sarsat satellites detect. 9 GHz is the SART's radar band, and VHF channel 16 is a voice channel.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216",
@@ -115,12 +115,12 @@
       "difficulty": "medium",
       "stem": "The vessel is sold and the contact details of her EPIRB registration change. Within what time must the Canadian Beacon Registry be updated?",
       "options": [
-        "30 days after the change",
         "7 days after the change",
         "6 months after the change",
-        "Only at the next annual inspection"
+        "Only at the next annual inspection",
+        "30 days after the change"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Section 228(2) requires the registration to be updated within 30 days after a change. Six months is the interval for inspecting and testing the beacon, a different rule.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -165,12 +165,12 @@
       "difficulty": "medium",
       "stem": "A 10 m vessel on a near coastal voyage, Class 2 carries a manually activated EPIRB. Where should it be?",
       "options": [
-        "Worn by the watchkeeper or stowed ready for abandoning",
         "Locked in the master's cabin for safe keeping",
+        "Worn by the watchkeeper or stowed ready for abandoning",
         "Fixed to the mast with bolts and never removed",
         "Stored with the spare flares in a sealed box below"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Section 209(4) says a manually activated EPIRB, a PLB or a DSC handheld must be worn by the person in charge of the navigational watch or, if that is not practicable, stowed so it is readily accessible for immediate use. A locked or buried beacon cannot be grabbed in an emergency.",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -190,12 +190,12 @@
       "difficulty": "hard",
       "stem": "Which statement about EPIRB testing and maintenance is correct?",
       "options": [
-        "Radio operator tests every 6 months; release by its date; battery after false alert",
         "Beacons are tested every year; the release mechanism is never replaced; the battery is replaced only when it fails",
         "Beacons are tested every three months by any crew member; the battery is never replaced",
+        "Radio operator tests every 6 months; release by its date; battery after false alert",
         "Beacons are tested every two years; the release mechanism and battery are replaced only at expiry"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Section 239 requires inspection and testing by a radio operator on installation and at least every six months. Section 230 requires the release mechanism to be replaced on or before its marked replacement date, and the EPIRB or PLB battery to be replaced after use in an emergency, after inadvertent activation, after a test requires it, and by its expiry date. A SART battery is replaced by its expiry date (s. 231).",
       "source_ids": [
         "bw-nsr-2020-sor-2020-216"
@@ -215,12 +215,12 @@
       "difficulty": "medium",
       "stem": "Which statement about a radar SART is correct?",
       "options": [
-        "X-band only; 12 dots that turn to arcs, then circles",
         "It answers 3 GHz radar only, and shows as a single flashing echo",
+        "X-band only; 12 dots that turn to arcs, then circles",
         "It answers VHF radio calls and shows the vessel's name on the chart plotter",
         "406 MHz only; 3 dots"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "A radar SART replies to 9 GHz (X-band) radar with a line of 12 dots, which become arcs and then full circles when the rescuer is within about 1 nautical mile. It does not answer 3 GHz radar, and 406 MHz is the band of EPIRBs and PLBs, not the SART's radar reply.",
       "source_ids": [
         "bw-wiki-sart"
@@ -240,12 +240,12 @@
       "difficulty": "hard",
       "stem": "Scenario: a crew member knocks the EPIRB switch and it starts transmitting. What should the OOW do?",
       "options": [
-        "Set it to ARMED/SAFE and report the false alert",
         "Leave it on until the battery runs out on its own",
+        "Set it to ARMED/SAFE and report the false alert",
         "Throw it overboard so that it stops transmitting",
         "Wait for the Coast Guard to call, then explain"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The Canadian Coast Guard Notice to Mariners says to switch the beacon off its ON position and contact the Canadian Mission Control Centre. Leaving it on or throwing it overboard keeps a false alert running, and waiting for a call delays resolution. The battery is also replaced afterwards.",
       "source_ids": [
         "bw-steer-ccg-notmar-d30-epirb",

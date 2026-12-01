@@ -117,10 +117,10 @@
       "difficulty": "hard",
       "stem": "You finish DVS but have not yet done the fatigue management e-course. What happens?",
       "options": [
-        "You fail DVS",
-        "The MED certificate is not issued until the school has your fatigue course certificate",
-        "Nothing; it is optional",
-        "You must repeat DVS"
+        "You fail DVS and must sit the whole course again",
+        "The MED certificate waits until the school has your fatigue certificate",
+        "Nothing happens; the fatigue course is optional",
+        "You keep the certificate but it expires after 6 months"
       ],
       "correct_index": 1,
       "explanation": "The revised bulletin lets you do the e-course after MED training, but the certificate must reach the recognized institution before the MED certificate is issued.",
@@ -201,9 +201,9 @@
       "difficulty": "medium",
       "stem": "Which DVS learning outcome deals with people who are not crew?",
       "options": [
-        "Splicing",
-        "Chartwork",
-        "Engine overhaul",
+        "Splicing and whipping ropes and lines",
+        "Chartwork and passage planning",
+        "Engine overhaul and machinery care",
         "Controlling and assisting passengers in an emergency"
       ],
       "correct_index": 3,

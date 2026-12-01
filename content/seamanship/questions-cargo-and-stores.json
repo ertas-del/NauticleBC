@@ -36,11 +36,11 @@
       "stem": "A drum label shows a diamond with the number 8 at the bottom. What is the hazard?",
       "options": [
         "Radioactive",
-        "Corrosive",
         "Miscellaneous",
+        "Corrosive",
         "Toxic"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Class 8 is corrosives (acids and alkalis). Radioactive is class 7, toxic and infectious is class 6, and miscellaneous is class 9.",
       "source_ids": [
         "bw-tdg-sor-2001-286"
@@ -59,11 +59,11 @@
       "stem": "Which statement about class 5 is correct?",
       "options": [
         "Class 5 is flammable solids",
-        "Class 5 is oxidizers and organic peroxides",
         "Class 5 is toxic and infectious substances",
-        "Class 5 is compressed and liquefied gases"
+        "Class 5 is compressed and liquefied gases",
+        "Class 5 is oxidizers and organic peroxides"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Class 5 is oxidizing substances and organic peroxides. Flammable solids is class 4, toxic and infectious is class 6, and gases are class 2.",
       "source_ids": [
         "bw-tdg-sor-2001-286"
@@ -81,12 +81,12 @@
       "difficulty": "hard",
       "stem": "Which pair correctly describes class 2 and class 6?",
       "options": [
+        "Class 2: gases of all kinds; class 6: toxic and infectious",
         "Class 2: liquids; class 6: radioactive material",
         "Class 2: gases, flammable only; class 6: infectious only",
-        "Class 2: gases of all kinds; class 6: toxic and infectious",
         "Class 2: explosives of all kinds; class 6: corrosive substances"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Class 2 covers gases in three groups (flammable, non-flammable and toxic) and class 6 covers toxic (poisonous) and infectious substances. The other options mis-name the classes.",
       "source_ids": [
         "sea-b-wikipedia-dangerous-goods",
@@ -105,12 +105,12 @@
       "difficulty": "easy",
       "stem": "How is a dangerous goods hazard label shaped, and where is the class number shown?",
       "options": [
-        "A diamond, with the class number at the bottom",
         "A circle, with the class number in the middle",
         "A rectangle, with the class number printed at the top",
+        "A diamond, with the class number at the bottom",
         "A triangle, with the class number on one side"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "The hazard label is a diamond (a square turned on its point) with the class number at the bottom. The other shapes are not used for these labels.",
       "source_ids": [
         "sea-b-wikipedia-dangerous-goods"
@@ -129,11 +129,11 @@
       "stem": "On a hazard diamond, which colours go with flammable goods, explosives and non-flammable gas?",
       "options": [
         "Green, red and orange respectively",
-        "Red, orange and green respectively",
         "All three are red",
-        "Orange, green and red respectively"
+        "Orange, green and red respectively",
+        "Red, orange and green respectively"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Red marks flammable goods, orange marks explosives and green marks non-flammable gas. Mixing the colours up is the common slip.",
       "source_ids": [
         "sea-b-wikipedia-dangerous-goods"
@@ -174,12 +174,12 @@
       "difficulty": "medium",
       "stem": "A crewmember suggests opening a hold that has been shut for weeks and going in at once to check the cargo, because 'it has been open to the air through the vents'. What is the correct response?",
       "options": [
-        "Agree, if a second person watches from the hatch",
         "No entry without a permit and a test showing 19.5 to 23% oxygen",
+        "Agree, if a second person watches from the hatch",
         "Agree, if you hold your breath while inside",
         "Agree, if the hold is well lit first"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "A hold is a confined space. No one may enter without a work permit, and the atmosphere must be assessed by a marine chemist or other qualified person, with oxygen between 19.5 and 23 per cent by volume. A watcher, lights or holding your breath do not make a space safe.",
       "source_ids": [
         "bw-mohs-sor-2010-120"
@@ -222,11 +222,11 @@
       "stem": "Which is an example of a class 9 (miscellaneous) dangerous good?",
       "options": [
         "Petrol",
-        "Dry ice",
         "Hydrochloric acid",
+        "Dry ice",
         "Acetylene"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Dry ice and asbestos are examples of class 9, miscellaneous. Petrol is class 3 (flammable liquid), acetylene is class 2 (flammable gas) and hydrochloric acid is class 8 (corrosive).",
       "source_ids": [
         "sea-b-wikipedia-dangerous-goods",

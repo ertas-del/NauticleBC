@@ -33,11 +33,11 @@
       "stem": "A spring line is used to:",
       "options": [
         "Hold the vessel off the dock at all times",
-        "Control the vessel and swing the stern",
         "Hoist the anchor and stow it on deck",
+        "Control the vessel and swing the stern",
         "Tow the skiff alongside while berthing"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Use it with the engine and rudder.",
       "source_ids": [
         "tp2293-2016",
@@ -120,12 +120,12 @@
       "difficulty": "easy",
       "stem": "Before unberthing you should:",
       "options": [
-        "Plan how to leave clear of other vessels and gear",
         "Cast off all lines at once and back straight out",
         "Leave without looking, as the berth is your own",
-        "Start the winch and let the lines pull you clear"
+        "Start the winch and let the lines pull you clear",
+        "Plan how to leave clear of other vessels and gear"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Use springs.",
       "source_ids": [
         "tp2293-2016",
@@ -143,11 +143,11 @@
       "stem": "Working near other fishing vessels you should use:",
       "options": [
         "Full speed",
+        "Slow speed",
         "The horn constantly",
-        "No look-out",
-        "Slow speed"
+        "No look-out"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Allow room and watch gear.",
       "source_ids": [
         "tp2293-2016",
@@ -164,12 +164,12 @@
       "difficulty": "medium",
       "stem": "A turning circle should be:",
       "options": [
-        "Known for your vessel at different speeds",
         "Ignored, as every turn is different",
         "The same for all boats of the same length",
-        "Checked only when the vessel is new"
+        "Checked only when the vessel is new",
+        "Known for your vessel at different speeds"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Practise.",
       "source_ids": [
         "tp2293-2016",

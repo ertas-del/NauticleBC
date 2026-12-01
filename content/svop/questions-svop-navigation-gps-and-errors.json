@@ -11,11 +11,11 @@
       "stem": "A GPS receiver needs how many satellites for a three-dimensional fix?",
       "options": [
         "At least two",
-        "At least four",
         "At least one",
+        "At least four",
         "At least eight"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "A GPS needs signals from at least four satellites for a 3D fix. More satellites improve accuracy.",
       "source_ids": [
         "tp14692",
@@ -56,10 +56,10 @@
       "options": [
         "Speed of gear",
         "Steering on GPS",
-        "Safe on ground",
-        "Speed over ground"
+        "Speed over ground",
+        "Safe on ground"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "It is your speed relative to the ground.",
       "source_ids": [
         "tp14692",
@@ -76,12 +76,12 @@
       "difficulty": "medium",
       "stem": "Your chart's title block says NAD83. Your GPS datum should be:",
       "options": [
+        "NAD83",
         "Any datum, it makes no difference",
         "NAD27, the older standard",
-        "The datum of your last chart",
-        "NAD83"
+        "The datum of your last chart"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Always match the GPS datum to the chart's datum.",
       "source_ids": [
         "tp14692",
@@ -98,12 +98,12 @@
       "difficulty": "medium",
       "stem": "A wrong datum on a GPS can cause:",
       "options": [
-        "A position error of many metres",
         "No change to the position at all",
         "A wrong speed but the right position",
-        "A shorter route on the plotter"
+        "A shorter route on the plotter",
+        "A position error of many metres"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Always check settings.",
       "source_ids": [
         "tp14692",
@@ -120,12 +120,12 @@
       "difficulty": "easy",
       "stem": "The most important rule about GPS is:",
       "options": [
-        "Use it only in daylight hours",
         "Double-check it against other sources",
+        "Use it only in daylight hours",
         "Use it only for speed, not position",
         "Trust it completely once it has a fix"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "GPS can be wrong or lost.",
       "source_ids": [
         "tp14692",

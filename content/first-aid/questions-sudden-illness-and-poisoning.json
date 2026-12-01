@@ -31,10 +31,10 @@
       "difficulty": "easy",
       "stem": "What does the T in FAST stand for?",
       "options": [
-        "Temperature",
-        "Tongue",
+        "Temperature: check whether they feel hot or cold",
+        "Tongue: check whether it is swollen or sore",
         "Time: call for help now and note when the signs started",
-        "Tablets"
+        "Tablets: give their own medicine straight away"
       ],
       "correct_index": 2,
       "explanation": "Face, Arm, Speech, Time.",
@@ -53,9 +53,9 @@
       "stem": "Which is a FAST stroke check?",
       "options": [
         "Ask them to raise both arms and look for one drifting down",
-        "Check their pulse for 1 minute",
-        "Ask them to stand on one leg",
-        "Look at their feet"
+        "Check their pulse at the wrist for one full minute",
+        "Ask them to stand on one leg with their eyes closed",
+        "Look at their feet and toes for any change in colour"
       ],
       "correct_index": 0,
       "explanation": "Arm: ask the person to raise both arms with palms up and look for drifting.",

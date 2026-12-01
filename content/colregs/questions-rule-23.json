@@ -14,11 +14,11 @@
       "stem": "Which set of lights does a power-driven vessel of 80 m show when underway?",
       "options": [
         "One masthead light, sidelights and a sternlight",
-        "Two masthead lights, after one higher, plus side and stern",
         "Two masthead lights in a vertical line, sidelights and a sternlight",
+        "Two masthead lights, after one higher, plus side and stern",
         "An all-round white light and sidelights"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Rule 23(a) requires a forward masthead light, a second masthead light abaft of and higher than it, sidelights and a sternlight. Only vessels under 50 m may omit the second masthead light. Two masthead lights in a vertical line is a towing or pushing signal, and the all-round white option is for vessels under 12 m.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -61,12 +61,12 @@
       "difficulty": "medium",
       "stem": "At night you see a white masthead light, a red sidelight, and an all-round flashing yellow light. What is she?",
       "options": [
-        "A vessel being pushed ahead in the Great Lakes Basin",
         "An air-cushion vessel, non-displacement, port side",
+        "A vessel being pushed ahead in the Great Lakes Basin",
         "A tug towing, seen from her port side",
         "A WIG craft taking off from the water"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 23(b) adds an all-round flashing yellow light to the normal power-driven lights of an air-cushion vessel in non-displacement mode. The red sidelight means you see her port side. A tug's towing light is a steady yellow light over the sternlight, a WIG craft adds a high-intensity flashing red light, and the special flashing light on a pushed vessel is a Great Lakes provision shown at the forward end.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -86,10 +86,10 @@
       "options": [
         "Two all-round red lights in a vertical line when landing",
         "An all-round flashing yellow light, whenever on the water",
-        "A blue flashing light when in flight",
-        "A bright flashing red when taking off, landing or flying low"
+        "A bright flashing red when taking off, landing or flying low",
+        "A blue flashing light when in flight"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Rule 23(c) gives a WIG craft a high-intensity all-round flashing red light, only when taking off, landing and in flight near the surface. Flashing yellow is the air-cushion vessel light, blue flashing is the Canadian identification signal, and two reds mean not under command.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -108,12 +108,12 @@
       "difficulty": "easy",
       "stem": "What lights may a 10 m power-driven workboat show underway instead of the full masthead light, sidelights and sternlight?",
       "options": [
-        "An all-round white light and sidelights",
         "An all-round white light only, whatever her speed",
+        "An all-round white light and sidelights",
         "Sidelights only",
         "A sternlight and a masthead light"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Rule 23(d)(i) lets a power-driven vessel under 12 m show an all-round white light and sidelights instead. Sidelights alone leave her invisible from astern, and the white-light-only option is limited to slow vessels under 7 m and does not apply to Canadian vessels.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -133,11 +133,11 @@
       "stem": "A Canadian 6 m aluminium skiff with a top speed of 6 knots runs at night near Prince Rupert. Under the Canadian Collision Regulations, which statement is correct?",
       "options": [
         "She needs no lights because she is under 7 m",
-        "Sidelights too: the under-7 m option isn't in Canada",
         "She may show only an all-round white light, because she is under 7 m and slower than 7 knots",
-        "She may show only a hand torch when another vessel approaches"
+        "She may show only a hand torch when another vessel approaches",
+        "Sidelights too: the under-7 m option isn't in Canada"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "The international Rule 23(d)(ii) allows an all-round white light only for a power-driven vessel under 7 m and 7 knots or less, but the Canadian Rule 23(e) says that option does not apply to Canadian power-driven vessels in any waters. She can use the under-12 m option (all-round white light and sidelights) or the full set. The torch option is for small sailing vessels and vessels under oars.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -178,12 +178,12 @@
       "difficulty": "medium",
       "stem": "You are fitting an all-round white light and sidelights to a 9 m power-driven vessel. Under Annex I, how high must the white light be relative to the sidelights?",
       "options": [
+        "At least 1 m higher than the sidelights",
         "At least 4.5 m higher than the sidelights",
         "There is no height requirement for vessels under 12 m",
-        "At least 1 m higher than the sidelights",
         "At the same height as the sidelights"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Annex I section 2(d.1) requires a masthead light or the Rule 23(d)(i) all-round white light carried with sidelights to be at least 1 m higher than the sidelights, and a Canadian modification repeats this for vessels under 12 m in Canadian inland waters. 4.5 m is the masthead separation on larger vessels.",
       "source_ids": [
         "lights-crc1416-xml"

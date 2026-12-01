@@ -181,10 +181,10 @@
       "difficulty": "medium",
       "stem": "What is the difference between a squall watch and a squall warning?",
       "options": [
-        "There is no difference",
+        "There is no difference; the two words mean the same",
         "A watch means squalls are possible; a warning means expected or occurring",
-        "A watch is only for gusts over 60 knots",
-        "A warning is issued a day ahead only"
+        "A watch is issued only when gusts will be over 60 knots",
+        "A warning is always issued a full day before the squalls"
       ],
       "correct_index": 1,
       "explanation": "Localized watches give advance notice of possible conditions later in the day.",

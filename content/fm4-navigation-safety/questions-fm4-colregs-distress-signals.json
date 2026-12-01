@@ -13,10 +13,10 @@
       "options": [
         "You want a tow home in fair weather after a breakdown",
         "You are uncertain of your position but in no danger",
-        "Your catch is spoiling and you need a fast tow to port",
-        "In grave and imminent danger needing immediate help"
+        "In grave and imminent danger needing immediate help",
+        "Your catch is spoiling and you need a fast tow to port"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Misuse is prohibited.",
       "source_ids": [
         "tp2293-2016",
@@ -35,11 +35,11 @@
       "stem": "Which is a distress signal?",
       "options": [
         "Hand flare showing a bright green light",
+        "Rocket parachute flare showing a red light",
         "White flag waved slowly from side to side",
-        "Flashing yellow light, 60 a minute",
-        "Rocket parachute flare showing a red light"
+        "Flashing yellow light, 60 a minute"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Red flares are distress signals.",
       "source_ids": [
         "tp2293-2016",
@@ -58,11 +58,11 @@
       "stem": "Orange-coloured smoke is:",
       "options": [
         "A signal that divers are down",
+        "A distress signal",
         "A request for a pilot",
-        "A marker for set fishing gear",
-        "A distress signal"
+        "A marker for set fishing gear"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "A day signal.",
       "source_ids": [
         "tp2293-2016",
@@ -103,12 +103,12 @@
       "difficulty": "medium",
       "stem": "Slowly and repeatedly raising and lowering outstretched arms is:",
       "options": [
-        "A distress signal",
         "A request to reduce your wake",
         "A friendly greeting",
+        "A distress signal",
         "A signal that gear is set"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A simple visual signal.",
       "source_ids": [
         "tp2293-2016",
@@ -126,12 +126,12 @@
       "difficulty": "hard",
       "stem": "The code letters NC mean:",
       "options": [
+        "I am in distress and require immediate assistance",
         "I require a pilot to take me into harbour",
         "I am not under command; keep clear of me",
-        "My vessel is on fire with dangerous cargo aboard",
-        "I am in distress and require immediate assistance"
+        "My vessel is on fire with dangerous cargo aboard"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "An International Code signal.",
       "source_ids": [
         "tp2293-2016",
@@ -149,12 +149,12 @@
       "difficulty": "medium",
       "stem": "A square flag with a ball above or below it is:",
       "options": [
+        "A distress signal",
         "A pilot flag",
         "A fishing signal",
-        "A distress signal",
         "A diver-down flag"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Annex IV.",
       "source_ids": [
         "tp2293-2016",
@@ -195,12 +195,12 @@
       "difficulty": "medium",
       "stem": "Flames on the vessel, such as a burning barrel, are:",
       "options": [
-        "A distress signal",
         "A fog signal",
         "A sign that nets are set",
+        "A distress signal",
         "An anchor light substitute"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A visual signal.",
       "source_ids": [
         "tp2293-2016",
@@ -218,12 +218,12 @@
       "difficulty": "easy",
       "stem": "An EPIRB should be:",
       "options": [
-        "Activated in distress, if fitted",
         "Kept switched on at all times",
         "Tested by sending a live alert",
-        "Switched on to request a tow"
+        "Switched on to request a tow",
+        "Activated in distress, if fitted"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "It transmits your position.",
       "source_ids": [
         "tp2293-2016",

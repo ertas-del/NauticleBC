@@ -10,12 +10,12 @@
       "difficulty": "easy",
       "stem": "Water in diesel fuel will:",
       "options": [
+        "Settle to the bottom of the tank",
         "Float on top of the fuel",
         "Mix in and turn the fuel clear",
-        "Settle to the bottom of the tank",
         "Increase the energy content of the fuel"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Water is denser than diesel. Drain from the lowest point.",
       "source_ids": [
         "tp14814e",
@@ -32,12 +32,12 @@
       "difficulty": "easy",
       "stem": "A day tank is:",
       "options": [
+        "A small tank near the engine that feeds it",
         "A bilge holding tank for oily water",
         "A tank for drinking water for the crew",
-        "A tank for sewage between pump-outs",
-        "A small tank near the engine that feeds it"
+        "A tank for sewage between pump-outs"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "It is topped up from the main tanks.",
       "source_ids": [
         "tp14814e",
@@ -76,12 +76,12 @@
       "difficulty": "medium",
       "stem": "'Fuel bugs' are:",
       "options": [
-        "Microbial growth that forms sludge and clogs filters",
         "Insects that get into the fuel through the tank vents",
         "Corrosion flakes from the tank walls and baffles",
+        "Microbial growth that forms sludge and clogs filters",
         "An additive that keeps the fuel clean in storage"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "They grow at the fuel and water boundary. Keep tanks free of water.",
       "source_ids": [
         "tp14814e",
@@ -100,10 +100,10 @@
       "options": [
         "Throw them over the side when well offshore",
         "Pile them behind the engine until port",
-        "Leave them spread on the engine to dry out",
-        "Keep them in a closed metal bin for proper disposal"
+        "Keep them in a closed metal bin for proper disposal",
+        "Leave them spread on the engine to dry out"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Fuel-soaked rags are a fire hazard and a pollutant.",
       "source_ids": [
         "tp14814e",
@@ -121,11 +121,11 @@
       "stem": "The best way to check fuel is not contaminated before a voyage is to:",
       "options": [
         "Check the colour through the tank sight glass",
+        "Drain and inspect a sample from the lowest point",
         "Look at the fuel gauge only before you sail",
-        "Smell the tank vent for any sour odour",
-        "Drain and inspect a sample from the lowest point"
+        "Smell the tank vent for any sour odour"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Water and sediment collect at the bottom.",
       "source_ids": [
         "tp14814e",
@@ -165,11 +165,11 @@
       "stem": "A sounding pipe that ends in a machinery space is normally fitted with:",
       "options": [
         "A fuel heater",
-        "A self-closing cock or cap",
         "A pressure relief valve",
+        "A self-closing cock or cap",
         "A loose screw cap on a chain"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "An open sounding pipe in a machinery space is a fuel and fire hazard.",
       "source_ids": [
         "tp14814e",
@@ -186,12 +186,12 @@
       "difficulty": "medium",
       "stem": "Before starting an inboard gasoline engine you should:",
       "options": [
+        "Run the bilge blower and check the bilge for vapour",
         "Open the engine room hatches and start at once",
         "Switch off the bilge pump to stop any sparks",
-        "Fill the fuel tank right to the top so no vapour can form",
-        "Run the bilge blower and check the bilge for vapour"
+        "Fill the fuel tank right to the top so no vapour can form"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Gasoline vapour sinks into the bilge and can explode. Ventilate before starting.",
       "source_ids": [
         "tp14814e",

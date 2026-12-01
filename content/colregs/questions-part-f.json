@@ -14,11 +14,11 @@
       "stem": "A tank barge loaded with dangerous goods is being towed out of a Canadian harbour. What signal does Rule 39 require of her while underway?",
       "options": [
         "An all-round red light and flag \"B\"",
-        "Flag \"B\" only, not the red light",
         "An all-round red light only",
-        "Two all-round red lights in a vertical line"
+        "Two all-round red lights in a vertical line",
+        "Flag \"B\" only, not the red light"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "In Canadian waters of a roadstead, harbour, river, lake or inland waterway, a vessel with dangerous goods shows an all-round red light or flag \"B\" when not underway, but underway shows flag \"B\" and not the red light. Two reds in a vertical line mean not under command.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -60,12 +60,12 @@
       "difficulty": "hard",
       "stem": "In which situation does the Rule 40 radar reflector requirement NOT apply to a 9 m fibreglass boat?",
       "options": [
-        "Crossing a busy shipping lane at night in fog",
         "Inshore, daylight, light traffic, good weather",
+        "Crossing a busy shipping lane at night in fog",
         "Whenever she carries a working VHF radio",
         "Whenever she is under sail and not motoring"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 40 does not apply when the vessel operates in limited traffic, daylight and favourable conditions and compliance is not essential for her safety, or when her small size or operation away from radar navigation makes it impracticable. Fog and a shipping lane at night are exactly when a reflector matters; carrying a VHF or being under sail is not an exception.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -83,12 +83,12 @@
       "difficulty": "medium",
       "stem": "A crew member wants to fit a radar beacon (racon-type transponder) to your workboat so ships can see her better. What does Rule 41 say?",
       "options": [
-        "It is encouraged for all small vessels",
         "Not allowed except in distress, or for authorized exploration",
+        "It is encouraged for all small vessels",
         "It is allowed as long as it is switched off in port",
         "It replaces the need for navigation lights"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 41 bans the use of transponders transmitting radar responder or radar beacon signals in the 3 or 10 cm marine radar bands, except by a vessel in distress or an exploration or exploitation vessel the Minister has authorized. A radar reflector (Rule 40) is the way to improve a small vessel's radar echo.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -131,11 +131,11 @@
       "stem": "Under Rule 44, how must a Canadian ODAS that floats with part of its structure above the water be marked and lit, where technically practicable?",
       "options": [
         "Red and white vertical stripes with a red ball topmark and a white light flashing every 10 seconds",
-        "Yellow, yellow X topmark, yellow Fl(5) 20s light, 5 miles",
         "Black with two black balls and a white light flashing 50 to 70 times a minute",
+        "Yellow, yellow X topmark, yellow Fl(5) 20s light, 5 miles",
         "Orange, with a flag \"B\" and an all-round red light"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Rule 44 requires a floating ODAS to be yellow, with a shape that cannot be confused with a navigation mark, and where technically practicable a yellow X topmark, a yellow light giving a group of five flashes every 20 seconds visible at least 5 miles, and a sound signal at intervals of not more than two minutes. A Canadian ODAS also shows its identification number. Flag B and the red light are the Rule 39 dangerous goods signals.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -154,11 +154,11 @@
       "stem": "Which of these Canadian vessels, all required by Part C to show lights, must be fitted with an alternate system of navigation lights under Rule 46?",
       "options": [
         "A 13 m steel crew boat",
-        "An 18 m commercial water taxi",
         "A 25 m cable ferry",
+        "An 18 m commercial water taxi",
         "A 20 m private pleasure yacht"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Rule 46 requires a backup set of masthead lights, sidelights, sternlight and anchor lights on a Canadian vessel required to show lights, but does not apply to vessels under 15 m, cable ferries or pleasure craft. That leaves the 18 m commercial water taxi.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -178,11 +178,11 @@
       "stem": "A Coast Guard Auxiliary vessel shows a blue flashing light while searching at the Coast Guard's request. She is crossing ahead of you from port. Which statement is correct?",
       "options": [
         "The blue light gives her right of way over all other vessels",
-        "It identifies her but does not change the steering rules",
         "Auxiliary vessels may never show a blue light at all",
-        "The blue light means she is in distress herself"
+        "The blue light means she is in distress herself",
+        "It identifies her but does not change the steering rules"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Rule 45 allows government and police vessels in stated situations, and Coast Guard Auxiliary vessels in SAR at Coast Guard request, to show a blue flashing light as an identification signal. It does not relieve them from the Part B steering and sailing rules, so the normal crossing rules still apply.",
       "source_ids": [
         "annexes-crc1416-xml"

@@ -38,11 +38,11 @@
       "stem": "Which statement about sidelights is correct?",
       "options": [
         "Green to starboard and red to port, each showing 180 degrees",
-        "Green to starboard and red to port, each showing 112.5 degrees",
         "Red to port and green to starboard, each showing all round the horizon",
+        "Green to starboard and red to port, each showing 112.5 degrees",
         "Red to starboard and green to port, each showing 135 degrees"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The starboard sidelight is green and the port sidelight is red, each covering 112.5 degrees from right ahead to 22.5 degrees abaft the beam on its own side. They do not reach astern (so not 135 or 180 degrees) and they are not all-round lights.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -85,12 +85,12 @@
       "difficulty": "medium",
       "stem": "How does a towing light differ from a sternlight?",
       "options": [
-        "Yellow, otherwise the same as a sternlight",
         "It is a white light with a 225 degree arc",
+        "Yellow, otherwise the same as a sternlight",
         "It is a yellow all-round light at the masthead",
         "It is a flashing yellow light at 120 flashes per minute"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Rule 21 defines the towing light as a yellow light with the same characteristics as the sternlight, so 135 degrees aft. It is not all-round, not white, and not flashing.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -133,12 +133,12 @@
       "difficulty": "medium",
       "stem": "Your 15 m workboat has one lantern on the bow centreline showing red to port and green to starboard. Is that allowed?",
       "options": [
+        "Yes: allowed on a vessel under 20 m",
         "No, sidelights must always be two separate lanterns",
         "Only on vessels under 7 m in length",
-        "Yes: allowed on a vessel under 20 m",
         "Yes, but only on sailing vessels"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Rule 21(b) allows a vessel of less than 20 m to combine her sidelights in one lantern carried on the fore and aft centreline. The permission is not limited to sailing vessels or to vessels under 7 m.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -157,12 +157,12 @@
       "difficulty": "hard",
       "stem": "At night you are coming up on a vessel from 30 degrees abaft her starboard beam. Which of her ordinary navigation lights should you see?",
       "options": [
-        "Her sternlight only",
         "Her masthead light only",
         "Her green sidelight and sternlight",
-        "Her masthead light and green sidelight"
+        "Her masthead light and green sidelight",
+        "Her sternlight only"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Masthead lights and sidelights stop at 22.5 degrees abaft the beam. At 30 degrees abaft the beam you are inside the 135 degree sternlight sector (67.5 degrees either side of right aft), so you see only the sternlight. That is also the Rule 13 overtaking picture.",
       "source_ids": [
         "lights-crc1416-xml"
@@ -180,12 +180,12 @@
       "difficulty": "hard",
       "stem": "Which pair of lights is defined only in the Canadian modifications to Rule 21?",
       "options": [
-        "Special flashing (yellow) and blue flashing lights",
         "The masthead light and the all-round light",
         "The towing light and the sternlight",
-        "The manoeuvring light and the anchor light"
+        "The manoeuvring light and the anchor light",
+        "Special flashing (yellow) and blue flashing lights"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "The Canadian part of Rule 21 adds the special flashing light (yellow, forward, 50 to 70 flashes a minute) and the blue flashing light (blue, all-round, 50 to 70 flashes a minute). The other lights listed are international.",
       "source_ids": [
         "lights-crc1416-xml"

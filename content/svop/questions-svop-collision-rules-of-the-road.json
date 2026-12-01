@@ -32,12 +32,12 @@
       "difficulty": "easy",
       "stem": "In a crossing situation, the give-way vessel is the one that has the other:",
       "options": [
-        "On her starboard side",
         "On her port side",
+        "On her starboard side",
         "Dead astern of her",
         "Abaft her port beam"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "She gives way; the other vessel is the stand-on vessel. The rules never give anyone a right of way.",
       "source_ids": [
         "tp14692",
@@ -54,12 +54,12 @@
       "difficulty": "easy",
       "stem": "An overtaking vessel must:",
       "options": [
-        "Sound five short blasts and stop",
         "Keep clear until finally past",
+        "Sound five short blasts and stop",
         "Stand on once she is abeam",
         "Assume it has right of way"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The vessel being overtaken keeps course and speed.",
       "source_ids": [
         "tp14692",
@@ -78,10 +78,10 @@
       "options": [
         "The other vessel does not answer your call on the radio",
         "The other boat is bigger and moving faster",
-        "The other boat shows only a red sidelight",
-        "Her compass bearing stays steady as the range closes"
+        "Her compass bearing stays steady as the range closes",
+        "The other boat shows only a red sidelight"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Constant bearing with decreasing range means collision course.",
       "source_ids": [
         "tp14692",
@@ -120,12 +120,12 @@
       "difficulty": "easy",
       "stem": "A proper lookout is kept by:",
       "options": [
-        "Sight, hearing and all available means",
         "Radar alone, when it is fitted",
         "Sight only, with hearing used in fog and at night",
+        "Sight, hearing and all available means",
         "The master alone, from the helm"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A lookout is required at all times.",
       "source_ids": [
         "tp14692",
@@ -165,11 +165,11 @@
       "stem": "In a narrow channel a vessel should keep:",
       "options": [
         "To the middle",
+        "To the starboard side of the channel",
         "Near the shore of her choice",
-        "To the port side of the channel",
-        "To the starboard side of the channel"
+        "To the port side of the channel"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Keep to the right, as on a road.",
       "source_ids": [
         "tp14692",
@@ -186,12 +186,12 @@
       "difficulty": "medium",
       "stem": "A power-driven vessel must generally keep out of the way of a:",
       "options": [
+        "Sailing vessel",
         "Larger power vessel",
         "Power vessel crossing from her port side",
-        "Faster power vessel",
-        "Sailing vessel"
+        "Faster power vessel"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Sailing vessels and vessels fishing are given priority.",
       "source_ids": [
         "tp14692",
@@ -210,10 +210,10 @@
       "options": [
         "At the last moment, so the other sees it",
         "With only a sound signal and no turn",
-        "Early and with a large enough change to be seen",
-        "With a series of small alterations of course and speed"
+        "With a series of small alterations of course and speed",
+        "Early and with a large enough change to be seen"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Others must be able to see what you are doing.",
       "source_ids": [
         "tp14692",

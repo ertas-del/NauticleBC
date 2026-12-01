@@ -183,10 +183,10 @@
       "difficulty": "hard",
       "stem": "Which sequence is the best order for a weather go/no-go?",
       "options": [
-        "Fuel price, hull colour, then warnings",
+        "Fuel price, hull colour, crew wishes, then the warnings",
         "Warnings, winds, sea, tide, local effects, limits, shelter, light, comms, turn-back",
-        "Crew preference, then the forecast, then luck",
-        "Vessel colour, wind, then the tide"
+        "Crew preference, then the forecast, then the tide, then luck",
+        "Vessel colour, wind, then the tide, then the warnings last"
       ],
       "correct_index": 1,
       "explanation": "The checklist in the lesson is a teaching tool, not an official procedure.",

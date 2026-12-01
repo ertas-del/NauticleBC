@@ -60,12 +60,12 @@
       "difficulty": "medium",
       "stem": "A 90 m power-driven vessel carries two masthead lights. Which arrangement meets Annex I?",
       "options": [
-        "After light 4.5 m higher, 45 m+ aft; forward light within 22.5 m of stem",
         "After light 2 m higher than the forward light, at least 22.5 m further aft, with the forward light anywhere forward of amidships",
         "Both lights at exactly the same height, at least 45 m apart fore and aft",
-        "Forward light 4.5 m higher than the after light, with the two lights at least 90 m apart"
+        "Forward light 4.5 m higher than the after light, with the two lights at least 90 m apart",
+        "After light 4.5 m higher, 45 m+ aft; forward light within 22.5 m of stem"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "The after masthead light is at least 4.5 m higher than the forward one. The horizontal gap is at least half the vessel's length (here 45 m, and never more than 100 m is required), and the forward light is within a quarter of the length from the stem (22.5 m). A 2 m vertical difference is only allowed in the Canadian Great Lakes Basin. The after light must be the higher one so it shows above the forward light as a range.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -134,10 +134,10 @@
       "options": [
         "They may be mounted forward of the forward masthead light if that improves visibility",
         "They need screens only if the lanterns cannot otherwise meet the sector rules",
-        "Max 3/4 masthead height, not forward of it, matt black screens",
-        "They must be at the same height as the forward masthead light"
+        "They must be at the same height as the forward masthead light",
+        "Max 3/4 masthead height, not forward of it, matt black screens"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "On a power-driven vessel, sidelights are no higher than three-quarters of the forward masthead light's height. On a vessel of 20 m or more they are not placed in front of the forward masthead light and have inboard screens painted matt black. Screens 'only if needed' is the rule for vessels under 20 m.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -155,12 +155,12 @@
       "difficulty": "medium",
       "stem": "The owner of an 11 m Canadian survey launch says a 0.6 m anchor ball is too big for her mast. What does Annex I say?",
       "options": [
+        "Under 20 m may use smaller shapes, to the Minister's satisfaction",
         "Shape sizes are fixed for every vessel, so she must carry a 0.6 m ball or none",
         "Vessels under 12 m never need shapes, so the question does not arise",
-        "Under 20 m may use smaller shapes, to the Minister's satisfaction",
         "Any size is fine as long as the ball is painted black or orange"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Annex I lets a vessel under 20 m use shapes of smaller dimensions in proportion to her size, with the spacing reduced to match. The construction of lights and shapes must satisfy the flag State's authority, which for Canada is the Minister (Transport Canada). Shapes are always black, and nothing in Annex I removes the need for shapes just because a vessel is under 12 m.",
       "source_ids": [
         "annexes-crc1416-xml"
@@ -178,12 +178,12 @@
       "difficulty": "hard",
       "stem": "Annex I lists about 12 candelas for a 3 mile light and about 94 candelas for a 6 mile light. What does this tell you?",
       "options": [
-        "Doubling the range needs roughly double the intensity",
         "Intensity rises far faster than range: about eight times",
+        "Doubling the range needs roughly double the intensity",
         "The figures only apply in fog and haze, not clear air",
         "A brighter light should be fitted with a dimmer so it can be turned down near other vessels"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The Annex I formula (worked out for about 13 miles meteorological visibility) makes intensity rise much faster than range: 12 cd for 3 miles but 94 cd for 6 miles. So a dirty or underpowered lantern loses range fast. The figures assume clear air, not fog, and Annex I says glare must not be controlled with a variable dimmer.",
       "source_ids": [
         "annexes-crc1416-xml"

@@ -31,10 +31,10 @@
       "difficulty": "medium",
       "stem": "What should you cool a burn with?",
       "options": [
-        "Ice",
+        "Ice or ice water, held on until the pain stops",
         "Cool, not freezing, water or a clean cool compress",
-        "Butter",
-        "Hot water"
+        "Butter or an oily cream to seal the burn",
+        "Warm water, so the skin does not go into shock"
       ],
       "correct_index": 1,
       "explanation": "Use cool but not freezing water or compresses.",

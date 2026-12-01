@@ -165,12 +165,12 @@
         "master-150gt-domestic"
       ],
       "difficulty": "hard",
-      "stem": "As quoted in this lesson (and not verified in the code itself), which is among the 2008 IS Code general GZ criteria?",
+      "stem": "Which of these is one of the 2008 IS Code general stability criteria quoted in this lesson?",
       "options": [
-        "Area under the GZ curve to 40 degrees of at most 0.09 m.rad",
-        "Maximum GZ reached below 25 degrees",
-        "Initial GM of at most 0.15 m",
-        "Area to 40 deg (or downflooding) of 0.09 m.rad+"
+        "An area under the GZ curve to 40 degrees of at most 0.09 m.rad",
+        "Maximum GZ reached at an angle below 25 degrees",
+        "An initial GM of at most 0.15 m",
+        "An area under the GZ curve to 40 degrees of at least 0.09 m.rad"
       ],
       "correct_index": 3,
       "explanation": "The quoted criteria are minimums: 0.055 m.rad to 30 degrees, 0.09 m.rad to 40 degrees or the downflooding angle if smaller, 0.03 m.rad between 30 and 40, GZ at least 0.20 m at 30 degrees or more, angle of maximum GZ at least 25 degrees, and GM at least 0.15 m. They are floors, not ceilings.",

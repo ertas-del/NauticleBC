@@ -39,11 +39,11 @@
       "stem": "At night you see a power-driven vessel dead ahead. Which picture tells you it is a head-on situation?",
       "options": [
         "A single white light and nothing else",
-        "Masthead lights in line, and both sidelights",
         "A green sidelight and a white light to its left",
+        "Masthead lights in line, and both sidelights",
         "A red sidelight and a white light to its right"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Rule 14(b) describes the head-on picture as masthead lights in a line or nearly in a line and/or both sidelights. A single white light ahead is most often a sternlight. One sidelight with a masthead light means you are looking at her side, a crossing or passing aspect, not bow-on.",
       "source_ids": [
         "colregs-canada",
@@ -63,12 +63,12 @@
       "difficulty": "medium",
       "stem": "A power-driven vessel fine on your bow is yawing in a swell, so you see her red light, then both, then her green. You are also power-driven and the range is closing. What should you do?",
       "options": [
-        "Treat it as a crossing and stand on, since you sometimes see her green light",
         "Assume a head-on situation exists and alter course to starboard",
+        "Treat it as a crossing and stand on, since you sometimes see her green light",
         "Alter to port to open the distance quickly",
         "Wait until her lights steady before doing anything"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Rule 14(c) says that if in any doubt whether a head-on situation exists, assume it does. That means altering to starboard. Standing on assumes a crossing you cannot confirm. A port turn risks meeting her starboard turn. Waiting wastes the time Rule 8 asks you to use.",
       "source_ids": [
         "colregs-canada",
@@ -89,11 +89,11 @@
       "stem": "In a head-on situation between two power-driven vessels, which one is the stand-on vessel?",
       "options": [
         "The larger vessel",
-        "The vessel that sees the other first",
         "Neither; both must alter course",
+        "The vessel that sees the other first",
         "The vessel on the right-hand side of the channel"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Rule 14 gives both vessels the same duty to alter to starboard. There is no stand-on vessel, so neither size nor who sighted whom first makes one vessel privileged. (The Canadian narrow-channel tidal-stream rule is the exception, and it depends on the stream, not on the side of the channel.)",
       "source_ids": [
         "colregs-canada"
@@ -114,10 +114,10 @@
       "options": [
         "Rule 14; both to starboard",
         "Rule 12; the vessel on port tack gives way",
-        "Rule 18; the power vessel keeps clear",
-        "Rule 15; whoever has the other on her starboard side gives way"
+        "Rule 15; whoever has the other on her starboard side gives way",
+        "Rule 18; the power vessel keeps clear"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Rule 14 applies only to two power-driven vessels, and Rule 12 only to two sailing vessels. Between a power-driven vessel and a sailing vessel (neither overtaking), Rule 18 has the power-driven vessel keep out of the way.",
       "source_ids": [
         "colregs-canada",
@@ -138,11 +138,11 @@
       "stem": "Two power-driven vessels are meeting from opposite directions in the Canadian waters of a narrow channel with a strong tidal stream. Risk of collision exists. Which statement is correct?",
       "options": [
         "Both alter to starboard as in any head-on situation",
-        "The one with the stream stands on; the other keeps clear",
         "The vessel going against the stream is stand-on because she has better steerage",
+        "The one with the stream stands on; the other keeps clear",
         "The vessel nearer the centre of the channel gives way"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The Canadian Rule 9 paragraph applies notwithstanding Rule 14(a) in this case: the vessel proceeding with the current or tidal stream is the stand-on vessel and indicates the side she will pass on by signal. The vessel stemming the stream keeps out of the way and holds as necessary. Plain Rule 14 does not apply here.",
       "source_ids": [
         "colregs-canada",

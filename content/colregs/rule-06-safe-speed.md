@@ -83,3 +83,8 @@ At dusk you are heading down a coastal channel with scattered log debris, a few 
 3. Name two extra factors that apply when radar is fitted and working.
 4. At night, why might background light matter to a safe-speed decision?
 5. In Canadian waters, what do you do if you cannot be sure your passing speed will not affect a dredge or tow?
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 6 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

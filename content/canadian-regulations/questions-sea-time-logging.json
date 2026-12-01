@@ -290,10 +290,10 @@
       "difficulty": "hard",
       "stem": "An SVMO candidate has 2 months of qualifying service. What must at least 1 month of it be?",
       "options": [
-        "Deck duties on a fishing vessel",
-        "Workshop time ashore",
+        "Deck duties on a fishing vessel of 6 m or more",
+        "Workshop or shipyard time ashore in an engine shop",
         "Sea service performing engine-room duties on motor vessels",
-        "Bridge watchkeeping"
+        "Bridge watchkeeping on a vessel with a motor"
       ],
       "correct_index": 2,
       "explanation": "Section 151(1) asks for at least two months of qualifying service, of which at least 1 month is sea service as an engineer or rating performing engine-room duties on motor vessels.",

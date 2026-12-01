@@ -59,3 +59,8 @@ You are on watch in a long coastal inlet. It is far from open water, but it conn
 2. What must a special local rule for a harbour or river do in relation to the Rules?
 3. Who makes the special construction or purpose determination for a Canadian vessel?
 4. Does Rule 1 give small vessels an exemption because of their size?
+
+---
+
+*Study aid, not a navigation aid. This lesson paraphrases Rule 1 of the Collision Regulations (C.R.C., c. 1416) and is not the
+official text. Check the current regulation, including any Canadian modification, on Justice Laws.*

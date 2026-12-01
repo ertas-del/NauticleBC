@@ -14,12 +14,12 @@
       "difficulty": "easy",
       "stem": "You see a crew member fall overboard from the port side. What do you do first?",
       "options": [
-        "Shout, throw a lifebuoy, and keep pointing",
         "Run to the bridge to report, leaving the person out of sight",
         "Jump in straight away after the person",
+        "Shout, throw a lifebuoy, and keep pointing",
         "Wait for the alarm to sound before doing anything"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "The first actions are to raise the alarm and give the side, throw a lifebuoy, and keep pointing at the person so they are not lost from sight. Running off loses sight, jumping in adds a second casualty, and waiting wastes the first seconds.",
       "source_ids": [
         "bw-steer-marineinsight-mob",
@@ -40,12 +40,12 @@
       "difficulty": "medium",
       "stem": "A person falls overboard on the starboard side. In which direction does the officer of the watch put the helm first?",
       "options": [
-        "Hard over to starboard, toward the person's side",
         "Hard over to port, away from the person in the water",
         "Midships, with the engine stopped at once",
+        "Hard over to starboard, toward the person's side",
         "Left alone until the lifebuoy has been recovered"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "The sources read say to put the helm hard over toward the side the person fell, which swings the stern, and the propeller, away from the person. Turning away would swing the stern toward them, and leaving the helm alone wastes the moment when the person is closest.",
       "source_ids": [
         "bw-steer-oow-mob",
@@ -66,12 +66,12 @@
       "difficulty": "easy",
       "stem": "What does the single-letter flag O mean in the International Code of Signals?",
       "options": [
-        "Man overboard",
         "I require assistance",
         "I am on fire",
-        "Keep clear of me"
+        "Keep clear of me",
+        "Man overboard"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Flag O means man overboard. The other meanings belong to other flags or signals.",
       "source_ids": [
         "bw-nga-pub-102-ics"
@@ -91,12 +91,12 @@
       "difficulty": "medium",
       "stem": "Which description matches the Williamson turn?",
       "options": [
-        "Over toward the casualty, at 60 deg reverse, centre 20 deg short",
         "A single turn of about 250 degrees toward the casualty's side",
+        "Over toward the casualty, at 60 deg reverse, centre 20 deg short",
         "Stop the ship at once and put the lifeboat in the water",
         "Turn 90 degrees away and then come back on the same track"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The Williamson turn is 60 degrees of turn toward the casualty, rudder fully the other way, and rudder centred about 20 degrees short of the reciprocal course. The single turn of about 250 degrees is the Anderson turn.",
       "source_ids": [
         "bw-steer-wiki-mob-turns",
@@ -117,12 +117,12 @@
       "difficulty": "hard",
       "stem": "A ship is steering 090 and a person falls from the starboard side. She makes a Williamson turn, turning to starboard first. What are the headings at which the rudder is put the other way, and at which it is centred?",
       "options": [
-        "Other way at 150, centred at about 290",
         "Other way at 120, centred at about 250",
+        "Other way at 150, centred at about 290",
         "Other way at 150, centred at about 250",
         "Other way at 030, centred at about 070"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The reciprocal of 090 is 270. Sixty degrees of turn to starboard gives 090 + 60 = 150, where the rudder goes the other way (port). The ship then swings to port through 090, 000 and 330 toward 270, and the rudder is centred about 20 degrees short of 270, which is at 290. 250 would be the wrong side of the reciprocal.",
       "source_ids": [
         "bw-steer-wiki-mob-turns"
@@ -194,12 +194,12 @@
       "difficulty": "hard",
       "stem": "Which statement correctly describes the Scharnow turn?",
       "options": [
-        "About 240 deg, then opposite rudder; ends in her own wake",
         "A single turn of about 250 degrees ending near the bow",
+        "About 240 deg, then opposite rudder; ends in her own wake",
         "A turn of 60 degrees followed by hard opposite rudder",
         "An immediate stop followed by a lifeboat launch"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The Scharnow turn is about 240 degrees, then opposite rudder, centred 20 degrees short of the reciprocal course. It suits a casualty well astern and ends on the reciprocal in the ship's own wake. A single 250 degree turn is the Anderson turn and 60 degrees is the Williamson turn.",
       "source_ids": [
         "bw-steer-wiki-mob-turns",
@@ -220,12 +220,12 @@
       "difficulty": "medium",
       "stem": "A passenger-carrying vessel of 8 m (not more than 15 gross tonnage, 12 passengers or fewer) is being inspected under the Small Vessel Regulations. Which personal life-saving appliance satisfies the heaving line and lifebuoy item for her length, and what else must she carry?",
       "options": [
-        "15 m buoyant line or lifebuoy on one, plus reboarding device",
         "A lifebuoy with a self-igniting light only; no reboarding device needed",
         "Two lifebuoys and a life raft for everyone on board",
-        "No additional appliance is needed beyond lifejackets"
+        "No additional appliance is needed beyond lifejackets",
+        "15 m buoyant line or lifebuoy on one, plus reboarding device"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Section 409(1) gives, for more than 6 m up to 9 m, a buoyant heaving line of not less than 15 m or a lifebuoy attached to a buoyant line of not less than 15 m, and it also requires a reboarding device unless the height to be climbed is 0.5 m or less. The self-igniting light requirement is for vessels over 12 m.",
       "source_ids": [
         "bw-svr-sor-2010-91"

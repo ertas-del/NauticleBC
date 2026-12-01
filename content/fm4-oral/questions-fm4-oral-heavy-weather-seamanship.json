@@ -32,12 +32,12 @@
       "difficulty": "easy",
       "stem": "Freeing ports before heavy weather should be:",
       "options": [
-        "Closed off so no water comes aboard",
         "Checked clear and working",
+        "Closed off so no water comes aboard",
         "Blocked with gear to stop slamming",
         "Locked shut for the passage"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "They clear water from the deck.",
       "source_ids": [
         "tp2293-2016",
@@ -54,12 +54,12 @@
       "difficulty": "medium",
       "stem": "If the engine fails in heavy seas you should:",
       "options": [
-        "Use an anchor or sea anchor, call for help, ready survival gear",
         "Wait for the weather to ease before calling anyone",
+        "Use an anchor or sea anchor, call for help, ready survival gear",
         "Abandon the vessel into the raft straight away",
         "Let her lie beam-on to the sea and drift"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Keep the bow to the sea.",
       "source_ids": [
         "tp2293-2016",
@@ -76,12 +76,12 @@
       "difficulty": "medium",
       "stem": "In following seas you should:",
       "options": [
-        "Keep enough speed to steer and avoid broaching",
         "Speed up as much as possible to outrun the waves",
+        "Keep enough speed to steer and avoid broaching",
         "Stop the engine and let the seas pass under you",
         "Turn beam-on to the sea to reduce the pitching"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Avoid being overtaken.",
       "source_ids": [
         "tp2293-2016",
@@ -98,12 +98,12 @@
       "difficulty": "easy",
       "stem": "Ice accretion should be:",
       "options": [
-        "Removed early",
         "Left until port",
         "Painted over",
-        "Left to build up"
+        "Left to build up",
+        "Removed early"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Start with high ice.",
       "source_ids": [
         "tp2293-2016",
@@ -144,10 +144,10 @@
       "options": [
         "Looking in once a day",
         "Waiting for a list to show",
-        "Checking the fuel gauge",
-        "Alarms and regular checks"
+        "Alarms and regular checks",
+        "Checking the fuel gauge"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Early warning is key.",
       "source_ids": [
         "tp2293-2016",
@@ -165,11 +165,11 @@
       "stem": "Tanks in heavy weather should be kept:",
       "options": [
         "Half full",
-        "Full or empty",
         "One-third full",
-        "Two-thirds full"
+        "Two-thirds full",
+        "Full or empty"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "Avoid free surface.",
       "source_ids": [
         "tp2293-2016",

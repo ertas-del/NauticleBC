@@ -12,12 +12,12 @@
       "difficulty": "easy",
       "stem": "Which knot makes a fixed loop that does not slip?",
       "options": [
-        "Clove hitch",
         "Bowline",
+        "Clove hitch",
         "Sheepshank",
         "Overhand knot"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The bowline makes a fixed loop that does not slip or tighten. A clove hitch is a quick temporary hold on a post, a sheepshank shortens a rope and an overhand knot is a simple stopper that is hard to untie once tight.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -61,11 +61,11 @@
       "stem": "What is the main property of a rolling hitch?",
       "options": [
         "It joins two ropes of equal size",
-        "It grips along a rope or spar against the pull",
         "It makes a loop in the middle of a rope",
+        "It grips along a rope or spar against the pull",
         "It shortens a rope without cutting it"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The rolling hitch resists slipping along the rope or spar it is tied to, in the direction of pull, which is why it is used to attach a smaller line to a larger one and for stoppers. Joining equal ropes is the reef knot's job, loops come from a bowline and shortening from a sheepshank.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -85,11 +85,11 @@
       "stem": "A knot is described as a quick, temporary hold on a post or rail that can jam under load. Which is it?",
       "options": [
         "Bowline",
-        "Clove hitch",
         "Double sheet bend",
+        "Clove hitch",
         "Fisherman's bend"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The clove hitch is two half hitches that form a jamming hold, suited to quick, temporary securing on a post, spar or rail. A bowline is a fixed loop, a double sheet bend joins ropes, and the fisherman's bend fastens a hauling line to a ring.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -109,11 +109,11 @@
       "stem": "What is the purpose of a figure of eight tied in the end of a rope?",
       "options": [
         "To shorten the rope",
-        "To stop the end running out through a block",
         "To join two ropes together",
-        "To attach the rope to a hook"
+        "To attach the rope to a hook",
+        "To stop the end running out through a block"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "The figure of eight is a stopper knot: it stops the rope unreeling through a block. A sheepshank shortens, a bend joins and a blackwall hitch holds a rope to a hook.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices",
@@ -132,12 +132,12 @@
       "difficulty": "medium",
       "stem": "A mooring line is too long for the cleat and you do not want to cut it. Which knot shortens it, and what is a caution about it?",
       "options": [
-        "Sheepshank; seize or toggle the bights so it holds",
         "Reef knot; it never slips under load",
         "Cat's paw; it holds in any condition",
+        "Sheepshank; seize or toggle the bights so it holds",
         "Bowline; it must be tied under load"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A sheepshank shortens a rope without cutting it. It holds only while there is a steady pull, so the bights can be seized or toggled to the standing parts to make it dependable. A reef knot is a tie, a cat's paw makes a loop for a tackle hook and a bowline makes a fixed loop.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -155,12 +155,12 @@
       "difficulty": "medium",
       "stem": "Which pairing of knot and job is correct?",
       "options": [
-        "Cat's paw: a temporary loop for hooking on a tackle block",
         "Reef knot: joining ropes of very different thickness",
         "Fisherman's bend: shortening a rope without cutting",
-        "Timber hitch: making a permanent fixed loop"
+        "Timber hitch: making a permanent fixed loop",
+        "Cat's paw: a temporary loop for hooking on a tackle block"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "A cat's paw makes a temporary loop to hook on a block. A reef knot is for lines of the same size, a fisherman's bend secures a hauling line to a kedge ring or a bucket, and a timber hitch is a quick hold on a spar or plank rather than a permanent loop.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"
@@ -179,11 +179,11 @@
       "stem": "You are dragging a spar along the deck with a timber hitch. The pull is steady and must be directed. What should you add?",
       "options": [
         "A second timber hitch next to the first",
-        "A half hitch",
         "A reef knot in the standing part",
-        "Nothing: a timber hitch is secure by itself under continuous pull"
+        "Nothing: a timber hitch is secure by itself under continuous pull",
+        "A half hitch"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "A timber hitch is a quick hold; for a continuous strain or where the pull must be directed, it is supplemented with a half hitch. A reef knot or a second timber hitch does not give the same result and the hitch alone is not recommended for continuous strain.",
       "source_ids": [
         "sea-a-jutsum-knots-bends-splices"

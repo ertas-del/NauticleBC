@@ -14,10 +14,10 @@
       "options": [
         "The depth of water at each slack",
         "The times and heights of high and low water",
-        "The direction of the wind at each slack",
-        "Slack times, and max flood and ebb times and speeds"
+        "Slack times, and max flood and ebb times and speeds",
+        "The direction of the wind at each slack"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "A tide table gives heights. A current table gives times and speeds of the stream.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -42,11 +42,11 @@
       "stem": "In the CHS current tables, what does a minus sign in front of a speed mean?",
       "options": [
         "A stream below the minimum listed",
-        "Flow toward the south",
         "Ebb, flowing back toward the ocean",
+        "Flow toward the south",
         "Flood, the flow inland"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "A plus marks flood and a minus marks ebb. Neither sign gives a compass direction.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -70,12 +70,12 @@
       "difficulty": "medium",
       "stem": "Which statement defines flood and ebb correctly?",
       "options": [
+        "Flood: flow with the rising tide; ebb: with the falling",
         "Flood is a stream faster than 3 knots and ebb one slower",
         "Flood is the vertical rise of the tide and ebb its fall",
-        "Flood: flow with the rising tide; ebb: with the falling",
         "Flood is any stream toward the north and ebb any stream toward the south"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Flood and ebb describe the stream and are tied to the tide's rise and fall, but the compass direction differs from place to place.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -101,10 +101,10 @@
       "options": [
         "Yes, always, everywhere",
         "Slack is always three hours after high water",
-        "No; the link varies by place",
-        "Yes in BC, no elsewhere"
+        "Yes in BC, no elsewhere",
+        "No; the link varies by place"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "NOAA and the CHS tables both say they need not coincide. That is why separate current tables exist.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -158,11 +158,11 @@
       "stem": "Why are the times for a secondary current station less certain than those for a reference station?",
       "options": [
         "They are calculated from the tide table",
-        "Often based on a month or less of data",
         "They are given in a different time standard",
-        "They ignore the moon's position"
+        "They ignore the moon's position",
+        "Often based on a month or less of data"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "A secondary station rests on short observation records, so its turn and maximum times are less precise.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -215,12 +215,12 @@
       "difficulty": "medium",
       "stem": "A current prediction for a narrow pass applies to which position?",
       "options": [
+        "The station, or mid-channel in a narrow pass",
         "The edge of the channel nearest the shore",
         "Every point in the channel equally",
-        "The station, or mid-channel in a narrow pass",
         "The nearest port's tide gauge"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Currents vary strongly with position. The prediction applies at the listed coordinates or the channel middle.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",
@@ -245,11 +245,11 @@
       "stem": "What can strong, prolonged wind do to the times in a current table?",
       "options": [
         "Nothing, because the table already includes wind",
-        "Change the speed units used",
         "Shift slack a lot, or even remove it",
+        "Change the speed units used",
         "Make high water and slack the same time"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Predictions are for the sun and moon. Wind can move slack, and a weak following flood may leave the direction unchanged.",
       "source_ids": [
         "chw-c-chs-tct-vol6-2026",

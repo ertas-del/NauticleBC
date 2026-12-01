@@ -32,12 +32,12 @@
       "difficulty": "medium",
       "stem": "Milky oil on a diesel engine's dipstick usually indicates:",
       "options": [
+        "Water or coolant contamination",
         "Low fuel in the day tank",
         "Normal operation once the engine is warm",
-        "Water or coolant contamination",
         "Fuel dilution of the oil"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Report and investigate. A failed head gasket or cooler may be letting water in.",
       "source_ids": [
         "tp14814e",
@@ -55,11 +55,11 @@
       "stem": "Hydraulic oil and engine oil:",
       "options": [
         "Are always the same product",
-        "Should not be used interchangeably",
         "Can be mixed in any ratio",
+        "Should not be used interchangeably",
         "Differ only in their colour dye"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "They have different additives and properties. Follow the manufacturer's specification.",
       "source_ids": [
         "tp14814e",
@@ -77,11 +77,11 @@
       "stem": "Used engine oil should be:",
       "options": [
         "Discharged over the side well offshore",
-        "Kept sealed and landed at an approved facility",
         "Poured into the bilge for the pump to clear",
+        "Kept sealed and landed at an approved facility",
         "Burned in the galley stove as fuel"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Never discharge oil. It is illegal and harms the environment.",
       "source_ids": [
         "tp14814e",
@@ -121,11 +121,11 @@
       "stem": "An oil is marked 15W-40. The 15W part tells you:",
       "options": [
         "Its thickness at full running temperature",
-        "How well it flows when cold; lower flows easier",
         "The percentage of additive in the oil",
-        "Its flash point in degrees Celsius"
+        "Its flash point in degrees Celsius",
+        "How well it flows when cold; lower flows easier"
       ],
-      "correct_index": 1,
+      "correct_index": 3,
       "explanation": "The number before the W describes cold flow. The second number describes thickness when hot.",
       "source_ids": [
         "tp14814e",
@@ -143,11 +143,11 @@
       "stem": "The correct way to check an engine's oil level is to:",
       "options": [
         "Read the dipstick while the engine is running at idle",
-        "Fill until oil shows at the filler cap",
         "Stop the engine, let it settle, then read between the marks",
+        "Fill until oil shows at the filler cap",
         "Read it once and add a litre to be safe"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "A running engine holds oil away from the sump, so the reading is false. Between the marks is correct.",
       "source_ids": [
         "tp14814e",
@@ -187,11 +187,11 @@
       "stem": "A low oil pressure alarm sounds on a running engine. The correct first action is to:",
       "options": [
         "Increase engine speed to raise pressure",
-        "Stop the engine, then look for the cause",
         "Top up the fuel tank and keep going",
+        "Stop the engine, then look for the cause",
         "Finish the passage and check it later in port"
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Bearings can fail within minutes without oil pressure. Stop first, investigate second.",
       "source_ids": [
         "tp14814e",
@@ -210,10 +210,10 @@
       "options": [
         "Normal soot loading after long running",
         "Overheating of the oil in the sump",
-        "Fuel dilution, such as from a leaking injector",
-        "Cooling water leaking into the sump"
+        "Cooling water leaking into the sump",
+        "Fuel dilution, such as from a leaking injector"
       ],
-      "correct_index": 2,
+      "correct_index": 3,
       "explanation": "Fuel dilution thins the oil and raises the level. Water would make it milky instead.",
       "source_ids": [
         "tp14814e",
