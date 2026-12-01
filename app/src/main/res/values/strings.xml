@@ -308,8 +308,11 @@
     <string name="tickets_title">Tickets</string>
     <string name="home_art_desc">Painting by John Brillon of a BC fishing boat punching through big seas under a stormy sky, with a second boat in the distance.</string>
     <string name="home_art_credit">Painting by John Brillon</string>
-    <string name="home_hero_title">NauticleBC</string>
+    <string name="home_hero_title">Welcome, Mariner</string>
     <string name="home_hero_sub">Study for your BC marine tickets</string>
+    <string name="home_gallery_photo_desc">Workboat photo %1$d of %2$d</string>
+    <string name="home_gallery_loading">Loading photo</string>
+    <string name="home_gallery_counter">%1$d / %2$d</string>
     <string name="home_tickets_heading">Your tickets</string>
     <string name="home_ticket_current">Studying now</string>
     <string name="home_study_heading">Today\'s study</string>

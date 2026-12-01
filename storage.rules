@@ -1,0 +1,16 @@
+rules_version = '2';
+
+// NauticleBC: the home-screen gallery photos live in gallery/ and anyone running the app can read them.
+// Nobody can write from the app. You upload from the Firebase console, which is not blocked by these rules.
+// Paste this into Firebase console > Storage > Rules and press Publish.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /gallery/{file} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
