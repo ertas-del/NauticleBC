@@ -518,6 +518,17 @@
     <string name="module_med_survival">Lifesaving Appliances and Survival</string>
     <string name="module_med_rescue">Distress Signals and Rescue</string>
     <!-- Optional account -->
+    <string name="search_action">Search</string>
+    <string name="search_title">Search lessons</string>
+    <string name="search_hint">Words to find, e.g. tow light or loll</string>
+    <string name="search_this_ticket">This ticket</string>
+    <string name="search_all_tickets">All tickets</string>
+    <string name="search_prompt">Type a word or two. Every lesson is searched, with no signal needed.</string>
+    <string name="search_none">No lesson has all of those words. Try fewer or shorter words.</string>
+    <plurals name="search_count">
+        <item quantity="one">%1$d lesson found</item>
+        <item quantity="other">%1$d lessons found</item>
+    </plurals>
     <string name="account_action">Account</string>
     <string name="account_title">Your account</string>
     <string name="account_not_set_up_title">Accounts are not switched on yet</string>
