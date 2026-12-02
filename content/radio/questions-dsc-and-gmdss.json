@@ -119,7 +119,7 @@
         "Channel 21B (161.650 MHz)"
       ],
       "correct_index": 0,
-      "explanation": "DSC alert traffic is on Channel 70.",
+      "explanation": "DSC uses Channel 70, 156.525 MHz. It carries digital alerts and calls only, never voice.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -245,7 +245,7 @@
         "Navigational and weather warnings and urgent safety messages"
       ],
       "correct_index": 3,
-      "explanation": "That is the NSR 2020 s. 200 definition.",
+      "explanation": "NSR 2020 s. 200 defines maritime safety information as navigational and weather warnings and other urgent safety messages.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"

@@ -44,7 +44,7 @@
         "1.0 m"
       ],
       "correct_index": 2,
-      "explanation": "3.0 + 2.0 = 5.0.",
+      "explanation": "Depth now = charted depth + height of tide = 3.0 + 2.0 = 5.0 m.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -69,7 +69,7 @@
         "Tide minus depth"
       ],
       "correct_index": 2,
-      "explanation": "Always keep a margin.",
+      "explanation": "Under-keel clearance = depth − draught. Always keep a safety margin on top.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -94,7 +94,7 @@
         "1.2 m"
       ],
       "correct_index": 1,
-      "explanation": "5.0 − 1.2 = 3.8.",
+      "explanation": "Clearance = depth − draught = 5.0 − 1.2 = 3.8 m.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -144,7 +144,7 @@
         "1.05 m"
       ],
       "correct_index": 2,
-      "explanation": "Range 4.2 m × 3/12 = 1.05, plus 0.5.",
+      "explanation": "12:00 is two hours after low water: 1 + 2 = 3 twelfths of the 4.2 m range is 1.05 m. Add the 0.5 m low water: 1.55 m.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -169,7 +169,7 @@
         "3.15 m"
       ],
       "correct_index": 0,
-      "explanation": "4.2 × 9/12 = 3.15, plus 0.5.",
+      "explanation": "14:00 is four hours after low water: 1 + 2 + 3 + 3 = 9 twelfths of 4.2 m is 3.15 m. Add 0.5 m: 3.65 m.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -194,7 +194,7 @@
         "3.2 m"
       ],
       "correct_index": 0,
-      "explanation": "2.0 − 1.2 = 0.8.",
+      "explanation": "Water over a drying rock = height of tide − drying height = 2.0 − 1.2 = 0.8 m.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -219,7 +219,7 @@
         "Higher than the tide by its height"
       ],
       "correct_index": 1,
-      "explanation": "Water over the rock is zero.",
+      "explanation": "Tide minus drying height is zero, so the water is just at the top of the rock: awash.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -244,7 +244,7 @@
         "Any time"
       ],
       "correct_index": 1,
-      "explanation": "The current is weakest then.",
+      "explanation": "Tidal currents are weakest around slack water, so that is the safest time to go through a narrow pass.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"

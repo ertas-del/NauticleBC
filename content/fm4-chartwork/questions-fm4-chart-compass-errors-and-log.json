@@ -81,9 +81,9 @@
       "stem": "Going from True to Compass, East is:",
       "options": [
         "Ignored",
-        "Doubled",
+        "Added",
         "Subtracted",
-        "Added twice"
+        "Applied only to deviation"
       ],
       "correct_index": 2,
       "explanation": "Going down from True to Compass, subtract east and add west.",
@@ -103,7 +103,7 @@
       "difficulty": "medium",
       "stem": "Going from Compass to True, East is:",
       "options": [
-        "Squared",
+        "Applied only to variation",
         "Ignored",
         "Added",
         "Subtracted"
@@ -152,7 +152,7 @@
         "Avoid inspections by Transport Canada",
         "Record progress and events accurately",
         "Replace the chart when plotting",
-        "Pass the time on long watches"
+        "Keep a record of the crew's hours only"
       ],
       "correct_index": 1,
       "explanation": "The log is the record of where she went and what happened. It helps the next watch and is evidence if something goes wrong.",
@@ -195,9 +195,9 @@
       "difficulty": "medium",
       "stem": "A gyro compass error is found by comparing it with:",
       "options": [
-        "The barometer",
-        "The tide table",
-        "The fuel gauge",
+        "The radar range of a mark",
+        "The GPS speed over ground",
+        "The depth sounder",
         "A true bearing"
       ],
       "correct_index": 3,

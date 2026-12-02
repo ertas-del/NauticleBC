@@ -38,7 +38,7 @@
         "One nautical mile"
       ],
       "correct_index": 3,
-      "explanation": "About 1852 metres.",
+      "explanation": "One minute of latitude is one nautical mile, about 1852 m. That is why you measure distance on the side scale.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Mean sea level"
       ],
       "correct_index": 1,
-      "explanation": "Add the tide height to find real depth.",
+      "explanation": "Charted depths are below chart datum, a low water level. Add the height of tide to get the depth now.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Side scale"
       ],
       "correct_index": 3,
-      "explanation": "Longitude uses the top or bottom.",
+      "explanation": "Latitude is read on the side scales of the chart. Longitude is read on the top and bottom.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "5 hours"
       ],
       "correct_index": 1,
-      "explanation": "Time = distance ÷ speed.",
+      "explanation": "Time = distance ÷ speed = 15 ÷ 5 = 3 hours.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Give the tide times and heights for each port"
       ],
       "correct_index": 0,
-      "explanation": "It is a reference booklet.",
+      "explanation": "Chart No. 1 is the booklet that explains the symbols and abbreviations used on charts.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Be checked once a year"
       ],
       "correct_index": 2,
-      "explanation": "They contain warnings about hazards.",
+      "explanation": "Notes and cautions on a chart warn of hazards and limits that the symbols alone do not show. Read them before you use the chart.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "A deep trench below chart datum"
       ],
       "correct_index": 0,
-      "explanation": "Watch for them near shore.",
+      "explanation": "A drying height marks something, such as a rock, that uncovers at low tide. Watch for them near shore.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "Is fine for coastal trips only"
       ],
       "correct_index": 1,
-      "explanation": "Use the latest edition and corrections.",
+      "explanation": "An old chart may be missing new hazards and changed aids. Use the latest edition with corrections applied.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -214,7 +214,7 @@
         "Give your course to steer"
       ],
       "correct_index": 0,
-      "explanation": "This is a position fix.",
+      "explanation": "Each bearing is a line you are somewhere on. Where two cross is your position: a fix.",
       "source_ids": [
         "tp14692",
         "tc-svop"

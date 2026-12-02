@@ -16,7 +16,7 @@
         "A set of tide and current tables"
       ],
       "correct_index": 2,
-      "explanation": "Regulations under it give the details.",
+      "explanation": "The Canada Shipping Act, 2001 is the main federal law for shipping and boating. Regulations under it give the details.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Collision Regulations only"
       ],
       "correct_index": 0,
-      "explanation": "They apply to fishing vessels.",
+      "explanation": "The Fishing Vessel Safety Regulations set the safety rules for fishing vessels.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Collision Regulations"
       ],
       "correct_index": 2,
-      "explanation": "They cover training and certification.",
+      "explanation": "The Marine Personnel Regulations set certificates, training and crewing.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Hold the boat at anchor"
       ],
       "correct_index": 0,
-      "explanation": "A basic safety item.",
+      "explanation": "A bailer or hand pump removes water from the boat. It is a required basic safety item on small vessels.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Follow them at the same speed"
       ],
       "correct_index": 1,
-      "explanation": "Check current distances.",
+      "explanation": "Keep at least the legal minimum distance from whales. The distances change, so check the current rules.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Their own rules such as speed limits and closures"
       ],
       "correct_index": 3,
-      "explanation": "Check before you go.",
+      "explanation": "Parks and protected areas can have their own rules, such as speed limits and closures. Check before you go.",
       "source_ids": [
         "tp14692",
         "tc-svop"

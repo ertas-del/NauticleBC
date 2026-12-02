@@ -38,7 +38,7 @@
         "A tank for sewage between pump-outs"
       ],
       "correct_index": 0,
-      "explanation": "It is topped up from the main tanks.",
+      "explanation": "The day tank is a small tank near the engine that feeds it. It is topped up from the main tanks and lets water and dirt settle before the fuel reaches the engine.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

@@ -16,7 +16,7 @@
         "Have no effect"
       ],
       "correct_index": 2,
-      "explanation": "It raises the centre of gravity.",
+      "explanation": "Weight high up raises the centre of gravity, which makes her tender: she heels further and recovers less.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "One-third full"
       ],
       "correct_index": 2,
-      "explanation": "Part-full tanks are the problem.",
+      "explanation": "A full or empty tank has no free surface. Part-full tanks let liquid slosh to the low side and cost stability.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Increases freeboard"
       ],
       "correct_index": 2,
-      "explanation": "Water comes aboard more easily.",
+      "explanation": "An overloaded boat sits lower, with less freeboard and less reserve buoyancy, so water comes aboard more easily.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Closed and secured"
       ],
       "correct_index": 3,
-      "explanation": "Watertight integrity prevents flooding.",
+      "explanation": "Keep hatches and doors closed and secured at sea, so a wave or a heel cannot flood her.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "Is safe if it is heavy"
       ],
       "correct_index": 0,
-      "explanation": "Secure everything.",
+      "explanation": "Loose gear can slide to one side, causing a list or even a capsize. Secure everything.",
       "source_ids": [
         "tp14692",
         "tc-svop"

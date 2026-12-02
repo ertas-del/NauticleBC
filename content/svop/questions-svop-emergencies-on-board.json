@@ -16,7 +16,7 @@
         "Protecting life"
       ],
       "correct_index": 3,
-      "explanation": "Lifejackets on, count heads.",
+      "explanation": "Life comes first. Get lifejackets on and count heads before anything else.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Fill the tanks with water"
       ],
       "correct_index": 2,
-      "explanation": "Power can pull out a plug.",
+      "explanation": "Check for damage and water coming in first. Powering off can pull out whatever is plugging a hole.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Abandon ship straight away"
       ],
       "correct_index": 1,
-      "explanation": "It may be keeping you afloat.",
+      "explanation": "The other bow may be plugging the hole and keeping you afloat. Leave it until you know the damage.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Find and stop the source and start pumps"
       ],
       "correct_index": 3,
-      "explanation": "Plug, patch, pump.",
+      "explanation": "Find where the water is coming in and stop it, and get the pumps going: plug, patch, pump.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -187,12 +187,12 @@
       "stem": "Which should be done early in an emergency?",
       "options": [
         "Put lifejackets on everyone",
-        "Remove lifejackets",
-        "Hide the flares",
+        "Switch off the radio to save power",
+        "Send everyone below out of the weather",
         "Wait for the situation to worsen"
       ],
       "correct_index": 0,
-      "explanation": "Do it before you need it.",
+      "explanation": "Get lifejackets on early. It is hard to put one on once you are in the water.",
       "source_ids": [
         "tp14692",
         "tc-svop"

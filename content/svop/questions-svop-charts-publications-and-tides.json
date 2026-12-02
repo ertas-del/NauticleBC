@@ -60,7 +60,7 @@
         "Boat registrations and licence renewals"
       ],
       "correct_index": 2,
-      "explanation": "Check them before a trip.",
+      "explanation": "Notices to Mariners give chart corrections and new hazards. Check them before a trip and correct your charts.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "3.8 m"
       ],
       "correct_index": 3,
-      "explanation": "Depth minus draught.",
+      "explanation": "Under-keel clearance = depth − draught = 5.0 − 1.2 = 3.8 m.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Maximum flood"
       ],
       "correct_index": 0,
-      "explanation": "Currents are weakest around slack.",
+      "explanation": "Tidal currents are weakest around slack water, so a narrow pass is safest to run then.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Steep, dangerous seas"
       ],
       "correct_index": 3,
-      "explanation": "Avoid timing a passage like this.",
+      "explanation": "When wind blows against a strong current the waves get short, steep and can break. Time passages to avoid it.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Written descriptions of coasts, harbours and hazards"
       ],
       "correct_index": 3,
-      "explanation": "They supplement the chart.",
+      "explanation": "Sailing Directions describe coasts, harbours, hazards and local conditions in words, adding to the chart.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "A depth contour"
       ],
       "correct_index": 2,
-      "explanation": "It dries above chart datum.",
+      "explanation": "A rock that uncovers is shown with a drying height: how far it stands above chart datum.",
       "source_ids": [
         "tp14692",
         "tc-svop"

@@ -183,7 +183,7 @@
         "Until the next watch takes over"
       ],
       "correct_index": 2,
-      "explanation": "RAMN states at least three minutes.",
+      "explanation": "The RAMN says stations that hear a PAN PAN keep listening for at least three minutes, in case they can help.",
       "source_ids": [
         "rmet-ramn-general",
         "rmet-nsr-2020-xml"
@@ -292,7 +292,7 @@
         "anchor and keep a watch on Channel 16"
       ],
       "correct_index": 2,
-      "explanation": "CSA 2001 s. 131(1).",
+      "explanation": "Under the Canada Shipping Act, 2001, s. 131(1), the master goes with all speed and, if possible, tells those in distress or the sender that help is coming.",
       "source_ids": [
         "rmet-ramn-general",
         "rmet-nsr-2020-xml",
@@ -320,7 +320,7 @@
         "in the master's cabin, with the certificates"
       ],
       "correct_index": 1,
-      "explanation": "NSR 2020 s. 214(a).",
+      "explanation": "NSR 2020 s. 214(a): the distress procedures card goes at the main operating position, where the operator can read it while calling.",
       "source_ids": [
         "rmet-ramn-general",
         "rmet-nsr-2020-xml"

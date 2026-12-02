@@ -99,7 +99,7 @@
       "stem": "Ice accretion should be:",
       "options": [
         "Left until port",
-        "Painted over",
+        "Hosed off once in port",
         "Left to build up",
         "Removed early"
       ],
@@ -145,7 +145,7 @@
         "Looking in once a day",
         "Waiting for a list to show",
         "Alarms and regular checks",
-        "Checking the fuel gauge"
+        "Watching the trim from the wheelhouse"
       ],
       "correct_index": 2,
       "explanation": "Bilge alarms and regular rounds catch flooding early. By the time a list shows, a lot of water is already aboard.",

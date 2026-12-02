@@ -195,9 +195,9 @@
       "difficulty": "medium",
       "stem": "Ventilators and air pipes are fitted with:",
       "options": [
-        "Fish nets to stop debris entering",
+        "Flame screens only, with no way to close them",
         "Closing appliances to keep water out",
-        "Paint only, to stop them rusting",
+        "Open gooseneck bends and nothing else",
         "Nothing; they are always left open for air"
       ],
       "correct_index": 1,

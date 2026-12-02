@@ -16,7 +16,7 @@
         "The tide height at the time"
       ],
       "correct_index": 0,
-      "explanation": "A long fetch builds large seas.",
+      "explanation": "Fetch is the distance of open water the wind blows over. The longer the fetch, the bigger the seas.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "Unchanged"
       ],
       "correct_index": 2,
-      "explanation": "Tide rips are dangerous.",
+      "explanation": "Wind against current shortens and steepens the waves, which is how tide rips form.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Funnel the wind to much higher speeds"
       ],
       "correct_index": 3,
-      "explanation": "Expect stronger wind than open water.",
+      "explanation": "Wind squeezed through a narrow channel between mountains speeds up. Expect more wind there than in open water.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "A fog bank"
       ],
       "correct_index": 2,
-      "explanation": "Often with rain.",
+      "explanation": "A squall is a sudden, sharp rise in wind speed, often with rain, that dies away after a few minutes.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "A rising barometer"
       ],
       "correct_index": 1,
-      "explanation": "Prepare early.",
+      "explanation": "A squall line shows as a dark band of cloud and rain moving in. Get ready before it reaches you.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -120,13 +120,13 @@
       "difficulty": "easy",
       "stem": "Icing on a small boat is dangerous because it:",
       "options": [
-        "Cools the engine",
+        "Blocks the radar, but nothing more",
         "Adds top weight and reduces stability",
         "Improves freeboard",
         "Makes the boat lighter"
       ],
       "correct_index": 1,
-      "explanation": "Ice can capsize a small boat.",
+      "explanation": "Ice adds weight high up and reduces stability. Enough of it can capsize a small boat.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Shallow water"
       ],
       "correct_index": 3,
-      "explanation": "They steepen and break.",
+      "explanation": "In shallow water the waves slow down and pile up, so they steepen and break.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Open the hatches for air"
       ],
       "correct_index": 0,
-      "explanation": "Prepare the boat.",
+      "explanation": "In rough weather slow down, lighten the load, keep weight low and secure everything.",
       "source_ids": [
         "tp14692",
         "tc-svop"

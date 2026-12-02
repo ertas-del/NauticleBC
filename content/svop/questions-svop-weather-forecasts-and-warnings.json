@@ -82,7 +82,7 @@
         "Better weather"
       ],
       "correct_index": 1,
-      "explanation": "Watch the trend.",
+      "explanation": "A barometer falling fast usually means a low is coming, with strong winds and worse weather. Watch the trend.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Fog only"
       ],
       "correct_index": 1,
-      "explanation": "A low is approaching.",
+      "explanation": "A backing wind with a falling barometer usually means a low is coming in and the weather is getting worse.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Unrelated to local conditions near the coast"
       ],
       "correct_index": 0,
-      "explanation": "Update before leaving and while at sea.",
+      "explanation": "Forecasts get less reliable the further ahead they look. Get the latest before leaving and while at sea.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Only for long trips"
       ],
       "correct_index": 2,
-      "explanation": "Weather can change.",
+      "explanation": "Get the forecast before leaving and again while underway, because the weather can change.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -187,12 +187,12 @@
       "stem": "If a gale warning is out for your area and you have a small boat you should:",
       "options": [
         "Go and stay close to shore",
-        "Go faster to beat it",
+        "Leave early, before the warning period starts",
         "Fill the tanks and go",
         "Delay or cancel the trip"
       ],
       "correct_index": 3,
-      "explanation": "Don't gamble.",
+      "explanation": "Gale-force winds are 34 knots or more. In a small boat, delay or cancel. Don't gamble.",
       "source_ids": [
         "tp14692",
         "tc-svop"

@@ -142,10 +142,10 @@
       "difficulty": "medium",
       "stem": "The flow from a reciprocating pump is usually:",
       "options": [
-        "Zero",
+        "Strong at the start, then fading away",
         "Perfectly smooth",
         "Pulsating",
-        "Reversing"
+        "Steady once the pump is warm"
       ],
       "correct_index": 2,
       "explanation": "Each stroke delivers a pulse of liquid.",
@@ -192,7 +192,7 @@
         "A blocked suction strainer"
       ],
       "correct_index": 3,
-      "explanation": "Check the strainer first.",
+      "explanation": "A pump that runs but moves little water is usually starved by a blocked suction strainer. Check that first.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

@@ -60,7 +60,7 @@
         "I am in distress and need help at once"
       ],
       "correct_index": 0,
-      "explanation": "Engines going astern.",
+      "explanation": "Three short blasts: I am operating astern propulsion.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Danger or doubt about your intentions"
       ],
       "correct_index": 3,
-      "explanation": "The danger or doubt signal.",
+      "explanation": "Five or more short rapid blasts is the danger or doubt signal: I do not understand what you are doing, or doubt you are doing enough.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "To mark a race or a fishing area"
       ],
       "correct_index": 2,
-      "explanation": "Misuse is an offence.",
+      "explanation": "Distress signals are only for grave and imminent danger. Misusing them is an offence and draws rescuers from real emergencies.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -214,7 +214,7 @@
         "Blue smoke"
       ],
       "correct_index": 1,
-      "explanation": "Orange smoke is visible by day.",
+      "explanation": "Orange smoke is a daytime distress signal.",
       "source_ids": [
         "tp14692",
         "tc-svop"

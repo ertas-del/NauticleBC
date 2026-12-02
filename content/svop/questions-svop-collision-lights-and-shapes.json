@@ -16,7 +16,7 @@
         "Green"
       ],
       "correct_index": 2,
-      "explanation": "Port is red and starboard is green.",
+      "explanation": "The port sidelight is red and the starboard sidelight is green.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "Red"
       ],
       "correct_index": 1,
-      "explanation": "It shows aft.",
+      "explanation": "The sternlight is white and shows aft over 135 degrees.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "A vessel at anchor ahead"
       ],
       "correct_index": 2,
-      "explanation": "Both alter to starboard.",
+      "explanation": "Seeing both sidelights means she is pointing at you. Head-on, both alter to starboard.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Two red all-round lights in a vertical line"
       ],
       "correct_index": 3,
-      "explanation": "By day, two black balls.",
+      "explanation": "Not under command: two all-round red lights in a vertical line. By day, two black balls.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Bow"
       ],
       "correct_index": 0,
-      "explanation": "Red is the port side.",
+      "explanation": "Red is on the port side, so seeing only red means you are looking at her port side.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "Improve your own radar picture"
       ],
       "correct_index": 1,
-      "explanation": "Small boats are poor radar targets.",
+      "explanation": "Small boats show up poorly on radar. A reflector makes a stronger echo so bigger vessels can see you.",
       "source_ids": [
         "tp14692",
         "tc-svop"

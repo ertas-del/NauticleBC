@@ -16,7 +16,7 @@
         "Turn sharply and go full speed back"
       ],
       "correct_index": 1,
-      "explanation": "Keep eyes on the person.",
+      "explanation": "Shout to alert the crew, point, and throw something that floats straight away. Keep your eyes on the person.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "Get the boat hook and ladder ready"
       ],
       "correct_index": 2,
-      "explanation": "Don't lose sight.",
+      "explanation": "The pointer does nothing but watch and point, so the person is never lost from sight.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "In slow ahead"
       ],
       "correct_index": 1,
-      "explanation": "Protect them from the propeller.",
+      "explanation": "Put the engine in neutral or stop it near the person so the propeller cannot hurt them.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "Marks the position"
       ],
       "correct_index": 3,
-      "explanation": "Mark it immediately.",
+      "explanation": "The MOB button marks the position on the GPS. Press it straight away.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "As the first choice, to save time"
       ],
       "correct_index": 1,
-      "explanation": "Don't create a second casualty.",
+      "explanation": "Going into the water is the last resort, and only in a lifejacket. Otherwise you may become a second casualty.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "Walk along the gunwale to save time"
       ],
       "correct_index": 0,
-      "explanation": "Prevention is better than recovery.",
+      "explanation": "Wear a lifejacket, keep the deck clear and non-slip, and move carefully. Preventing a fall beats recovering a person.",
       "source_ids": [
         "tp14692",
         "tc-svop"

@@ -109,7 +109,7 @@
         "Reduce fuel evaporation"
       ],
       "correct_index": 2,
-      "explanation": "The mesh acts as a flame arrester.",
+      "explanation": "The fine mesh is a flame screen. It stops a flame outside the vent getting into the tank and lighting the vapour.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

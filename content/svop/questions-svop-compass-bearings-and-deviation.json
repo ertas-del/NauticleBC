@@ -16,7 +16,7 @@
         "The chart and the GPS"
       ],
       "correct_index": 0,
-      "explanation": "It is shown on the chart.",
+      "explanation": "Variation is the angle between true north and magnetic north. It is printed on the chart's compass rose.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "The chart being printed on the wrong datum"
       ],
       "correct_index": 0,
-      "explanation": "It changes with heading.",
+      "explanation": "Deviation comes from the boat's own iron, engines and electronics pulling the compass. It changes as the heading changes.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -55,7 +55,7 @@
       "stem": "When converting True to Compass, east variation is:",
       "options": [
         "Ignored",
-        "Doubled",
+        "Applied only to deviation",
         "Added",
         "Subtracted"
       ],
@@ -82,7 +82,7 @@
         "Course and direction east"
       ],
       "correct_index": 1,
-      "explanation": "From compass to true, add east.",
+      "explanation": "CADET: Compass, Add East, to get True. Going from compass to true, add easterly errors and subtract westerly ones.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "105°"
       ],
       "correct_index": 2,
-      "explanation": "090 − 17 = 073, then + 2 = 075.",
+      "explanation": "True to magnetic: subtract east, 090 − 17 = 073. Magnetic to compass: add west, 073 + 2 = 075.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Fuel use at each speed"
       ],
       "correct_index": 2,
-      "explanation": "Check it regularly.",
+      "explanation": "The deviation card lists the compass error for each heading. Check it regularly.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Cause errors in the compass"
       ],
       "correct_index": 3,
-      "explanation": "Keep magnetic items away.",
+      "explanation": "Phones and speakers have magnets and steel that pull the compass off. Keep them away from it.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "A type of lateral buoy with a flashing light"
       ],
       "correct_index": 1,
-      "explanation": "Use it to check the compass.",
+      "explanation": "When two charted marks line up, you are on a known line and bearing. Comparing that with the compass shows its error.",
       "source_ids": [
         "tp14692",
         "tc-svop"

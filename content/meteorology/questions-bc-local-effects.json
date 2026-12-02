@@ -114,7 +114,7 @@
         "1 to 3 knots, lighter than the rest of the strait"
       ],
       "correct_index": 0,
-      "explanation": "UBC gives those figures.",
+      "explanation": "The UBC course notes give 16 to 20 knots for the Qualicum outflow, against 2 to 8 knots elsewhere in the strait.",
       "source_ids": [
         "rmet-ubc-10b-inflows-outflows",
         "rmet-ubc-10e-upwelling-fog"

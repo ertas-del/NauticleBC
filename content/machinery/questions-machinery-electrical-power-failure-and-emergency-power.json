@@ -13,10 +13,10 @@
         "Tell the bridge",
         "Reset every breaker",
         "Switch off all lights",
-        "Go to lunch"
+        "Start the main engine at once"
       ],
       "correct_index": 0,
-      "explanation": "Then check emergency power.",
+      "explanation": "Tell the bridge first. They may need to anchor or steer by hand. Then check that emergency power has come on.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -38,7 +38,7 @@
         "Deck floodlights and the winch motors"
       ],
       "correct_index": 1,
-      "explanation": "Essential and emergency loads.",
+      "explanation": "Emergency power runs the loads that keep people safe: emergency lighting, navigation lights, communications and steering.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -60,7 +60,7 @@
         "Only after finding the cause"
       ],
       "correct_index": 3,
-      "explanation": "A repeat trip signals a fault.",
+      "explanation": "A breaker trips for a reason. Find the fault first. Resetting into a fault can start a fire or trip the generator.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -82,7 +82,7 @@
         "Battery chargers for spares"
       ],
       "correct_index": 1,
-      "explanation": "Then non-essential loads.",
+      "explanation": "Bring back what keeps her steering and the engine alive first: steering, lube oil and cooling. Non-essential loads come last.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -104,7 +104,7 @@
         "Fitting a larger breaker"
       ],
       "correct_index": 2,
-      "explanation": "Load management prevents blackouts.",
+      "explanation": "Keep an eye on the load and share it between generators, and start big motors one at a time. An overloaded generator trips and blacks out the ship.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -126,7 +126,7 @@
         "Only cooling water in the system"
       ],
       "correct_index": 1,
-      "explanation": "Keep both ready.",
+      "explanation": "With no power aboard, the engine can only be started from charged batteries or stored starting air. Keep them ready.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -148,7 +148,7 @@
         "Increase speed to keep way on"
       ],
       "correct_index": 0,
-      "explanation": "Reduce speed.",
+      "explanation": "Change over to emergency steering straight away and slow down so there is time to sort out the fault.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -170,7 +170,7 @@
         "Tested regularly on load"
       ],
       "correct_index": 3,
-      "explanation": "It must work when needed.",
+      "explanation": "Test the emergency generator regularly and under load. Running it off load does not prove it can carry the emergency loads.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -192,7 +192,7 @@
         "Leave the bridge to help below"
       ],
       "correct_index": 0,
-      "explanation": "Keep communication open.",
+      "explanation": "Without the engine near danger, anchor if you can and call for help early. Keep the radio on.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

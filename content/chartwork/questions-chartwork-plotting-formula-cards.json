@@ -69,7 +69,7 @@
         "1 cable length"
       ],
       "correct_index": 1,
-      "explanation": "About 1852 m.",
+      "explanation": "One minute of latitude is one nautical mile, about 1852 m. Measure distance on the latitude scale.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -94,7 +94,7 @@
         "2 hours 30 minutes"
       ],
       "correct_index": 3,
-      "explanation": "18 ÷ 7.2 = 2.5 hours.",
+      "explanation": "Time = distance ÷ speed = 18 ÷ 7.2 = 2.5 hours, which is 2 hours 30 minutes.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -119,7 +119,7 @@
         "3.6 NM"
       ],
       "correct_index": 2,
-      "explanation": "6 × 2.5 = 15.",
+      "explanation": "Distance = speed × time = 6 × 2.5 = 15 miles.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -144,7 +144,7 @@
         "6 knots"
       ],
       "correct_index": 1,
-      "explanation": "12 ÷ 1.5 = 8.",
+      "explanation": "90 minutes is 1.5 hours. Speed = 12 ÷ 1.5 = 8 knots.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -169,7 +169,7 @@
         "10 minutes"
       ],
       "correct_index": 2,
-      "explanation": "60 ÷ 10 = 6.",
+      "explanation": "10 knots is 10 miles in 60 minutes, so one mile every 60 ÷ 10 = 6 minutes.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -194,7 +194,7 @@
         "11:15"
       ],
       "correct_index": 0,
-      "explanation": "08:15 + 2:30 = 10:45.",
+      "explanation": "08:15 plus 2 hours is 10:15, plus 30 minutes is 10:45.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -219,7 +219,7 @@
         "The tide table only"
       ],
       "correct_index": 2,
-      "explanation": "Plot it from the last known position.",
+      "explanation": "Dead reckoning starts from the last fix and runs the course steered at the speed for the time elapsed.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"

@@ -38,7 +38,7 @@
         "Unlimited and near coastal"
       ],
       "correct_index": 0,
-      "explanation": "Check the certificate's validity.",
+      "explanation": "The Fishing Master Fourth-Class certificate covers near coastal and sheltered waters voyages. Check the limits on the certificate itself.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -126,7 +126,7 @@
         "Before the written exams, to qualify"
       ],
       "correct_index": 0,
-      "explanation": "The regulations place it last.",
+      "explanation": "The oral exam comes last, once the sea service, training and written exams are done.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

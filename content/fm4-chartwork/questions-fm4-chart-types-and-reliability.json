@@ -12,7 +12,7 @@
       "stem": "On a Mercator chart a rhumb line is:",
       "options": [
         "A curve",
-        "Always north",
+        "Parallel to the equator only",
         "A great circle arc",
         "A straight line"
       ],
@@ -58,7 +58,7 @@
       "stem": "Compared with the equator, the scale on a Mercator chart at higher latitude is:",
       "options": [
         "Smaller",
-        "Zero",
+        "The same as a polyconic chart",
         "Larger",
         "Identical"
       ],

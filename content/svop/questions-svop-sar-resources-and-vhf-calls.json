@@ -12,11 +12,11 @@
       "options": [
         "Weather broadcasts only",
         "Routine chat between boats in the fleet",
-        "Fishing reports and gossip",
+        "Working talk between fishing boats",
         "Distress, safety and calling"
       ],
       "correct_index": 3,
-      "explanation": "Keep a watch on it.",
+      "explanation": "Channel 16 is for distress, safety and calling. Keep a watch on it, and move to a working channel to talk.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "A request for a tow in calm weather"
       ],
       "correct_index": 1,
-      "explanation": "Say it three times.",
+      "explanation": "MAYDAY means grave and imminent danger and a need for immediate help. Say it three times.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "A navigational warning to all ships in the area"
       ],
       "correct_index": 0,
-      "explanation": "Say it three times.",
+      "explanation": "PAN-PAN is an urgent message about a vessel or person that is not distress. Say it three times.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Routine traffic between vessels"
       ],
       "correct_index": 1,
-      "explanation": "It is the safety prefix.",
+      "explanation": "SÉCURITÉ comes before safety messages such as navigation and weather warnings.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "The weather where you are and your fuel remaining"
       ],
       "correct_index": 2,
-      "explanation": "Be clear and give a position.",
+      "explanation": "Give the vessel name, the position, what is wrong and how many people are aboard. The position matters most.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Voice calls to marinas"
       ],
       "correct_index": 1,
-      "explanation": "A DSC distress alert goes out on 70.",
+      "explanation": "Channel 70 is for digital selective calling only. A DSC distress alert goes out on it. No voice on 70.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Switch off the radio"
       ],
       "correct_index": 2,
-      "explanation": "Write down the details.",
+      "explanation": "If nobody answers a Mayday, acknowledge it if you can, write down the details, and help or relay it.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "The Pacific search and rescue coordination centre"
       ],
       "correct_index": 3,
-      "explanation": "It tasks SAR assets.",
+      "explanation": "JRCC Victoria coordinates search and rescue on the Pacific coast and sends out the aircraft and vessels.",
       "source_ids": [
         "tp14692",
         "tc-svop"

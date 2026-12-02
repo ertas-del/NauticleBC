@@ -76,10 +76,10 @@
       "difficulty": "medium",
       "stem": "A high wheelhouse affects handling because it:",
       "options": [
-        "Slows the current",
+        "Adds weight forward",
         "Lowers G",
         "Catches the wind",
-        "Cools the engine"
+        "Lifts the propeller out of the water"
       ],
       "correct_index": 2,
       "explanation": "A tall wheelhouse is a big area for the wind to push on. That windage pushes her sideways, especially at slow speed.",

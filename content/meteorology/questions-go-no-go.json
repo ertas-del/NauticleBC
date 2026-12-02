@@ -114,7 +114,7 @@
         "only call the owner by phone"
       ],
       "correct_index": 0,
-      "explanation": "Section 112.",
+      "explanation": "Canada Shipping Act, 2001, s. 112: a master who meets dangerous weather such as force 10 with no warning out must warn nearby vessels and the authorities ashore.",
       "source_ids": [
         "rmet-svr-xml",
         "rmet-csa-2001-xml"
@@ -238,7 +238,7 @@
         "Gale 34 to 47 knots; storm 48 to 63 knots"
       ],
       "correct_index": 3,
-      "explanation": "ECCC categories.",
+      "explanation": "Environment and Climate Change Canada: gale is 34 to 47 knots, storm 48 to 63.",
       "source_ids": [
         "rmet-svr-xml",
         "rmet-csa-2001-xml",

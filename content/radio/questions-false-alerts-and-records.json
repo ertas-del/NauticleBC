@@ -94,7 +94,7 @@
         "Until the next radio inspection"
       ],
       "correct_index": 1,
-      "explanation": "NSR 2020 s. 247(3).",
+      "explanation": "NSR 2020 s. 247(3): keep the radio record for at least 12 months after its last entry.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -119,7 +119,7 @@
         "in a safe ashore"
       ],
       "correct_index": 0,
-      "explanation": "Section 247(3).",
+      "explanation": "Section 247(3): a paper record is kept in its original form, not copied out again.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -144,7 +144,7 @@
         "The radio operator making the entry"
       ],
       "correct_index": 3,
-      "explanation": "Section 247(2).",
+      "explanation": "Section 247(2): the operator who makes an entry initials it.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -169,7 +169,7 @@
         "Only the MMSI and the channel used"
       ],
       "correct_index": 2,
-      "explanation": "Section 247(1)(h).",
+      "explanation": "Section 247(1)(h): record when the inadvertent alert went out, and when and how it was cancelled.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -219,7 +219,7 @@
         "Tested only before each voyage"
       ],
       "correct_index": 0,
-      "explanation": "Section 237(1).",
+      "explanation": "Section 237(1): at sea the VHF is assessed every day and tested every week by making a call.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -269,7 +269,7 @@
         "Power may not be adjusted by the operator"
       ],
       "correct_index": 2,
-      "explanation": "Section 245.",
+      "explanation": "Section 245: except in distress, use no more transmitter power than you need, to avoid blocking other stations.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"
@@ -294,7 +294,7 @@
         "Only after a fault has been reported"
       ],
       "correct_index": 1,
-      "explanation": "Section 236.",
+      "explanation": "Section 236: confirm the radio equipment works properly before the voyage starts.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-ramn-general"

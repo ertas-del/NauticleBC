@@ -37,7 +37,7 @@
         "Cuts off air to a space by closing a vent",
         "Opens the hatch to let smoke out",
         "Pumps sea water onto a fire automatically",
-        "Cools the engine when it overheats"
+        "Sprays water into the vent trunk"
       ],
       "correct_index": 0,
       "explanation": "A fire damper closes a vent so no fresh air reaches the fire. Without air it dies down.",
@@ -149,9 +149,9 @@
       "difficulty": "easy",
       "stem": "Which is a type of Transport Canada inspection?",
       "options": [
-        "Fuel price inspection",
-        "Weekly tide inspection",
-        "Lunar inspection",
+        "Fuel quality inspection",
+        "Catch inspection",
+        "Crew wage inspection",
         "Random inspection"
       ],
       "correct_index": 3,

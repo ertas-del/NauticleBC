@@ -16,7 +16,7 @@
         "Leaving small leaks until port"
       ],
       "correct_index": 0,
-      "explanation": "A tidy vessel is safer.",
+      "explanation": "Stow gear and clean up spills. A tidy deck has fewer things to trip over or slip on.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "Hold your breath while inside"
       ],
       "correct_index": 2,
-      "explanation": "Bad air can kill within minutes.",
+      "explanation": "A closed space can be short of oxygen or full of gas. Ventilate it, test the air, and keep someone standing by outside.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "A radio only"
       ],
       "correct_index": 0,
-      "explanation": "Rescuers often become victims.",
+      "explanation": "Many rescuers die going in after a collapsed person. Do not go in without breathing apparatus and backup.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -76,13 +76,13 @@
       "difficulty": "easy",
       "stem": "When working aloft you should wear:",
       "options": [
-        "Nothing special",
-        "A heavy coat only",
+        "Gloves only",
+        "A hard hat only",
         "Soft deck shoes",
         "A harness and a lifejacket"
       ],
       "correct_index": 3,
-      "explanation": "Falls from height can be fatal.",
+      "explanation": "Wear a harness to stop a fall and a lifejacket in case you go into the water.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "Filling until it overflows"
       ],
       "correct_index": 2,
-      "explanation": "Fuel vapour is explosive.",
+      "explanation": "Engines and flames off, no smoking and no overfilling. Fuel vapour is explosive.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Start the engine immediately"
       ],
       "correct_index": 1,
-      "explanation": "Vapour in the bilge must be cleared.",
+      "explanation": "After refuelling, run the blower and sniff for fuel before starting. Vapour in the bilge must be cleared first.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "In the boat"
       ],
       "correct_index": 2,
-      "explanation": "A spill is safer outside the boat.",
+      "explanation": "Fill portable tanks on the dock. Any spill then ends up outside the boat, not in it.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Raise"
       ],
       "correct_index": 1,
-      "explanation": "A crane or winch signal.",
+      "explanation": "Arm out, palm down, moving side to side is the crane and winch signal for stop.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "Pull it tighter"
       ],
       "correct_index": 2,
-      "explanation": "A rope can snap back.",
+      "explanation": "Stay out of the line of a rope under strain and out of its bight. If it parts it snaps back.",
       "source_ids": [
         "tp14692",
         "tc-svop"

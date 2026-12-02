@@ -16,7 +16,7 @@
         "The larger one stands on"
       ],
       "correct_index": 0,
-      "explanation": "They pass port to port.",
+      "explanation": "Meeting head-on, both power-driven vessels alter to starboard and pass port to port.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "Keep her course and speed"
       ],
       "correct_index": 3,
-      "explanation": "The give-way vessel must act.",
+      "explanation": "The stand-on vessel keeps her course and speed so the give-way vessel can predict her, but must act if the give-way vessel does not.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "The master alone, from the helm"
       ],
       "correct_index": 2,
-      "explanation": "A lookout is required at all times.",
+      "explanation": "A lookout is kept at all times by sight, hearing and every other means available, such as radar.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "The one with the wind on her starboard side"
       ],
       "correct_index": 1,
-      "explanation": "Port tack gives way to starboard tack.",
+      "explanation": "The sailing vessel with the wind on her port side keeps out of the way of the one with the wind on her starboard side.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "To the port side of the channel"
       ],
       "correct_index": 1,
-      "explanation": "Keep to the right, as on a road.",
+      "explanation": "In a narrow channel keep as near the starboard side as is safe, like keeping right on a road.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -236,7 +236,7 @@
         "A safe speed, engines ready to manoeuvre"
       ],
       "correct_index": 3,
-      "explanation": "Reduce speed and be ready to stop.",
+      "explanation": "In restricted visibility go at a safe speed for the conditions, with the engine ready to manoeuvre and stop.",
       "source_ids": [
         "tp14692",
         "tc-svop"
