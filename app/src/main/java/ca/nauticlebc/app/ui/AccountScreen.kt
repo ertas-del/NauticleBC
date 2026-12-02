@@ -9,7 +9,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -44,11 +46,12 @@ import ca.nauticlebc.app.account.Cloud
 import ca.nauticlebc.app.account.CloudSync
 import java.text.DateFormat
 import java.util.Date
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 
 /** The optional account: sign in to keep study progress and the sea time log in the cloud. */
 @Composable
-fun AccountScreen(onBack: () -> Unit) {
+fun AccountScreen(onBack: () -> Unit, onOpenPrivacy: () -> Unit) {
     val context = LocalContext.current
     NauticleScaffold(title = stringResource(R.string.account_title), onBack = onBack) { padding ->
         Column(
@@ -61,6 +64,7 @@ fun AccountScreen(onBack: () -> Unit) {
         ) {
             if (!Cloud.init(context)) {
                 InfoCard(stringResource(R.string.account_not_set_up_title), stringResource(R.string.account_not_set_up_body))
+                PrivacyLink(onOpenPrivacy)
                 return@Column
             }
             val repo = remember { AccountRepository(context.applicationContext) }
@@ -69,8 +73,15 @@ fun AccountScreen(onBack: () -> Unit) {
                 val remove = repo.addListener { user = it }
                 onDispose { remove() }
             }
+            var deleted by remember { mutableStateOf(false) }
+            // Lives as long as this screen, so a delete can finish after the signed-in part has gone.
+            val screenScope = rememberCoroutineScope()
             val signedIn = user
-            if (signedIn == null) SignedOut(repo) else SignedIn(repo, signedIn)
+            if (deleted && signedIn == null) {
+                InfoCard(stringResource(R.string.account_deleted_title), stringResource(R.string.account_deleted_body))
+            }
+            if (signedIn == null) SignedOut(repo) else SignedIn(repo, signedIn, screenScope, onDeleted = { deleted = true })
+            PrivacyLink(onOpenPrivacy)
         }
     }
 }
@@ -172,7 +183,7 @@ private fun SignedOut(repo: AccountRepository) {
 }
 
 @Composable
-private fun SignedIn(repo: AccountRepository, user: AccountUser) {
+private fun SignedIn(repo: AccountRepository, user: AccountUser, screenScope: CoroutineScope, onDeleted: () -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
@@ -219,6 +230,93 @@ private fun SignedIn(repo: AccountRepository, user: AccountUser) {
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.account_sign_out)) }
     Text(stringResource(R.string.account_sign_out_note), style = MaterialTheme.typography.bodyMedium)
+    HorizontalDivider()
+    DeleteAccount(repo, busy = busy, scope = screenScope, onDeleted = onDeleted)
+}
+
+@Composable
+private fun PrivacyLink(onOpenPrivacy: () -> Unit) {
+    TextButton(onClick = onOpenPrivacy, modifier = Modifier.fillMaxWidth()) {
+        Text(stringResource(R.string.account_privacy))
+    }
+}
+
+/** The delete button and its confirm dialog. Asks Google or the password again before anything is removed. */
+@Composable
+private fun DeleteAccount(repo: AccountRepository, busy: Boolean, scope: CoroutineScope, onDeleted: () -> Unit) {
+    val context = LocalContext.current
+    var open by remember { mutableStateOf(false) }
+    var working by remember { mutableStateOf(false) }
+    var password by remember { mutableStateOf("") }
+    var message by remember { mutableStateOf<String?>(null) }
+    val google = remember { repo.signsInWithGoogle() }
+    val problemText = problemMessages()
+
+    OutlinedButton(
+        onClick = { open = true; message = null; password = "" },
+        enabled = !busy,
+        colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error),
+        modifier = Modifier.fillMaxWidth(),
+    ) { Text(stringResource(R.string.account_delete)) }
+    Text(stringResource(R.string.account_delete_note), style = MaterialTheme.typography.bodyMedium)
+
+    if (!open) return
+    AlertDialog(
+        onDismissRequest = { if (!working) open = false },
+        title = { Text(stringResource(R.string.account_delete_title)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(stringResource(R.string.account_delete_body), style = MaterialTheme.typography.bodyLarge)
+                if (google) {
+                    Text(stringResource(R.string.account_delete_google), style = MaterialTheme.typography.bodyMedium)
+                } else {
+                    Text(stringResource(R.string.account_delete_password), style = MaterialTheme.typography.bodyMedium)
+                    OutlinedTextField(
+                        value = password,
+                        onValueChange = { password = it },
+                        label = { Text(stringResource(R.string.account_password)) },
+                        singleLine = true,
+                        visualTransformation = PasswordVisualTransformation(),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+                message?.let {
+                    Text(
+                        it,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(
+                onClick = {
+                    val activity = context as? Activity ?: return@TextButton
+                    working = true
+                    message = null
+                    scope.launch {
+                        try {
+                            repo.deleteAccount(activity, password.ifEmpty { null })
+                            open = false
+                            onDeleted()
+                        } catch (e: AccountException) {
+                            message = problemText(e.problem)
+                        } finally {
+                            working = false
+                        }
+                    }
+                },
+                enabled = !working && (google || password.isNotEmpty()),
+                colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error),
+            ) { Text(stringResource(if (working) R.string.account_deleting else R.string.account_delete_confirm)) }
+        },
+        dismissButton = {
+            TextButton(onClick = { open = false }, enabled = !working) { Text(stringResource(R.string.account_delete_cancel)) }
+        },
+    )
 }
 
 @Composable
