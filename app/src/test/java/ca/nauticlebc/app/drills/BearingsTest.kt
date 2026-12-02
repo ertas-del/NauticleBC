@@ -28,7 +28,8 @@ class BearingsTest {
 
     @Test
     fun wrapsThroughNorth() {
-        assertEquals(BearingVerdict.PASS_AHEAD, BearingDrills.classify(300, obs(358 to 3.0, 2 to 2.6, 6 to 2.2)))
+        // Heading 300, bearing 358 is 58 degrees on the starboard bow; a rising bearing moves aft.
+        assertEquals(BearingVerdict.PASS_ASTERN, BearingDrills.classify(300, obs(358 to 3.0, 2 to 2.6, 6 to 2.2)))
         assertEquals(4.0, BearingDrills.change(358.0, 2.0), 1e-9)
     }
 
