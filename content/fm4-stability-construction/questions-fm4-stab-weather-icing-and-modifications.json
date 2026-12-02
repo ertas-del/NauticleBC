@@ -40,7 +40,7 @@
         "Be used as extra ballast"
       ],
       "correct_index": 1,
-      "explanation": "Keep freeing ports clear.",
+      "explanation": "Water trapped behind the bulwarks is weight up high with a free surface. It must drain away through clear freeing ports.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "Adding top weight, cutting freeboard"
       ],
       "correct_index": 3,
-      "explanation": "A serious cause of capsize.",
+      "explanation": "Ice adds weight high up, raising G, and its weight pushes her down so she loses freeboard. It is a known cause of capsize.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "It is warm and calm at sea"
       ],
       "correct_index": 2,
-      "explanation": "Avoid such areas.",
+      "explanation": "Spray ice builds when the air is well below freezing and strong wind throws spray over the boat. Avoid those areas.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Lowers G by adding steel weight"
       ],
       "correct_index": 0,
-      "explanation": "Check stability before modifying.",
+      "explanation": "New steel up high raises G. Have stability checked before changing the vessel.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "Lightship weight only"
       ],
       "correct_index": 1,
-      "explanation": "A concern for stability.",
+      "explanation": "Wet stowage means water sloshing in the hold, which brings a free surface effect and costs GM.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "A larger GM"
       ],
       "correct_index": 3,
-      "explanation": "Roll period and GM are related.",
+      "explanation": "A stiff vessel rolls quickly, so a shorter roll period means a larger GM.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "The engine stops in a seaway"
       ],
       "correct_index": 0,
-      "explanation": "Rolls can build up.",
+      "explanation": "When the waves arrive at the same period as she rolls, each wave adds to the last roll and the rolls build up. Change course or speed.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

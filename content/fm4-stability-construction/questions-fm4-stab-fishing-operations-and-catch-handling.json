@@ -17,7 +17,7 @@
         "Is stored ashore between fishing trips"
       ],
       "correct_index": 1,
-      "explanation": "Passive gear is set and left.",
+      "explanation": "Active gear is towed or moved through the water, like a trawl or seine. Passive gear, like traps and gillnets, is set and left.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "It can heel her, more so with a high lead"
       ],
       "correct_index": 3,
-      "explanation": "A high lead gives a larger heeling arm.",
+      "explanation": "A snagged warp pulls her over. The higher the point it leads from, the longer the heeling lever and the more she heels.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "Increase speed to pull it free"
       ],
       "correct_index": 0,
-      "explanation": "Rehearse the release.",
+      "explanation": "If the gear hangs up you may have seconds. Know how to release the warps quickly and practise it.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Keep fish from shifting"
       ],
       "correct_index": 3,
-      "explanation": "They must be kept in place.",
+      "explanation": "Pen boards and division bulkheads stop the catch sliding to one side when she rolls. Keep them in place.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Lowers G by adding weight at deck level"
       ],
       "correct_index": 1,
-      "explanation": "It also blocks freeing ports.",
+      "explanation": "Fish on deck is weight up high, which raises G, and it can block the freeing ports and trap water on deck.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Cut rolling, but can foul or be lost"
       ],
       "correct_index": 3,
-      "explanation": "Understand their risks.",
+      "explanation": "Paravanes damp the rolling, but they can foul, break away or snatch, so the crew must know their risks.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Have no effect on stability, whatever their level"
       ],
       "correct_index": 0,
-      "explanation": "They need correct operation.",
+      "explanation": "Anti-rolling tanks work by letting water move. Run at the wrong level they become a slack tank with a large free surface.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Raise G"
       ],
       "correct_index": 3,
-      "explanation": "Remaining weight is higher.",
+      "explanation": "Fuel in low tanks is weight low down. As it is burned, what is left aboard sits higher on average, so G rises.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

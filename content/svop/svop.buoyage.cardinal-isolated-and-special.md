@@ -66,7 +66,7 @@ A ==bifurcation== mark is where a channel splits into two. It has ==horizontal b
 
 ## Diver's flag and scuba buoys
 
-A boat with divers in the water displays flag ==Alpha== (blue and white swallowtail). A float or buoy marking divers displays a ==red flag with a white diagonal stripe==. Always keep well clear, slow down and watch for bubbles and divers. Keep your propeller and wake away from them.
+A boat with divers in the water displays flag ==Alfa== (white and blue swallow-tail). A float or buoy marking divers displays a ==red flag with a white diagonal stripe==. Always keep well clear, slow down and watch for bubbles and divers. Keep your propeller and wake away from them.
 
 ## A BC example
 

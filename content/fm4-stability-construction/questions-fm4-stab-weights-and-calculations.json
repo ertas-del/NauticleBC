@@ -17,7 +17,7 @@
         "3.56 m"
       ],
       "correct_index": 3,
-      "explanation": "Moments 302.5 ÷ 85.",
+      "explanation": "Moments: 80 × 3.50 = 280, plus 5 × 4.50 = 22.5, total 302.5. Divide by the new displacement, 85 t: 3.56 m.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "Lowers G toward the keel"
       ],
       "correct_index": 1,
-      "explanation": "Weights high make a vessel tender.",
+      "explanation": "Weight added above G pulls G up, so GM gets smaller and she becomes more tender.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "0.80 m"
       ],
       "correct_index": 0,
-      "explanation": "GG1 = 4 × 2 ÷ 80.",
+      "explanation": "GG1 = weight × distance ÷ displacement = 4 × 2 ÷ 80 = 0.10 m.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "0.30"
       ],
       "correct_index": 0,
-      "explanation": "GG1 0.075 ÷ GM 0.50.",
+      "explanation": "G moves sideways by 2 × 3 ÷ 80 = 0.075 m. tan θ = 0.075 ÷ 0.50 = 0.15.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "The shift of M"
       ],
       "correct_index": 2,
-      "explanation": "G moves to G1.",
+      "explanation": "GG1 is how far G moves, from G to its new place G1, when weight is added, removed or shifted.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "The keel below the boom"
       ],
       "correct_index": 0,
-      "explanation": "G rises.",
+      "explanation": "As soon as the load is off the deck its weight acts at the boom head it hangs from, which raises G.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Raises G less"
       ],
       "correct_index": 1,
-      "explanation": "The distance moved is larger.",
+      "explanation": "The load acts at the block it hangs from. A higher block moves the weight further up, so G rises more.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "She is empty at sea with no catch"
       ],
       "correct_index": 2,
-      "explanation": "Low weights are gone.",
+      "explanation": "Late in a trip the low weight of fuel and stores is gone, so G has risen and GM is smaller.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

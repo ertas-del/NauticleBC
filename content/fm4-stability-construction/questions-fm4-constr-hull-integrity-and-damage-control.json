@@ -17,7 +17,7 @@
         "Let water in to add ballast"
       ],
       "correct_index": 1,
-      "explanation": "They must be kept clear.",
+      "explanation": "Freeing ports are openings in the bulwarks that let water that comes aboard run off the deck.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "Covered with fish boxes when fishing"
       ],
       "correct_index": 0,
-      "explanation": "Outward-opening flaps only.",
+      "explanation": "Blocked or locked freeing ports trap water on deck, which sits high and costs stability. Any flaps may only open outward.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Early warning of flooding"
       ],
       "correct_index": 3,
-      "explanation": "Test regularly.",
+      "explanation": "A bilge alarm tells you water is coming in before it shows any other way. Test it regularly.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Opening more valves to balance it"
       ],
       "correct_index": 1,
-      "explanation": "Stop the inflow.",
+      "explanation": "Stop the water coming in first: shut the seacock, or plug the fitting if the seacock is gone.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "Seacock shut, then replaced or clamped"
       ],
       "correct_index": 3,
-      "explanation": "Then restore.",
+      "explanation": "Shut the seacock so a burst cannot flood her, then replace the hose or clamp it, then open up again.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Left until haul-out"
       ],
       "correct_index": 2,
-      "explanation": "A slight drip may be normal on packing.",
+      "explanation": "Tighten the gland nuts or repack it. A packed gland is meant to drip slightly when running, so a few drops is normal.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Speeding up to keep the bow high"
       ],
       "correct_index": 2,
-      "explanation": "Call for help early.",
+      "explanation": "A collision mat over the hole slows the water, slowing down reduces the pressure on it, and the pumps take the rest. Call for help early.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Nothing; they are always left open for air"
       ],
       "correct_index": 1,
-      "explanation": "They are possible downflooding points.",
+      "explanation": "Water can pour in through vents and air pipes when she heels or ships green water, so they have closing appliances.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

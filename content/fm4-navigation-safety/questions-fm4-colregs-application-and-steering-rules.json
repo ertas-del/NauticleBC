@@ -17,7 +17,7 @@
         "The master personally, by sight and hearing"
       ],
       "correct_index": 1,
-      "explanation": "A look-out is required at all times.",
+      "explanation": "Rule 5 asks for a look-out at all times by sight, by hearing and by every other means available, such as radar.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "The bearing changes rapidly and the range between you keeps opening"
       ],
       "correct_index": 0,
-      "explanation": "If in doubt, assume it exists.",
+      "explanation": "If the compass bearing of a closing vessel stays steady, you are on a collision course. If you are in any doubt, assume the risk is there.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "Positive, in ample time, and large enough to be readily apparent"
       ],
       "correct_index": 3,
-      "explanation": "Rule 8.",
+      "explanation": "Rule 8: act early and make it big enough that the other vessel sees it, by eye or on radar. A string of small changes is hard to read.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Alter course to starboard"
       ],
       "correct_index": 3,
-      "explanation": "They pass port to port.",
+      "explanation": "Rule 14: each alters to starboard so they pass port to port.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "On her starboard side"
       ],
       "correct_index": 3,
-      "explanation": "Rule 15.",
+      "explanation": "Rule 15: the vessel that has the other on her own starboard side keeps out of the way.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "The give-way vessel until finally past"
       ],
       "correct_index": 3,
-      "explanation": "Rule 13.",
+      "explanation": "Rule 13: the overtaking vessel keeps clear until she is finally past and clear. Size makes no difference.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Vessels over 100 m or constrained by draught"
       ],
       "correct_index": 0,
-      "explanation": "Rule 9.",
+      "explanation": "Rule 9: vessels under 20 m and sailing vessels must not impede one that can only navigate inside the channel, and fishing vessels must not impede any vessel using it.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Along the separation zone until a gap opens in traffic, then straight over"
       ],
       "correct_index": 1,
-      "explanation": "Rule 10.",
+      "explanation": "Rule 10: cross a traffic lane as close to a right angle as you can, so you spend the least time in it and your heading shows what you are doing.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Pilot vessel on station"
       ],
       "correct_index": 0,
-      "explanation": "Rule 18.",
+      "explanation": "Rule 18: a power-driven vessel underway keeps out of the way of a vessel engaged in fishing, among others such as sailing vessels and vessels not under command.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

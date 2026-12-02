@@ -17,7 +17,7 @@
         "Risen"
       ],
       "correct_index": 3,
-      "explanation": "It reduces GM.",
+      "explanation": "Liquid running to the low side acts as if G had risen. That is called virtual rise of G, and GM goes down by the same amount.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "Sixteen"
       ],
       "correct_index": 1,
-      "explanation": "Breadth is cubed.",
+      "explanation": "The free surface moment goes with the breadth cubed. Twice the breadth is 2 × 2 × 2 = 8 times the effect.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "One half of the original"
       ],
       "correct_index": 0,
-      "explanation": "Breadth halves and is cubed.",
+      "explanation": "Each half is half as wide. Half cubed is one eighth, and there are two halves, so the total is one quarter.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "9 m⁴"
       ],
       "correct_index": 3,
-      "explanation": "4 × 27 ÷ 12 = 9.",
+      "explanation": "i = length × breadth³ ÷ 12 = 4 × 27 ÷ 12 = 9 m⁴.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "One-third full"
       ],
       "correct_index": 1,
-      "explanation": "Press them up.",
+      "explanation": "A pressed-up tank or an empty one has no surface free to move, so there is no free surface effect.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Wind only"
       ],
       "correct_index": 1,
-      "explanation": "The vessel may flop to the other side.",
+      "explanation": "With negative GM she will not stay upright and leans to an angle where she finds stability. She can flop over to the other side.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Open the hatches to vent her"
       ],
       "correct_index": 0,
-      "explanation": "Start on the low side with wing tanks.",
+      "explanation": "Loll is a negative GM, so lower G. Fill low tanks carefully, starting with low tanks on the low side, one at a time to limit free surface.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Density × KG of the tank"
       ],
       "correct_index": 2,
-      "explanation": "Use consistent units.",
+      "explanation": "Loss of GM = i × density of the liquid ÷ displacement. Keep the units consistent.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

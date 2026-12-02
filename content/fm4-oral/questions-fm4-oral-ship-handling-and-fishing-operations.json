@@ -16,7 +16,7 @@
         "Without lines ready, to keep the deck clear"
       ],
       "correct_index": 1,
-      "explanation": "Slow speed gives control.",
+      "explanation": "Come in slowly, heading into whichever is stronger, wind or current. It slows you down and gives you control, and lines should be ready before you get there.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -38,7 +38,7 @@
         "Tow the skiff alongside while berthing"
       ],
       "correct_index": 2,
-      "explanation": "Use it with the engine and rudder.",
+      "explanation": "Used with the engine and rudder, a spring stops her moving ahead or astern and lets you swing the bow or stern in or out.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -60,7 +60,7 @@
         "In reverse"
       ],
       "correct_index": 0,
-      "explanation": "Fouling is dangerous.",
+      "explanation": "A line or net in the propeller can stop the engine and leave you helpless near the gear. Keep it clear.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -82,7 +82,7 @@
         "Cools the engine"
       ],
       "correct_index": 2,
-      "explanation": "Windage.",
+      "explanation": "A tall wheelhouse is a big area for the wind to push on. That windage pushes her sideways, especially at slow speed.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -104,7 +104,7 @@
         "Approaching with it"
       ],
       "correct_index": 0,
-      "explanation": "Stopping is easier.",
+      "explanation": "Heading into the current lets you hold position at low speed over the ground, so stopping alongside is easier.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -126,7 +126,7 @@
         "Plan how to leave clear of other vessels and gear"
       ],
       "correct_index": 3,
-      "explanation": "Use springs.",
+      "explanation": "Plan how you will get clear of other boats and gear, using springs and the engine, before you let go.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -148,7 +148,7 @@
         "No look-out"
       ],
       "correct_index": 1,
-      "explanation": "Allow room and watch gear.",
+      "explanation": "Go slowly near other fishing vessels and their gear. It gives you time to see lines and nets and to stop.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -170,7 +170,7 @@
         "Known for your vessel at different speeds"
       ],
       "correct_index": 3,
-      "explanation": "Practise.",
+      "explanation": "Know how much room your boat needs to turn at different speeds. Practise it, so you know before you need it.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

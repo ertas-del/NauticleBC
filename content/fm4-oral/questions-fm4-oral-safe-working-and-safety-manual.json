@@ -38,7 +38,7 @@
         "The line wears out faster with you on it"
       ],
       "correct_index": 1,
-      "explanation": "Keep clear of lines under load.",
+      "explanation": "A bight is a loop in the line. When the line comes under load the loop closes and can trap a foot or drag a person. Keep clear of lines under load.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -60,7 +60,7 @@
         "Be left off if slow"
       ],
       "correct_index": 2,
-      "explanation": "They prevent entanglement.",
+      "explanation": "Guards stop clothing, hair and hands being caught by turning shafts and drums. They stay on whenever the machine can run.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -82,7 +82,7 @@
         "Small Fishing Vessel Safety Manual"
       ],
       "correct_index": 3,
-      "explanation": "A Transport Canada guide.",
+      "explanation": "TP 10038 is Transport Canada's Small Fishing Vessel Safety Manual.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -104,7 +104,7 @@
         "Hazards and emergency drills"
       ],
       "correct_index": 3,
-      "explanation": "Do it before they start work.",
+      "explanation": "Before new crew start work, show them the hazards, the safety gear and what to do in each drill, so they know their part in an emergency.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -126,7 +126,7 @@
         "Improves performance at work"
       ],
       "correct_index": 1,
-      "explanation": "Plan rest.",
+      "explanation": "Tired people make mistakes and get hurt. Plan watches and rest so nobody works beyond safe limits.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -148,7 +148,7 @@
         "Covered to stop misuse"
       ],
       "correct_index": 2,
-      "explanation": "Test it.",
+      "explanation": "Everyone must know where the emergency stop is and how to use it, because the person who sees the danger first may be anyone on deck. Test it.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -170,7 +170,7 @@
         "Work without lights to save power"
       ],
       "correct_index": 0,
-      "explanation": "Reduce the risk.",
+      "explanation": "Someone working alone should tell another person and wear a lifejacket, so that if they go over someone knows and they stay afloat.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

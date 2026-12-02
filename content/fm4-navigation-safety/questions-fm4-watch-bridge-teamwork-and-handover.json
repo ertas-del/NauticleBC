@@ -17,7 +17,7 @@
         "Handed to the pilot when aboard"
       ],
       "correct_index": 2,
-      "explanation": "Even with the master or a pilot aboard.",
+      "explanation": "Everyone must know who has the con at every moment, even with the master or a pilot on the bridge.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "The engine hours and fuel used since the last watch"
       ],
       "correct_index": 2,
-      "explanation": "And standing orders.",
+      "explanation": "Before taking over, know where she is, her course and speed, the dangers ahead and the traffic around, and the standing orders.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "The outgoing person leaves on time"
       ],
       "correct_index": 1,
-      "explanation": "Don't hand over during an action.",
+      "explanation": "Never hand over in the middle of a manoeuvre. The person doing it finishes first, then hands over.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Shows the helm outranks the officer"
       ],
       "correct_index": 1,
-      "explanation": "Closed-loop communication.",
+      "explanation": "Repeating an order back proves it was heard and understood correctly. This is closed-loop communication.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Is responsible only for the crew"
       ],
       "correct_index": 1,
-      "explanation": "The pilot advises.",
+      "explanation": "A pilot advises, but the master stays responsible for the vessel.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "Fixed quietly by yourself"
       ],
       "correct_index": 0,
-      "explanation": "A reporting culture reduces repeats.",
+      "explanation": "Report mistakes and confusion straight away. A crew that reports openly fixes problems and keeps them from happening again.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "The autopilot display"
       ],
       "correct_index": 0,
-      "explanation": "GPS, radar, chart and depth.",
+      "explanation": "Check one source against another, such as GPS, radar, the chart and the sounder, so one wrong reading does not lead you astray.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Fit and alert, with eyes adjusted to the dark at night"
       ],
       "correct_index": 3,
-      "explanation": "Not impaired by fatigue.",
+      "explanation": "The relief must be fit, rested and alert. At night their eyes need time to adjust to the dark before they take over.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -224,7 +224,7 @@
         "Replace the look-out"
       ],
       "correct_index": 3,
-      "explanation": "The look-out is paramount.",
+      "explanation": "Radio calls and paperwork must never take the place of the look-out. It comes first.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
