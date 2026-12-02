@@ -17,6 +17,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -35,8 +36,10 @@ import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.Question
 import ca.nauticlebc.app.content.ReviewStatus
 import ca.nauticlebc.app.quiz.QuizScore
+import ca.nauticlebc.app.quiz.OptionOrder
 import ca.nauticlebc.app.quiz.QuizState
 import kotlinx.coroutines.delay
+import kotlin.random.Random
 
 /**
  * One quiz session over [questions]. Used for a lesson's quiz and for a whole-module quiz.
@@ -67,14 +70,17 @@ fun QuizScreen(
     passMarkPercent: Int? = null,
     onFinished: (QuizState) -> Unit = {},
 ) {
-    val saver = remember(questions) {
+    // A new option order for every attempt; saved so a rotated screen keeps the same order.
+    var round by rememberSaveable(stateKey) { mutableIntStateOf(Random.nextInt(1, Int.MAX_VALUE)) }
+    val shown = remember(questions, round) { OptionOrder.shuffleAll(questions, round) }
+    val saver = remember(shown) {
         Saver<QuizState, ArrayList<Int>>(
             save = { ArrayList(it.encode()) },
-            restore = { QuizState.restore(questions, it) },
+            restore = { QuizState.restore(shown, it) },
         )
     }
     var state by rememberSaveable(stateKey, stateSaver = saver) {
-        mutableStateOf(QuizState.start(questions))
+        mutableStateOf(QuizState.start(shown))
     }
 
     val finished = state.isFinished
@@ -143,7 +149,11 @@ fun QuizScreen(
                     questions = state.questions,
                     answers = state.answers,
                     showMisses = closedBook,
-                    onRetry = onRetry ?: { state = QuizState.start(questions) },
+                    onRetry = onRetry ?: {
+                        val next = Random.nextInt(1, Int.MAX_VALUE)
+                        round = next
+                        state = QuizState.start(OptionOrder.shuffleAll(questions, next))
+                    },
                     doneLabel = doneLabel,
                     onBackToLessons = onBackToLessons,
                 )
