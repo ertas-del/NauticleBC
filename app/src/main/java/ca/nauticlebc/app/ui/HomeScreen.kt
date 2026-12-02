@@ -235,7 +235,7 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            HeroBanner()
+            HomeGallery()
             Text(
                 stringResource(R.string.home_tickets_heading),
                 style = MaterialTheme.typography.titleLarge,
@@ -319,15 +319,10 @@ fun HomeScreen(
     }
 }
 
-/** The painting across the top, with the app name over a soft dark fade so the words stay readable. */
+/** First slide of the home gallery: the painting, with the welcome over a soft dark fade so the words stay readable. */
 @Composable
-private fun HeroBanner() {
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .aspectRatio(16f / 9f)
-            .clip(RoundedCornerShape(16.dp)),
-    ) {
+internal fun PaintingSlide() {
+    Box(modifier = Modifier.fillMaxSize()) {
         Image(
             painter = painterResource(R.drawable.home_art),
             contentDescription = stringResource(R.string.home_art_desc),
