@@ -141,3 +141,67 @@ object SignalDrills {
         return choices(LightRhythm.entries, answer, random) { (it.colour == LightColour.WHITE) == white }
     }
 }
+
+/** Whether the vessels can see each other (Rule 34) or are in or near restricted visibility (Rule 35). */
+enum class SoundSetting(@StringRes val label: Int) {
+    IN_SIGHT(R.string.sound_setting_in_sight),
+    RESTRICTED(R.string.sound_setting_restricted),
+}
+
+/** Short is about 1 s and prolonged 4 to 6 s (Rule 32). RAPID is a short blast in a quick series (Rule 34(d)). */
+enum class Blast(val seconds: Double, val gapAfter: Double) {
+    SHORT(1.0, 1.0),
+    RAPID(0.6, 0.5),
+    PROLONGED(4.5, 2.0),
+}
+
+/** Whistle signals from colregs.rule-34 and colregs.rule-35, and the colregs signals-sound-drill lesson. */
+enum class SoundSignal(val setting: SoundSetting, val blasts: List<Blast>, @StringRes val meaning: Int) {
+    ONE_SHORT(SoundSetting.IN_SIGHT, listOf(Blast.SHORT), R.string.sound_one_short),
+    TWO_SHORT(SoundSetting.IN_SIGHT, List(2) { Blast.SHORT }, R.string.sound_two_short),
+    THREE_SHORT(SoundSetting.IN_SIGHT, List(3) { Blast.SHORT }, R.string.sound_three_short),
+    DOUBT(SoundSetting.IN_SIGHT, List(5) { Blast.RAPID }, R.string.sound_doubt),
+    BEND(SoundSetting.IN_SIGHT, listOf(Blast.PROLONGED), R.string.sound_bend),
+    OVERTAKE_STARBOARD(SoundSetting.IN_SIGHT, listOf(Blast.PROLONGED, Blast.PROLONGED, Blast.SHORT), R.string.sound_overtake_stbd),
+    OVERTAKE_PORT(SoundSetting.IN_SIGHT, listOf(Blast.PROLONGED, Blast.PROLONGED, Blast.SHORT, Blast.SHORT), R.string.sound_overtake_port),
+    AGREE(SoundSetting.IN_SIGHT, listOf(Blast.PROLONGED, Blast.SHORT, Blast.PROLONGED, Blast.SHORT), R.string.sound_agree),
+    MAKING_WAY(SoundSetting.RESTRICTED, listOf(Blast.PROLONGED), R.string.sound_making_way),
+    STOPPED(SoundSetting.RESTRICTED, List(2) { Blast.PROLONGED }, R.string.sound_stopped),
+    RESTRICTED_GROUP(SoundSetting.RESTRICTED, listOf(Blast.PROLONGED, Blast.SHORT, Blast.SHORT), R.string.sound_restricted_group),
+    TOWED(SoundSetting.RESTRICTED, listOf(Blast.PROLONGED, Blast.SHORT, Blast.SHORT, Blast.SHORT), R.string.sound_towed),
+    ANCHOR_WARNING(SoundSetting.RESTRICTED, listOf(Blast.SHORT, Blast.PROLONGED, Blast.SHORT), R.string.sound_anchor_warning),
+    PILOT(SoundSetting.RESTRICTED, List(4) { Blast.SHORT }, R.string.sound_pilot),
+}
+
+/** A ship's whistle tone: a low note with a few overtones, faded in and out so it does not click. */
+object Whistle {
+    const val SAMPLE_RATE = 22_050
+
+    fun samples(blasts: List<Blast>, hz: Double = 196.0): ShortArray {
+        val total = blasts.sumOf { it.seconds + it.gapAfter }
+        val out = ShortArray((total * SAMPLE_RATE).toInt())
+        var at = 0
+        for (b in blasts) {
+            val n = (b.seconds * SAMPLE_RATE).toInt()
+            val fade = (0.04 * SAMPLE_RATE).toInt()
+            for (i in 0 until n) {
+                if (at + i >= out.size) break
+                val t = i.toDouble() / SAMPLE_RATE
+                val env = minOf(1.0, i.toDouble() / fade, (n - i).toDouble() / fade)
+                val w = 2 * Math.PI * hz * t
+                val v = 0.55 * Math.sin(w) + 0.25 * Math.sin(2 * w) + 0.12 * Math.sin(3 * w) + 0.05 * Math.sin(5 * w)
+                out[at + i] = (v * env * 0.8 * Short.MAX_VALUE).toInt().toShort()
+            }
+            at += n + (b.gapAfter * SAMPLE_RATE).toInt()
+        }
+        return out
+    }
+}
+
+object SoundDrills {
+    /** Wrong answers come from the same setting, so the learner has to count blasts, not guess from the setting. */
+    fun round(random: Random): Choices<SoundSignal> {
+        val answer = SoundSignal.entries.random(random)
+        return SignalDrills.choices(SoundSignal.entries, answer, random) { it.setting == answer.setting }
+    }
+}

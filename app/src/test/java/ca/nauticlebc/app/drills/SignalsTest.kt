@@ -78,4 +78,30 @@ class SignalsTest {
         assertEquals(MaydayPart.entries, b.placed)
         assertFalse(MaydayBuild().done)
     }
+
+    @Test
+    fun soundPatternsAreUniqueWithinASetting() {
+        for (setting in SoundSetting.entries) {
+            val patterns = SoundSignal.entries.filter { it.setting == setting }.map { it.blasts }
+            assertEquals(patterns.size, patterns.toSet().size)
+        }
+    }
+
+    @Test
+    fun soundRoundsStayInOneSetting() {
+        repeat(100) { n ->
+            val r = SoundDrills.round(Random(n))
+            assertEquals(4, r.options.toSet().size)
+            assertTrue(r.options.all { it.setting == r.answer.setting })
+        }
+    }
+
+    @Test
+    fun whistleLengthMatchesTheBlasts() {
+        val blasts = listOf(Blast.PROLONGED, Blast.SHORT)
+        val expected = blasts.sumOf { it.seconds + it.gapAfter } * Whistle.SAMPLE_RATE
+        assertEquals(expected.toInt(), Whistle.samples(blasts).size)
+        assertTrue(Blast.PROLONGED.seconds in 4.0..6.0)
+        assertEquals(1.0, Blast.SHORT.seconds, 1e-9)
+    }
 }

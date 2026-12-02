@@ -595,11 +595,35 @@
 
     <!-- Signals trainer: flags, lights, MAYDAY -->
     <string name="today_signals">Signals trainer</string>
-    <string name="today_signals_note">Code flags, light rhythms and the MAYDAY call</string>
+    <string name="today_signals_note">Code flags, light rhythms, whistle signals and the MAYDAY call</string>
     <string name="signals_title">Signals trainer</string>
     <string name="signals_tab_flags">Flags</string>
     <string name="signals_tab_lights">Lights</string>
     <string name="signals_tab_mayday">MAYDAY</string>
+    <string name="signals_tab_sound">Sound</string>
+    <string name="sound_heading">Listen to the whistle. What does it mean?</string>
+    <string name="sound_play">Play the signal</string>
+    <string name="sound_show_bars">Show the blasts as bars</string>
+    <string name="sound_answer">%1$s: %2$s</string>
+    <string name="sound_word_short">short</string>
+    <string name="sound_word_rapid">short and rapid</string>
+    <string name="sound_word_prolonged">prolonged</string>
+    <string name="sound_setting_in_sight">Vessels in sight of one another.</string>
+    <string name="sound_setting_restricted">In or near restricted visibility, such as fog.</string>
+    <string name="sound_one_short">I am altering my course to starboard.</string>
+    <string name="sound_two_short">I am altering my course to port.</string>
+    <string name="sound_three_short">I am operating astern propulsion.</string>
+    <string name="sound_doubt">I doubt your intentions, or that you are doing enough to avoid a collision.</string>
+    <string name="sound_bend">Nearing a bend or an area where other vessels may be hidden by an obstruction.</string>
+    <string name="sound_overtake_stbd">In a narrow channel: I intend to overtake you on your starboard side.</string>
+    <string name="sound_overtake_port">In a narrow channel: I intend to overtake you on your port side.</string>
+    <string name="sound_agree">The vessel about to be overtaken agrees.</string>
+    <string name="sound_making_way">A power-driven vessel making way through the water.</string>
+    <string name="sound_stopped">A power-driven vessel underway but stopped, making no way.</string>
+    <string name="sound_restricted_group">Not under command, restricted in ability to manoeuvre, constrained by draught, sailing, fishing, or towing or pushing.</string>
+    <string name="sound_towed">A manned vessel being towed, the last of the tow.</string>
+    <string name="sound_anchor_warning">A vessel at anchor warning an approaching vessel.</string>
+    <string name="sound_pilot">A pilot vessel on pilotage duty, giving her identity signal.</string>
     <string name="signals_next">Next</string>
     <string name="signals_not_quite">Not quite.</string>
     <string name="signals_score">%1$d right out of %2$d</string>
