@@ -209,6 +209,7 @@ fun HomeScreen(
     onOpenOral: () -> Unit,
     onOpenAlmanac: () -> Unit,
     onOpenSeaTime: () -> Unit,
+    onOpenSignals: () -> Unit,
     onOpenTicket: (String) -> Unit,
     upgrades: List<Pathway> = emptyList(),
     onOpenAccount: () -> Unit = {},
@@ -292,6 +293,12 @@ fun HomeScreen(
             }
             TodayRow(stringResource(R.string.today_mock), mockEnabled, onOpenMock)
             TodayRow(stringResource(R.string.today_chart), true, onOpenChart)
+            TodayRow(
+                title = stringResource(R.string.today_signals),
+                enabled = true,
+                onClick = onOpenSignals,
+                note = stringResource(R.string.today_signals_note),
+            )
             TodayRow(
                 title = stringResource(R.string.today_oral),
                 enabled = oralEnabled,

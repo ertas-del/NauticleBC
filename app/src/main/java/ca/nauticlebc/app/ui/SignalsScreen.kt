@@ -1,0 +1,402 @@
+package ca.nauticlebc.app.ui
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
+import ca.nauticlebc.app.R
+import ca.nauticlebc.app.drills.Choices
+import ca.nauticlebc.app.drills.LightColour
+import ca.nauticlebc.app.drills.LightRhythm
+import ca.nauticlebc.app.drills.MaydayBuild
+import ca.nauticlebc.app.drills.MaydayPart
+import ca.nauticlebc.app.drills.MaydayScenario
+import ca.nauticlebc.app.drills.SignalDrills
+import ca.nauticlebc.app.drills.SignalFlag
+import kotlinx.coroutines.delay
+import kotlin.random.Random
+
+private enum class SignalsTab(val label: Int) {
+    FLAGS(R.string.signals_tab_flags),
+    LIGHTS(R.string.signals_tab_lights),
+    MAYDAY(R.string.signals_tab_mayday),
+}
+
+/** Recognition practice: code flags, light rhythms and putting a MAYDAY together in the right order. */
+@Composable
+fun SignalsScreen(onBack: () -> Unit) {
+    var tab by rememberSaveable { mutableIntStateOf(0) }
+    NauticleScaffold(title = stringResource(R.string.signals_title), onBack = onBack) { padding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Row(
+                modifier = Modifier.horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                SignalsTab.entries.forEachIndexed { i, t ->
+                    FilterChip(selected = tab == i, onClick = { tab = i }, label = { Text(stringResource(t.label)) })
+                }
+            }
+            when (SignalsTab.entries[tab]) {
+                SignalsTab.FLAGS -> FlagDrill()
+                SignalsTab.LIGHTS -> LightDrill()
+                SignalsTab.MAYDAY -> MaydayDrill()
+            }
+            Text(stringResource(R.string.signals_notice), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+private fun ScoreLine(right: Int, asked: Int) {
+    if (asked > 0) {
+        Text(stringResource(R.string.signals_score, right, asked), style = MaterialTheme.typography.bodyMedium)
+    }
+}
+
+@Composable
+private fun Verdict(correct: Boolean, detail: String) {
+    Card(
+        colors = CardDefaults.cardColors(
+            containerColor = if (correct) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.errorContainer,
+        ),
+        modifier = Modifier.fillMaxWidth().semantics { liveRegion = LiveRegionMode.Polite },
+    ) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                stringResource(if (correct) R.string.drill_correct else R.string.signals_not_quite),
+                style = MaterialTheme.typography.titleMedium,
+            )
+            Text(detail, style = MaterialTheme.typography.bodyLarge)
+        }
+    }
+}
+
+/** A choice the learner taps. After checking, the right one is marked and a wrong pick is shown as wrong. */
+@Composable
+private fun ChoiceCard(
+    selected: Boolean,
+    revealRight: Boolean,
+    revealWrong: Boolean,
+    onClick: () -> Unit,
+    description: String,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
+    val edge = when {
+        revealRight -> MaterialTheme.colorScheme.primary
+        revealWrong -> MaterialTheme.colorScheme.error
+        selected -> MaterialTheme.colorScheme.primary
+        else -> MaterialTheme.colorScheme.outlineVariant
+    }
+    Box(
+        modifier
+            .clip(RoundedCornerShape(12.dp))
+            .border(if (selected || revealRight || revealWrong) 3.dp else 1.dp, edge, RoundedCornerShape(12.dp))
+            .background(MaterialTheme.colorScheme.surface)
+            .clickable(onClick = onClick)
+            .semantics(mergeDescendants = true) { role = Role.RadioButton; contentDescription = description }
+            .padding(12.dp),
+    ) { content() }
+}
+
+// ---------- Flags ----------
+
+@Composable
+private fun FlagDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var reverse by rememberSaveable { mutableStateOf(false) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val round: Choices<SignalFlag> = remember(seed) { SignalDrills.flagRound(Random(seed)) }
+    val checked = picked >= 0
+    val flag = round.answer
+
+    Text(
+        stringResource(if (reverse) R.string.signals_flag_pick_flag else R.string.signals_flag_pick_meaning),
+        style = MaterialTheme.typography.titleMedium,
+        modifier = Modifier.semantics { heading() },
+    )
+    if (reverse) {
+        Text(stringResource(flag.meaning), style = MaterialTheme.typography.bodyLarge)
+        round.options.chunked(2).forEach { pair ->
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
+                pair.forEach { option ->
+                    val i = round.options.indexOf(option)
+                    ChoiceCard(
+                        selected = picked == i,
+                        revealRight = checked && option == flag,
+                        revealWrong = checked && picked == i && option != flag,
+                        onClick = { if (!checked) { picked = i; asked++; if (option == flag) right++ } },
+                        description = stringResource(option.look),
+                        modifier = Modifier.weight(1f),
+                    ) { SignalFlagDrawing(option, Modifier.fillMaxWidth()) }
+                }
+            }
+        }
+    } else {
+        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            SignalFlagDrawing(flag, Modifier.fillMaxWidth(0.6f))
+        }
+        Text(stringResource(flag.look), style = MaterialTheme.typography.bodyMedium)
+        round.options.forEachIndexed { i, option ->
+            ChoiceCard(
+                selected = picked == i,
+                revealRight = checked && option == flag,
+                revealWrong = checked && picked == i && option != flag,
+                onClick = { if (!checked) { picked = i; asked++; if (option == flag) right++ } },
+                description = stringResource(option.meaning),
+                modifier = Modifier.fillMaxWidth(),
+            ) { Text(stringResource(option.meaning), style = MaterialTheme.typography.bodyLarge) }
+        }
+    }
+    if (checked) {
+        Verdict(
+            correct = round.options[picked] == flag,
+            detail = stringResource(R.string.signals_flag_answer, flag.letter.toString(), stringResource(flag.word), stringResource(flag.meaning)),
+        )
+        Button(
+            onClick = { seed = Random.nextLong(); picked = -1; reverse = Random.nextBoolean() },
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(stringResource(R.string.signals_next)) }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- Lights ----------
+
+private fun lightColour(c: LightColour): Color = when (c) {
+    LightColour.WHITE -> Color(0xFFFFF6D8)
+    LightColour.RED -> Color(0xFFFF3B30)
+    LightColour.GREEN -> Color(0xFF34E07A)
+}
+
+/** Says the rhythm in words for screen reader users, who cannot watch it: "on 0.5 s, off 4.5 s, then again". */
+@Composable
+private fun rhythmInWords(rhythm: LightRhythm): String {
+    if (rhythm.steady) return stringResource(R.string.signals_light_words_steady)
+    val on = stringResource(R.string.signals_light_on)
+    val off = stringResource(R.string.signals_light_off)
+    val parts = rhythm.steps.joinToString(", ") { s ->
+        val secs = if (s.seconds % 1.0 == 0.0) s.seconds.toInt().toString() else s.seconds.toString()
+        String.format(if (s.on) on else off, secs)
+    }
+    return stringResource(R.string.signals_light_words, parts)
+}
+
+@Composable
+private fun FlashingLight(rhythm: LightRhythm, roundKey: Long, modifier: Modifier = Modifier) {
+    var lit by remember(roundKey) { mutableStateOf(true) }
+    var elapsed by remember(roundKey) { mutableIntStateOf(0) }
+    LaunchedEffect(roundKey) {
+        if (rhythm.steady) { lit = true; return@LaunchedEffect }
+        while (true) {
+            for (step in rhythm.steps) {
+                lit = step.on
+                delay((step.seconds * 1000).toLong())
+            }
+        }
+    }
+    LaunchedEffect(roundKey) {
+        while (true) { delay(1000); elapsed++ }
+    }
+    val colour = lightColour(rhythm.colour)
+    val description = rhythmInWords(rhythm)
+    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .height(180.dp)
+                .clip(RoundedCornerShape(16.dp))
+                .background(Brush.verticalGradient(listOf(Color(0xFF071427), Color(0xFF0E2540))))
+                .semantics { contentDescription = description },
+            contentAlignment = Alignment.Center,
+        ) {
+            Canvas(Modifier.size(140.dp)) {
+                val c = Offset(size.width / 2, size.height / 2)
+                if (lit) {
+                    drawCircle(Brush.radialGradient(listOf(colour.copy(alpha = 0.55f), Color.Transparent), c, size.minDimension / 2), size.minDimension / 2, c)
+                    drawCircle(colour, size.minDimension * 0.12f, c)
+                } else {
+                    drawCircle(Color(0xFF2A3A50), size.minDimension * 0.12f, c)
+                }
+            }
+        }
+        Text(stringResource(R.string.signals_light_seconds, elapsed), style = MaterialTheme.typography.bodyMedium)
+    }
+}
+
+@Composable
+private fun LightDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val round: Choices<LightRhythm> = remember(seed) { SignalDrills.lightRound(Random(seed)) }
+    val checked = picked >= 0
+    val answer = round.answer
+
+    Text(
+        stringResource(R.string.signals_light_heading),
+        style = MaterialTheme.typography.titleMedium,
+        modifier = Modifier.semantics { heading() },
+    )
+    Text(stringResource(R.string.signals_light_help), style = MaterialTheme.typography.bodyMedium)
+    FlashingLight(answer, seed, Modifier.fillMaxWidth())
+    round.options.forEachIndexed { i, option ->
+        val label = stringResource(option.label)
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && option == answer,
+            revealWrong = checked && picked == i && option != answer,
+            onClick = { if (!checked) { picked = i; asked++; if (option == answer) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.titleMedium) }
+    }
+    if (checked) {
+        Verdict(correct = round.options[picked] == answer, detail = stringResource(answer.explain))
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- MAYDAY ----------
+
+@Composable
+private fun maydayWords(part: MaydayPart, s: MaydayScenario): String {
+    val vessel = stringResource(s.vessel)
+    return when (part) {
+        MaydayPart.MAYDAY_3 -> stringResource(R.string.mayday_say_mayday3)
+        MaydayPart.THIS_IS -> stringResource(R.string.mayday_say_this_is)
+        MaydayPart.NAME_3 -> stringResource(R.string.mayday_say_name3, vessel)
+        MaydayPart.CALL_SIGN -> stringResource(R.string.mayday_say_call_sign)
+        MaydayPart.MAYDAY_1 -> stringResource(R.string.mayday_say_mayday1)
+        MaydayPart.NAME_1 -> stringResource(R.string.mayday_say_name1, vessel)
+        MaydayPart.POSITION -> stringResource(s.position)
+        MaydayPart.NATURE -> stringResource(s.nature)
+        MaydayPart.ASSISTANCE -> stringResource(s.help)
+        MaydayPart.OTHER -> stringResource(s.other)
+        MaydayPart.OVER -> stringResource(R.string.mayday_say_over)
+    }
+}
+
+@Composable
+private fun MaydayDrill() {
+    var scenarioIndex by rememberSaveable { mutableIntStateOf(Random.nextInt(MaydayScenario.entries.size)) }
+    var placedCount by rememberSaveable { mutableIntStateOf(0) }
+    var slips by rememberSaveable { mutableIntStateOf(0) }
+    var shuffleSeed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var lastSlip by rememberSaveable { mutableStateOf(false) }
+    val scenario = MaydayScenario.entries[scenarioIndex]
+    val build = MaydayBuild(MaydayPart.entries.take(placedCount), slips)
+    val jumbled = remember(shuffleSeed) { MaydayPart.entries.shuffled(Random(shuffleSeed)) }
+
+    Text(stringResource(R.string.signals_mayday_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Text(stringResource(scenario.brief), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(14.dp))
+    }
+    Text(stringResource(R.string.signals_mayday_help), style = MaterialTheme.typography.bodyMedium)
+
+    if (build.placed.isNotEmpty()) {
+        Card(modifier = Modifier.fillMaxWidth()) {
+            Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(stringResource(R.string.signals_mayday_so_far), style = MaterialTheme.typography.titleSmall)
+                build.placed.forEachIndexed { i, part ->
+                    Text("${i + 1}. " + maydayWords(part, scenario), style = MaterialTheme.typography.bodyLarge)
+                }
+            }
+        }
+    }
+
+    if (!build.done) {
+        if (lastSlip) {
+            Text(
+                stringResource(R.string.signals_mayday_slip),
+                color = MaterialTheme.colorScheme.error,
+                style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+            )
+        }
+        Text(stringResource(R.string.signals_mayday_next), style = MaterialTheme.typography.titleSmall)
+        jumbled.filter { it !in build.placed }.forEach { part ->
+            OutlinedButton(
+                onClick = {
+                    val after = build.tap(part)
+                    lastSlip = after.slips > build.slips
+                    placedCount = after.placed.size
+                    slips = after.slips
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) { Text(stringResource(part.label)) }
+        }
+    } else {
+        Verdict(
+            correct = slips == 0,
+            detail = if (slips == 0) stringResource(R.string.signals_mayday_clean)
+            else LocalContext.current.resources.getQuantityString(R.plurals.signals_mayday_slips, slips, slips),
+        )
+        Text(stringResource(R.string.signals_mayday_after), style = MaterialTheme.typography.bodyMedium)
+        Button(
+            onClick = {
+                scenarioIndex = (scenarioIndex + 1) % MaydayScenario.entries.size
+                placedCount = 0; slips = 0; lastSlip = false; shuffleSeed = Random.nextLong()
+            },
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(stringResource(R.string.signals_mayday_again)) }
+    }
+}
