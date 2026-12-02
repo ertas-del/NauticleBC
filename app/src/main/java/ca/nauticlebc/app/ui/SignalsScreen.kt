@@ -1,5 +1,8 @@
 package ca.nauticlebc.app.ui
 
+import android.media.AudioAttributes
+import android.media.AudioFormat
+import android.media.AudioTrack
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -23,8 +26,10 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -50,6 +55,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
+import ca.nauticlebc.app.drills.Blast
 import ca.nauticlebc.app.drills.Choices
 import ca.nauticlebc.app.drills.LightColour
 import ca.nauticlebc.app.drills.LightRhythm
@@ -58,12 +64,16 @@ import ca.nauticlebc.app.drills.MaydayPart
 import ca.nauticlebc.app.drills.MaydayScenario
 import ca.nauticlebc.app.drills.SignalDrills
 import ca.nauticlebc.app.drills.SignalFlag
+import ca.nauticlebc.app.drills.SoundDrills
+import ca.nauticlebc.app.drills.SoundSignal
+import ca.nauticlebc.app.drills.Whistle
 import kotlinx.coroutines.delay
 import kotlin.random.Random
 
 private enum class SignalsTab(val label: Int) {
     FLAGS(R.string.signals_tab_flags),
     LIGHTS(R.string.signals_tab_lights),
+    SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
 
@@ -91,6 +101,7 @@ fun SignalsScreen(onBack: () -> Unit) {
             when (SignalsTab.entries[tab]) {
                 SignalsTab.FLAGS -> FlagDrill()
                 SignalsTab.LIGHTS -> LightDrill()
+                SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
             Text(stringResource(R.string.signals_notice), style = MaterialTheme.typography.bodySmall)
@@ -313,6 +324,111 @@ private fun LightDrill() {
         }
     }
     ScoreLine(right, asked)
+}
+
+// ---------- Sound signals ----------
+
+@Composable
+private fun blastWords(blasts: List<Blast>): String {
+    val short = stringResource(R.string.sound_word_short)
+    val rapid = stringResource(R.string.sound_word_rapid)
+    val long = stringResource(R.string.sound_word_prolonged)
+    return blasts.joinToString(", ") { when (it) { Blast.SHORT -> short; Blast.RAPID -> rapid; Blast.PROLONGED -> long } }
+}
+
+/** The blasts drawn as bars, long for prolonged and short for short, for people who cannot hear the tone. */
+@Composable
+private fun BlastBars(blasts: List<Blast>) {
+    val words = blastWords(blasts)
+    val bar = MaterialTheme.colorScheme.primary
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.semantics(mergeDescendants = true) { contentDescription = words },
+    ) {
+        blasts.forEach { b ->
+            Box(
+                Modifier
+                    .height(16.dp)
+                    .size(width = (b.seconds * 16).dp, height = 16.dp)
+                    .clip(RoundedCornerShape(4.dp))
+                    .background(bar),
+            )
+        }
+    }
+}
+
+@Composable
+private fun SoundDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    var showBars by rememberSaveable { mutableStateOf(false) }
+    val round: Choices<SoundSignal> = remember(seed) { SoundDrills.round(Random(seed)) }
+    val checked = picked >= 0
+    val answer = round.answer
+    var track by remember { mutableStateOf<AudioTrack?>(null) }
+    DisposableEffect(Unit) { onDispose { track?.release() } }
+    fun play() {
+        track?.release()
+        track = runCatching { playWhistle(Whistle.samples(answer.blasts)) }.getOrNull()
+    }
+
+    Text(stringResource(R.string.sound_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Text(stringResource(answer.setting.label), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(14.dp))
+    }
+    Button(onClick = { play() }, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.sound_play)) }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Switch(checked = showBars, onCheckedChange = { showBars = it })
+        Text(stringResource(R.string.sound_show_bars), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(start = 8.dp))
+    }
+    if (showBars || checked) BlastBars(answer.blasts)
+    round.options.forEachIndexed { i, option ->
+        val label = stringResource(option.meaning)
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && option == answer,
+            revealWrong = checked && picked == i && option != answer,
+            onClick = { if (!checked) { picked = i; asked++; if (option == answer) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.bodyLarge) }
+    }
+    if (checked) {
+        Verdict(
+            correct = round.options[picked] == answer,
+            detail = stringResource(R.string.sound_answer, blastWords(answer.blasts), stringResource(answer.meaning)),
+        )
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+private fun playWhistle(samples: ShortArray): AudioTrack {
+    val track = AudioTrack.Builder()
+        .setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_MEDIA)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                .build(),
+        )
+        .setAudioFormat(
+            AudioFormat.Builder()
+                .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                .setSampleRate(Whistle.SAMPLE_RATE)
+                .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
+                .build(),
+        )
+        .setTransferMode(AudioTrack.MODE_STATIC)
+        .setBufferSizeInBytes(samples.size * 2)
+        .build()
+    track.write(samples, 0, samples.size)
+    track.play()
+    return track
 }
 
 // ---------- MAYDAY ----------
