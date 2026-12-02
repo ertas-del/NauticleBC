@@ -48,6 +48,7 @@ object Routes {
     const val ALMANAC = "almanac"
     const val SEA_TIME = "seatime"
     const val ACCOUNT = "account"
+    const val SEARCH = "search"
     const val PRIVACY = "privacy"
     const val SIGNALS = "signals"
     const val DUE = "due"
@@ -109,7 +110,23 @@ fun NauticleApp() {
                 },
                 upgrades = bundle?.pathwaysFrom(ticketId).orEmpty(),
                 onOpenAccount = { navController.navigate(Routes.ACCOUNT) },
+                onOpenSearch = { navController.navigate(Routes.SEARCH) },
             )
+        }
+
+        composable(Routes.SEARCH) {
+            BundleGate(
+                result = bundleResult,
+                title = stringResource(R.string.search_title),
+                onBack = { navController.popBackStack() },
+            ) { bundle ->
+                SearchScreen(
+                    bundle = bundle,
+                    ticketId = ticketId,
+                    onOpenLesson = { navController.navigate(Routes.lesson(it)) },
+                    onBack = { navController.popBackStack() },
+                )
+            }
         }
 
         composable(Routes.ACCOUNT) {

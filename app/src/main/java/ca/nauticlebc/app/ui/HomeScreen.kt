@@ -213,6 +213,7 @@ fun HomeScreen(
     onOpenTicket: (String) -> Unit,
     upgrades: List<Pathway> = emptyList(),
     onOpenAccount: () -> Unit = {},
+    onOpenSearch: () -> Unit = {},
 ) {
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -220,6 +221,9 @@ fun HomeScreen(
             TopAppBar(
                 title = { Text(stringResource(R.string.today_title)) },
                 actions = {
+                    androidx.compose.material3.TextButton(onClick = onOpenSearch) {
+                        Text(stringResource(R.string.search_action), color = androidx.compose.ui.graphics.Color.White)
+                    }
                     androidx.compose.material3.TextButton(onClick = onOpenAccount) {
                         Text(stringResource(R.string.account_action), color = androidx.compose.ui.graphics.Color.White)
                     }
