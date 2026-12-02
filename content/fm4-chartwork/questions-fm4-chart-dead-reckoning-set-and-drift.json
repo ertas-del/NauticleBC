@@ -17,7 +17,7 @@
         "The tide table for the nearest reference port"
       ],
       "correct_index": 1,
-      "explanation": "Keep the plot going.",
+      "explanation": "DR uses the last fix, the course steered, the speed through the water and the time run. Keep it going between fixes.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "The wind's push on the hull"
       ],
       "correct_index": 2,
-      "explanation": "Drift is the speed.",
+      "explanation": "Set is the direction the current flows toward. A current setting east carries you east.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "The tide height"
       ],
       "correct_index": 2,
-      "explanation": "Measured in knots.",
+      "explanation": "Drift is the speed of the current, in knots. Set is its direction.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Tide range for the day"
       ],
       "correct_index": 0,
-      "explanation": "It pushes you off the track.",
+      "explanation": "Leeway is the sideways slip caused by the wind pushing on the boat, which carries her off the course steered.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "2 NM"
       ],
       "correct_index": 2,
-      "explanation": "Drift × time.",
+      "explanation": "Distance = drift × time = 2 knots × 3 hours = 6 miles.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "The tide table"
       ],
       "correct_index": 1,
-      "explanation": "It is a better guess than DR alone.",
+      "explanation": "The EP is the DR position moved for the expected current and leeway, so it is a better estimate than DR alone.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "The log reading at the second fix"
       ],
       "correct_index": 1,
-      "explanation": "It includes the current.",
+      "explanation": "Speed over the ground = distance between the fixes ÷ time between them. It includes the effect of the current.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Somewhat south of the track"
       ],
       "correct_index": 1,
-      "explanation": "Steer into the current.",
+      "explanation": "The current pushes you south, so steer a little north of the track to cancel it out.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "The compass course on the card"
       ],
       "correct_index": 2,
-      "explanation": "It includes the effect of current.",
+      "explanation": "The course made good is the direction of the line joining two fixes: where she actually went, current and all.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

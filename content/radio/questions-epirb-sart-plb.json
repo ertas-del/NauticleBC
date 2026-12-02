@@ -148,7 +148,7 @@
         "Worn by the person on watch, or stowed ready to abandon"
       ],
       "correct_index": 3,
-      "explanation": "Section 209(4).",
+      "explanation": "Section 209(4): it is worn by the person on watch or stowed where it can be taken straight away when abandoning.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],
@@ -173,7 +173,7 @@
         "Before the next test"
       ],
       "correct_index": 2,
-      "explanation": "Section 228(2).",
+      "explanation": "Section 228(2): changes go into the Canadian Beacon Registry within 30 days, so rescuers have the right contacts.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],
@@ -249,7 +249,7 @@
         "It must be readily accessible for immediate use"
       ],
       "correct_index": 3,
-      "explanation": "Section 208.",
+      "explanation": "Section 208: one SART must be readily accessible so it can be taken into survival craft at once.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],
@@ -274,7 +274,7 @@
         "never, as long as the self-test still passes"
       ],
       "correct_index": 2,
-      "explanation": "Section 230(2).",
+      "explanation": "Section 230(2): replace the battery after the EPIRB has been used, after a false alert or a test that ran it, or at its expiry date.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],

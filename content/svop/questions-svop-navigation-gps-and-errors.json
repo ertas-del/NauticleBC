@@ -32,13 +32,13 @@
       "difficulty": "easy",
       "stem": "COG on a GPS stands for:",
       "options": [
-        "Chart of geography",
+        "Corrected compass heading",
         "Course over ground",
-        "Compass on grid",
-        "Control of gear"
+        "Course of the gyro",
+        "Course on the GPS route"
       ],
       "correct_index": 1,
-      "explanation": "It is not the same as heading.",
+      "explanation": "COG is course over ground, the direction you are actually moving. It is not the same as the heading.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "A position error of many metres"
       ],
       "correct_index": 3,
-      "explanation": "Always check settings.",
+      "explanation": "If the GPS datum does not match the chart, the plotted position can be many metres out. Check the settings.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "Trust it completely once it has a fix"
       ],
       "correct_index": 0,
-      "explanation": "GPS can be wrong or lost.",
+      "explanation": "GPS can be wrong or lost. Always check it against the chart, the depth, radar and what you can see.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Send you toward the wrong place"
       ],
       "correct_index": 3,
-      "explanation": "Check every waypoint.",
+      "explanation": "One wrong digit in a waypoint can send the route over rocks. Check each waypoint against the chart.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Carry on at speed on the last course the GPS showed"
       ],
       "correct_index": 1,
-      "explanation": "Have a backup.",
+      "explanation": "Without GPS, slow down and navigate by radar, depth, compass and the marks you can see.",
       "source_ids": [
         "tp14692",
         "tc-svop"

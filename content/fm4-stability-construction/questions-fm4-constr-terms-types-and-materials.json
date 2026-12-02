@@ -17,7 +17,7 @@
         "Its weight in tonnes"
       ],
       "correct_index": 1,
-      "explanation": "It is not weight.",
+      "explanation": "Gross tonnage measures the enclosed volume of the vessel. It is not a weight.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "The engine size in kilowatts"
       ],
       "correct_index": 0,
-      "explanation": "Such as fish holds.",
+      "explanation": "Net tonnage measures the spaces that earn money, such as fish holds.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -57,13 +57,13 @@
       "difficulty": "medium",
       "stem": "Weathertight means:",
       "options": [
-        "The vessel is soundproof inside",
+        "Spray stays out, but a boarding sea can get in",
         "The vessel is airtight throughout",
         "Water can enter freely and drain",
         "No water gets in in any sea"
       ],
       "correct_index": 3,
-      "explanation": "Watertight resists water under a head.",
+      "explanation": "Weathertight means no water gets in in any sea condition. Watertight is stricter: it holds back water under pressure from either side.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "Able to withstand fire for one hour"
       ],
       "correct_index": 2,
-      "explanation": "As with a watertight bulkhead.",
+      "explanation": "Watertight means water cannot pass either way under the head it is likely to meet, as with a watertight bulkhead.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Along the keel only, from stem to heel"
       ],
       "correct_index": 1,
-      "explanation": "The extreme length.",
+      "explanation": "Length overall is the extreme length, from the foremost point to the aftmost point.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "The masthead"
       ],
       "correct_index": 2,
-      "explanation": "KG and KM are measured from it.",
+      "explanation": "Heights like KG and KM are measured up from the keel line, K.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Coatings and anodes"
       ],
       "correct_index": 3,
-      "explanation": "Cathodic protection.",
+      "explanation": "Coatings keep sea water off the steel and anodes give cathodic protection where the coating fails.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Higher hull speed"
       ],
       "correct_index": 1,
-      "explanation": "Isolate the metals.",
+      "explanation": "Aluminium is less noble than steel, so in sea water it corrodes fast where the two touch. Keep them insulated.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Uses no gear; it carries fish"
       ],
       "correct_index": 0,
-      "explanation": "A purse seiner is a type.",
+      "explanation": "A seiner sets a net around a school of fish and closes it. A purse seiner draws the bottom closed like a purse.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

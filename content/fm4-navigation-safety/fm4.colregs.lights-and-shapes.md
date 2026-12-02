@@ -114,7 +114,7 @@ Sidelights and sternlight. Under 20 m: a combined ==tricolour== at the masthead 
 
 - ==Pilot vessel==: white over red all-round lights.
 - ==Constrained by her draught==: three all-round red lights, or a cylinder by day.
-- ==Diver==: flag Alpha is displayed from a vessel with divers in the water, in addition to the rule signals.
+- ==Diver==: flag Alfa is displayed from a vessel with divers in the water, in addition to the rule signals.
 
 ## A BC example
 

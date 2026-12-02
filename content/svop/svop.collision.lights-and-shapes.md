@@ -75,7 +75,7 @@ An anchored vessel shows an ==all-round white light== where it can be seen from 
 - ==Not under command==: two red all-round lights in a vertical line. By day, two black balls.
 - ==Restricted in ability to manoeuvre==: red, white, red all-round lights. By day, ball, diamond, ball.
 - ==Aground==: anchor light plus two red all-round lights. By day, three black balls.
-- ==Diver down==: flag Alpha (blue and white swallowtail) is displayed by a vessel with divers in the water. Keep well clear.
+- ==Diver down==: flag Alfa (white and blue swallow-tail) is displayed by a vessel with divers in the water. Keep well clear.
 
 ## Radar reflector
 
@@ -96,7 +96,7 @@ Coming into Active Pass at night you see a red sidelight on your starboard bow. 
 
 1. Which colour is the port sidelight?
 2. What lights does an anchored vessel show?
-3. What does flag Alpha mean?
+3. What does flag Alfa mean?
 
 ---
 

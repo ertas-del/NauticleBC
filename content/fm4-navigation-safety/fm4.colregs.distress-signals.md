@@ -57,7 +57,7 @@ Use a distress signal only when you are in ==grave and imminent danger and need 
 
 ## Other lifesaving signals
 
-The International Code of Signals also provides signals for lifesaving and distress, such as the single-letter signals and the shore-to-ship and ship-to-aircraft signals. An officer should recognise common meanings: for example flag ==Alpha== (I have a diver down), ==Oscar== (man overboard) and the ==NC== distress signal. Learn those that apply to your area of operation.
+The International Code of Signals also provides signals for lifesaving and distress, such as the single-letter signals and the shore-to-ship and ship-to-aircraft signals. An officer should recognise common meanings: for example flag ==Alfa== (I have a diver down), ==Oscar== (man overboard) and the ==NC== distress signal. Learn those that apply to your area of operation.
 
 ## In practice
 

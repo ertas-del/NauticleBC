@@ -42,7 +42,7 @@
         "04:00 and 16:00"
       ],
       "correct_index": 3,
-      "explanation": "RAMN Part 5.",
+      "explanation": "RAMN Part 5: the extended and wave height forecasts are issued at 04:00 and 16:00.",
       "source_ids": [
         "rmet-ramn-part5-2024",
         "rmet-eccc-guide-forecasts"
@@ -163,7 +163,7 @@
         "The forecast is incomplete for that period and should be ignored"
       ],
       "correct_index": 2,
-      "explanation": "Unchanged elements are not repeated.",
+      "explanation": "Forecasts do not repeat what does not change, so a wind given once is expected to hold for the rest of the period.",
       "source_ids": [
         "rmet-ramn-part5-2024",
         "rmet-eccc-guide-forecasts"
@@ -238,7 +238,7 @@
         "Amphitrite Point and Digby Island"
       ],
       "correct_index": 3,
-      "explanation": "RAMN Part 5.",
+      "explanation": "RAMN Part 5: Prince Rupert MCTS sends NAVTEX from Amphitrite Point and Digby Island.",
       "source_ids": [
         "rmet-ramn-part5-2024",
         "rmet-eccc-guide-forecasts"

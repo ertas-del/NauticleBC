@@ -124,7 +124,7 @@
         "The channel the master prefers to use"
       ],
       "correct_index": 0,
-      "explanation": "That is the s. 200 definition.",
+      "explanation": "NSR 2020 s. 200: the appropriate VHF channel is the one set for traffic management in that zone.",
       "source_ids": [
         "rmet-nsr-2020-xml",
         "rmet-mpr-xml"

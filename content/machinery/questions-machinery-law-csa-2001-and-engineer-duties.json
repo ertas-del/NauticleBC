@@ -16,7 +16,7 @@
         "A local harbour bylaw for each port"
       ],
       "correct_index": 0,
-      "explanation": "Regulations under it give the detail.",
+      "explanation": "The Canada Shipping Act, 2001 is the main federal shipping law. Regulations made under it give the detail.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -38,7 +38,7 @@
         "Writing the weather forecast for the master"
       ],
       "correct_index": 2,
-      "explanation": "Report defects to the master.",
+      "explanation": "The engineer keeps the machinery running safely and reports defects to the master.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -60,7 +60,7 @@
         "Held once a decade, at survey"
       ],
       "correct_index": 0,
-      "explanation": "Check the interval for your vessel.",
+      "explanation": "Drills are held at the intervals the rules set for your vessel and recorded, so everyone knows their job when it is real.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -82,7 +82,7 @@
         "In deep water"
       ],
       "correct_index": 2,
-      "explanation": "Keep it for shore disposal.",
+      "explanation": "Plastic may never go overboard. Keep it aboard for disposal ashore.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -104,7 +104,7 @@
         "Kept on board and disposed of ashore"
       ],
       "correct_index": 3,
-      "explanation": "Unless the legal conditions are met.",
+      "explanation": "Oily bilge water stays aboard and goes ashore, unless it is discharged under the legal conditions and equipment the rules allow.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -148,7 +148,7 @@
         "Record machinery readings, events and maintenance"
       ],
       "correct_index": 3,
-      "explanation": "It supports compliance.",
+      "explanation": "The engine room log records readings, events and maintenance. Trends in the readings show trouble coming, and the log shows what was done.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -170,7 +170,7 @@
         "Available and tested before departure"
       ],
       "correct_index": 3,
-      "explanation": "Know where it is.",
+      "explanation": "Emergency steering must be ready and tested before sailing, and the crew must know where it is and how to use it.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -186,13 +186,13 @@
       "difficulty": "medium",
       "stem": "An engineer must be able to communicate in:",
       "options": [
-        "Latin",
-        "Any language except English",
+        "The language of the flag state only",
+        "Any language the master speaks",
         "English or French",
-        "Morse code only"
+        "English only, never French"
       ],
       "correct_index": 2,
-      "explanation": "Clear communication is essential.",
+      "explanation": "Crew must be able to communicate in English or French, so orders and alarms are understood in an emergency.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"
@@ -214,7 +214,7 @@
         "The Radio Act and its rules"
       ],
       "correct_index": 0,
-      "explanation": "They set certification requirements.",
+      "explanation": "The Marine Personnel Regulations set the certificates and training crew must hold.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

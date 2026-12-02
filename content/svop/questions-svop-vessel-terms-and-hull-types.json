@@ -148,7 +148,7 @@
         "Inflatable tubes only"
       ],
       "correct_index": 1,
-      "explanation": "Catamarans are wide and stable.",
+      "explanation": "A catamaran has two hulls joined by a bridge deck, which makes her wide and stable.",
       "source_ids": [
         "tp14692",
         "tc-svop"

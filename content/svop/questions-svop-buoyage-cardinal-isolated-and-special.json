@@ -143,12 +143,12 @@
       "stem": "A boat with divers in the water displays:",
       "options": [
         "A cone",
-        "Flag Alpha",
+        "Flag Alfa",
         "A red light",
         "Flag Bravo"
       ],
       "correct_index": 1,
-      "explanation": "A boat with divers down flies flag Alpha, a blue and white swallowtail. Keep well clear and slow down.",
+      "explanation": "A boat with divers down flies flag Alfa, a white and blue swallow-tail. Keep well clear and slow down.",
       "source_ids": [
         "tp14692",
         "tc-svop"

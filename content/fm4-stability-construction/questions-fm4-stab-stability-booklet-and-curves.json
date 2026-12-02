@@ -40,7 +40,7 @@
         "9.5 cm"
       ],
       "correct_index": 1,
-      "explanation": "10 ÷ 0.95.",
+      "explanation": "Sinkage = load ÷ TPC = 10 ÷ 0.95 = 10.5 cm.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "Only the crew, their gear and the stores"
       ],
       "correct_index": 1,
-      "explanation": "Then check stability.",
+      "explanation": "Take everything else aboard off the load displacement: lightship, fuel, water, crew and stores. What is left is the most fish she can carry. Then check stability.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "46 t"
       ],
       "correct_index": 1,
-      "explanation": "120 − 70 − 15 − 3 − 6.",
+      "explanation": "120 − 70 − 15 − 3 − 6 = 26 t.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Freeboard"
       ],
       "correct_index": 2,
-      "explanation": "Steeper slope means larger GM.",
+      "explanation": "The steepness of the curve near zero heel shows GM: the steeper the start, the larger the GM.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "Fuel use per hour"
       ],
       "correct_index": 2,
-      "explanation": "Booklets set minimum areas.",
+      "explanation": "The area under the curve is the work needed to heel her over. Stability criteria set minimum areas.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -178,7 +178,7 @@
         "Add deck cargo to bring her down to her marks"
       ],
       "correct_index": 1,
-      "explanation": "Don't sail to find out.",
+      "explanation": "If no worked-out condition covers your load, calculate it or change the load before sailing. Never sail to find out.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "80 t·m"
       ],
       "correct_index": 2,
-      "explanation": "80 × 0.25.",
+      "explanation": "Righting moment = displacement × GZ = 80 × 0.25 = 20 t·m.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

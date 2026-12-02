@@ -11,12 +11,12 @@
       "stem": "Radar measures range by:",
       "options": [
         "The height of the antenna",
-        "The colour of the target",
+        "The size of the antenna",
         "The brightness of the echo on the screen",
         "The time between pulse and echo"
       ],
       "correct_index": 3,
-      "explanation": "Time gives distance.",
+      "explanation": "Radar times how long a pulse takes to go out and the echo to come back. Half that time at the speed of light gives the range.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Bearings only, never ranges"
       ],
       "correct_index": 0,
-      "explanation": "Range is more accurate than bearing.",
+      "explanation": "Radar ranges are more accurate than radar bearings, so fix with ranges where you can.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Better bearing accuracy"
       ],
       "correct_index": 0,
-      "explanation": "Reduce gain to a suitable level.",
+      "explanation": "Too much gain fills the screen with speckle and clutter that hides real targets. Turn it down until the speckle just shows.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -104,7 +104,7 @@
         "Change the heading line shown on the screen"
       ],
       "correct_index": 2,
-      "explanation": "Too much hides small targets.",
+      "explanation": "Sea clutter control cuts the echoes from waves close to the boat. Too much of it wipes out small targets too.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -126,7 +126,7 @@
         "A moored buoy"
       ],
       "correct_index": 2,
-      "explanation": "Take early action.",
+      "explanation": "A steady bearing with the range closing means a collision course. Act early.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Always shows a strong echo"
       ],
       "correct_index": 1,
-      "explanation": "Fit a radar reflector.",
+      "explanation": "Fibreglass reflects radar poorly, so a small boat may give a weak echo or none. A radar reflector helps others see you.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -192,7 +192,7 @@
         "The variable range marker"
       ],
       "correct_index": 2,
-      "explanation": "It reduces rain echoes.",
+      "explanation": "Rain clutter control (FTC) cuts the echoes from rain so targets inside a shower can be seen.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -214,7 +214,7 @@
         "Go faster to get out of the fog"
       ],
       "correct_index": 0,
-      "explanation": "Radar is a tool, not a replacement.",
+      "explanation": "Radar helps but does not replace the rules. Slow down, sound fog signals and keep a proper lookout.",
       "source_ids": [
         "tp14692",
         "tc-svop"

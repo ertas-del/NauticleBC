@@ -16,7 +16,7 @@
         "Fill fast, then wipe up any spill"
       ],
       "correct_index": 2,
-      "explanation": "Stop before full.",
+      "explanation": "Fill slowly with drip trays in place and stop before the tank is full, leaving room for the fuel to expand so it does not overflow.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -38,7 +38,7 @@
         "Only if someone else saw it"
       ],
       "correct_index": 1,
-      "explanation": "Give position, type and amount.",
+      "explanation": "Report any pollution straight away to the Coast Guard, giving the position, what was spilled and about how much.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -60,7 +60,7 @@
         "Never be thrown overboard"
       ],
       "correct_index": 3,
-      "explanation": "Keep it for shore disposal.",
+      "explanation": "Throwing plastic overboard is never allowed. Keep it aboard and take it ashore for disposal.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -82,7 +82,7 @@
         "Kept on board and disposed of ashore"
       ],
       "correct_index": 3,
-      "explanation": "Unless the legal conditions are met.",
+      "explanation": "Oily bilge water stays on board and goes ashore, unless it is discharged under the legal conditions and equipment the rules allow.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -126,7 +126,7 @@
         "Treat crew who are cut by gear"
       ],
       "correct_index": 0,
-      "explanation": "Keep it handy.",
+      "explanation": "A spill kit holds pads and booms to stop a small spill spreading and soak it up. Keep it where you fuel.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -148,7 +148,7 @@
         "Whenever oil is seen"
       ],
       "correct_index": 0,
-      "explanation": "They can add harm.",
+      "explanation": "Dispersants break oil up but can do their own harm to sea life, so they are only used when an authority says so.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -170,7 +170,7 @@
         "Good habitat for fish once it settles"
       ],
       "correct_index": 1,
-      "explanation": "Take care of gear.",
+      "explanation": "Lost gear keeps fishing and tangling, and it is pollution. Prevent losses and report gear you lose.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

@@ -40,7 +40,7 @@
         "Not engaged in fishing under the rules"
       ],
       "correct_index": 3,
-      "explanation": "It is a power-driven vessel.",
+      "explanation": "Under the rules, fishing with trolling lines or other gear that does not restrict manoeuvring is not engaged in fishing. She is an ordinary power-driven vessel.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "A vessel engaged in fishing"
       ],
       "correct_index": 3,
-      "explanation": "Rule 18.",
+      "explanation": "Rule 18: a power-driven vessel underway keeps out of the way of a vessel engaged in fishing.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -86,7 +86,7 @@
         "A sailing vessel under sail"
       ],
       "correct_index": 2,
-      "explanation": "As far as possible.",
+      "explanation": "Rule 18: a vessel engaged in fishing keeps out of the way, as far as possible, of vessels not under command and vessels restricted in their ability to manoeuvre.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -109,7 +109,7 @@
         "Show a flag and expect others to slow down for her"
       ],
       "correct_index": 2,
-      "explanation": "Rule 9.",
+      "explanation": "Rule 9: a vessel engaged in fishing must not impede the passage of any other vessel navigating within a narrow channel.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "Must use only the inshore traffic zone"
       ],
       "correct_index": 1,
-      "explanation": "Rule 10.",
+      "explanation": "Rule 10: a vessel engaged in fishing must not impede the passage of any vessel following a traffic lane.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -155,7 +155,7 @@
         "The larger has priority"
       ],
       "correct_index": 1,
-      "explanation": "Neither has priority under Rule 18.",
+      "explanation": "Rule 18 gives neither priority over the other, so the ordinary steering rules apply: each alters to starboard.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -201,7 +201,7 @@
         "Ignore other vessels"
       ],
       "correct_index": 1,
-      "explanation": "Rule 5 applies.",
+      "explanation": "Rule 5 applies to every vessel, including one working gear. Keep a proper look-out at all times.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -224,7 +224,7 @@
         "Matters only when the vessel is at anchor"
       ],
       "correct_index": 0,
-      "explanation": "It affects both safety and signals.",
+      "explanation": "Gear on the bottom or streaming out limits how she can turn and is a danger to others, so it counts in her decisions and in the signals she shows.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

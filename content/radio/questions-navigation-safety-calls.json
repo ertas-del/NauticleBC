@@ -202,7 +202,7 @@
         "Only if a ferry is already seen on radar"
       ],
       "correct_index": 0,
-      "explanation": "Section 253(1)(f).",
+      "explanation": "Section 253(1)(f): in restricted visibility a call is required when approaching a charted route such as a ferry route.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],
@@ -225,7 +225,7 @@
         "They must tell the person in charge without delay"
       ],
       "correct_index": 3,
-      "explanation": "Section 250(2).",
+      "explanation": "Section 250(2): if someone else made the call, they tell the person in charge of the deck watch without delay.",
       "source_ids": [
         "rmet-nsr-2020-xml"
       ],

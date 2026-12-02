@@ -39,7 +39,7 @@
         "Red"
       ],
       "correct_index": 3,
-      "explanation": "Port is red and starboard is green.",
+      "explanation": "The port sidelight is red and the starboard sidelight is green.",
       "source_ids": [
         "lights-crc1416-xml",
         "pcoc-b-tp511-2026"

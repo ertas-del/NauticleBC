@@ -16,7 +16,7 @@
         "Nitrogen, which can suffocate"
       ],
       "correct_index": 0,
-      "explanation": "Avoid sparks and flames.",
+      "explanation": "Charging batteries give off hydrogen, which explodes with a spark or flame. Ventilate first and keep sparks and flames away.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

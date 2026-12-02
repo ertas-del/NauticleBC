@@ -16,7 +16,7 @@
         "An engine fixed inside the hull driving a propeller shaft"
       ],
       "correct_index": 0,
-      "explanation": "It steers by turning the whole unit.",
+      "explanation": "An outboard is a complete engine and propeller unit clamped or bolted to the transom. It steers by turning the whole unit.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -38,7 +38,7 @@
         "Two rudders behind the jet nozzle"
       ],
       "correct_index": 0,
-      "explanation": "Without thrust there is no steering.",
+      "explanation": "A jet drive pushes out a jet of water instead of turning a propeller, and steers by aiming the jet. No thrust means no steering.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "Open the fuel valve fully and prime"
       ],
       "correct_index": 1,
-      "explanation": "Vapour in the bilge can explode.",
+      "explanation": "Run the blower and sniff for fuel vapour first. Vapour in the bilge can explode when the engine starts.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -148,7 +148,7 @@
         "Neutral"
       ],
       "correct_index": 3,
-      "explanation": "The engine should start in neutral.",
+      "explanation": "Start in neutral so the boat does not jump ahead or astern the moment the engine fires.",
       "source_ids": [
         "tp14692",
         "tc-svop"

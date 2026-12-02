@@ -16,7 +16,7 @@
         "Excellent steering"
       ],
       "correct_index": 2,
-      "explanation": "Steering depends on thrust.",
+      "explanation": "A jet steers by pointing its jet of water. At idle there is little thrust, so there is little or no steering.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -60,7 +60,7 @@
         "5 to 7 times the depth"
       ],
       "correct_index": 3,
-      "explanation": "Short scope drags easily.",
+      "explanation": "A scope of about 5 to 7 times the depth keeps the pull on the anchor low and flat so it holds. Short scope drags.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -82,7 +82,7 @@
         "Close to a shipping channel"
       ],
       "correct_index": 2,
-      "explanation": "You also need depth and room to swing.",
+      "explanation": "A good anchorage has good holding ground and shelter, enough depth, and room to swing.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -143,12 +143,12 @@
       "stem": "When working out anchor scope you must allow for:",
       "options": [
         "The rise of the tide",
-        "The moon colour",
+        "The length of the boat",
         "The compass deviation",
         "Fuel in the tank"
       ],
       "correct_index": 0,
-      "explanation": "Depth changes with the tide.",
+      "explanation": "Work out scope for the depth at high water. The tide rising shortens your scope.",
       "source_ids": [
         "tp14692",
         "tc-svop"
@@ -170,7 +170,7 @@
         "Loose shingle"
       ],
       "correct_index": 1,
-      "explanation": "It digs in to soft bottoms.",
+      "explanation": "A fluke anchor digs into sand or mud. It has trouble biting into rock, kelp or loose shingle.",
       "source_ids": [
         "tp14692",
         "tc-svop"

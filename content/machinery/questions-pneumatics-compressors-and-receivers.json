@@ -16,7 +16,7 @@
         "Gets up to speed before it works against pressure"
       ],
       "correct_index": 3,
-      "explanation": "The unloader reduces the starting load.",
+      "explanation": "The unloader lets the compressor get up to speed without pushing against pressure, which eases the starting load on the motor.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

@@ -24,7 +24,7 @@ key_facts:
   - "Lower the anchor from the bow. Never throw it, and never anchor from the stern."
   - "Fenders hang between the boat and the dock. Bow, stern and spring lines hold the boat in place."
   - "The overtaking boat must keep out of the way of the boat it is passing."
-  - "Keep at least 100 m from a diver-down flag or a blue and white Alpha flag."
+  - "Keep at least 100 m from a diver-down flag or a white and blue Alfa flag."
 source_ids: [pcoc-c-tp511-2026, pcoc-c-svr-xml, pcoc-c-vorr-xml, pcoc-c-colregs-xml, pcoc-c-cadbw-towing, pcoc-c-boatus-docking, pcoc-c-aceboater-anchoring]
 figures:
   - id: svop-mooring-lines
@@ -110,7 +110,7 @@ How to anchor:
 - Use sound signals if you need to: ==one short blast== means "I am turning to starboard", ==two short blasts== means "I am turning to port".
 - Slow down and give a ==wide berth== to canoes, kayaks, paddleboards and rowers. Your wake can tip them.
 - Keep clear of swimming areas.
-- Stay ==at least 100 m== from a ==diver-down flag== (red with a white diagonal stripe) or the ==blue and white Alpha flag==. If you cannot, go dead slow and keep a sharp lookout.
+- Stay ==at least 100 m== from a ==diver-down flag== (red with a white diagonal stripe) or the ==white and blue Alfa flag==. If you cannot, go dead slow and keep a sharp lookout.
 
 ## A BC example
 

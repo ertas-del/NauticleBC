@@ -38,7 +38,7 @@
         "Cleaner oil as the air carries dirt out"
       ],
       "correct_index": 1,
-      "explanation": "Bleed the system and find the leak.",
+      "explanation": "Air compresses where oil does not, so it makes the controls spongy, the movement jerky and the pump noisy. Bleed the system and find where the air gets in.",
       "source_ids": [
         "tp14814e",
         "tp2293-2016"

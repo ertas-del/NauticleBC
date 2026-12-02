@@ -17,7 +17,7 @@
         "Deviation only"
       ],
       "correct_index": 1,
-      "explanation": "Positive means East.",
+      "explanation": "Compass error = True − Compass. A positive answer is an easterly error, a negative one westerly.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -40,7 +40,7 @@
         "7° West"
       ],
       "correct_index": 0,
-      "explanation": "120 − 113 = +7.",
+      "explanation": "Error = True − Compass = 120 − 113 = +7, so 7° East. The compass reads less than true.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -63,7 +63,7 @@
         "7° East"
       ],
       "correct_index": 2,
-      "explanation": "9 − 16 = −7.",
+      "explanation": "Deviation = error − variation = 9E − 16E = −7, which is 7° West.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -81,12 +81,12 @@
       "stem": "Going from True to Compass, East is:",
       "options": [
         "Ignored",
-        "Doubled",
+        "Added",
         "Subtracted",
-        "Added twice"
+        "Applied only to deviation"
       ],
       "correct_index": 2,
-      "explanation": "West is added.",
+      "explanation": "Going down from True to Compass, subtract east and add west.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -103,13 +103,13 @@
       "difficulty": "medium",
       "stem": "Going from Compass to True, East is:",
       "options": [
-        "Squared",
+        "Applied only to variation",
         "Ignored",
         "Added",
         "Subtracted"
       ],
       "correct_index": 2,
-      "explanation": "Compass Add East.",
+      "explanation": "Going up from Compass to True, add east and subtract west: Compass Add East (CADET).",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -132,7 +132,7 @@
         "Weather for the season"
       ],
       "correct_index": 1,
-      "explanation": "Check it regularly.",
+      "explanation": "Deviation changes with the heading, so the deviation card lists it for each heading. Check it regularly against known bearings.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -152,10 +152,10 @@
         "Avoid inspections by Transport Canada",
         "Record progress and events accurately",
         "Replace the chart when plotting",
-        "Pass the time on long watches"
+        "Keep a record of the crew's hours only"
       ],
       "correct_index": 1,
-      "explanation": "It supports safe practice.",
+      "explanation": "The log is the record of where she went and what happened. It helps the next watch and is evidence if something goes wrong.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"
@@ -195,13 +195,13 @@
       "difficulty": "medium",
       "stem": "A gyro compass error is found by comparing it with:",
       "options": [
-        "The barometer",
-        "The tide table",
-        "The fuel gauge",
+        "The radar range of a mark",
+        "The GPS speed over ground",
+        "The depth sounder",
         "A true bearing"
       ],
       "correct_index": 3,
-      "explanation": "Error = True − Gyro.",
+      "explanation": "Take a bearing of something whose true bearing you know and compare. Gyro error = True − Gyro.",
       "source_ids": [
         "tp2293-2016",
         "mpr-sor-2007-115"

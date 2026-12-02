@@ -72,7 +72,7 @@ The master is responsible for the ==safety of life==, ==the vessel and its equip
 
 ## A BC example
 
-While fishing near Cape Scott, a deckhand falls overboard. The skipper shouts, throws a lifebuoy, marks the GPS, turns the boat, and recovers the man over the stern after approaching from the windward side. He sends a Pan-Pan for medical advice.
+While fishing near Cape Scott, a deckhand falls overboard. The skipper shouts, throws a lifebuoy, marks the GPS, turns the boat, approaches with the man on the windward side, stops the propeller and gets him aboard. He sends a Pan-Pan for medical advice.
 
 ## Common mistakes
 

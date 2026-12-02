@@ -40,11 +40,11 @@
       "options": [
         "Subtracted",
         "Ignored",
-        "Added twice",
-        "Doubled"
+        "Added",
+        "Applied only to deviation"
       ],
       "correct_index": 0,
-      "explanation": "East is least, West is best.",
+      "explanation": "Going down from True to Compass, subtract east and add west. Error east, compass least.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -63,13 +63,13 @@
       "difficulty": "medium",
       "stem": "Going from Compass to True, East error is:",
       "options": [
-        "Squared",
+        "Applied only to variation",
         "Ignored",
         "Subtracted",
         "Added"
       ],
       "correct_index": 3,
-      "explanation": "Compass Add East gives True.",
+      "explanation": "Going up from Compass to True, add east: Compass Add East gives True (CADET).",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -94,7 +94,7 @@
         "069°"
       ],
       "correct_index": 0,
-      "explanation": "090 − 17 = 073, then + 2 = 075.",
+      "explanation": "True to magnetic: subtract east, 090 − 17 = 073. Magnetic to compass: add west, 073 + 2 = 075.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -144,7 +144,7 @@
         "253°"
       ],
       "correct_index": 1,
-      "explanation": "270 − 17 = 253, then − 4 = 249.",
+      "explanation": "True to magnetic: subtract east, 270 − 17 = 253. Magnetic to compass: subtract east again, 253 − 4 = 249.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -169,7 +169,7 @@
         "133° East"
       ],
       "correct_index": 1,
-      "explanation": "True minus Compass = +9, so East.",
+      "explanation": "Error = True − Compass = 071 − 062 = +9, so 9° East.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -194,7 +194,7 @@
         "7° East"
       ],
       "correct_index": 1,
-      "explanation": "9 − 16 = −7, which is West.",
+      "explanation": "Deviation = error − variation = 9E − 16E = −7, which is 7° West.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"
@@ -236,15 +236,15 @@
         "master-150gt-domestic"
       ],
       "difficulty": "easy",
-      "stem": "Deviation comes from:",
+      "stem": "You find the deviation for your heading from:",
       "options": [
-        "The barometer",
+        "The GPS heading display",
         "The tide table",
         "Your deviation card",
         "The chart's compass rose"
       ],
       "correct_index": 2,
-      "explanation": "It depends on the boat's own magnetism.",
+      "explanation": "Deviation is caused by the boat's own magnetism and changes with heading, so you look it up on your own deviation card. The chart only gives variation.",
       "source_ids": [
         "tp14692",
         "tp2293-2016"

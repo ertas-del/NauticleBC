@@ -226,7 +226,7 @@
         "It raises the bow",
         "It reduces freeboard",
         "It widens the beam",
-        "It cools the engine"
+        "It makes the hull flex"
       ],
       "correct_index": 1,
       "explanation": "More weight pushes the boat lower, so there is less freeboard and small waves can come aboard.",

@@ -42,7 +42,7 @@
         "No; warnings use the mean wind and exclude gusts"
       ],
       "correct_index": 3,
-      "explanation": "The thresholds exclude gusts.",
+      "explanation": "Warning thresholds use the mean wind and leave out gusts. A mean of 25 knots is a strong wind warning, not a gale.",
       "source_ids": [
         "rmet-eccc-warning-ch1",
         "rmet-ramn-part5-2024"

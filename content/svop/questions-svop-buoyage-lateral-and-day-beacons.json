@@ -82,7 +82,7 @@
         "An odd number and a red light"
       ],
       "correct_index": 0,
-      "explanation": "Red is even.",
+      "explanation": "Red lateral buoys carry even numbers and, if lit, a red light. Green buoys carry odd numbers and green lights.",
       "source_ids": [
         "tp14692",
         "tc-svop"
