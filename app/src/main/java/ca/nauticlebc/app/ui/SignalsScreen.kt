@@ -42,8 +42,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
@@ -59,6 +61,10 @@ import ca.nauticlebc.app.drills.Blast
 import ca.nauticlebc.app.drills.Choices
 import ca.nauticlebc.app.drills.LightColour
 import ca.nauticlebc.app.drills.LightRhythm
+import ca.nauticlebc.app.drills.NavLightColour
+import ca.nauticlebc.app.drills.SeenLight
+import ca.nauticlebc.app.drills.Shape
+import ca.nauticlebc.app.drills.VesselDrills
 import ca.nauticlebc.app.drills.MaydayBuild
 import ca.nauticlebc.app.drills.MaydayPart
 import ca.nauticlebc.app.drills.MaydayScenario
@@ -73,6 +79,7 @@ import kotlin.random.Random
 private enum class SignalsTab(val label: Int) {
     FLAGS(R.string.signals_tab_flags),
     LIGHTS(R.string.signals_tab_lights),
+    VESSELS(R.string.signals_tab_vessels),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
@@ -101,6 +108,7 @@ fun SignalsScreen(onBack: () -> Unit) {
             when (SignalsTab.entries[tab]) {
                 SignalsTab.FLAGS -> FlagDrill()
                 SignalsTab.LIGHTS -> LightDrill()
+                SignalsTab.VESSELS -> VesselDrill()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
@@ -319,6 +327,171 @@ private fun LightDrill() {
     }
     if (checked) {
         Verdict(correct = round.options[picked] == answer, detail = stringResource(answer.explain))
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- Vessels: lights at night, shapes by day ----------
+
+private fun navColour(c: NavLightColour): Color = when (c) {
+    NavLightColour.WHITE -> Color(0xFFFFF6D8)
+    NavLightColour.RED -> Color(0xFFFF3B30)
+    NavLightColour.GREEN -> Color(0xFF34E07A)
+    NavLightColour.YELLOW -> Color(0xFFFFC233)
+}
+
+/** "White, high, in the middle; green, low, on the left" and so on, for screen reader users. */
+@Composable
+private fun lightsInWords(seen: List<SeenLight>): String {
+    val colours = mapOf(
+        NavLightColour.WHITE to stringResource(R.string.vl_word_white),
+        NavLightColour.RED to stringResource(R.string.vl_word_red),
+        NavLightColour.GREEN to stringResource(R.string.vl_word_green),
+        NavLightColour.YELLOW to stringResource(R.string.vl_word_yellow),
+    )
+    val high = stringResource(R.string.vl_word_high)
+    val mid = stringResource(R.string.vl_word_mid)
+    val low = stringResource(R.string.vl_word_low)
+    val left = stringResource(R.string.vl_word_left)
+    val centre = stringResource(R.string.vl_word_centre)
+    val right = stringResource(R.string.vl_word_right)
+    val parts = seen.sortedWith(compareByDescending<SeenLight> { it.up }.thenBy { it.across }).map { l ->
+        val h = when { l.up > 0.7f -> high; l.up >= 0.45f -> mid; else -> low }
+        val side = when { l.across < -0.08f -> left; l.across > 0.08f -> right; else -> centre }
+        "${colours.getValue(l.colour)} $h $side"
+    }
+    return stringResource(R.string.vl_lights_words, parts.joinToString("; "))
+}
+
+@Composable
+private fun NightView(seen: List<SeenLight>, modifier: Modifier = Modifier) {
+    val description = lightsInWords(seen)
+    Box(
+        modifier
+            .fillMaxWidth()
+            .height(200.dp)
+            .clip(RoundedCornerShape(16.dp))
+            .background(Brush.verticalGradient(listOf(Color(0xFF040B18), Color(0xFF0B1E36))))
+            .semantics { contentDescription = description },
+    ) {
+        Canvas(Modifier.fillMaxSize()) {
+            val horizon = size.height * 0.82f
+            drawLine(Color(0xFF1C3A5C), Offset(0f, horizon), Offset(size.width, horizon), strokeWidth = 2f)
+            val span = size.width * 0.38f
+            for (l in seen) {
+                val c = Offset(size.width / 2 + l.across * span, horizon - l.up * size.height * 0.72f)
+                val col = navColour(l.colour)
+                drawCircle(Brush.radialGradient(listOf(col.copy(alpha = 0.5f), Color.Transparent), c, 26f), 26f, c)
+                drawCircle(col, 7f, c)
+            }
+        }
+    }
+}
+
+@Composable
+private fun DayView(shapes: List<Shape>, modifier: Modifier = Modifier) {
+    val ball = stringResource(R.string.vs_word_ball)
+    val diamond = stringResource(R.string.vs_word_diamond)
+    val coneUp = stringResource(R.string.vs_word_cone_up)
+    val coneDown = stringResource(R.string.vs_word_cone_down)
+    val words = shapes.joinToString(", ") {
+        when (it) { Shape.BALL -> ball; Shape.DIAMOND -> diamond; Shape.CONE_UP -> coneUp; Shape.CONE_DOWN -> coneDown }
+    }
+    val description = stringResource(R.string.vs_shapes_words, words)
+    val ink = Color(0xFF111820)
+    Box(
+        modifier
+            .fillMaxWidth()
+            .height(220.dp)
+            .clip(RoundedCornerShape(16.dp))
+            .background(Brush.verticalGradient(listOf(Color(0xFFCFE4F2), Color(0xFFEAF3F8))))
+            .semantics { contentDescription = description },
+    ) {
+        Canvas(Modifier.fillMaxSize()) {
+            val w = size.width
+            val h = size.height
+            val sea = h * 0.80f
+            drawRect(Color(0xFF6FA3C2), Offset(0f, sea), Size(w, h - sea))
+            // A plain hull and wheelhouse, bow to the right.
+            val hull = Path().apply {
+                moveTo(w * 0.22f, sea - h * 0.10f); lineTo(w * 0.80f, sea - h * 0.12f)
+                lineTo(w * 0.74f, sea + h * 0.02f); lineTo(w * 0.28f, sea + h * 0.02f); close()
+            }
+            drawPath(hull, Color(0xFF3B4A57))
+            drawRect(Color(0xFF52626F), Offset(w * 0.30f, sea - h * 0.20f), Size(w * 0.16f, h * 0.10f))
+            val mastX = w * 0.55f
+            val mastTop = h * 0.08f
+            drawLine(ink, Offset(mastX, sea - h * 0.11f), Offset(mastX, mastTop), strokeWidth = 4f)
+            val r = h * 0.045f
+            var y = mastTop + r * 1.6f
+            for (s in shapes) {
+                val c = Offset(mastX, y)
+                when (s) {
+                    Shape.BALL -> drawCircle(ink, r, c)
+                    Shape.DIAMOND -> drawPath(Path().apply {
+                        moveTo(c.x, c.y - r * 1.3f); lineTo(c.x + r, c.y); lineTo(c.x, c.y + r * 1.3f); lineTo(c.x - r, c.y); close()
+                    }, ink)
+                    Shape.CONE_UP -> drawPath(Path().apply {
+                        moveTo(c.x, c.y - r); lineTo(c.x + r, c.y + r); lineTo(c.x - r, c.y + r); close()
+                    }, ink)
+                    Shape.CONE_DOWN -> drawPath(Path().apply {
+                        moveTo(c.x - r, c.y - r); lineTo(c.x + r, c.y - r); lineTo(c.x, c.y + r); close()
+                    }, ink)
+                }
+                y += r * 3.0f
+            }
+        }
+    }
+}
+
+@Composable
+private fun VesselDrill() {
+    var day by rememberSaveable { mutableStateOf(false) }
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val checked = picked >= 0
+
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FilterChip(selected = !day, onClick = { if (day) { day = false; picked = -1; seed = Random.nextLong() } }, label = { Text(stringResource(R.string.vl_mode_night)) })
+        FilterChip(selected = day, onClick = { if (!day) { day = true; picked = -1; seed = Random.nextLong() } }, label = { Text(stringResource(R.string.vl_mode_day)) })
+    }
+
+    val labels: List<String>
+    val answerIndex: Int
+    val explain: String
+    if (day) {
+        val round = remember(seed) { VesselDrills.shapesRound(Random(seed)) }
+        Text(stringResource(R.string.vs_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+        DayView(round.answer.shapes)
+        labels = round.options.map { stringResource(it.label) }
+        answerIndex = round.options.indexOf(round.answer)
+        explain = stringResource(round.answer.explain)
+    } else {
+        val round = remember(seed) { VesselDrills.lightsRound(Random(seed)) }
+        Text(stringResource(R.string.vl_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+        Text(stringResource(round.aspect.label), style = MaterialTheme.typography.bodyLarge)
+        NightView(round.choices.answer.seenFrom(round.aspect))
+        labels = round.choices.options.map { stringResource(it.label) }
+        answerIndex = round.choices.options.indexOf(round.choices.answer)
+        explain = stringResource(round.choices.answer.explain)
+    }
+    labels.forEachIndexed { i, label ->
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && i == answerIndex,
+            revealWrong = checked && picked == i && i != answerIndex,
+            onClick = { if (!checked) { picked = i; asked++; if (i == answerIndex) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.bodyLarge) }
+    }
+    if (checked) {
+        Verdict(correct = picked == answerIndex, detail = explain)
         Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.signals_next))
         }
