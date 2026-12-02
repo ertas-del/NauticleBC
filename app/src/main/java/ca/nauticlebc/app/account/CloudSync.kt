@@ -72,6 +72,9 @@ object CloudSync {
     fun lastSyncedAt(context: Context): Long =
         context.applicationContext.getSharedPreferences(STATE, Context.MODE_PRIVATE).getLong("synced_at", 0L)
 
+    /** Runs [block] while no sync can start, for steps that must not be interleaved with one. */
+    suspend fun <T> exclusive(block: suspend () -> T): T = lock.withLock { block() }
+
     /** Forget which account this phone last synced with (on sign-out), so the next sign-in merges. */
     fun forget(context: Context) {
         context.applicationContext.getSharedPreferences(STATE, Context.MODE_PRIVATE).edit().clear().apply()

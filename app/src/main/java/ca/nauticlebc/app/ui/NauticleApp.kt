@@ -48,6 +48,7 @@ object Routes {
     const val ALMANAC = "almanac"
     const val SEA_TIME = "seatime"
     const val ACCOUNT = "account"
+    const val PRIVACY = "privacy"
     const val DUE = "due"
     const val ORAL_PATTERN = "oral/{$ARG_TICKET}"
 
@@ -110,7 +111,14 @@ fun NauticleApp() {
         }
 
         composable(Routes.ACCOUNT) {
-            AccountScreen(onBack = { navController.popBackStack() })
+            AccountScreen(
+                onBack = { navController.popBackStack() },
+                onOpenPrivacy = { navController.navigate(Routes.PRIVACY) },
+            )
+        }
+
+        composable(Routes.PRIVACY) {
+            PrivacyScreen(onBack = { navController.popBackStack() })
         }
 
         composable(Routes.TICKETS) {

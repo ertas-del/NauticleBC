@@ -1,0 +1,41 @@
+# NauticleBC privacy policy
+
+*Last updated December 2026. This is the same text the app shows under Account → Privacy. Keep the two in step.*
+
+NauticleBC is an independent study aid. It is not connected with Transport Canada. It has no ads, no tracking and no
+analytics. This page says plainly what the app keeps, where it keeps it, and how to remove it.
+
+## Without an account
+
+Everything stays on the phone: the lessons you have finished, your quiz scores, the questions saved for review, your
+reading settings, the ticket you chose and your sea time log. None of it is sent anywhere. Read-aloud only uses voices
+that run on the phone itself, so lesson text is not sent out to be spoken.
+
+## With an account
+
+An account is optional. If you make one, the app keeps your email address, the name Google gives it if you sign in with
+Google, and an account number made by the sign-in service. A copy of the study data listed above is saved to your
+account, including everything you type into the sea time log, such as vessel names, official numbers, dates, ranks and
+notes. It is used only to give your data back to you on this or another phone.
+
+## Where it is kept
+
+Accounts and the cloud copy use Google Firebase (Firebase Authentication and Cloud Firestore). Google runs those
+services under its own privacy terms. The database rules (`firestore.rules` in this repository) let only the signed-in
+owner read or change their own copy. Nobody else using the app can see it.
+
+## What the app never does
+
+It does not sell or share your data, show ads, track you across other apps, or read your location, contacts, photos or
+camera.
+
+## Removing your data
+
+On the account screen, **Delete my account** removes the account and its cloud copy straight away. Signing out keeps
+the cloud copy so you can sign back in later. To remove what is on the phone, uninstall the app or clear its storage in
+the phone settings.
+
+## Questions and changes
+
+If what the app keeps ever changes, this page changes with it in the same update. Questions can be raised on the
+project page: https://github.com/ertas-del/NauticleBC/issues

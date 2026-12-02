@@ -12,10 +12,13 @@ import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.firebase.FirebaseApp
 import com.google.firebase.FirebaseOptions
+import com.google.firebase.auth.EmailAuthProvider
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseAuthException
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.tasks.await
 
 /**
@@ -69,6 +72,11 @@ class AccountRepository(private val context: Context) {
 
     /** Shows Google's own "Sign in with Google" sheet, then signs in to Firebase with the result. */
     suspend fun signInWithGoogle(activity: Activity): AccountUser = guard {
+        val signed = auth.signInWithCredential(GoogleAuthProvider.getCredential(googleIdToken(activity), null)).await()
+        signed.user?.toAccountUser() ?: throw AccountException(AccountProblem.OTHER)
+    }
+
+    private suspend fun googleIdToken(activity: Activity): String {
         val option = GetSignInWithGoogleOption.Builder(BuildConfig.GOOGLE_WEB_CLIENT_ID).build()
         val request = GetCredentialRequest.Builder().addCredentialOption(option).build()
         val result = try {
@@ -80,9 +88,36 @@ class AccountRepository(private val context: Context) {
         if (credential !is CustomCredential || credential.type != GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
             throw AccountException(AccountProblem.OTHER)
         }
-        val google = GoogleIdTokenCredential.createFrom(credential.data)
-        val signed = auth.signInWithCredential(GoogleAuthProvider.getCredential(google.idToken, null)).await()
-        signed.user?.toAccountUser() ?: throw AccountException(AccountProblem.OTHER)
+        return GoogleIdTokenCredential.createFrom(credential.data).idToken
+    }
+
+    /** True when the signed-in person uses Google, so deleting asks Google (not a password) to confirm. */
+    fun signsInWithGoogle(): Boolean =
+        auth.currentUser?.providerData?.any { it.providerId == GoogleAuthProvider.PROVIDER_ID } == true
+
+    /**
+     * Deletes the account and its cloud copy for good. Firebase only deletes an account right after a fresh
+     * sign-in, so this first asks the person to prove it is them: Google's sheet, or their [password].
+     * The study data on this phone is left alone.
+     */
+    suspend fun deleteAccount(activity: Activity, password: String?) = guard {
+        val user = auth.currentUser ?: throw AccountException(AccountProblem.OTHER)
+        val credential = if (signsInWithGoogle()) {
+            GoogleAuthProvider.getCredential(googleIdToken(activity), null)
+        } else {
+            val email = user.email ?: throw AccountException(AccountProblem.OTHER)
+            if (password.isNullOrEmpty()) throw AccountException(AccountProblem.WRONG_PASSWORD)
+            EmailAuthProvider.getCredential(email, password)
+        }
+        user.reauthenticate(credential).await()
+        // Hold the sync lock so a background save cannot write the document back between the two deletes.
+        CloudSync.exclusive {
+            FirebaseFirestore.getInstance().collection("users").document(user.uid).delete().await()
+            CloudSync.forget(context)
+            user.delete().await()
+        }
+        runCatching { CredentialManager.create(context).clearCredentialState(ClearCredentialStateRequest()) }
+        Unit
     }
 
     suspend fun signInWithEmail(email: String, password: String): AccountUser = guard {
@@ -113,6 +148,9 @@ class AccountRepository(private val context: Context) {
         throw AccountException(problemFor(e.errorCode), e)
     } catch (e: com.google.firebase.FirebaseNetworkException) {
         throw AccountException(AccountProblem.NO_NETWORK, e)
+    } catch (e: FirebaseFirestoreException) {
+        val offline = e.code == FirebaseFirestoreException.Code.UNAVAILABLE || e.code == FirebaseFirestoreException.Code.DEADLINE_EXCEEDED
+        throw AccountException(if (offline) AccountProblem.NO_NETWORK else AccountProblem.OTHER, e)
     } catch (e: androidx.credentials.exceptions.NoCredentialException) {
         throw AccountException(AccountProblem.NO_ACCOUNT, e)
     } catch (e: Exception) {
