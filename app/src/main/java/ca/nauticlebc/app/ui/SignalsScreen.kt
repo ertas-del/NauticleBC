@@ -57,6 +57,8 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
+import ca.nauticlebc.app.drills.BearingDrills
+import ca.nauticlebc.app.drills.BearingVerdict
 import ca.nauticlebc.app.drills.Blast
 import ca.nauticlebc.app.drills.Choices
 import ca.nauticlebc.app.drills.LightColour
@@ -80,6 +82,7 @@ private enum class SignalsTab(val label: Int) {
     FLAGS(R.string.signals_tab_flags),
     LIGHTS(R.string.signals_tab_lights),
     VESSELS(R.string.signals_tab_vessels),
+    RISK(R.string.signals_tab_risk),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
@@ -109,6 +112,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.FLAGS -> FlagDrill()
                 SignalsTab.LIGHTS -> LightDrill()
                 SignalsTab.VESSELS -> VesselDrill()
+                SignalsTab.RISK -> RiskDrill()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
@@ -492,6 +496,59 @@ private fun VesselDrill() {
     }
     if (checked) {
         Verdict(correct = picked == answerIndex, detail = explain)
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- Risk of collision: steady bearing ----------
+
+private fun deg(b: Int): String = "%03d°".format(b)
+
+@Composable
+private fun RiskDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val problem = remember(seed) { BearingDrills.problem(Random(seed)) }
+    val options = BearingVerdict.entries
+    val answer = options.indexOf(problem.verdict)
+    val checked = picked >= 0
+
+    Text(stringResource(R.string.risk_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(stringResource(R.string.risk_own, deg(problem.heading), problem.speed), style = MaterialTheme.typography.bodyLarge)
+            problem.seen.forEach { o ->
+                Text(
+                    stringResource(R.string.risk_obs, o.minute, deg(o.bearing), "%.1f".format(o.range)),
+                    style = MaterialTheme.typography.titleMedium,
+                )
+            }
+        }
+    }
+    options.forEachIndexed { i, v ->
+        val label = stringResource(v.label)
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && i == answer,
+            revealWrong = checked && picked == i && i != answer,
+            onClick = { if (!checked) { picked = i; asked++; if (i == answer) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.bodyLarge) }
+    }
+    if (checked) {
+        val a = problem.seen.first()
+        val b = problem.seen.last()
+        Verdict(
+            correct = picked == answer,
+            detail = stringResource(problem.verdict.explain, deg(a.bearing), deg(b.bearing), "%.1f".format(a.range), "%.1f".format(b.range)),
+        )
+        Text(stringResource(R.string.risk_rule7_note), style = MaterialTheme.typography.bodyMedium)
         Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.signals_next))
         }
