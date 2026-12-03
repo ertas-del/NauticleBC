@@ -157,6 +157,14 @@
         "Each ticket page has a My exam date card. Put in your exam day and it tells you how many lessons a day get you there, keeping the last week for practice exams and review.",
         "The privacy page now explains spoken answers, oral marks and exam dates. With an account, the marks and dates move to a new phone with the rest of your progress."
       ]
+    },
+    {
+      "id": "2026-12-03v",
+      "title": "Quizzes read aloud, and progress for each subject",
+      "items": [
+        "Every quiz and practice exam question now has a Read it to me button. The phone reads the question and each answer, and after you answer a quiz question it can read the explanation too. It uses your read-aloud speed.",
+        "On each ticket page, every subject now shows how many of its lessons you have done and your quiz average, so you can see where to spend your time."
+      ]
     }
   ]
 }
