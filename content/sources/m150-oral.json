@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "oral150-tp2293-2007-ch11",
+      "title": "TP 2293E, Examination and Certification of Seafarers, Revision 5, Chapter 11: Master 150 Gross Tonnage, Domestic",
+      "publisher": "Transport Canada (copy hosted by dieselduck.ca)",
+      "url": "https://www.dieselduck.ca/training/_docs/TP2293E%202007.07%20-%20Examination%20and%20cert%20of%20seafarers.pdf",
+      "edition": "July 2007 (Revision 5); read 2026-12-03",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. An older edition; the current TP 2293 may differ. Supports: section 11.8, oral examination on general seamanship (code M150D-O), unlimited duration, with competences: communications (lifesaving and distress signals); plan and conduct safe navigation (routeing under the General Principles on Ships' Routeing and weather routeing); maintain a safe navigational watch; manoeuvre the ship and operate small ship power plants (ship handling in various conditions, small ship plants, anchoring and mooring, towing operations); response to emergencies (protection and safety of passengers, actions after different emergencies, emergency steering); respond to a distress signal at sea (contents of IAMSAR, search and rescue); ensure compliance with pollution-prevention requirements; maintain seaworthiness (watertight integrity and adverse weather, stability); monitor compliance with legislative requirements (responsibilities and duties); seamanship (mooring lines). Written exams in the same chapter: C/P 2 (practical paper and multiple choice, three hours), NS 1 (multiple choice, one and a half hours), GSK 3 (multiple choice, three hours, open book), MET 1 and SCS 3."
+    },
+    {
+      "id": "oral150-notmar-d28-sar",
+      "title": "Notices to Mariners Annual Edition, Section D, notice 28: Search and Rescue",
+      "publisher": "Canadian Coast Guard (Notices to Mariners)",
+      "url": "https://notmar.gc.ca/publications/annual/section-d/d28-en",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the Canadian Armed Forces and the Canadian Coast Guard share responsibility for aeronautical and maritime SAR; Joint Rescue Coordination Centres in Victoria, Trenton and Halifax each cover a search and rescue region, with Maritime Rescue Sub-Centres in Quebec and St. John's; MCTS relays distress messages to the JRCC or MRSC; under the Canada Shipping Act, 2001, a master who receives a distress signal must proceed with all speed to assist and, if possible, inform those in distress, unless unable or it is unreasonable or unnecessary, recording the reason in the log; a master in distress may requisition vessels that answer; the JRCC or MRSC may delegate on-scene coordination to a SAR unit's commanding officer, or to another vessel if no SAR unit is present; IAMSAR is the reference for on-scene coordinator duties; the Canadian Coast Guard Auxiliary has about 4,000 volunteer members and over 900 vessels, which may show a blue flashing light on SAR tasks."
+    },
+    {
+      "id": "oral150-oways-iamsar",
+      "title": "IAMSAR search patterns and the on-scene coordinator (study notes)",
+      "publisher": "Oways Online (marine training notes)",
+      "url": "https://owaysonline.com/?p=591",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Secondary notes summarising IAMSAR Volume III. Supports: IAMSAR Volume III (mobile facilities) is for carriage aboard ships, aircraft and coast stations, covering search and intercept methods and the preparation for and signals in distress responses, and carriage became compulsory for ships from 1 January 2004; the expanding square search is for a single unit when the position is known within close limits, starting at the datum, all turns 90 degrees, legs d, d, 2d, 2d, 3d, 3d and so on, first leg usually into the wind, needing accurate navigation; the sector search is for a small area around an accurately known datum, by one craft at a time; parallel sweep (track) search covers a large area with several units in parallel legs; track line search is the first search along the intended route of a missing craft; the OSC coordinates units on scene, carries out or makes the search plan, keeps separation, sends regular SITREPs to the SAR mission coordinator and keeps a detailed record."
+    },
+    {
+      "id": "oral150-imo-a572-routeing",
+      "title": "Resolution A.572(14), General Provisions on Ships' Routeing",
+      "publisher": "International Maritime Organization (copy hosted by BSH Deutsche Flagge)",
+      "url": "https://www.deutsche-flagge.de/de/redaktion/dokumente/interpretationen/solas/v/a-572-14-general-provisions-on-ships-routeing.pdf",
+      "edition": "As amended; accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the purpose of ships' routeing is to improve the safety of navigation in converging areas and where traffic is dense or movement restricted (1.1); definitions of routeing system, traffic separation scheme, separation zone or line, traffic lane (one-way), roundabout, inshore traffic zone, two-way route, recommended route, recommended track, deep-water route, precautionary area and area to be avoided (2); routeing systems are recommended for use by all ships unless stated otherwise (8.2); ships in or near an adopted traffic separation scheme comply with rule 10 of the Collision Regulations, and the other rules still apply (8.3)."
+    },
+    {
+      "id": "oral150-notmar-a10-routeing",
+      "title": "Notices to Mariners Annual Edition, Section A, notice 10: Routeing measures in Canadian waters",
+      "publisher": "Canadian Coast Guard (Notices to Mariners)",
+      "url": "https://www.notmar.gc.ca/publications/annual/section-a/a10-en",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: rule 10 of the Collision Regulations applies to all ships in or near a routeing system, and leaving established routes without reason may create liability (1.1, 1.3); in Canada fishing vessels may fish in any direction in or near a TSS but must not impede vessels following a lane, and power-driven vessels over 20 m must use the route that lets them reach their destination safely (1.4); details are in the Sailing Directions and IMO Ships' Routeing (1.5); the Juan de Fuca and Haro Strait/Boundary Pass schemes are compulsory, IMO-adopted Canadian routeing systems, with the Turn Point Special Operating Area procedures (short tows, vessels of 100 m or more avoiding being in the area together, separation minimums such as 0.5 NM for following or passing) (2.1); recommended schemes include Johnstone Strait, Broughton Strait and Vancouver and Approaches (2.2); a through route gives no right of way, deep-water routes are mainly for deep-draught ships, precautionary areas should be avoided where practicable, and ships keep to starboard in two-way routes (4.4-4.7)."
+    }
+  ]
+}

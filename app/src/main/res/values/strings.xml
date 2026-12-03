@@ -454,7 +454,7 @@
     <string name="ticket_cover_pcoc">Driving your own motor boat for fun. Not for work: a water taxi, guide boat or fishing boat needs at least the SVOP.</string>
     <string name="ticket_master_150">Master 150 GT, Domestic</string>
     <string name="ticket_master_150_desc">The first officer\'s ticket: any vessel up to 150 GT, not just one boat</string>
-    <string name="ticket_cover_master_150">Master of a vessel up to 150 gross tonnage on domestic voyages. Unlike the 60 ton, it is not tied to one vessel. The exact voyage limits are printed on the certificate. All five written subjects now have lessons. Oral exam practice for this ticket comes next.</string>
+    <string name="ticket_cover_master_150">Master of a vessel up to 150 gross tonnage on domestic voyages. Unlike the 60 ton, it is not tied to one vessel. The exact voyage limits are printed on the certificate. Every written subject and the oral now have lessons, with practice exams for SCS 3, GSK 3, MET 1 and CP2.</string>
     <string name="module_m150_overview">Ticket Guide and Exams</string>
     <string name="module_m150_stability_construction">Ship Construction and Stability 3</string>
     <string name="module_m150_ship_knowledge">General Ship Knowledge 3</string>
