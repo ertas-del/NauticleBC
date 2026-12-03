@@ -1,0 +1,1594 @@
+{
+  "module": "seamanship",
+  "scenarios": [
+    {
+      "id": "seamanship.oral.engine-room-fire",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are master of a 16 m vessel with four crew, steaming home in a moderate westerly. The engineer comes up shouting that there is smoke and flames in the engine room.",
+      "examiner_prompts": [
+        "What do you do first?",
+        "The fire is in the engine space and spreading. What now?",
+        "Who do you report it to afterwards?"
+      ],
+      "expected_points": [
+        {
+          "point": "Raise the alarm and call out where the fire is",
+          "required": true,
+          "keywords": [
+            "alarm",
+            "call out",
+            "shout"
+          ]
+        },
+        {
+          "point": "Account for everyone on board",
+          "required": true,
+          "keywords": [
+            "account",
+            "muster",
+            "head count",
+            "everyone"
+          ]
+        },
+        {
+          "point": "Stop the engine and shut off the fuel to the engine space",
+          "required": true,
+          "keywords": [
+            "fuel",
+            "stop the engine",
+            "shut down",
+            "shut off"
+          ]
+        },
+        {
+          "point": "Close doors, vents and openings to cut off the air",
+          "required": true,
+          "keywords": [
+            "vent",
+            "close the",
+            "close up",
+            "air",
+            "seal"
+          ]
+        },
+        {
+          "point": "Manoeuvre to keep the fire downwind",
+          "required": false,
+          "keywords": [
+            "downwind",
+            "wind"
+          ]
+        },
+        {
+          "point": "Use the fixed system or direct-discharge extinguisher without opening the space",
+          "required": false,
+          "keywords": [
+            "fixed system",
+            "extinguish",
+            "co2",
+            "discharge"
+          ]
+        },
+        {
+          "point": "Tell the authorities (Coast Guard/MCTS) the position and situation; MAYDAY if lives are at risk",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "coast guard",
+            "mayday",
+            "pan",
+            "radio"
+          ]
+        },
+        {
+          "point": "Ready lifejackets and survival craft; decide whether to abandon",
+          "required": false,
+          "keywords": [
+            "lifejacket",
+            "liferaft",
+            "abandon",
+            "survival"
+          ]
+        },
+        {
+          "point": "Report the fire to the TSB as a marine occurrence",
+          "required": false,
+          "keywords": [
+            "tsb",
+            "transportation safety"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-template-fire",
+        "sea-c-ccg-tp11637",
+        "sea-c-svr-xml",
+        "sea-c-tsb-regs-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.person-overboard",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Working on deck in a lumpy sea, a deckhand slips and goes over the starboard side. You are at the wheel making 8 knots.",
+      "examiner_prompts": [
+        "Take me through the first minute.",
+        "How do you approach and get them back aboard?",
+        "They have been in 12 degree water for ten minutes. What then?"
+      ],
+      "expected_points": [
+        {
+          "point": "Shout man overboard, raise the alarm and have someone point and keep pointing",
+          "required": true,
+          "keywords": [
+            "overboard",
+            "point",
+            "alarm",
+            "spotter"
+          ]
+        },
+        {
+          "point": "Turn toward the side they fell from to swing the propeller away",
+          "required": true,
+          "keywords": [
+            "starboard",
+            "turn toward",
+            "propeller",
+            "stern away"
+          ]
+        },
+        {
+          "point": "Throw a lifebuoy or something that floats",
+          "required": true,
+          "keywords": [
+            "lifebuoy",
+            "ring",
+            "throw",
+            "float"
+          ]
+        },
+        {
+          "point": "Mark the position (MOB button, GPS) and call for help",
+          "required": false,
+          "keywords": [
+            "mob",
+            "mark",
+            "gps",
+            "position",
+            "mayday",
+            "pan"
+          ]
+        },
+        {
+          "point": "Approach slowly into the wind and stop the propeller when they are close",
+          "required": true,
+          "keywords": [
+            "into the wind",
+            "slow",
+            "stop the propeller",
+            "neutral",
+            "kill"
+          ]
+        },
+        {
+          "point": "Recover them horizontally and treat for hypothermia",
+          "required": false,
+          "keywords": [
+            "horizontal",
+            "hypothermia",
+            "warm",
+            "blanket"
+          ]
+        },
+        {
+          "point": "Report it to the TSB as a marine occurrence",
+          "required": false,
+          "keywords": [
+            "tsb",
+            "report"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-template-pob",
+        "sea-c-ccg-tp11637",
+        "sea-c-csbc-1-10-1",
+        "sea-c-tsb-regs-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.taking-on-water",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "At night the bilge alarm goes off and the engineer reports water rising in the engine room. You do not know where it is coming from.",
+      "examiner_prompts": [
+        "What do you do?",
+        "You find a burst hose at a seacock. What now?",
+        "The pumps are losing. What are your options?"
+      ],
+      "expected_points": [
+        {
+          "point": "Raise the alarm and start the pumps or bailing",
+          "required": true,
+          "keywords": [
+            "pump",
+            "bail",
+            "alarm"
+          ]
+        },
+        {
+          "point": "Find where the water is coming in",
+          "required": true,
+          "keywords": [
+            "find",
+            "source",
+            "where",
+            "locate"
+          ]
+        },
+        {
+          "point": "Slow or stop the vessel to reduce the inflow",
+          "required": false,
+          "keywords": [
+            "slow",
+            "stop the vessel",
+            "reduce speed"
+          ]
+        },
+        {
+          "point": "Close the seacock or plug the leak (plugs, patch, rags)",
+          "required": true,
+          "keywords": [
+            "seacock",
+            "plug",
+            "patch",
+            "rag",
+            "close"
+          ]
+        },
+        {
+          "point": "Notify the Coast Guard and nearby vessels if she is at risk",
+          "required": true,
+          "keywords": [
+            "coast guard",
+            "mcts",
+            "mayday",
+            "pan",
+            "notify"
+          ]
+        },
+        {
+          "point": "Lifejackets on, everyone accounted for, ready to abandon",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "abandon",
+            "liferaft",
+            "account"
+          ]
+        },
+        {
+          "point": "Consider beaching or grounding her on a safe beach",
+          "required": false,
+          "keywords": [
+            "beach",
+            "ground"
+          ]
+        },
+        {
+          "point": "Remember free surface from loose water reduces stability",
+          "required": false,
+          "keywords": [
+            "free surface",
+            "stability"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-template-water",
+        "sea-c-svr-xml",
+        "sea-c-tsb-regs-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.hard-grounding",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Coming into an anchorage on a falling tide you run hard onto a rock shelf. The vessel stops with a bang and lists slightly.",
+      "examiner_prompts": [
+        "What are your first actions?",
+        "How do you decide whether to try to get off?",
+        "Who must you report this to?"
+      ],
+      "expected_points": [
+        {
+          "point": "Check the crew for injuries",
+          "required": true,
+          "keywords": [
+            "injur",
+            "hurt",
+            "first aid"
+          ]
+        },
+        {
+          "point": "Check the hull and sound the tanks and bilges for leaks",
+          "required": true,
+          "keywords": [
+            "leak",
+            "sound",
+            "bilge",
+            "hull",
+            "damage"
+          ]
+        },
+        {
+          "point": "Do not back off until you know she will not sink when free",
+          "required": true,
+          "keywords": [
+            "sink",
+            "not back",
+            "before backing",
+            "stay"
+          ]
+        },
+        {
+          "point": "Check the tide: falling now, when is the next high water",
+          "required": true,
+          "keywords": [
+            "tide",
+            "high water",
+            "falling"
+          ]
+        },
+        {
+          "point": "Lay out an anchor to stop her going further aground and to kedge off",
+          "required": false,
+          "keywords": [
+            "anchor",
+            "kedge"
+          ]
+        },
+        {
+          "point": "Call for help if at risk: Coast Guard on VHF 16",
+          "required": false,
+          "keywords": [
+            "coast guard",
+            "16",
+            "mcts",
+            "pan",
+            "mayday"
+          ]
+        },
+        {
+          "point": "Report the grounding to the TSB",
+          "required": true,
+          "keywords": [
+            "tsb",
+            "transportation safety"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-boatus-aground",
+        "sea-c-tsb-regs-xml",
+        "sea-c-ccg-tp11637",
+        "sea-c-csa-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.collision-in-fog",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "In thick fog your vessel strikes a small fishing boat a glancing blow. Both vessels are afloat.",
+      "examiner_prompts": [
+        "What do you do immediately?",
+        "What does the Canada Shipping Act require of you toward the other vessel?",
+        "What reports follow?"
+      ],
+      "expected_points": [
+        {
+          "point": "Check your own crew and vessel for injuries and damage",
+          "required": true,
+          "keywords": [
+            "injur",
+            "damage",
+            "own vessel",
+            "hurt"
+          ]
+        },
+        {
+          "point": "Stand by and assist the other vessel and her people",
+          "required": true,
+          "keywords": [
+            "assist",
+            "stand by",
+            "stay by",
+            "help them"
+          ]
+        },
+        {
+          "point": "Exchange vessel name and the authorized representative's name and address",
+          "required": true,
+          "keywords": [
+            "name",
+            "address",
+            "exchange",
+            "representative"
+          ]
+        },
+        {
+          "point": "Keep sounding fog signals and a proper lookout",
+          "required": false,
+          "keywords": [
+            "fog signal",
+            "lookout",
+            "sound"
+          ]
+        },
+        {
+          "point": "Report the collision to the TSB",
+          "required": true,
+          "keywords": [
+            "tsb",
+            "transportation safety"
+          ]
+        },
+        {
+          "point": "Record it in the log",
+          "required": false,
+          "keywords": [
+            "log"
+          ]
+        }
+      ],
+      "source_ids": [
+        "regs-a-csa-2001",
+        "sea-c-tsb-regs-xml",
+        "sea-c-csa-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.distress-call-heard",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "On passage you hear a MAYDAY on channel 16 from a vessel taking on water about 10 miles away. Nobody seems to answer.",
+      "examiner_prompts": [
+        "What do you do?",
+        "What does the law say about going?",
+        "When are you released from the duty?"
+      ],
+      "expected_points": [
+        {
+          "point": "Acknowledge and note the position, and plot it",
+          "required": true,
+          "keywords": [
+            "acknowledge",
+            "position",
+            "plot",
+            "note"
+          ]
+        },
+        {
+          "point": "Tell MCTS or the JRCC you are responding (or relay if they have not heard)",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "jrcc",
+            "relay",
+            "coast guard"
+          ]
+        },
+        {
+          "point": "Proceed with all speed to help",
+          "required": true,
+          "keywords": [
+            "all speed",
+            "proceed",
+            "head for",
+            "steam to"
+          ]
+        },
+        {
+          "point": "If you cannot or it is unreasonable, record the reason in the log",
+          "required": true,
+          "keywords": [
+            "log",
+            "reason",
+            "record"
+          ]
+        },
+        {
+          "point": "Brief crew and ready rescue gear, keeping your own vessel safe",
+          "required": false,
+          "keywords": [
+            "brief",
+            "rescue",
+            "gear",
+            "own vessel",
+            "safe"
+          ]
+        },
+        {
+          "point": "Released when told help is no longer needed or another vessel is requisitioned",
+          "required": false,
+          "keywords": [
+            "released",
+            "no longer",
+            "requisition"
+          ]
+        }
+      ],
+      "source_ids": [
+        "regs-a-csa-2001",
+        "oral150-notmar-d28-sar"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.heavy-weather-coming",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are working 15 miles off the outside coast when the forecast is upgraded to a gale warning for this evening.",
+      "examiner_prompts": [
+        "What do you do with the forecast?",
+        "How do you prepare the vessel?",
+        "Running for shelter, the sea is building astern. How do you handle her?"
+      ],
+      "expected_points": [
+        {
+          "point": "Decide early: stop work and head for shelter before conditions get bad",
+          "required": true,
+          "keywords": [
+            "shelter",
+            "early",
+            "stop fishing",
+            "run in",
+            "head in"
+          ]
+        },
+        {
+          "point": "Secure hatches, doors, ports and loose gear; lower weights",
+          "required": true,
+          "keywords": [
+            "secure",
+            "hatch",
+            "door",
+            "lash",
+            "weights"
+          ]
+        },
+        {
+          "point": "Keep freeing ports and scuppers clear",
+          "required": true,
+          "keywords": [
+            "freeing port",
+            "scupper"
+          ]
+        },
+        {
+          "point": "Brief the crew; lifejackets and lifelines",
+          "required": false,
+          "keywords": [
+            "brief",
+            "lifejacket",
+            "lifeline",
+            "harness"
+          ]
+        },
+        {
+          "point": "In a following sea slow down or alter course; do not let a breaking wave overtake her",
+          "required": true,
+          "keywords": [
+            "slow",
+            "following",
+            "breaking",
+            "broach",
+            "speed"
+          ]
+        },
+        {
+          "point": "Keep checking the forecast and tell others if conditions are dangerous",
+          "required": false,
+          "keywords": [
+            "forecast",
+            "warning",
+            "notify"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-csa-xml",
+        "sea-c-ccg-tp11637",
+        "sea-c-tc-tp14070",
+        "tp2293-2016"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.icing",
+      "tickets": [
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "situation": "On a January trip in Hecate Strait the air is minus 8 with a gale from the northeast, and spray is freezing on the rails and rigging.",
+      "examiner_prompts": [
+        "Why is this dangerous?",
+        "What do you do about it?",
+        "Who must you tell?"
+      ],
+      "expected_points": [
+        {
+          "point": "Ice adds weight high up, raising G and cutting stability",
+          "required": true,
+          "keywords": [
+            "stability",
+            "high",
+            "weight",
+            "top"
+          ]
+        },
+        {
+          "point": "Reduce spray: slow down and change heading",
+          "required": true,
+          "keywords": [
+            "slow",
+            "heading",
+            "spray",
+            "course"
+          ]
+        },
+        {
+          "point": "Remove ice early, lower side first if she lists",
+          "required": true,
+          "keywords": [
+            "remove",
+            "knock",
+            "lower side",
+            "clear"
+          ]
+        },
+        {
+          "point": "Head for warmer or sheltered water",
+          "required": true,
+          "keywords": [
+            "shelter",
+            "warmer",
+            "lee"
+          ]
+        },
+        {
+          "point": "Keep freeing ports clear and slack tanks to a minimum",
+          "required": false,
+          "keywords": [
+            "freeing port",
+            "slack",
+            "tank"
+          ]
+        },
+        {
+          "point": "Report severe ice accretion with gale winds to nearby vessels and authorities",
+          "required": false,
+          "keywords": [
+            "report",
+            "notify",
+            "mcts",
+            "coast guard"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-csa-xml",
+        "sea-c-ccg-tp11637",
+        "tp2293-2016"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.fuel-spill-at-dock",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "While you are fuelling at a marina, the deckhand overfills a tank and diesel runs out of the vent and into the water.",
+      "examiner_prompts": [
+        "What do you do?",
+        "Who do you report to?",
+        "How should fuelling have been done to prevent it?"
+      ],
+      "expected_points": [
+        {
+          "point": "Stop fuelling at once",
+          "required": true,
+          "keywords": [
+            "stop"
+          ]
+        },
+        {
+          "point": "Contain it: drip trays, absorbent pads, booms",
+          "required": true,
+          "keywords": [
+            "absorb",
+            "pad",
+            "boom",
+            "contain",
+            "drip tray"
+          ]
+        },
+        {
+          "point": "Report the spill immediately to the Coast Guard",
+          "required": true,
+          "keywords": [
+            "coast guard",
+            "mcts",
+            "report"
+          ]
+        },
+        {
+          "point": "Tell the marina",
+          "required": false,
+          "keywords": [
+            "marina",
+            "fuel dock",
+            "attendant"
+          ]
+        },
+        {
+          "point": "Prevent it: fill slowly, stop before full, watch the vent, trays and pads in place",
+          "required": true,
+          "keywords": [
+            "slowly",
+            "before full",
+            "vent",
+            "drip tray",
+            "pad"
+          ]
+        },
+        {
+          "point": "Record it in the log",
+          "required": false,
+          "keywords": [
+            "log"
+          ]
+        }
+      ],
+      "source_ids": [
+        "tp2293-2016",
+        "mpr-sor-2007-115",
+        "regs-a-vpdcr-2012"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.stability-deck-load",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Your vessel is loading extra gear on the upper deck for a trip, and one fuel tank is half full.",
+      "examiner_prompts": [
+        "How does this change her stability?",
+        "What would you do before sailing?",
+        "How would you know if she is getting tender at sea?"
+      ],
+      "expected_points": [
+        {
+          "point": "Weight high raises G and reduces stability",
+          "required": true,
+          "keywords": [
+            "high",
+            "centre of gravity",
+            "raise",
+            "reduce"
+          ]
+        },
+        {
+          "point": "Slack tanks cause free surface; keep tanks full or empty",
+          "required": true,
+          "keywords": [
+            "slack",
+            "free surface",
+            "full or empty"
+          ]
+        },
+        {
+          "point": "Check the loading against the stability booklet",
+          "required": true,
+          "keywords": [
+            "booklet",
+            "stability information"
+          ]
+        },
+        {
+          "point": "Stow heavy gear as low as possible and secure it",
+          "required": false,
+          "keywords": [
+            "low",
+            "secure",
+            "lash",
+            "below"
+          ]
+        },
+        {
+          "point": "Check freeboard and that she does not exceed her limits",
+          "required": false,
+          "keywords": [
+            "freeboard",
+            "limit"
+          ]
+        }
+      ],
+      "source_ids": [
+        "tp2293-2016",
+        "mpr-sor-2007-115",
+        "stab-mt4241-stability-trim"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.berthing-wind-off",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You have to bring your vessel alongside a wharf with a fresh wind blowing off the wharf and a little current running along it.",
+      "examiner_prompts": [
+        "How do you plan the approach?",
+        "Which line goes on first, and why?",
+        "What dangers do you brief the crew about?"
+      ],
+      "expected_points": [
+        {
+          "point": "Approach heading into the stronger of the wind or current, slowly",
+          "required": true,
+          "keywords": [
+            "into",
+            "stronger",
+            "slow",
+            "current",
+            "wind"
+          ]
+        },
+        {
+          "point": "Have lines and fenders ready before the approach",
+          "required": true,
+          "keywords": [
+            "fender",
+            "line",
+            "ready"
+          ]
+        },
+        {
+          "point": "Get a spring or head line on first and work against it",
+          "required": true,
+          "keywords": [
+            "spring",
+            "head line"
+          ]
+        },
+        {
+          "point": "Keep crew out of snap-back zones and bights of line",
+          "required": true,
+          "keywords": [
+            "snap",
+            "bight"
+          ]
+        },
+        {
+          "point": "Don't let lines foul the propeller",
+          "required": false,
+          "keywords": [
+            "propeller",
+            "foul"
+          ]
+        }
+      ],
+      "source_ids": [
+        "tp2293-2016",
+        "bw-watch-mca-mgn592-mooring",
+        "bw-tp10936-ed2-html"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.girding",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Your tug is towing a loaded barge on a short line down a river with a strong ebb. The barge starts to sheer and overtake you on the port side.",
+      "examiner_prompts": [
+        "What is happening and why is it dangerous?",
+        "What do you do?",
+        "What should have been in place before the tow started?"
+      ],
+      "expected_points": [
+        {
+          "point": "Girding: the towline pulls the tug broadside and she can capsize",
+          "required": true,
+          "keywords": [
+            "gird",
+            "girt",
+            "broadside",
+            "capsize"
+          ]
+        },
+        {
+          "point": "Use the emergency release or slack/cut the towline",
+          "required": true,
+          "keywords": [
+            "release",
+            "cut",
+            "slack",
+            "pay out",
+            "let go"
+          ]
+        },
+        {
+          "point": "Avoid towing with the winch clutch engaged",
+          "required": false,
+          "keywords": [
+            "clutch"
+          ]
+        },
+        {
+          "point": "Keep watertight openings closed",
+          "required": false,
+          "keywords": [
+            "watertight",
+            "door",
+            "close"
+          ]
+        },
+        {
+          "point": "A tow plan: line length, route, weather, current, stability",
+          "required": true,
+          "keywords": [
+            "tow plan",
+            "plan",
+            "length"
+          ]
+        },
+        {
+          "point": "Test the emergency release before departure",
+          "required": false,
+          "keywords": [
+            "test"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-ssb-16-2020",
+        "sea-c-tc-tp15491",
+        "sea-c-svr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.passenger-fire",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are master of a small passenger vessel with 30 passengers on a harbour tour when smoke starts coming from the galley.",
+      "examiner_prompts": [
+        "What do you do about the fire?",
+        "How do you manage the passengers?",
+        "What should have happened before you left the dock?"
+      ],
+      "expected_points": [
+        {
+          "point": "Raise the alarm and fight a small fire only if safe; shut off fuel or power to the galley",
+          "required": true,
+          "keywords": [
+            "alarm",
+            "extinguish",
+            "shut off",
+            "power",
+            "fuel"
+          ]
+        },
+        {
+          "point": "Move passengers away from the smoke, keep them calm with clear directions",
+          "required": true,
+          "keywords": [
+            "move",
+            "calm",
+            "direction",
+            "passengers"
+          ]
+        },
+        {
+          "point": "Get lifejackets on and count everyone",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "count",
+            "head count",
+            "muster"
+          ]
+        },
+        {
+          "point": "Watch the list and stability when passengers crowd one side or a high deck",
+          "required": false,
+          "keywords": [
+            "list",
+            "one side",
+            "stability"
+          ]
+        },
+        {
+          "point": "Call MCTS or the Coast Guard with position and number on board",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "coast guard",
+            "mayday",
+            "pan"
+          ]
+        },
+        {
+          "point": "Before departure: safety briefing with lifejacket demonstration, and persons on board reported ashore",
+          "required": true,
+          "keywords": [
+            "briefing",
+            "demonstrat",
+            "persons on board",
+            "ashore"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-svr-xml",
+        "sea-c-csa-xml",
+        "sea-c-fbdr-xml",
+        "sea-c-tc-template-fire"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.abandon-ship",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Flooding is beyond control and the vessel is settling by the stern. You decide to abandon.",
+      "examiner_prompts": [
+        "What do you do before leaving the vessel?",
+        "How do you launch and board the liferaft?",
+        "In the raft, what are your priorities?"
+      ],
+      "expected_points": [
+        {
+          "point": "Send a MAYDAY with position, persons on board and the problem; activate the EPIRB",
+          "required": true,
+          "keywords": [
+            "mayday",
+            "epirb",
+            "position"
+          ]
+        },
+        {
+          "point": "Everyone in lifejackets and warm clothing; account for all",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "account",
+            "everyone",
+            "clothing"
+          ]
+        },
+        {
+          "point": "Launch the raft with the painter still attached until everyone is aboard",
+          "required": true,
+          "keywords": [
+            "painter",
+            "launch"
+          ]
+        },
+        {
+          "point": "Take beacons and signals: SART, handheld VHF or DSC radio, flares",
+          "required": false,
+          "keywords": [
+            "sart",
+            "flare",
+            "handheld",
+            "vhf"
+          ]
+        },
+        {
+          "point": "Cold water: get out of the water fast; 1 minute cold shock, 10 minutes of useful movement, 1 hour to hypothermia",
+          "required": true,
+          "keywords": [
+            "1-10-1",
+            "cold shock",
+            "hypothermia",
+            "10 minutes"
+          ]
+        },
+        {
+          "point": "Once everyone is aboard, cast off and keep warm together",
+          "required": false,
+          "keywords": [
+            "cast off",
+            "cut",
+            "warm"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-template-abandon",
+        "sea-c-tc-tp14070",
+        "sea-c-csbc-1-10-1",
+        "sea-c-nsr-xml",
+        "sea-c-svr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.steering-failure",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Northbound in a narrow channel with traffic astern, the helm stops answering and the rudder indicator does not move.",
+      "examiner_prompts": [
+        "What are your immediate actions?",
+        "How do you get steering back?",
+        "What checks and drills should prevent this surprise?"
+      ],
+      "expected_points": [
+        {
+          "point": "Slow down or stop and warn other vessels (signals, VHF, not-under-command if needed)",
+          "required": true,
+          "keywords": [
+            "slow",
+            "stop",
+            "warn",
+            "securite",
+            "not under command",
+            "nuc"
+          ]
+        },
+        {
+          "point": "Switch to the other steering system or non-follow-up",
+          "required": true,
+          "keywords": [
+            "non-follow",
+            "change over",
+            "changeover",
+            "other pump",
+            "backup"
+          ]
+        },
+        {
+          "point": "Go to emergency steering at the steering gear compartment",
+          "required": true,
+          "keywords": [
+            "emergency steering",
+            "steering gear",
+            "tiller",
+            "compartment"
+          ]
+        },
+        {
+          "point": "Consider anchoring if drifting into danger",
+          "required": false,
+          "keywords": [
+            "anchor"
+          ]
+        },
+        {
+          "point": "Test steering gear within 12 hours before departure",
+          "required": true,
+          "keywords": [
+            "12 hours",
+            "before departure",
+            "test"
+          ]
+        },
+        {
+          "point": "Emergency steering drill at least every three months, recorded in the log",
+          "required": false,
+          "keywords": [
+            "three months",
+            "drill",
+            "log"
+          ]
+        }
+      ],
+      "source_ids": [
+        "bw-nsr-2020-sor-2020-216",
+        "bw-svr-sor-2010-91",
+        "bw-tp10936-ed2-html",
+        "colregs-canada"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.restricted-visibility",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Fog closes in quickly while you are crossing a busy strait at 10 knots.",
+      "examiner_prompts": [
+        "What do you do?",
+        "You hear a fog signal apparently forward of the beam. What now?",
+        "What sound signal does your vessel make?"
+      ],
+      "expected_points": [
+        {
+          "point": "Safe speed and engines ready for immediate manoeuvre",
+          "required": true,
+          "keywords": [
+            "safe speed",
+            "slow",
+            "engine",
+            "ready"
+          ]
+        },
+        {
+          "point": "Post a proper lookout and use the radar",
+          "required": true,
+          "keywords": [
+            "lookout",
+            "radar"
+          ]
+        },
+        {
+          "point": "Navigation lights on",
+          "required": false,
+          "keywords": [
+            "lights"
+          ]
+        },
+        {
+          "point": "Call the master (if you are on watch)",
+          "required": false,
+          "keywords": [
+            "master",
+            "call"
+          ]
+        },
+        {
+          "point": "On a fog signal forward of the beam, reduce to minimum steerage speed and navigate with extreme caution",
+          "required": true,
+          "keywords": [
+            "minimum",
+            "steerage",
+            "caution",
+            "reduce"
+          ]
+        },
+        {
+          "point": "One prolonged blast at intervals of not more than 2 minutes when making way",
+          "required": true,
+          "keywords": [
+            "prolonged",
+            "2 minutes",
+            "two minutes",
+            "one long"
+          ]
+        }
+      ],
+      "source_ids": [
+        "colregs-canada",
+        "bw-watch-amsa242-paras",
+        "sixty-amsa-242-watchkeeping"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.on-scene-coordinator",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "situation": "A sport boat has capsized in Hecate Strait with two people in the water. You are the first vessel there and JRCC Victoria asks you to act as on-scene coordinator.",
+      "examiner_prompts": [
+        "What does being OSC mean?",
+        "Which search pattern do you use and how do you run it?",
+        "What do you keep the JRCC informed about?"
+      ],
+      "expected_points": [
+        {
+          "point": "Coordinate the units on scene and keep them safely separated",
+          "required": true,
+          "keywords": [
+            "coordinat",
+            "separat"
+          ]
+        },
+        {
+          "point": "Follow the JRCC's search plan, or make one if there is none",
+          "required": false,
+          "keywords": [
+            "plan"
+          ]
+        },
+        {
+          "point": "Expanding square from the datum, 90 degree turns, first leg into the wind",
+          "required": true,
+          "keywords": [
+            "expanding square",
+            "90",
+            "into the wind",
+            "datum"
+          ]
+        },
+        {
+          "point": "Legs d, d, 2d, 2d, 3d, 3d with spacing set by visibility and sea",
+          "required": false,
+          "keywords": [
+            "2d",
+            "spacing",
+            "leg"
+          ]
+        },
+        {
+          "point": "Lookouts posted high",
+          "required": false,
+          "keywords": [
+            "lookout"
+          ]
+        },
+        {
+          "point": "Send regular SITREPs and keep a detailed record",
+          "required": true,
+          "keywords": [
+            "sitrep",
+            "situation report",
+            "record",
+            "log"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oral150-notmar-d28-sar",
+        "oral150-oways-iamsar"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.traffic-separation-scheme",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "situation": "You are taking a tug and barge from Victoria northbound through Haro Strait and Boundary Pass.",
+      "examiner_prompts": [
+        "What rules apply to you in the traffic separation scheme?",
+        "What special arrangements apply near Turn Point?",
+        "A seiner is fishing near the edge of the lane. Who gives way?"
+      ],
+      "expected_points": [
+        {
+          "point": "Follow rule 10: use the correct lane, go with the traffic flow, keep out of the separation zone",
+          "required": true,
+          "keywords": [
+            "rule 10",
+            "lane",
+            "separation zone",
+            "flow"
+          ]
+        },
+        {
+          "point": "Join or leave at the ends, or at as small an angle as practicable",
+          "required": false,
+          "keywords": [
+            "join",
+            "end",
+            "angle"
+          ]
+        },
+        {
+          "point": "Check in with VTS and follow its instructions",
+          "required": true,
+          "keywords": [
+            "vts",
+            "traffic",
+            "check in",
+            "victoria"
+          ]
+        },
+        {
+          "point": "Turn Point: short tow, arrange passing at the calling-in point, keep the set distances",
+          "required": true,
+          "keywords": [
+            "short",
+            "hawser",
+            "turn point",
+            "passing"
+          ]
+        },
+        {
+          "point": "Following a lane gives no right of way; the steering rules still apply",
+          "required": true,
+          "keywords": [
+            "right of way",
+            "steering rules",
+            "other rules"
+          ]
+        },
+        {
+          "point": "The fishing vessel must not impede vessels following the lane",
+          "required": true,
+          "keywords": [
+            "impede"
+          ]
+        }
+      ],
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing",
+        "colregs-canada"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.damaged-buoy",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Leaving harbour, your vessel scrapes a lateral buoy, which ends up leaning and off its charted position. Nobody is hurt.",
+      "examiner_prompts": [
+        "What must you do about the buoy?",
+        "Is there anything else to report?",
+        "What do you log?"
+      ],
+      "expected_points": [
+        {
+          "point": "Report it without delay to MCTS (or a Coast Guard officer)",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "coast guard",
+            "report"
+          ]
+        },
+        {
+          "point": "Warn other vessels if it is a danger to navigation (Securite)",
+          "required": false,
+          "keywords": [
+            "securite",
+            "warn"
+          ]
+        },
+        {
+          "point": "Check your own hull and propeller for damage",
+          "required": true,
+          "keywords": [
+            "damage",
+            "hull",
+            "propeller"
+          ]
+        },
+        {
+          "point": "Unforeseen contact causing damage may be reportable to the TSB",
+          "required": false,
+          "keywords": [
+            "tsb"
+          ]
+        },
+        {
+          "point": "Log the time, position and what happened",
+          "required": true,
+          "keywords": [
+            "log",
+            "time",
+            "position"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-csa-xml",
+        "sea-c-tsb-regs-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.crew-safety-on-deck",
+      "tickets": [
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "situation": "A new deckhand is helping haul gear for the first time. You see him standing in a bight of line with no PFD.",
+      "examiner_prompts": [
+        "What do you do?",
+        "What are the main causes of death in fishing, and how do you prevent them?",
+        "What should every new crew member be shown?"
+      ],
+      "expected_points": [
+        {
+          "point": "Stop the work and get him out of the bight",
+          "required": true,
+          "keywords": [
+            "stop",
+            "bight"
+          ]
+        },
+        {
+          "point": "PFD or lifejacket on deck at all times",
+          "required": true,
+          "keywords": [
+            "pfd",
+            "lifejacket",
+            "flotation"
+          ]
+        },
+        {
+          "point": "Falling overboard is the leading killer in fishing",
+          "required": true,
+          "keywords": [
+            "overboard",
+            "falling"
+          ]
+        },
+        {
+          "point": "Guards on moving machinery; stay clear of gear under load",
+          "required": false,
+          "keywords": [
+            "guard",
+            "machinery",
+            "load"
+          ]
+        },
+        {
+          "point": "Familiarization: emergency stations, alarms, lifesaving gear, safe work",
+          "required": true,
+          "keywords": [
+            "familiari",
+            "station",
+            "alarm",
+            "safety"
+          ]
+        },
+        {
+          "point": "The Small Fishing Vessel Safety Manual guidance",
+          "required": false,
+          "keywords": [
+            "safety manual",
+            "tp 10038"
+          ]
+        }
+      ],
+      "source_ids": [
+        "tp2293-2016",
+        "mpr-sor-2007-115"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
