@@ -147,5 +147,6 @@ jobs:
             gh release create map-data --prerelease --title "BC learning map data" \
               --notes "Data for the NauticleBC learning map. Learning map, not for navigation. See tools/map/README.md for the source and licence of each file, including the CHS notice for depth.bin."
           fi
+          gh release edit map-data --notes-file tools/map/RELEASE_NOTES.md
           ls -la out
           for f in out/*; do gh release upload map-data "$f" --clobber; done

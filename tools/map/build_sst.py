@@ -56,11 +56,12 @@ def main(out_path, debug_path):
     global dbg
     dbg = open(debug_path, "w")
     pkg = json.loads(get(PACKAGE))["result"]
-    res = {r.get("name") or r.get("name_translated", {}).get("en", ""): r["url"] for r in pkg["resources"]}
-    for k, v in res.items():
-        dbg.write(f"resource {k!r}: {v}\n")
-    sites_url = next(v for k, v in res.items() if "Sample Sites" in str(k) and v.endswith("_EN.csv"))
-    active_url = next(v for k, v in res.items() if "Active Sites" in str(k) and "In-" not in str(k))
+    urls = [r["url"] for r in pkg["resources"]]
+    for u in urls:
+        dbg.write(f"resource {u}\n")
+    dbg.flush()
+    sites_url = next(u for u in urls if "Sample_Sites" in u and u.endswith("_EN.csv"))
+    active_url = next(u for u in urls if re.search(r"/Data_Active_Sites[^/]*\.zip$", u, re.I))
     sites_txt = text_of(get(sites_url))
     dbg.write("\n--- sites csv head ---\n" + sites_txt[:3000] + "\n")
     rows = list(csv.reader(io.StringIO(sites_txt)))
