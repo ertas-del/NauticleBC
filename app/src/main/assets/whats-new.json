@@ -127,6 +127,15 @@
         "The quick oral cards are still there, one tap away, and the 150 GT ticket now has oral practice too.",
         "Like the rest of the app, the scenarios are waiting for review by a ticketed master."
       ]
+    },
+    {
+      "id": "2026-12-03h",
+      "title": "Loading calculator",
+      "items": [
+        "A new Stability group in the Skills trainer with a loading calculator: enter weights, the height of each centre, free surface moments and any side offset, plus KM, and it works out displacement, KG, the free surface correction, fluid GM and the list, the way the SCS exams want it.",
+        "One tap loads the worked example from the SCS 3 loading-table lesson so you can check your own sums.",
+        "It is for practising the exam method. A real vessel uses her approved stability booklet."
+      ]
     }
   ]
 }
