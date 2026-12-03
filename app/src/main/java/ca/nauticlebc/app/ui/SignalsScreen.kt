@@ -99,6 +99,7 @@ private enum class SignalsTab(val label: Int) {
     PLOT(R.string.signals_tab_plot),
     FORECAST(R.string.signals_tab_forecast),
     PASS(R.string.signals_tab_pass),
+    KNOTS(R.string.signals_tab_knots),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
@@ -133,6 +134,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.PLOT -> PlotDrill()
                 SignalsTab.FORECAST -> ForecastDrill()
                 SignalsTab.PASS -> PassPlanDrill()
+                SignalsTab.KNOTS -> KnotPractice()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }

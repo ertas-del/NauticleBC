@@ -34,9 +34,10 @@ data class LocalSnapshot(
         const val RECALL = "recall_memory"
         const val READING = "reading_prefs"
         const val TICKET = "ticket_choice"
+        const val KNOTS = "knot_practice"
 
         /** The preference files that travel with the account. Sync bookkeeping itself does not. */
-        val FILES = listOf(PROGRESS, RECALL, READING, TICKET)
+        val FILES = listOf(PROGRESS, RECALL, READING, TICKET, KNOTS)
     }
 }
 
