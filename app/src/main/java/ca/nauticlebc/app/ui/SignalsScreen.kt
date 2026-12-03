@@ -97,6 +97,7 @@ private enum class SignalsTab(val label: Int) {
     ENCOUNTERS(R.string.signals_tab_encounters),
     RISK(R.string.signals_tab_risk),
     PLOT(R.string.signals_tab_plot),
+    FORECAST(R.string.signals_tab_forecast),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
@@ -129,6 +130,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.ENCOUNTERS -> EncounterDrill()
                 SignalsTab.RISK -> RiskDrill()
                 SignalsTab.PLOT -> PlotDrill()
+                SignalsTab.FORECAST -> ForecastDrill()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
@@ -138,14 +140,14 @@ fun SignalsScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun ScoreLine(right: Int, asked: Int) {
+internal fun ScoreLine(right: Int, asked: Int) {
     if (asked > 0) {
         Text(stringResource(R.string.signals_score, right, asked), style = MaterialTheme.typography.bodyMedium)
     }
 }
 
 @Composable
-private fun Verdict(correct: Boolean, detail: String) {
+internal fun Verdict(correct: Boolean, detail: String) {
     Card(
         colors = CardDefaults.cardColors(
             containerColor = if (correct) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.errorContainer,
@@ -164,7 +166,7 @@ private fun Verdict(correct: Boolean, detail: String) {
 
 /** A choice the learner taps. After checking, the right one is marked and a wrong pick is shown as wrong. */
 @Composable
-private fun ChoiceCard(
+internal fun ChoiceCard(
     selected: Boolean,
     revealRight: Boolean,
     revealWrong: Boolean,
