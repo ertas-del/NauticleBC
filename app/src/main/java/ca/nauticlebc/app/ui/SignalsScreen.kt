@@ -106,6 +106,7 @@ private enum class SignalsTab(val label: Int, val blurb: Int, val group: Int) {
     KNOTS(R.string.signals_tab_knots, R.string.tool_knots, R.string.tool_group_seamanship),
     LOADING(R.string.signals_tab_loading, R.string.tool_loading, R.string.tool_group_stability),
     TRIM(R.string.signals_tab_trim, R.string.tool_trim, R.string.tool_group_stability),
+    GZ(R.string.signals_tab_gz, R.string.tool_gz, R.string.tool_group_stability),
 }
 
 /** A menu of practice tools; each opens on its own, and Back returns to the menu. */
@@ -139,6 +140,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.KNOTS -> KnotPractice()
                 SignalsTab.LOADING -> LoadingCalculator()
                 SignalsTab.TRIM -> TrimCalculator()
+                SignalsTab.GZ -> GzCalculator()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }

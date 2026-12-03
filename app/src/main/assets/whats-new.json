@@ -152,6 +152,15 @@
         "It also tells you how far to move a weight to get the trim you want.",
         "One tap loads the worked example from the SCS 3 trim lesson. It is for practising the exam method; a real vessel uses her approved stability booklet."
       ]
+    },
+    {
+      "id": "2026-12-03k",
+      "title": "GZ curve builder",
+      "items": [
+        "The Stability group has a GZ curve builder. Enter the fluid KG and the KN values from the cross curves, and it works out GZ at each angle, draws the curve with the GM tangent, finds the maximum GZ and the range, and works the areas by Simpson's first rule.",
+        "It then checks the general intact criteria one by one and shows which pass and which fail. Add a downflooding angle and the areas stop there.",
+        "One tap loads the training vessel from the SCS 3 GZ lesson. It is for practising the exam method; her approved stability booklet sets the criteria a real vessel must meet."
+      ]
     }
   ]
 }
