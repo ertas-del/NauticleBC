@@ -1,6 +1,8 @@
 package ca.nauticlebc.app.account
 
 import ca.nauticlebc.app.progress.ProgressCodec
+import ca.nauticlebc.app.logbook.LogEntry
+import ca.nauticlebc.app.logbook.Logbook
 import ca.nauticlebc.app.seatime.SeaTimeEntry
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -18,15 +20,16 @@ data class LocalSnapshot(
     val version: Int = 1,
     val prefs: Map<String, Map<String, PrefValue>> = emptyMap(),
     val seaTime: List<SeaTimeEntry> = emptyList(),
+    val log: List<LogEntry> = emptyList(),
 ) {
     /** No study progress, no missed questions and no sea time: nothing worth keeping yet. */
     val isEmpty: Boolean
-        get() = prefs[PROGRESS].isNullOrEmpty() && prefs[RECALL].isNullOrEmpty() && seaTime.isEmpty()
+        get() = prefs[PROGRESS].isNullOrEmpty() && prefs[RECALL].isNullOrEmpty() && seaTime.isEmpty() && log.none { !it.deleted }
 
     /** Stable text form: maps sorted by key, so equal data always gives equal text. */
     fun canonical(): String = SyncModel.json.encodeToString(
         serializer(),
-        copy(prefs = prefs.mapValues { it.value.toSortedMap() }.toSortedMap(), seaTime = seaTime.sortedBy { it.id }),
+        copy(prefs = prefs.mapValues { it.value.toSortedMap() }.toSortedMap(), seaTime = seaTime.sortedBy { it.id }, log = log.sortedBy { it.id }),
     )
 
     companion object {
@@ -81,7 +84,7 @@ object SyncModel {
         }
         val trips = (cloud.seaTime.associateBy { it.id } + local.seaTime.associateBy { it.id }).values
             .sortedWith(compareBy({ it.signedOn }, { it.id }))
-        return LocalSnapshot(prefs = prefs, seaTime = trips)
+        return LocalSnapshot(prefs = prefs, seaTime = trips, log = Logbook.merge(local.log, cloud.log))
     }
 
     private fun mergeProgress(local: Map<String, PrefValue>, cloud: Map<String, PrefValue>): Map<String, PrefValue> {

@@ -218,6 +218,7 @@ fun HomeScreen(
     onOpenOral: () -> Unit,
     onOpenAlmanac: () -> Unit,
     onOpenSeaTime: () -> Unit,
+    onOpenLogbook: () -> Unit = {},
     onOpenSignals: () -> Unit,
     onOpenTicket: (String) -> Unit,
     upgrades: List<Pathway> = emptyList(),
@@ -346,6 +347,12 @@ fun HomeScreen(
                 enabled = true,
                 onClick = onOpenSeaTime,
                 note = stringResource(R.string.today_seatime_note),
+            )
+            TodayRow(
+                title = stringResource(R.string.today_logbook),
+                enabled = true,
+                onClick = onOpenLogbook,
+                note = stringResource(R.string.today_logbook_note),
             )
             TodayRow(
                 title = stringResource(R.string.today_news),
