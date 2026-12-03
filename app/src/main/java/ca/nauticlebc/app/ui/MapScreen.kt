@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
@@ -54,6 +55,8 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import ca.nauticlebc.app.R
+import ca.nauticlebc.app.map.DepthBand
+import ca.nauticlebc.app.map.DepthBands
 import ca.nauticlebc.app.map.MapLight
 import ca.nauticlebc.app.map.MapLights
 import ca.nauticlebc.app.map.MapLightsFile
@@ -81,7 +84,7 @@ private const val START_ZOOM = 5.6
 private sealed interface MapLoad {
     data object Loading : MapLoad
     data object Missing : MapLoad
-    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?) : MapLoad
+    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?) : MapLoad
 }
 
 private class TileDraw(val full: Boolean, val fill: Path?, val shore: Path?)
@@ -128,12 +131,14 @@ fun MapScreen(onBack: () -> Unit) {
                     .getOrDefault(emptyList())
                 val lights = runCatching { context.assets.open("map/lights.json").bufferedReader().use { MapLights.parse(it.readText()) } }
                     .getOrNull()
-                MapLoad.Ready(tiles, names, lights)
+                val depth = runCatching { context.assets.open("map/depth.bin").use { MapTiles(it.readBytes()) } }.getOrNull()
+                MapLoad.Ready(tiles, names, lights, depth)
             }.getOrElse { MapLoad.Missing }
         }
     }
     var showCredits by rememberSaveable { mutableStateOf(false) }
     val lightsEdition = (load as? MapLoad.Ready)?.lights?.takeIf { it.lights.isNotEmpty() }?.edition
+    val hasDepth = (load as? MapLoad.Ready)?.depth != null
 
     NauticleScaffold(title = stringResource(R.string.map_title), onBack = onBack) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
@@ -149,7 +154,7 @@ fun MapScreen(onBack: () -> Unit) {
             when (val l = load) {
                 MapLoad.Loading -> Text(stringResource(R.string.map_loading), Modifier.padding(16.dp))
                 MapLoad.Missing -> Text(stringResource(R.string.map_missing), Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
-                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), onCredits = { showCredits = true })
+                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, onCredits = { showCredits = true })
             }
         }
     }
@@ -162,6 +167,7 @@ fun MapScreen(onBack: () -> Unit) {
                 Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(stringResource(R.string.map_credits_osm), style = MaterialTheme.typography.bodyMedium)
                     lightsEdition?.let { Text(stringResource(R.string.map_credits_lights, it), style = MaterialTheme.typography.bodyMedium) }
+                    if (hasDepth) Text(stringResource(R.string.map_credits_chs), style = MaterialTheme.typography.bodyMedium)
                     Text(stringResource(R.string.map_credits_not_nav), style = MaterialTheme.typography.bodyMedium)
                 }
             },
@@ -170,16 +176,19 @@ fun MapScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, onCredits: () -> Unit) {
+private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, onCredits: () -> Unit) {
     var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(START_LON)) }
     var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(START_LAT)) }
     var zoom by rememberSaveable { mutableDoubleStateOf(START_ZOOM) }
     val cache = remember(tiles) { LruCache<Long, TileDraw>(600) }
     var showNames by rememberSaveable { mutableStateOf(true) }
+    var showDepth by rememberSaveable { mutableStateOf(true) }
+    val depthCache = remember(depth) { LruCache<Long, List<Pair<Int, Path>>>(400) }
     var showLights by rememberSaveable { mutableStateOf(true) }
     var selectedNo by rememberSaveable { mutableStateOf<String?>(null) }
     val selected = lights.firstOrNull { it.no == selectedNo }
     val dark = isSystemInDarkTheme()
+    val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
     val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
     val land = if (dark) Color(0xFF4A4436) else Color(0xFFF1E6C4)
     val shore = if (dark) Color(0xFFC9B77E) else Color(0xFF6B5B2A)
@@ -213,7 +222,13 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
         cy = cy.coerceIn(yMin, yMax)
     }
 
-    val centreText = stringResource(R.string.map_centre, dm(Mercator.lat(cy), "N", "S"), dm(Mercator.lon(cx), "E", "W"))
+    val centreBand = if (depth != null && showDepth) depthAt(depth, zoom, cx, cy) else null
+    val depthText = centreBand?.let { b ->
+        val lo = DepthBands.EDGES[b]
+        if (b + 1 < DepthBands.EDGES.size) stringResource(R.string.map_depth_band, lo, DepthBands.EDGES[b + 1]) else stringResource(R.string.map_depth_deep, lo)
+    }
+    val centreText = stringResource(R.string.map_centre, dm(Mercator.lat(cy), "N", "S"), dm(Mercator.lon(cx), "E", "W")) +
+        (depthText?.let { " · $it" } ?: "")
     val description = stringResource(R.string.map_description, centreText)
     val scaleFormat = stringResource(R.string.map_scale_nm)
 
@@ -268,6 +283,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             fun sy(y: Double) = ((y - cy) * s + h / 2).toFloat()
 
             drawRect(water)
+            if (depth != null && showDepth) depthBands(depth, zoom, cx, cy, s, depthCache, bandColours)
             val dz = floor(zoom + 0.5).toInt().coerceIn(tiles.minZoom, tiles.maxZoom)
             val n = 1 shl dz
             val tx0 = floor((cx - w / 2 / s) * n).toInt().coerceAtLeast(0)
@@ -327,9 +343,11 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             FilledTonalButton(onClick = { zoom += 1.0; clampView() }, modifier = Modifier.semantics { contentDescription = zin }) { Text("+") }
             FilledTonalButton(onClick = { zoom -= 1.0; clampView() }, modifier = Modifier.semantics { contentDescription = zout }) { Text("−") }
             FilledTonalButton(onClick = { cx = Mercator.x(START_LON); cy = Mercator.y(START_LAT); zoom = START_ZOOM }) { Text(home) }
+            if (depth != null && showDepth) DepthLegend(bandColours, labelBack, ink)
         }
         Row(Modifier.align(Alignment.TopStart).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             if (names.isNotEmpty()) FilterChip(selected = showNames, onClick = { showNames = !showNames }, label = { Text(stringResource(R.string.map_layer_names)) })
+            if (depth != null) FilterChip(selected = showDepth, onClick = { showDepth = !showDepth }, label = { Text(stringResource(R.string.map_layer_depth)) })
             if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
         }
         selected?.let { light ->
@@ -487,6 +505,78 @@ private fun DrawScope.lightSymbols(
             val at = Offset(px + 8.dp.toPx(), py - flare * 0.9f)
             drawRect(halo, at, Size(layout.size.width + 4f, layout.size.height.toFloat()))
             drawText(layout, topLeft = at + Offset(2f, 0f))
+        }
+    }
+}
+
+private val DEPTH_LIGHT = listOf(
+    Color(0xFF8EC3E0), Color(0xFFA6D0E8), Color(0xFFBCDCEE), Color(0xFFCFE6F3),
+    Color(0xFFDDEEF7), Color(0xFFE8F3FA), Color(0xFFF0F7FC), Color(0xFFF7FBFE),
+)
+private val DEPTH_DARK = listOf(
+    Color(0xFF3A7393), Color(0xFF2F6584), Color(0xFF285874), Color(0xFF214B63),
+    Color(0xFF1B3F54), Color(0xFF163446), Color(0xFF122A39), Color(0xFF0D202C),
+)
+
+/** Depth bands under the land, from the depth tiles at the nearest zoom. */
+private fun DrawScope.depthBands(
+    depth: MapTiles, zoom: Double, cx: Double, cy: Double, s: Double,
+    cache: LruCache<Long, List<Pair<Int, Path>>>, colours: List<Color>,
+) {
+    val w = size.width
+    val h = size.height
+    val dz = floor(zoom + 0.5).toInt().coerceIn(depth.minZoom, depth.maxZoom)
+    val n = 1 shl dz
+    val tx0 = floor((cx - w / 2 / s) * n).toInt().coerceAtLeast(0)
+    val tx1 = floor((cx + w / 2 / s) * n).toInt().coerceAtMost(n - 1)
+    val ty0 = floor((cy - h / 2 / s) * n).toInt().coerceAtLeast(0)
+    val ty1 = floor((cy + h / 2 / s) * n).toInt().coerceAtMost(n - 1)
+    val unit = (s / n / MapTiles.EXTENT).toFloat()
+    val e = MapTiles.EXTENT.toFloat()
+    for (tx in tx0..tx1) for (ty in ty0..ty1) {
+        val key = MapTiles.key(dz, tx, ty)
+        val paths = cache.get(key) ?: run {
+            val bands = depth.bands(dz, tx, ty).orEmpty()
+            val p = bands.map { b ->
+                b.band to (if (b.full) Path().apply { addRect(androidx.compose.ui.geometry.Rect(0f, 0f, e, e)) } else pathOf(b.rings, true) ?: Path())
+            }
+            cache.put(key, p)
+            p
+        }
+        if (paths.isEmpty()) continue
+        withTransform({
+            translate(((tx.toDouble() / n - cx) * s + w / 2).toFloat(), ((ty.toDouble() / n - cy) * s + h / 2).toFloat())
+            scale(unit, unit, pivot = Offset.Zero)
+        }) {
+            for ((band, path) in paths) drawPath(path, colours[band.coerceIn(0, colours.lastIndex)])
+        }
+    }
+}
+
+/** The depth band at a world point, or null where there is no depth data. */
+private fun depthAt(depth: MapTiles, zoom: Double, x: Double, y: Double): Int? {
+    val dz = floor(zoom + 0.5).toInt().coerceIn(depth.minZoom, depth.maxZoom)
+    val n = 1 shl dz
+    val tx = floor(x * n).toInt()
+    val ty = floor(y * n).toInt()
+    val lx = (x * n - tx) * MapTiles.EXTENT
+    val ly = (y * n - ty) * MapTiles.EXTENT
+    return depth.bands(dz, tx, ty)?.lastOrNull { it.contains(lx, ly) }?.band
+}
+
+@Composable
+private fun DepthLegend(colours: List<Color>, back: Color, ink: Color) {
+    Column(
+        Modifier.background(back).padding(6.dp),
+        verticalArrangement = Arrangement.spacedBy(1.dp),
+    ) {
+        Text(stringResource(R.string.map_depth_legend), style = MaterialTheme.typography.labelSmall, color = ink)
+        DepthBands.EDGES.forEachIndexed { i, lo ->
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(width = 18.dp, height = 12.dp).background(colours[i]))
+                val label = if (i + 1 < DepthBands.EDGES.size) "$lo–${DepthBands.EDGES[i + 1]}" else "$lo+"
+                Text(" $label", style = MaterialTheme.typography.labelSmall, color = ink)
+            }
         }
     }
 }
