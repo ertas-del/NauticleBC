@@ -45,6 +45,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.PathEffect
@@ -70,6 +73,9 @@ import ca.nauticlebc.app.drills.EncounterVerdict
 import ca.nauticlebc.app.drills.LightColour
 import ca.nauticlebc.app.drills.LightRhythm
 import ca.nauticlebc.app.drills.NavLightColour
+import ca.nauticlebc.app.drills.PlotPoint
+import ca.nauticlebc.app.drills.RadarPlot
+import ca.nauticlebc.app.drills.RadarPlots
 import ca.nauticlebc.app.drills.SeenLight
 import ca.nauticlebc.app.drills.Shape
 import ca.nauticlebc.app.drills.VesselDrills
@@ -90,6 +96,7 @@ private enum class SignalsTab(val label: Int) {
     VESSELS(R.string.signals_tab_vessels),
     ENCOUNTERS(R.string.signals_tab_encounters),
     RISK(R.string.signals_tab_risk),
+    PLOT(R.string.signals_tab_plot),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
 }
@@ -121,6 +128,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.VESSELS -> VesselDrill()
                 SignalsTab.ENCOUNTERS -> EncounterDrill()
                 SignalsTab.RISK -> RiskDrill()
+                SignalsTab.PLOT -> PlotDrill()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
@@ -610,6 +618,103 @@ private fun EncounterDrill() {
     }
     if (checked) {
         Verdict(correct = picked == answer, detail = stringResource(e.reason.explain, stringResource(e.other.label)))
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- Radar plot: CPA, TCPA, relative speed ----------
+
+private fun plain1(v: Double): String =
+    java.math.BigDecimal(v).setScale(2, java.math.RoundingMode.HALF_UP).stripTrailingZeros().toPlainString()
+
+@Composable
+private fun PlotPicture(p: RadarPlot, solved: Boolean) {
+    val description = stringResource(
+        R.string.plot_picture_words,
+        deg(p.r.bearing), "%.1f".format(p.r.range), deg(p.m.bearing), "%.1f".format(p.m.range),
+    )
+    val ring = MaterialTheme.colorScheme.outline
+    val target = Color(0xFFE07B1F)
+    val line = MaterialTheme.colorScheme.primary
+    val rLabel = stringResource(R.string.plot_label_r)
+    val mLabel = stringResource(R.string.plot_label_m)
+    val textColour = MaterialTheme.colorScheme.onSurface
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val labelStyle = MaterialTheme.typography.labelLarge.copy(color = textColour)
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .aspectRatio(1f)
+            .clip(RoundedCornerShape(16.dp))
+            .background(MaterialTheme.colorScheme.surfaceVariant)
+            .semantics { contentDescription = description },
+    ) {
+        Canvas(Modifier.fillMaxSize().padding(10.dp)) {
+            val c = Offset(size.width / 2, size.height / 2)
+            val perMile = size.minDimension / 2 / 6f
+            fun at(pt: PlotPoint) = Offset(c.x + (pt.x * perMile).toFloat(), c.y - (pt.y * perMile).toFloat())
+            for (n in 1..6) {
+                drawCircle(ring, perMile * n, c, style = Stroke(width = if (n % 2 == 0) 2f else 1f))
+            }
+            drawLine(ring, Offset(c.x, c.y - perMile * 6), Offset(c.x, c.y + perMile * 6), strokeWidth = 1f)
+            drawLine(ring, Offset(c.x - perMile * 6, c.y), Offset(c.x + perMile * 6, c.y), strokeWidth = 1f)
+            drawCircle(line, 6f, c)
+            val r = at(p.r)
+            val m = at(p.m)
+            if (solved) {
+                // DRM line from R through M, run on past the CPA point.
+                val dx = m.x - r.x
+                val dy = m.y - r.y
+                val len = kotlin.math.hypot(dx, dy)
+                val far = Offset(m.x + dx / len * size.minDimension, m.y + dy / len * size.minDimension)
+                drawLine(line, r, far, strokeWidth = 3f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(14f, 8f)))
+                val cpa = at(p.cpaPoint)
+                drawLine(target, c, cpa, strokeWidth = 3f)
+                drawCircle(target, 6f, cpa)
+            }
+            drawCircle(target, 9f, r, style = Stroke(width = 3f))
+            drawCircle(target, 9f, m)
+            drawText(measurer, rLabel, Offset(r.x + 12f, r.y - 30f), labelStyle)
+            drawText(measurer, mLabel, Offset(m.x + 12f, m.y - 30f), labelStyle)
+        }
+    }
+}
+
+@Composable
+private fun PlotDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val p = remember(seed) { RadarPlots.next(Random(seed)) }
+    val answer = p.choices.indexOf(p.answer)
+    val checked = picked >= 0
+    val unit = stringResource(p.ask.unit)
+
+    Text(stringResource(R.string.plot_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+    Text(stringResource(R.string.plot_setup), style = MaterialTheme.typography.bodyMedium)
+    PlotPicture(p, solved = checked)
+    Text(stringResource(p.ask.prompt), style = MaterialTheme.typography.titleMedium)
+    p.choices.forEachIndexed { i, v ->
+        val label = "${plain1(v)} $unit"
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && i == answer,
+            revealWrong = checked && picked == i && i != answer,
+            onClick = { if (!checked) { picked = i; asked++; if (i == answer) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.titleMedium) }
+    }
+    if (checked) {
+        val rm = "%.1f".format(p.relSpeed / 10.0)
+        Verdict(
+            correct = picked == answer,
+            detail = stringResource(R.string.plot_working, rm, p.relSpeed, plain1(p.cpa), "%.1f".format(p.relSpeed * p.tcpaMinutes / 60.0), p.tcpaMinutes),
+        )
         Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.signals_next))
         }

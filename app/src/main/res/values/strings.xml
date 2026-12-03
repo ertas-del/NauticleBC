@@ -618,9 +618,9 @@
     <string name="module_med_rescue_desc">Distress signals, man overboard and helicopter rescue</string>
 
     <!-- Signals trainer: flags, lights, MAYDAY -->
-    <string name="today_signals">Signals trainer</string>
-    <string name="today_signals_note">Flags, lights, who gives way, collision risk, whistle signals and the MAYDAY call</string>
-    <string name="signals_title">Signals trainer</string>
+    <string name="today_signals">Rules and signals trainer</string>
+    <string name="today_signals_note">Flags, lights, who gives way, collision risk, radar plotting, whistle signals and the MAYDAY call</string>
+    <string name="signals_title">Rules and signals</string>
     <string name="signals_tab_flags">Flags</string>
     <string name="signals_tab_lights">Lights</string>
     <string name="signals_tab_mayday">MAYDAY</string>
@@ -659,6 +659,16 @@
     <string name="enc_why_we_lower">Rule 18: you must keep out of the way of %1$s. This holds whatever side she is on, unless one of you is overtaking.</string>
     <string name="enc_why_they_lower">Rule 18: %1$s must keep out of your way, so you stand on under Rule 17, ready to act if she does not.</string>
     <string name="signals_tab_risk">Collision risk</string>
+    <string name="signals_tab_plot">Radar plot</string>
+    <string name="plot_heading">Read the radar plot</string>
+    <string name="plot_setup">You are at the centre. Rings are 1 mile apart, north is up. The target was at R, and at M six minutes later. Both vessels hold course and speed.</string>
+    <string name="plot_label_r">R</string>
+    <string name="plot_label_m">M +6 min</string>
+    <string name="plot_picture_words">Radar plot. R: bearing %1$s, range %2$s miles. M, six minutes later: bearing %3$s, range %4$s miles. Rings are 1 mile apart.</string>
+    <string name="plot_ask_cpa">What is the CPA?</string>
+    <string name="plot_ask_tcpa">How long from M until she reaches the CPA?</string>
+    <string name="plot_ask_speed">What is her relative speed?</string>
+    <string name="plot_working">R to M is %1$s miles in 6 minutes, so relative speed is %1$s × 10 = %2$d knots. Extend R through M: the DRM line. The shortest distance from the centre to that line is the CPA, %3$s miles. From M to the CPA point is %4$s miles, which at %2$d knots takes %5$d minutes. A CPA of zero means collision if nobody acts.</string>
     <string name="risk_heading">Is there risk of collision?</string>
     <string name="risk_own">You are steering %1$s at %2$d knots. Another vessel is in sight, holding her course and speed. You take her compass bearing and radar range every 3 minutes:</string>
     <string name="risk_obs">%1$d min: bearing %2$s, range %3$s miles</string>
