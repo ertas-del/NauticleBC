@@ -1,0 +1,348 @@
+{
+  "chart_id": "coastal-leg",
+  "exercises": [
+    {
+      "id": "coastal-leg.read-low-point-light",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "read-position",
+      "difficulty": "easy",
+      "prompt": "Read the latitude and longitude of Low Point Light from the chart scales.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Position of Low Point Light",
+          "kind": "position",
+          "value": {
+            "lat": 37.015,
+            "lon": -146.36947
+          },
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Run a faint line from the light to the side scale for the latitude, and to the top or bottom scale for the longitude.",
+        "The light is at 37°00.9′N 146°22.2′W."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.passage-leg",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "course-distance",
+      "difficulty": "easy",
+      "prompt": "At 07:40 a vessel at 37°00.5′N 146°25.0′W sets off for a waypoint off Port Merlin at 37°06.5′N 146°24.6′W, at 7.5 knots. Find the true course, the distance and her time of arrival.",
+      "givens": {
+        "start_position": {
+          "lat": 37.00833,
+          "lon": -146.41646
+        },
+        "start_time": "07:40",
+        "speed_kn": 7.5
+      },
+      "answers": [
+        {
+          "label": "True course",
+          "kind": "bearing",
+          "value": 3,
+          "tolerance": 2,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Distance",
+          "kind": "distance",
+          "value": 6.0,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        },
+        {
+          "label": "Arrival time, as minutes after midnight on the 24-hour clock",
+          "kind": "time",
+          "value": 508,
+          "tolerance": 3,
+          "unit": "minutes after midnight"
+        }
+      ],
+      "method": [
+        "Draw the track between the two positions and check it clears Seal Reef, Outer Shoal and Cape Merlin.",
+        "Read the course on the true ring and step off the distance with the dividers.",
+        "Time = distance ÷ speed = 6.0 ÷ 7.5 = 48 minutes.",
+        "Course about 003° true, 6.0 nautical miles, arriving about 08:28."
+      ],
+      "assumptions": [
+        "No current and no leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.doubling-the-angle",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "distance-off",
+      "difficulty": "medium",
+      "prompt": "A vessel steers 000° true at 6 knots with no current. At 10:00 Cape Merlin Light is 30° on the starboard bow. At 10:15 it is 60° on the starboard bow. How far off the light is she at 10:15, and how far off will she pass it when it is abeam?",
+      "givens": {
+        "course_true": 0,
+        "speed_kn": 6,
+        "bearings": [
+          {
+            "mark_id": "cape-merlin-light",
+            "bearing_true": 30,
+            "time": "10:00"
+          },
+          {
+            "mark_id": "cape-merlin-light",
+            "bearing_true": 60,
+            "time": "10:15"
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Distance off at 10:15 (nautical miles)",
+          "kind": "number",
+          "value": 1.5,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        },
+        {
+          "label": "Distance off when abeam (nautical miles)",
+          "kind": "number",
+          "value": 1.3,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Doubling the angle on the bow: when the angle doubles, the distance off equals the distance run between the two bearings, because the triangle has two equal sides.",
+        "Run = 6 knots × 15 minutes = 1.5 nautical miles, so she is 1.5 nautical miles off at 10:15.",
+        "With 30° and 60° the distance off when abeam is the second distance × sin 60°, about 0.87 of it.",
+        "1.5 × 0.87 ≈ 1.3 nautical miles off when abeam."
+      ],
+      "assumptions": [
+        "No current and no leeway, so the run through the water is the run over the ground."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.running-fix",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "running-fix",
+      "difficulty": "hard",
+      "prompt": "A vessel steers 000° true at 8 knots with no current. At 09:00 Cape Merlin Light bears 023° true. At 09:24 it bears 136° true. Find her position at 09:24 by a running fix.",
+      "givens": {
+        "course_true": 0,
+        "speed_kn": 8.0,
+        "bearings": [
+          {
+            "mark_id": "cape-merlin-light",
+            "bearing_true": 23,
+            "time": "09:00"
+          },
+          {
+            "mark_id": "cape-merlin-light",
+            "bearing_true": 136,
+            "time": "09:24"
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Running fix at 09:24",
+          "kind": "position",
+          "value": {
+            "lat": 37.07667,
+            "lon": -146.41228
+          },
+          "tolerance": 0.15,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Draw the first position line through the light on 023° true. She was somewhere on it at 09:00.",
+        "Run = 8 knots × 24 minutes = 3.2 nautical miles.",
+        "From any point on the first line, lay off the course 000° for 3.2 miles. Through the end of that run, draw a line parallel to the first: the transferred position line. Mark it with two arrowheads.",
+        "Draw the second position line through the light on 136° true.",
+        "Where the transferred line crosses the second line is the running fix, about 37°04.6′N 146°24.7′W. It is only as good as the course and speed used for the run."
+      ],
+      "assumptions": [
+        "No current and no leeway between the two bearings."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.clearing-bearing",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "clearing-bearing",
+      "difficulty": "medium",
+      "prompt": "Heading north along the coast, you want to pass at least 0.3 nautical miles east of Outer Shoal. Using North Bluff Beacon ahead, find the clearing bearing to keep you safe, and decide whether the beacon must bear not more than or not less than it.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Clearing bearing on North Bluff Beacon",
+          "kind": "bearing",
+          "value": 44,
+          "tolerance": 2,
+          "unit": "degrees true"
+        }
+      ],
+      "method": [
+        "Mark a point 0.3 nautical miles east of Outer Shoal: the closest you are willing to pass.",
+        "Draw a line from that point to North Bluff Beacon. This is the clearing line. Read its bearing on the true ring.",
+        "The clearing bearing is about 044° true. Hatch the dangerous side of the line, towards the shoal.",
+        "On the safe side, east of the line, the beacon bears less (about 035° from a point on the coastal track abreast the shoal). So the beacon must bear not more than 044° true. If it bears more, you are standing into danger.",
+        "Convert to compass before you use it at the steering compass or a hand-bearing compass."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.deviation-by-transit",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "compass-conversion",
+      "difficulty": "hard",
+      "prompt": "Steering 030° by compass, a vessel sees Cape Merlin Light and North Bluff Beacon come into line. At that moment the steering compass gives a bearing of 043° for the pair. Measure the true bearing of the transit from the chart. The year is 2026. What is the deviation on this heading?",
+      "givens": {
+        "course_compass": 30
+      },
+      "answers": [
+        {
+          "label": "True bearing of the transit",
+          "kind": "bearing",
+          "value": 25,
+          "tolerance": 1,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Deviation, in degrees West",
+          "kind": "number",
+          "value": 2,
+          "tolerance": 1,
+          "unit": "degrees West"
+        }
+      ],
+      "method": [
+        "Draw a line through Cape Merlin Light and North Bluff Beacon and read its bearing on the true ring: that is the true bearing of the transit.",
+        "Update the variation: the rose says 16°40′W in 2016, decreasing 4′ a year. Ten years is 40′, so the variation is 16°00′W.",
+        "True to magnetic: West is best, so add. 25.3° + 16° = 41.3° magnetic.",
+        "The compass read 043°. Magnetic 41.3° against compass 43°: the compass reads more, so the deviation is West.",
+        "Deviation = 43 − 41.3 ≈ 2° West, for the heading 030° compass only."
+      ],
+      "assumptions": [
+        "Variation in 2026 is 16°00′W. The two marks are charted accurately and the transit is sharp."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.estimated-position",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "current-effect",
+      "difficulty": "medium",
+      "prompt": "At 15:00 a vessel is fixed at 37°03.9′N 146°24.7′W. She steers 330° true at 6 knots. The current is setting 200° true at 1.6 knots. Plot her estimated position for 15:30.",
+      "givens": {
+        "start_position": {
+          "lat": 37.065,
+          "lon": -146.41228
+        },
+        "start_time": "15:00",
+        "course_true": 330.0,
+        "speed_kn": 6.0,
+        "duration_min": 30,
+        "current": {
+          "set_true": 200.0,
+          "rate_kn": 1.6
+        }
+      },
+      "answers": [
+        {
+          "label": "Estimated position at 15:30",
+          "kind": "position",
+          "value": {
+            "lat": 37.09577,
+            "lon": -146.44933
+          },
+          "tolerance": 0.12,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "From the fix, lay off 330° true for 3.0 nautical miles (6 knots for half an hour). That is the DR.",
+        "From the DR, lay off the current: 200° true for 0.8 nautical miles (1.6 knots for half an hour).",
+        "The end of the current line is the estimated position (EP). Mark it with a triangle and the time.",
+        "The EP is about 37°05.7′N 146°27.0′W. The line from the fix to the EP is her track over the ground."
+      ],
+      "assumptions": [
+        "The current is steady for the half hour. No leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "coastal-leg.fix-two-lights",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "cross-bearing-fix",
+      "difficulty": "medium",
+      "prompt": "At night a vessel takes bearings of Cape Merlin Light, 040° true, and Low Point Light, 117° true, at the same moment. Find her position, and say which hazard lies about a mile to the west of her.",
+      "givens": {
+        "bearings": [
+          {
+            "mark_id": "cape-merlin-light",
+            "bearing_true": 40
+          },
+          {
+            "mark_id": "low-point-light",
+            "bearing_true": 117
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Position of the vessel",
+          "kind": "position",
+          "value": {
+            "lat": 37.035,
+            "lon": -146.41855
+          },
+          "tolerance": 0.15,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Identify each light by its characteristic before trusting the bearing: Cape Merlin Fl W 6s, Low Point Fl(2) W 6s.",
+        "Draw each bearing line through its light, running back towards the vessel.",
+        "The lines cross at about 37°02.1′N 146°25.1′W. They cut at about 77°, a good angle.",
+        "Outer Shoal lies about a mile to the west of her."
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
