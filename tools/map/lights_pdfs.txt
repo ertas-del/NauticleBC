@@ -1,0 +1,20 @@
+# Canadian Coast Guard, List of Lights, Buoys and Fog Signals, Pacific Coast: the coastal sections.
+# https://www.notmar.gc.ca/publications/list-lights/pac/  (CCG Open Information Licence)
+pac66e.pdf
+pac180e.pdf
+pac217e.pdf
+pac2228e.pdf
+pac2652e.pdf
+pac310e.pdf
+pac3855e.pdf
+pac433e.pdf
+pac4475e.pdf
+pac511e.pdf
+pac518e.pdf
+pac545e.pdf
+pac554e.pdf
+pac5692e.pdf
+pac587e.pdf
+pac719e.pdf
+pac7686e.pdf
+pacfronte.pdf

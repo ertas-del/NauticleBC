@@ -9,6 +9,7 @@ this folder and uploads the results to the `map-data` release. The Android workf
 | File | Built by | Source and licence |
 |---|---|---|
 | `coast.bin` | `build_coast_tiles.py` | OpenStreetMap land polygons (osmdata.openstreetmap.de), (c) OpenStreetMap contributors, ODbL 1.0. The derived file is published openly on the release, as ODbL asks. |
+| `names.json` | `build_names.py` from `names.overpassql` | OpenStreetMap place names through the Overpass API, ODbL 1.0, published openly on the release. |
 
 `tilecodec.py` describes the tile format and checks itself (`python3 tilecodec.py`). The Kotlin reader is
 `app/src/main/java/ca/nauticlebc/app/map/MapTiles.kt`.

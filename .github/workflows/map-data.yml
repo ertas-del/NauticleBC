@@ -4,6 +4,10 @@ name: Map data
 # Android builds download into assets/map/. Run by hand (Actions tab, "Run workflow"). See tools/map/README.md.
 on:
   workflow_dispatch:
+    inputs:
+      layers:
+        description: "Layers to build: all, or a comma list of coast, names, lights, depth, sst"
+        default: all
 
 permissions:
   contents: write
@@ -11,38 +15,69 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
+    env:
+      LAYERS: ${{ inputs.layers }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install shapely==2.0.6 pyogrio==0.10.0 numpy
+      - run: pip install shapely==2.0.6 pyogrio==0.10.0 numpy pdfplumber==0.11.4 matplotlib
+      - run: mkdir -p out osm
+
       - name: Cache OSM land polygons
+        if: contains(env.LAYERS, 'coast') || env.LAYERS == 'all'
         uses: actions/cache@v4
         with:
           path: osm
           key: osm-land-polygons-${{ github.run_id }}
           restore-keys: osm-land-polygons-
-      - name: Download OSM land polygons (ODbL)
+      - name: Coast tiles from OSM land polygons (ODbL)
+        if: contains(env.LAYERS, 'coast') || env.LAYERS == 'all'
         run: |
-          mkdir -p osm
           if [ ! -f osm/land-polygons-split-4326/land_polygons.shp ]; then
             curl -fsSL -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
             (cd osm && unzip -q land.zip && rm land.zip)
           fi
-          ls -la osm/land-polygons-split-4326
-      - name: Build coast tiles
-        working-directory: tools/map
+          cd tools/map && python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin
+
+      - name: Place names from OSM via Overpass (ODbL)
+        if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
         run: |
-          mkdir -p ../../out
-          python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin
+          for url in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+            if curl -fsS --max-time 900 --data-urlencode "data@tools/map/names.overpassql" "$url" -o out/overpass-names.json; then break; fi
+            echo "Overpass at $url failed; trying the next one"
+          done
+          python3 tools/map/build_names.py out/overpass-names.json out/names.json
+          rm -f out/overpass-names.json
+
+      - name: Cache List of Lights PDFs
+        if: contains(env.LAYERS, 'lights') || env.LAYERS == 'all'
+        uses: actions/cache@v4
+        with:
+          path: lights-pdf
+          key: ccg-list-of-lights-${{ github.run_id }}
+          restore-keys: ccg-list-of-lights-
+      - name: Lights from the CCG List of Lights, Pacific (CCG Open Information Licence)
+        if: contains(env.LAYERS, 'lights') || env.LAYERS == 'all'
+        run: |
+          mkdir -p lights-pdf
+          grep -v '^#' tools/map/lights_pdfs.txt | while read -r f; do
+            [ -z "$f" ] && continue
+            [ -f "lights-pdf/$f" ] || curl -fsSL --retry 3 -o "lights-pdf/$f" "https://www.notmar.gc.ca/publications/list-lights/pac/$f" || echo "could not fetch $f"
+          done
+          ls -la lights-pdf
+          python3 tools/map/dump_pdf_text.py lights-pdf out/lights-debug.txt
+          if [ -f tools/map/build_lights.py ]; then python3 tools/map/build_lights.py lights-pdf out/lights.json; fi
+
       - name: Publish to the map-data release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if ! gh release view map-data >/dev/null 2>&1; then
             gh release create map-data --prerelease --title "BC learning map data" \
-              --notes "Data for the NauticleBC learning map. Learning map, not for navigation. coast.bin is derived from OpenStreetMap land polygons, (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright. Built by .github/workflows/map-data.yml with tools/map/."
+              --notes "Data for the NauticleBC learning map. Learning map, not for navigation. coast.bin and names.json are derived from OpenStreetMap, (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright. Built by .github/workflows/map-data.yml with tools/map/."
           fi
-          gh release upload map-data out/coast.bin --clobber
+          ls -la out
+          for f in out/*; do gh release upload map-data "$f" --clobber; done
