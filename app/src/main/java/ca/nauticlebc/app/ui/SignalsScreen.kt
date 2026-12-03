@@ -45,6 +45,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -61,6 +64,9 @@ import ca.nauticlebc.app.drills.BearingDrills
 import ca.nauticlebc.app.drills.BearingVerdict
 import ca.nauticlebc.app.drills.Blast
 import ca.nauticlebc.app.drills.Choices
+import ca.nauticlebc.app.drills.Encounter
+import ca.nauticlebc.app.drills.EncounterDrills
+import ca.nauticlebc.app.drills.EncounterVerdict
 import ca.nauticlebc.app.drills.LightColour
 import ca.nauticlebc.app.drills.LightRhythm
 import ca.nauticlebc.app.drills.NavLightColour
@@ -82,6 +88,7 @@ private enum class SignalsTab(val label: Int) {
     FLAGS(R.string.signals_tab_flags),
     LIGHTS(R.string.signals_tab_lights),
     VESSELS(R.string.signals_tab_vessels),
+    ENCOUNTERS(R.string.signals_tab_encounters),
     RISK(R.string.signals_tab_risk),
     SOUND(R.string.signals_tab_sound),
     MAYDAY(R.string.signals_tab_mayday),
@@ -112,6 +119,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.FLAGS -> FlagDrill()
                 SignalsTab.LIGHTS -> LightDrill()
                 SignalsTab.VESSELS -> VesselDrill()
+                SignalsTab.ENCOUNTERS -> EncounterDrill()
                 SignalsTab.RISK -> RiskDrill()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
@@ -496,6 +504,112 @@ private fun VesselDrill() {
     }
     if (checked) {
         Verdict(correct = picked == answerIndex, detail = explain)
+        Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.signals_next))
+        }
+    }
+    ScoreLine(right, asked)
+}
+
+// ---------- Encounters: who gives way ----------
+
+@Composable
+private fun whereWords(bearing: Int): String = stringResource(
+    when (bearing) {
+        in 0..7, in 353..359 -> R.string.enc_where_ahead
+        in 8..67 -> R.string.enc_where_stbd_bow
+        in 68..112 -> R.string.enc_where_stbd_beam
+        in 113..172 -> R.string.enc_where_stbd_quarter
+        in 173..187 -> R.string.enc_where_astern
+        in 188..247 -> R.string.enc_where_port_quarter
+        in 248..292 -> R.string.enc_where_port_beam
+        else -> R.string.enc_where_port_bow
+    },
+)
+
+private fun DrawScope.boat(centre: Offset, headingDeg: Float, length: Float, colour: Color) {
+    rotate(headingDeg, pivot = centre) {
+        val hull = Path().apply {
+            moveTo(centre.x, centre.y - length / 2)
+            lineTo(centre.x + length * 0.22f, centre.y - length * 0.05f)
+            lineTo(centre.x + length * 0.18f, centre.y + length / 2)
+            lineTo(centre.x - length * 0.18f, centre.y + length / 2)
+            lineTo(centre.x - length * 0.22f, centre.y - length * 0.05f)
+            close()
+        }
+        drawPath(hull, colour)
+        drawLine(colour.copy(alpha = 0.55f), Offset(centre.x, centre.y - length / 2), Offset(centre.x, centre.y - length * 1.6f), strokeWidth = 3f,
+            pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f)))
+    }
+}
+
+@Composable
+private fun EncounterPicture(e: Encounter, showSectors: Boolean) {
+    val description = stringResource(R.string.enc_picture_words, whereWords(e.bearing), e.bearing, "%.1f".format(e.range), e.heading)
+    val own = MaterialTheme.colorScheme.primary
+    val other = Color(0xFFE07B1F)
+    val sector = MaterialTheme.colorScheme.outline
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .height(280.dp)
+            .clip(RoundedCornerShape(16.dp))
+            .background(Brush.verticalGradient(listOf(Color(0xFFDCEAF3), Color(0xFFC4DBEA))))
+            .semantics { contentDescription = description },
+    ) {
+        Canvas(Modifier.fillMaxSize()) {
+            val c = Offset(size.width / 2, size.height * 0.5f)
+            val scale = size.minDimension * 0.38f / 6f
+            if (showSectors) {
+                // 22.5 degrees abaft each beam: the line between crossing and overtaking.
+                for (deg in listOf(112.5, 247.5)) {
+                    val r = Math.toRadians(deg)
+                    val end = Offset(c.x + (kotlin.math.sin(r) * size.minDimension).toFloat(), c.y - (kotlin.math.cos(r) * size.minDimension).toFloat())
+                    drawLine(sector, c, end, strokeWidth = 2f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 6f)))
+                }
+            }
+            boat(c, 0f, size.minDimension * 0.11f, own)
+            val b = Math.toRadians(e.bearing.toDouble())
+            val p = Offset(c.x + (kotlin.math.sin(b) * e.range * scale).toFloat(), c.y - (kotlin.math.cos(b) * e.range * scale).toFloat())
+            boat(p, e.heading.toFloat(), size.minDimension * 0.10f, other)
+        }
+    }
+}
+
+@Composable
+private fun EncounterDrill() {
+    var seed by rememberSaveable { mutableLongStateOf(Random.nextLong()) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var asked by rememberSaveable { mutableIntStateOf(0) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    val e = remember(seed) { EncounterDrills.next(Random(seed)) }
+    val options = EncounterVerdict.entries
+    val answer = options.indexOf(e.verdict)
+    val checked = picked >= 0
+
+    Text(stringResource(R.string.enc_heading), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(stringResource(R.string.enc_you_are, stringResource(e.own.label)), style = MaterialTheme.typography.bodyLarge)
+            Text(stringResource(R.string.enc_she_is, stringResource(e.other.label)), style = MaterialTheme.typography.bodyLarge)
+            Text(stringResource(R.string.enc_setting), style = MaterialTheme.typography.bodyMedium)
+        }
+    }
+    EncounterPicture(e, showSectors = checked)
+    Text(stringResource(R.string.enc_key), style = MaterialTheme.typography.bodySmall)
+    options.forEachIndexed { i, v ->
+        val label = stringResource(v.label)
+        ChoiceCard(
+            selected = picked == i,
+            revealRight = checked && i == answer,
+            revealWrong = checked && picked == i && i != answer,
+            onClick = { if (!checked) { picked = i; asked++; if (i == answer) right++ } },
+            description = label,
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text(label, style = MaterialTheme.typography.bodyLarge) }
+    }
+    if (checked) {
+        Verdict(correct = picked == answer, detail = stringResource(e.reason.explain, stringResource(e.other.label)))
         Button(onClick = { seed = Random.nextLong(); picked = -1 }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.signals_next))
         }
