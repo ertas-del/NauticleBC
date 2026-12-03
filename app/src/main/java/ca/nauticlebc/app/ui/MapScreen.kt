@@ -40,6 +40,7 @@ import androidx.compose.ui.graphics.PathFillType
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -64,6 +65,9 @@ import ca.nauticlebc.app.map.MapName
 import ca.nauticlebc.app.map.MapNames
 import ca.nauticlebc.app.map.MapTiles
 import ca.nauticlebc.app.map.Mercator
+import ca.nauticlebc.app.map.MapSst
+import ca.nauticlebc.app.map.SstFile
+import ca.nauticlebc.app.map.SstStation
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.abs
@@ -84,7 +88,7 @@ private const val START_ZOOM = 5.6
 private sealed interface MapLoad {
     data object Loading : MapLoad
     data object Missing : MapLoad
-    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?) : MapLoad
+    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?, val sst: SstFile?) : MapLoad
 }
 
 private class TileDraw(val full: Boolean, val fill: Path?, val shore: Path?)
@@ -132,13 +136,15 @@ fun MapScreen(onBack: () -> Unit) {
                 val lights = runCatching { context.assets.open("map/lights.json").bufferedReader().use { MapLights.parse(it.readText()) } }
                     .getOrNull()
                 val depth = runCatching { context.assets.open("map/depth.bin").use { MapTiles(it.readBytes()) } }.getOrNull()
-                MapLoad.Ready(tiles, names, lights, depth)
+                val sst = runCatching { context.assets.open("map/sst.json").bufferedReader().use { MapSst.parse(it.readText()) } }.getOrNull()
+                MapLoad.Ready(tiles, names, lights, depth, sst)
             }.getOrElse { MapLoad.Missing }
         }
     }
     var showCredits by rememberSaveable { mutableStateOf(false) }
     val lightsEdition = (load as? MapLoad.Ready)?.lights?.takeIf { it.lights.isNotEmpty() }?.edition
     val hasDepth = (load as? MapLoad.Ready)?.depth != null
+    val hasSst = (load as? MapLoad.Ready)?.sst?.stations?.isNotEmpty() == true
 
     NauticleScaffold(title = stringResource(R.string.map_title), onBack = onBack) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
@@ -154,7 +160,7 @@ fun MapScreen(onBack: () -> Unit) {
             when (val l = load) {
                 MapLoad.Loading -> Text(stringResource(R.string.map_loading), Modifier.padding(16.dp))
                 MapLoad.Missing -> Text(stringResource(R.string.map_missing), Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
-                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, onCredits = { showCredits = true })
+                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, l.sst?.stations.orEmpty(), onCredits = { showCredits = true })
             }
         }
     }
@@ -168,6 +174,7 @@ fun MapScreen(onBack: () -> Unit) {
                     Text(stringResource(R.string.map_credits_osm), style = MaterialTheme.typography.bodyMedium)
                     lightsEdition?.let { Text(stringResource(R.string.map_credits_lights, it), style = MaterialTheme.typography.bodyMedium) }
                     if (hasDepth) Text(stringResource(R.string.map_credits_chs), style = MaterialTheme.typography.bodyMedium)
+                    if (hasSst) Text(stringResource(R.string.map_credits_sst), style = MaterialTheme.typography.bodyMedium)
                     Text(stringResource(R.string.map_credits_not_nav), style = MaterialTheme.typography.bodyMedium)
                 }
             },
@@ -176,7 +183,7 @@ fun MapScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, onCredits: () -> Unit) {
+private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, onCredits: () -> Unit) {
     var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(START_LON)) }
     var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(START_LAT)) }
     var zoom by rememberSaveable { mutableDoubleStateOf(START_ZOOM) }
@@ -187,6 +194,9 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
     var showLights by rememberSaveable { mutableStateOf(true) }
     var selectedNo by rememberSaveable { mutableStateOf<String?>(null) }
     val selected = lights.firstOrNull { it.no == selectedNo }
+    var showSst by rememberSaveable { mutableStateOf(true) }
+    var selectedSst by rememberSaveable { mutableStateOf<String?>(null) }
+    val selectedStation = stations.firstOrNull { it.name == selectedSst }
     val dark = isSystemInDarkTheme()
     val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
     val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
@@ -250,21 +260,24 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
                         clampView()
                     }
                 }
-                .pointerInput(lights) {
+                .pointerInput(lights, stations) {
                     detectTapGestures(onTap = { p ->
-                        if (!showLights) return@detectTapGestures
                         val s = 256.dp.toPx() * 2.0.pow(zoom)
                         val reach = 28.dp.toPx()
-                        val hit = lights.filter { it.minZoom <= zoom + 0.25 }.minByOrNull {
-                            val dx = (it.x - cx) * s + size.width / 2 - p.x
-                            val dy = (it.y - cy) * s + size.height / 2 - p.y
-                            dx * dx + dy * dy
+                        fun dist2(x: Double, y: Double): Double {
+                            val dx = (x - cx) * s + size.width / 2 - p.x
+                            val dy = (y - cy) * s + size.height / 2 - p.y
+                            return dx * dx + dy * dy
                         }
-                        selectedNo = hit?.takeIf {
-                            val dx = (it.x - cx) * s + size.width / 2 - p.x
-                            val dy = (it.y - cy) * s + size.height / 2 - p.y
-                            dx * dx + dy * dy <= reach * reach
-                        }?.no
+                        val light = if (showLights) lights.filter { it.minZoom <= zoom + 0.25 }.minByOrNull { dist2(it.x, it.y) } else null
+                        val station = if (showSst) stations.minByOrNull { dist2(it.x, it.y) } else null
+                        val dl = light?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
+                        val ds = station?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
+                        val r2 = (reach * reach).toDouble()
+                        selectedNo = null
+                        selectedSst = null
+                        if (ds <= r2 && ds <= dl) selectedSst = station?.name
+                        else if (dl <= r2) selectedNo = light?.no
                     }, onDoubleTap = { p ->
                         val tile = 256.dp.toPx()
                         val s = tile * 2.0.pow(zoom)
@@ -321,6 +334,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             if (bb < h) drawRect(outside, Offset(0f, bb), Size(w, h - bb))
 
             if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo)
+            if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer)
             if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink)
             graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
@@ -349,10 +363,15 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             if (names.isNotEmpty()) FilterChip(selected = showNames, onClick = { showNames = !showNames }, label = { Text(stringResource(R.string.map_layer_names)) })
             if (depth != null) FilterChip(selected = showDepth, onClick = { showDepth = !showDepth }, label = { Text(stringResource(R.string.map_layer_depth)) })
             if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
+            if (stations.isNotEmpty()) FilterChip(selected = showSst, onClick = { showSst = !showSst; if (!showSst) selectedSst = null }, label = { Text(stringResource(R.string.map_layer_sst)) })
         }
         selected?.let { light ->
             val pos = stringResource(R.string.map_position, dm(light.lat, "N", "S"), dm(light.lon, "E", "W"))
             LightCard(light, pos, onClose = { selectedNo = null }, modifier = Modifier.align(Alignment.BottomCenter).padding(start = 8.dp, end = 8.dp, bottom = 52.dp))
+        }
+        selectedStation?.let { st ->
+            val pos = stringResource(R.string.map_position, dm(st.lat, "N", "S"), dm(st.lon, "E", "W"))
+            SstCard(st, pos, onClose = { selectedSst = null }, modifier = Modifier.align(Alignment.BottomCenter).padding(start = 8.dp, end = 8.dp, bottom = 52.dp))
         }
         Row(
             Modifier
@@ -506,6 +525,35 @@ private fun DrawScope.lightSymbols(
             drawRect(halo, at, Size(layout.size.width + 4f, layout.size.height.toFloat()))
             drawText(layout, topLeft = at + Offset(2f, 0f))
         }
+    }
+}
+
+/**
+ * Lightstation sea temperature markers: a small tag coloured by the latest monthly temperature, with the value on it,
+ * pointing down at the station.
+ */
+private fun DrawScope.sstMarkers(
+    stations: List<SstStation>, cx: Double, cy: Double, s: Double, selected: String?, ink: Color, measurer: TextMeasurer,
+) {
+    val w = size.width
+    val h = size.height
+    val style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Bold, color = Color.White)
+    for (st in stations) {
+        val t = st.latest?.t ?: continue
+        val px = ((st.x - cx) * s + w / 2).toFloat()
+        val py = ((st.y - cy) * s + h / 2).toFloat()
+        if (px < -60 || px > w + 60 || py < -60 || py > h + 60) continue
+        val layout = measurer.measure("%.1f°".format(t), style)
+        val pw = layout.size.width + 10.dp.toPx()
+        val ph = layout.size.height + 4.dp.toPx()
+        val tip = 6.dp.toPx()
+        val tl = Offset(px - pw / 2, py - tip - ph)
+        val colour = seaTempColour(t)
+        drawPath(Path().apply { moveTo(px, py); lineTo(px - tip, py - tip - 1); lineTo(px + tip, py - tip - 1); close() }, colour)
+        drawRoundRect(colour, tl, Size(pw, ph), CornerRadius(ph / 2))
+        if (st.name == selected) drawRoundRect(ink, tl, Size(pw, ph), CornerRadius(ph / 2), style = Stroke(width = 2.dp.toPx()))
+        drawText(layout, topLeft = tl + Offset(5.dp.toPx(), 2.dp.toPx()))
+        drawCircle(ink, 2.dp.toPx(), Offset(px, py))
     }
 }
 
