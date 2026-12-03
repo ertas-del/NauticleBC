@@ -32,7 +32,7 @@ gradle :app:testDebugUnitTest
 gradle :app:assembleDebug
 ```
 
-No Gradle wrapper is committed yet. Generate one with `gradle wrapper --gradle-version 8.10.2` and commit it.
+The Gradle 8.13 wrapper is committed; build with `./gradlew`.
 Android Studio (Ladybug or newer) can open the repo root directly.
 
 ## Contributing with several Claudes at once

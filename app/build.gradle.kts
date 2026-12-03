@@ -41,12 +41,12 @@ fun firebaseConfig(): Map<String, String> {
 
 android {
     namespace = "ca.nauticlebc.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "ca.nauticlebc.app"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         // Alpha builds from CI pass -PbuildNumber (the workflow run number) so every release counts up and the
         // in-app update check can tell an older install from a newer one. Local and PR builds stay at 4.
         val buildNumber = (project.findProperty("buildNumber") as String?)?.toIntOrNull()
