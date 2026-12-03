@@ -1,0 +1,115 @@
+{
+  "module": "m150-chartwork",
+  "questions": [
+    {
+      "id": "m150.cp2.exam-and-whats-new.q01",
+      "lesson_id": "m150.cp2.exam-and-whats-new",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "How is the CP2 exam laid out by one Canadian provider?",
+      "options": [
+        "4 hours: 10 practical questions followed by an oral",
+        "3 hours: 30 written-answer questions, no chart work",
+        "3 hours: 15 multiple-choice and 6 practical chartwork questions",
+        "2 hours: 40 multiple-choice questions and nothing else"
+      ],
+      "correct_index": 2,
+      "explanation": "The provider describes three hours, 15 multiple-choice questions at 2 marks each and 6 practical chartwork questions worth 5 to 15 marks each.",
+      "source_ids": [
+        "cp2-holland-cp2",
+        "cp2-tp2293-draft-s35"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.exam-and-whats-new.q02",
+      "lesson_id": "m150.cp2.exam-and-whats-new",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which may you NOT use as a calculator in the CP2 exam?",
+      "options": [
+        "A basic scientific calculator",
+        "A non-programmable calculator",
+        "Any calculator the centre allows",
+        "A cell phone"
+      ],
+      "correct_index": 3,
+      "explanation": "A calculator is required, but the provider says a cell phone may not be used as one.",
+      "source_ids": [
+        "cp2-holland-cp2",
+        "cp2-tp2293-draft-s35"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.exam-and-whats-new.q03",
+      "lesson_id": "m150.cp2.exam-and-whats-new",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which competence does CP2 add beyond CP1's record of compass errors?",
+      "options": [
+        "Finding and allowing for magnetic and gyro errors",
+        "Keeping a written log of compass errors only",
+        "Adjusting the compass with its corrector magnets",
+        "Swinging the ship to make a new deviation card"
+      ],
+      "correct_index": 0,
+      "explanation": "CP1 asks you to keep a record of compass errors. CP2 asks you to find them and allow for them, magnetic and gyro.",
+      "source_ids": [
+        "cp2-holland-cp2",
+        "cp2-tp2293-draft-s35"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.exam-and-whats-new.q04",
+      "lesson_id": "m150.cp2.exam-and-whats-new",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What else does CP2 add about fixes?",
+      "options": [
+        "Nothing new; fixes are handled exactly as in CP1",
+        "Judging a fix's accuracy using charts and notices",
+        "Fixing the position by celestial sights at twilight",
+        "Plotting fixes only on approved electronic charts"
+      ],
+      "correct_index": 1,
+      "explanation": "The draft standard's third competence is to determine position and the accuracy of the fix by any means.",
+      "source_ids": [
+        "cp2-holland-cp2",
+        "cp2-tp2293-draft-s35"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.exam-and-whats-new.q05",
+      "lesson_id": "m150.cp2.exam-and-whats-new",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What pass mark does Transport Canada's draft standard set for the C&P 2 exam?",
+      "options": [
+        "80 per cent",
+        "75 per cent",
+        "70 per cent",
+        "60 per cent"
+      ],
+      "correct_index": 2,
+      "explanation": "The draft TP 2293 sets 70 per cent for the C&P 2 exam.",
+      "source_ids": [
+        "cp2-holland-cp2",
+        "cp2-tp2293-draft-s35"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
