@@ -1,0 +1,181 @@
+{
+  "module": "m150-ship-knowledge",
+  "questions": [
+    {
+      "id": "m150.gsk.stcw-and-mlc.q01",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "When did STCW 1978 come into force?",
+      "options": [
+        "28 April 1984",
+        "7 July 1978",
+        "1 February 2012",
+        "20 August 2013"
+      ],
+      "correct_index": 0,
+      "explanation": "STCW was adopted on 7 July 1978 and came into force on 28 April 1984. 20 August 2013 is MLC 2006.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q02",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which set of amendments created the STCW Code?",
+      "options": [
+        "The 2016 amendments",
+        "The 1995 amendments",
+        "The 1978 conference",
+        "The 2010 Manila amendments"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1995 conference rewrote the Convention and adopted the STCW Code with the detailed standards.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q03",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "STCW Code Part A and Part B differ how?",
+      "options": [
+        "Part A covers deck officers; Part B engineers",
+        "Part A applies to ships over 500 GT only",
+        "Part A is mandatory; Part B is recommended guidance",
+        "Part A is guidance; Part B is mandatory"
+      ],
+      "correct_index": 2,
+      "explanation": "Part A sets the mandatory minimum standards of competence. Part B is non-binding guidance to help governments apply them consistently.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q04",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these did the 2010 Manila amendments bring in?",
+      "options": [
+        "The first international standards for deck officer certificates",
+        "The ISPS Code and the ship security alert system on all ships",
+        "The removal of the STCW Code and its replacement by guidance",
+        "Revised hours of rest and measures against drug and alcohol abuse"
+      ],
+      "correct_index": 3,
+      "explanation": "Manila revised hours of work and rest, strengthened medical standards, added drug and alcohol measures, ECDIS and leadership training, and refreshers every five years.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q05",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which STCW chapter covers watchkeeping?",
+      "options": [
+        "Chapter VIII",
+        "Chapter II",
+        "Chapter VI",
+        "Chapter IV"
+      ],
+      "correct_index": 0,
+      "explanation": "VIII is watchkeeping. II is master and deck, VI emergency, safety, security, medical and survival, IV radio.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q06",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "When did the Maritime Labour Convention 2006 come into force?",
+      "options": [
+        "28 April 1984",
+        "20 August 2013",
+        "1 January 2006",
+        "15 June 2010"
+      ],
+      "correct_index": 1,
+      "explanation": "MLC 2006 came into force on 20 August 2013. Canada ratified it on 15 June 2010.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q07",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which MLC Title covers accommodation, recreational facilities, food and catering?",
+      "options": [
+        "Title 2",
+        "Title 4",
+        "Title 3",
+        "Title 1"
+      ],
+      "correct_index": 2,
+      "explanation": "1 minimum requirements to work on a ship, 2 conditions of employment, 3 accommodation, recreation, food and catering, 4 health, medical care, welfare and social security, 5 compliance and enforcement.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.stcw-and-mlc.q08",
+      "lesson_id": "m150.gsk.stcw-and-mlc",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which organization is responsible for the Maritime Labour Convention?",
+      "options": [
+        "The International Maritime Organization",
+        "Transport Canada",
+        "The International Hydrographic Organization",
+        "The International Labour Organization"
+      ],
+      "correct_index": 3,
+      "explanation": "MLC 2006 is an ILO convention (number 186). SOLAS, MARPOL and STCW are IMO conventions.",
+      "source_ids": [
+        "gsk-imo-stcw",
+        "gsk-wikipedia-mlc"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

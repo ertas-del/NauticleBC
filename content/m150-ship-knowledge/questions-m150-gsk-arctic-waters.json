@@ -1,0 +1,166 @@
+{
+  "module": "m150-ship-knowledge",
+  "questions": [
+    {
+      "id": "m150.gsk.arctic-waters.q01",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Under the Arctic Waters Pollution Prevention Act, the arctic waters lie inside which boundaries?",
+      "options": [
+        "66 degrees 33 minutes N, 141 degrees W and 200 miles",
+        "60 degrees N, 141 degrees E and the territorial sea",
+        "The Arctic Circle and Hudson Strait only",
+        "60 degrees N, 141 degrees W and the outer limit of the EEZ"
+      ],
+      "correct_index": 3,
+      "explanation": "The Act defines arctic waters as Canada's internal waters, territorial sea and EEZ within the 60th parallel north, the 141st meridian west and the outer limit of the EEZ.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q02",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the basic rule on depositing waste in arctic waters?",
+      "options": [
+        "No person or ship may deposit waste of any type, except as the regulations allow",
+        "Waste may be deposited once the vessel is 12 miles from land",
+        "The MARPOL discharge rules apply there without any change",
+        "Only plastics are banned; other garbage may go over the side"
+      ],
+      "correct_index": 0,
+      "explanation": "AWPPA s. 4(1) bans depositing waste of any type in arctic waters except as authorized by regulations.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q03",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which is one of the cases in which waste may be deposited in arctic waters?",
+      "options": [
+        "When the vessel's holding tank or garbage store is full",
+        "To save a life or secure the safety of the vessel",
+        "When the vessel is more than 50 nautical miles from land",
+        "When the waste is biodegradable and has been ground up"
+      ],
+      "correct_index": 1,
+      "explanation": "The ASSPPR allow a deposit to save a life, secure the vessel's safety or prevent her loss, after an accident of navigation, and in a few other set cases.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q04",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "How many Shipping Safety Control Zones does the Order set out?",
+      "options": [
+        "10",
+        "20",
+        "16",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "Schedule 1 of the Shipping Safety Control Zones Order describes 16 zones.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q05",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which SOLAS chapter makes the Polar Code mandatory?",
+      "options": [
+        "Chapter XII",
+        "Chapter XI-2",
+        "Chapter X",
+        "Chapter XIV"
+      ],
+      "correct_index": 3,
+      "explanation": "Chapter XIV, safety measures for ships operating in polar waters, made the Polar Code mandatory from 1 January 2017.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q06",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "An ice navigator must hold which of these?",
+      "options": [
+        "A master or OOW qualification, plus Arctic ice service or a polar certificate",
+        "Any deck certificate, plus a valid marine first aid certificate",
+        "A pilotage licence issued for Arctic waters by a pilotage authority",
+        "A Fishing Master certificate with a northern waters endorsement"
+      ],
+      "correct_index": 0,
+      "explanation": "The ice navigator must be qualified as master or officer in charge of the deck watch, and either have 50 days' service (30 in Arctic ice) or an STCW V/4 advanced polar training certificate.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.arctic-waters.q07",
+      "lesson_id": "m150.gsk.arctic-waters",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "May a vessel pump oily bilge water overboard in arctic waters because it would meet MARPOL's limits further south?",
+      "options": [
+        "Yes, but only during the summer navigation season",
+        "No; oil may be deposited only in the few cases the regulations allow",
+        "Yes, if the oil content is below the MARPOL limit",
+        "Yes, if she is more than 12 nautical miles from land"
+      ],
+      "correct_index": 1,
+      "explanation": "The Act bans deposits except as authorized. For oil, the listed cases include saving life or the vessel and minimal unavoidable leakage from underwater machinery, not routine bilge pumping.",
+      "source_ids": [
+        "gsk-awppa",
+        "gsk-sscz-order",
+        "gsk-assppr-sor-2017-286"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

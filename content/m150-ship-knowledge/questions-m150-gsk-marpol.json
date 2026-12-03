@@ -1,0 +1,181 @@
+{
+  "module": "m150-ship-knowledge",
+  "questions": [
+    {
+      "id": "m150.gsk.marpol.q01",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "When did MARPOL (the 1973 Convention with the 1978 Protocol) come into force?",
+      "options": [
+        "25 May 1980",
+        "19 May 2005",
+        "2 October 1983",
+        "17 February 1973"
+      ],
+      "correct_index": 2,
+      "explanation": "MARPOL 73/78 came into force on 2 October 1983, with Annex I. 19 May 2005 is Annex VI; 25 May 1980 is SOLAS.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q02",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which MARPOL annex covers sewage?",
+      "options": [
+        "Annex V",
+        "Annex II",
+        "Annex VI",
+        "Annex IV"
+      ],
+      "correct_index": 3,
+      "explanation": "I oil, II noxious liquids in bulk, III packaged harmful substances, IV sewage, V garbage, VI air pollution.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q03",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which MARPOL annex covers garbage?",
+      "options": [
+        "Annex V",
+        "Annex IV",
+        "Annex III",
+        "Annex I"
+      ],
+      "correct_index": 0,
+      "explanation": "Annex V is garbage, in force 31 December 1988. Annex IV is sewage.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q04",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Annex VI of MARPOL covers what, and when did it come into force?",
+      "options": [
+        "Packaged harmful substances, 1 July 1992",
+        "Air pollution, 19 May 2005",
+        "Garbage, 31 December 1988",
+        "Sewage, 27 September 2003"
+      ],
+      "correct_index": 1,
+      "explanation": "Annex VI, air pollution from ships, was adopted in 1997 and came into force on 19 May 2005.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q05",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is a MARPOL special area?",
+      "options": [
+        "Any water within 12 nautical miles of the nearest land",
+        "An area of sea where MARPOL does not apply at all",
+        "A sea area with stricter discharge rules under Annexes I, II or V",
+        "A port where reception facilities are provided free of charge"
+      ],
+      "correct_index": 2,
+      "explanation": "Special areas are seas given stricter discharge rules, under Annexes I, II and V. Under Annex I, oil discharge there is almost entirely banned.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q06",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Under the VPDCR, which vessel needs a shipboard oil pollution emergency plan?",
+      "options": [
+        "A 300 GT tug carrying only her own fuel",
+        "A 120 GT oil tanker on coastal voyages",
+        "A 14 m fishing vessel with a diesel engine",
+        "A 450 GT cargo vessel carrying only her own fuel"
+      ],
+      "correct_index": 3,
+      "explanation": "Oil tankers of 150 GT or more and other vessels of 400 GT or more that carry oil as cargo or as fuel need a plan. Fuel in her own tanks counts.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q07",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which vessels must display garbage placards under the VPDCR?",
+      "options": [
+        "Every vessel of 12 m or more in length overall",
+        "Only vessels of 400 GT or more",
+        "Only vessels certified for 15 persons or more",
+        "Only vessels on international voyages"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 103 requires placards on every vessel of 12 m or more in length overall.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.marpol.q08",
+      "lesson_id": "m150.gsk.marpol",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "A 30 m crew boat is certified for 20 persons and makes 40-minute runs. Under the VPDCR, which does she need?",
+      "options": [
+        "An Oil Record Book Part II and a garbage management plan",
+        "A garbage management plan and placards, but not a Garbage Record Book",
+        "A Garbage Record Book only, because she carries 15 or more",
+        "Nothing at all, because she is well under 400 gross tonnage"
+      ],
+      "correct_index": 1,
+      "explanation": "Certified for 15 or more, she needs a garbage management plan, and at 12 m or more she shows placards. The Garbage Record Book does not apply to vessels carrying 15 or more on voyages of one hour or less.",
+      "source_ids": [
+        "gsk-wikipedia-marpol",
+        "gsk-vpdcr-sor-2012-69"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

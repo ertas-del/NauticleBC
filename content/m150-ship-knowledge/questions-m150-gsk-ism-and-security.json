@@ -1,0 +1,212 @@
+{
+  "module": "m150-ship-knowledge",
+  "questions": [
+    {
+      "id": "m150.gsk.ism-and-security.q01",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which SOLAS chapter makes the ISM Code mandatory?",
+      "options": [
+        "Chapter IX",
+        "Chapter XI-2",
+        "Chapter V",
+        "Chapter I"
+      ],
+      "correct_index": 0,
+      "explanation": "Chapter IX, management for the safe operation of ships, makes the ISM Code mandatory. XI-2 is security (ISPS).",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q02",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Under the ISM Code, who holds the Document of Compliance?",
+      "options": [
+        "The master personally",
+        "The company",
+        "Each ship",
+        "The flag state"
+      ],
+      "correct_index": 1,
+      "explanation": "The DOC goes to the company; each ship gets a Safety Management Certificate. Hook: D for desk ashore, S for ship.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q03",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "How long is a Safety Management Certificate valid, and when is it verified?",
+      "options": [
+        "1 year, renewed every year by the flag state or its surveyor",
+        "3 years, with no intermediate verification needed at all",
+        "5 years, with one check between the 2nd and 3rd anniversary",
+        "5 years, checked every year within 3 months of the anniversary"
+      ],
+      "correct_index": 2,
+      "explanation": "The SMC is valid for five years with one intermediate verification between the second and third anniversary. The DOC is also five years but checked yearly.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q04",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which is one of the ISM Code's stated aims?",
+      "options": [
+        "Setting minimum wages and leave for seafarers on all ships",
+        "Defining the breadth of each coastal state's territorial sea",
+        "Approving the design of lifeboats and rescue boats on new ships",
+        "Continuous improvement of safety management skills ashore and on board"
+      ],
+      "correct_index": 3,
+      "explanation": "The aims are safe practices and a safe working environment, safeguards against identified risks, and continuous improvement of safety management skills.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q05",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "When did the ISPS Code come into force?",
+      "options": [
+        "1 July 2004",
+        "25 May 1980",
+        "1 January 2017",
+        "20 August 2013"
+      ],
+      "correct_index": 0,
+      "explanation": "It was agreed in December 2002 and came into force on 1 July 2004 through SOLAS chapter XI-2.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q06",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which ships does the ISPS Code apply to?",
+      "options": [
+        "Fishing vessels of 100 GT and over on voyages beyond 12 miles",
+        "Passenger ships, cargo ships of 500 GT and over, and MODUs on international voyages",
+        "All commercial vessels over 24 m, on any voyage in any waters",
+        "Only oil, chemical and gas tankers, whatever their size or voyage"
+      ],
+      "correct_index": 1,
+      "explanation": "It covers passenger ships, cargo ships of 500 GT and over and mobile offshore drilling units on international voyages, and the port facilities that serve them.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q07",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What does the ship security alert system do?",
+      "options": [
+        "Broadcasts a MAYDAY on VHF channel 16 and by DSC",
+        "Locks all the external doors and hatches automatically",
+        "Sends a covert alert to shore from the bridge without alerting the crew",
+        "Sounds the general alarm throughout the ship and on deck"
+      ],
+      "correct_index": 2,
+      "explanation": "The SSAS sends a silent satellite alert to shore authorities identifying the ship, her position and the threat, without alerting anyone on board.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q08",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Under Canada's Marine Transportation Security Regulations, what does MARSEC level 3 mean?",
+      "options": [
+        "The normal minimum security level, kept in force at all times",
+        "Additional measures because of heightened risk to vessels",
+        "The vessel is alongside in a foreign port facility",
+        "Further measures because a security threat is probable or imminent"
+      ],
+      "correct_index": 3,
+      "explanation": "Level 1 is minimum security, level 2 heightened risk, level 3 a threat that is probable or imminent, whether or not the target is known.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.ism-and-security.q09",
+      "lesson_id": "m150.gsk.ism-and-security",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which vessel is NOT covered by the vessel part of Canada's Marine Transportation Security Regulations?",
+      "options": [
+        "A fishing vessel on a trip to Alaska",
+        "A 150 GT survey vessel on an international voyage",
+        "A water taxi carrying 20 passengers to Washington State",
+        "A SOLAS passenger ship in Vancouver"
+      ],
+      "correct_index": 0,
+      "explanation": "Fishing vessels and pleasure craft are left out. Non-SOLAS ships on international voyages over 100 GT or carrying more than 12 passengers are covered.",
+      "source_ids": [
+        "gsk-imo-a788-ism",
+        "gsk-wikipedia-isps",
+        "gsk-mtsr-sor-2004-144"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

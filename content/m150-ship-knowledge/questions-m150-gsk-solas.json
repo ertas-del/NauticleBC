@@ -1,0 +1,173 @@
+{
+  "module": "m150-ship-knowledge",
+  "questions": [
+    {
+      "id": "m150.gsk.solas.q01",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "When did SOLAS 1974 come into force?",
+      "options": [
+        "1 November 1974",
+        "1 July 2004",
+        "2 October 1983",
+        "25 May 1980"
+      ],
+      "correct_index": 3,
+      "explanation": "It was adopted on 1 November 1974 and came into force on 25 May 1980. 1 July 2004 is the ISPS Code; 2 October 1983 is MARPOL.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q02",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What does tacit acceptance mean for SOLAS amendments?",
+      "options": [
+        "An amendment comes into force on a set date unless enough Parties object",
+        "Every Party must sign before an amendment takes effect",
+        "Amendments apply only to ships built after their date",
+        "Amendments are advisory until the IMO votes on them again"
+      ],
+      "correct_index": 0,
+      "explanation": "Under tacit acceptance an amendment takes effect on the set date unless enough Parties object. That is how SOLAS keeps up without a new convention.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q03",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which SOLAS chapter covers fire protection, detection and extinction?",
+      "options": [
+        "Chapter VII",
+        "Chapter II-2",
+        "Chapter II-1",
+        "Chapter III"
+      ],
+      "correct_index": 1,
+      "explanation": "II-2 is fire. II-1 is construction, subdivision, stability, machinery and electrical. III is life-saving appliances. VII is dangerous goods.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q04",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which SOLAS chapter covers life-saving appliances and arrangements?",
+      "options": [
+        "Chapter V",
+        "Chapter I",
+        "Chapter III",
+        "Chapter IV"
+      ],
+      "correct_index": 2,
+      "explanation": "Chapter III covers lifeboats, rescue boats and lifejackets and refers to the LSA Code. IV is radio, V navigation, I general provisions.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q05",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "GMDSS requirements are found in which SOLAS chapter?",
+      "options": [
+        "Chapter V, safety of navigation",
+        "Chapter III, life-saving appliances",
+        "Chapter XI-1, special safety measures",
+        "Chapter IV, radiocommunications"
+      ],
+      "correct_index": 3,
+      "explanation": "Chapter IV covers radiocommunications, including GMDSS and emergency beacons.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q06",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which pairing of SOLAS chapter and code is correct?",
+      "options": [
+        "Chapter IX: the ISM Code",
+        "Chapter IX: the ISPS Code",
+        "Chapter XI-2: the ISM Code",
+        "Chapter XIV: the HSC Code"
+      ],
+      "correct_index": 0,
+      "explanation": "Chapter IX makes the ISM Code mandatory. XI-2 makes the ISPS Code mandatory. XIV is polar waters (the Polar Code); X is high-speed craft.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q07",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which SOLAS chapter covers ships operating in polar waters?",
+      "options": [
+        "Chapter VI",
+        "Chapter XIV",
+        "Chapter XII",
+        "Chapter X"
+      ],
+      "correct_index": 1,
+      "explanation": "Chapter XIV made the Polar Code mandatory from 1 January 2017. XII is bulk carriers, X high-speed craft, VI carriage of cargoes.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.gsk.solas.q08",
+      "lesson_id": "m150.gsk.solas",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Where in SOLAS is the duty to help people in distress at sea, along with safe manning, VDRs and AIS?",
+      "options": [
+        "Chapter III, life-saving appliances",
+        "Chapter XI-1, special safety measures",
+        "Chapter V, safety of navigation",
+        "Chapter I, general provisions"
+      ],
+      "correct_index": 2,
+      "explanation": "Chapter V, safety of navigation, covers navigation services, routeing, search and rescue, the duty to assist, safe manning, VDRs and AIS.",
+      "source_ids": [
+        "gsk-imo-solas"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

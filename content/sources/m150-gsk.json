@@ -1,0 +1,180 @@
+{
+  "sources": [
+    {
+      "id": "gsk-holland-gsk3",
+      "title": "GSK3 General Ship Knowledge, Level 3 (course page)",
+      "publisher": "Holland College Marine Training Centre",
+      "url": "https://hollandcollege.com/academics/specialized-training/mtc-courses/gsk3-general-ship-knowledge-level-3.html",
+      "edition": "Accessed 2026-12-03",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the GSK3 exam is multiple choice, three hours, on general ship knowledge and regulations; it is open book, with the publications provided as PDFs on a laptop; candidates should learn where information is in them; some questions may cover material not in the publications. Number of questions and pass mark not stated."
+    },
+    {
+      "id": "gsk-bcit-naut1874",
+      "title": "GSK 3 General Ship Knowledge 3 (NAUT 1874), course outcomes",
+      "publisher": "British Columbia Institute of Technology",
+      "url": "https://www.bcit.ca/courses/gsk-3-general-ship-knowledge-3-naut-1874/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: learning outcomes cover pollution regulations (oil, sewage, garbage, anti-fouling), MARPOL and SOPEP, garbage management plans, the Vessel Pollution and Dangerous Chemicals Regulations, Arctic pollution prevention, pollution reporting, the Shipping Safety Control Zones Order, MARPOL 73/78, STCW and SOLAS, the ISM and ISPS Codes, the Canada Shipping Act, 2001, Canadian rules on drills, life-saving and fire safety, ballast water, vessel safety certificates and marine personnel, crew training, and the Canada Labour Code and Marine Occupational Health and Safety Regulations. Offered in BCIT's Master 150 GT Domestic program."
+    },
+    {
+      "id": "gsk-sanji-study-guide",
+      "title": "General Ship Knowledge 3 (study notes)",
+      "publisher": "sanji.neocities.org (independent study site)",
+      "url": "https://sanji.neocities.org/seamanship/gsk",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. An independent candidate's notes, used only for exam approach, not for facts. Supports: the exam is open book and about finding information quickly; repealed or archived acts are still provided; SOLAS and MARPOL together are about 10 questions; UNCLOS is marked in TP 2293 and may be a large part of the exam; when a question mentions Canada, look in the Canadian regulations first."
+    },
+    {
+      "id": "gsk-imo-solas",
+      "title": "International Convention for the Safety of Life at Sea (SOLAS), 1974",
+      "publisher": "International Maritime Organization",
+      "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: SOLAS 1974 adopted 1 November 1974, in force 25 May 1980; amendments by tacit acceptance (in force on a set date unless enough Parties object); chapter list and subjects: I general provisions (surveys, certificates, control), II-1 construction, subdivision, stability, machinery and electrical, II-2 fire protection, detection and extinction, III life-saving appliances (LSA Code), IV radiocommunications (GMDSS), V safety of navigation (incl. duty to assist, safe manning, VDR and AIS), VI carriage of cargoes (Grain Code), VII dangerous goods, VIII nuclear ships, IX management for the safe operation of ships (ISM Code), X high-speed craft (HSC Code), XI-1 special measures for maritime safety, XI-2 maritime security (ISPS Code, master's authority), XII bulk carriers, XIII verification of compliance (audit scheme from 2016), XIV polar waters (Polar Code from 1 January 2017), XV ships carrying industrial personnel (from 1 July 2024)."
+    },
+    {
+      "id": "gsk-imo-stcw",
+      "title": "International Convention on Standards of Training, Certification and Watchkeeping for Seafarers, 1978",
+      "publisher": "International Maritime Organization",
+      "url": "https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: adopted 7 July 1978, in force 28 April 1984; the 1995 amendments adopted the STCW Code; the 2010 Manila amendments (fraud prevention, medical standards, revised hours of work and rest, drug and alcohol measures, able seafarer certification, ECDIS, leadership and teamwork, security, five-yearly refresher training); Code Part A mandatory, Part B recommended guidance; chapters I general provisions, II master and deck, III engine, IV radiocommunication, V special training for certain ship types, VI emergency, occupational safety, security, medical care and survival, VII alternative certification, VIII watchkeeping."
+    },
+    {
+      "id": "gsk-wikipedia-mlc",
+      "title": "Maritime Labour Convention",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Maritime_Labour_Convention",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: MLC 2006 (ILO Convention 186) adopted 2006, in force 20 August 2013; the five Titles: 1 minimum requirements for seafarers to work on a ship, 2 conditions of employment, 3 accommodation, recreational facilities, food and catering, 4 health protection, medical care, welfare and social security protection, 5 compliance and enforcement; Canada ratified on 15 June 2010."
+    },
+    {
+      "id": "gsk-imo-a788-ism",
+      "title": "Resolution A.788(19): Guidelines on implementation of the ISM Code by Administrations",
+      "publisher": "International Maritime Organization",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/006/un.imo.a.788.1995.pdf",
+      "edition": "1995, accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the ISM Code's general objectives (safe practices and a safe working environment, safeguards against identified risks, continuous improvement of safety management skills); a Document of Compliance (DOC) is issued to the Company and a Safety Management Certificate (SMC) to the ship; the DOC is valid five years with annual verification within three months of the anniversary; the SMC is valid five years with one intermediate verification between the second and third anniversary; an interim DOC is valid up to 12 months and an interim SMC up to 6 months (extendable 6 months). Superseded by later resolutions; current wording to be checked."
+    },
+    {
+      "id": "gsk-wikipedia-isps",
+      "title": "International Ship and Port Facility Security Code",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/International_Ship_and_Port_Facility_Security_Code",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the ISPS Code is implemented through SOLAS chapter XI-2; agreed December 2002 and in force 1 July 2004; Part A mandatory, Part B guidance; applies to passenger ships, cargo ships of 500 GT and above and mobile offshore drilling units on international voyages, and the port facilities serving them; three security levels (1 normal, 2 heightened, 3 incident probable or imminent); the ship security plan, ship security officer, company security officer and port facility security officer; the master's overriding authority for security (XI-2/8); the ship security alert system (XI-2/6) can be set off from the bridge without alerting the crew."
+    },
+    {
+      "id": "gsk-mtsr-sor-2004-144",
+      "title": "Marine Transportation Security Regulations, SOR/2004-144",
+      "publisher": "Justice Canada (Marine Transportation Security Act)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2004-144/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: MARSEC level 1 (minimum security requirements), level 2 (additional requirements because of heightened risk) and level 3 (additional requirements because a security threat is probable or imminent) (s. 1); a non-SOLAS ship is one on an international voyage that is over 100 gross tonnage (not a towing vessel), carries more than 12 passengers, or tows or pushes a barge with certain dangerous cargoes (s. 1); Part 2 applies to SOLAS and non-SOLAS ships, but not to pleasure craft, fishing vessels, government non-commercial vessels, laid-up vessels without crew, or Canadian vessels on voyages between Canadian marine facilities (with an exception for interfaces with some foreign ships) (s. 201); vessel security officers and certificates of proficiency (s. 202 onward)."
+    },
+    {
+      "id": "gsk-unclos-part2",
+      "title": "United Nations Convention on the Law of the Sea, Part II: Territorial Sea and Contiguous Zone",
+      "publisher": "United Nations, Division for Ocean Affairs and the Law of the Sea",
+      "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: territorial sea up to 12 nautical miles from the baselines (art. 3); the normal baseline is the low-water line on large-scale charts (art. 5); waters landward of the baseline are internal waters (art. 8); right of innocent passage (art. 17); passage must be continuous and expeditious, with stopping and anchoring only when incidental to ordinary navigation, force majeure or distress, or to help people in danger (art. 18); passage is innocent while not prejudicial to the peace, good order or security of the coastal State, and activities such as weapons practice, wilful and serious pollution, fishing, research or survey make it not innocent (art. 19); submarines navigate on the surface and show their flag (art. 20); the coastal State may make laws on navigation safety, fisheries, pollution and customs, fiscal, immigration and sanitary matters (art. 21); it must not hamper innocent passage and must publicize dangers to navigation (art. 24); the contiguous zone may not extend beyond 24 nautical miles from the baselines and allows control for customs, fiscal, immigration and sanitary laws (art. 33)."
+    },
+    {
+      "id": "gsk-oceans-act",
+      "title": "Oceans Act, S.C. 1996, c. 31",
+      "publisher": "Justice Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/O-2.4/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: the territorial sea of Canada is a belt out to 12 nautical miles from the baselines (s. 4); internal waters are the waters landward of the baselines (s. 6) and, with the territorial sea, form part of Canada (s. 7); the contiguous zone runs to 24 nautical miles from the baselines (s. 10); the exclusive economic zone runs to 200 nautical miles from the baselines (s. 13)."
+    },
+    {
+      "id": "gsk-vpdcr-sor-2012-69",
+      "title": "Vessel Pollution and Dangerous Chemicals Regulations, SOR/2012-69",
+      "publisher": "Justice Canada (Canada Shipping Act, 2001)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-69/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: every oil tanker of 150 GT or more, and every other vessel of 400 GT or more carrying oil as cargo or fuel, keeps a shipboard oil pollution emergency plan meeting MARPOL Annex I regulation 37 (s. 27) and an Oil Record Book Part I, machinery space operations (s. 40(1)); oil tankers of 150 GT or more also keep Part II, cargo and ballast operations (s. 40(2)); every vessel of 12 m or more overall displays garbage placards (s. 103); every vessel of 400 GT or more, or certified to carry 15 persons or more, keeps a garbage management plan (s. 104) and a Garbage Record Book (s. 105), except vessels carrying 15 or more on voyages of one hour or less for the record book."
+    },
+    {
+      "id": "gsk-wikipedia-marpol",
+      "title": "MARPOL 73/78",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the 1973 Convention and 1978 Protocol together form MARPOL, in force 2 October 1983; Annex I oil (2 October 1983), Annex II noxious liquid substances in bulk (6 April 1987), Annex III harmful substances in packaged form (1 July 1992), Annex IV sewage (27 September 2003), Annex V garbage (31 December 1988), Annex VI air pollution (adopted 1997, in force 19 May 2005); special areas have stricter discharge rules under Annexes I, II and V."
+    },
+    {
+      "id": "gsk-awppa",
+      "title": "Arctic Waters Pollution Prevention Act, R.S.C. 1985, c. A-12",
+      "publisher": "Justice Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/A-12/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: arctic waters are Canada's internal waters, territorial sea and EEZ inside the area bounded by 60 degrees north, 141 degrees west and the outer limit of the EEZ (s. 2); no person or ship may deposit waste of any type in the arctic waters except as authorized by regulations (s. 4(1))."
+    },
+    {
+      "id": "gsk-sscz-order",
+      "title": "Shipping Safety Control Zones Order, C.R.C., c. 356",
+      "publisher": "Justice Canada (Arctic Waters Pollution Prevention Act)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._356/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: the arctic waters described in Schedule 1 are prescribed as shipping safety control zones (s. 3); Schedule 1 sets out 16 zones; the seaward boundary is the outer limit of the EEZ (or the Greenland boundary where closer) (s. 2)."
+    },
+    {
+      "id": "gsk-assppr-sor-2017-286",
+      "title": "Arctic Shipping Safety and Pollution Prevention Regulations, SOR/2017-286",
+      "publisher": "Justice Canada (Canada Shipping Act, 2001 and Arctic Waters Pollution Prevention Act)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2017-286/",
+      "edition": "Consolidated XML read 2026-12-03",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: Polar Code means the International Code for Ships Operating in Polar Waters (MSC.385(94) and MEPC.264(68)); certain Canadian vessels in polar waters and foreign vessels in a shipping safety control zone must meet SOLAS chapter XIV (s. 6); some vessels navigating a shipping safety control zone outside the set periods must carry an ice navigator, who must be qualified as master or officer of the watch and have ice experience (50 days as master or OOW, 30 of them in Arctic ice) or an STCW V/4 advanced polar certificate (s. 10); waste may be deposited only in set cases such as saving life or securing the vessel's safety, accidents of navigation, minimal leakage from underwater machinery, and accidental loss of fishing gear or garbage after reasonable precautions (s. 14); sewage may be deposited only under set conditions, and vessels of 15 GT or less carrying 15 persons or fewer may deposit the sewage they generate (ss. 19-22); food waste rules in ss. 24-25; the Polar Waters Operational Manual and POLARIS are defined."
+    }
+  ]
+}
