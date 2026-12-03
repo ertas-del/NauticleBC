@@ -47,6 +47,20 @@ def to_world(geom):
     return shapely.transform(geom, lambda c: np.column_stack([mx(c[:, 0]), my(c[:, 1])]))
 
 
+def polygons_only(geom):
+    """All the polygons in a geometry, however deeply it nests collections; lines and points are dropped."""
+    parts = list(shapely.get_parts(geom))
+    out = []
+    while parts:
+        g = parts.pop()
+        t = shapely.get_type_id(g)
+        if t == 3:
+            out.append(g)
+        elif t in (6, 7):
+            parts.extend(shapely.get_parts(g))
+    return np.array(out, dtype=object)
+
+
 def log(*a):
     print(time.strftime("%H:%M:%S"), *a, flush=True)
 
@@ -144,7 +158,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("land_shp")
     ap.add_argument("out")
-    ap.add_argument("--max-zoom", type=int, default=12)
+    ap.add_argument("--max-zoom", type=int, default=13)
     a = ap.parse_args()
 
     log("reading land polygons in", (WEST, SOUTH, EAST, NORTH))
@@ -163,11 +177,18 @@ def main():
     for z in range(a.max_zoom, MIN_ZOOM - 1, -1):
         tol = 0.5 / (TILE_PX * 2 ** z)
         current = shapely.simplify(current, tol, preserve_topology=True)
+        # Islets smaller than about 1.5 display pixels across are dropped at this zoom and the ones below it,
+        # so the overview stays quick to draw; they come back as you zoom in.
+        px = 1.0 / (TILE_PX * 2 ** z)
+        parts = polygons_only(current)
+        keep = parts[shapely.area(parts) >= (1.5 * px) ** 2]
+        dropped = len(parts) - len(keep)
+        current = shapely.multipolygons(keep) if len(keep) else current
         clipped = shapely.clip_by_rect(current, *bbox_world.bounds)
         coast = shapely.intersection(shapely.boundary(clipped), inner_world)
         stats = {"full": 0, "coast": 0, "points": 0}
         cut(clipped, coast, z, tiles, stats, bbox_world)
-        log(f"z{z}: tol {tol:.2e}, land {int(shapely.get_num_coordinates(clipped))} pts, "
+        log(f"z{z}: dropped {dropped} islets, tol {tol:.2e}, land {int(shapely.get_num_coordinates(clipped))} pts, "
             f"{stats['coast']} shore tiles, {stats['full']} land tiles, {stats['points']} tile points")
 
     size = write_file(a.out, tiles)
