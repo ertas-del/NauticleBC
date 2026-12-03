@@ -7,6 +7,26 @@ import kotlin.math.ln
 import kotlin.math.sinh
 import kotlin.math.tan
 
+/** One depth band in a depth tile: the whole tile, or rings filled even-odd. */
+class DepthBand(val band: Int, val full: Boolean, val rings: List<IntArray>) {
+    /** Is the tile-local point inside this band? Even-odd over all the rings. */
+    fun contains(x: Double, y: Double): Boolean {
+        if (full) return true
+        var inside = false
+        for (r in rings) {
+            val n = r.size / 2
+            var j = n - 1
+            for (i in 0 until n) {
+                val xi = r[2 * i].toDouble(); val yi = r[2 * i + 1].toDouble()
+                val xj = r[2 * j].toDouble(); val yj = r[2 * j + 1].toDouble()
+                if ((yi > y) != (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside
+                j = i
+            }
+        }
+        return inside
+    }
+}
+
 /** One decoded map tile. Points are tile-local (0..[MapTiles.EXTENT] across), interleaved x, y. */
 class MapTile(val fullLand: Boolean, val rings: List<IntArray>, val lines: List<IntArray>)
 
@@ -49,6 +69,23 @@ class MapTiles(private val data: ByteArray) {
         val (rings, p2) = paths(pos)
         val (lines, _) = paths(p2)
         return MapTile(flags and FLAG_FULL_LAND != 0, rings, lines)
+    }
+
+    /** A depth tile (depth.bin): the bands present, shallowest first. Null when there is no depth data here. */
+    fun bands(z: Int, x: Int, y: Int): List<DepthBand>? {
+        val e = index[key(z, x, y)] ?: return null
+        var pos = (e ushr 32).toInt()
+        val (n, p0) = varint(pos)
+        pos = p0
+        val out = ArrayList<DepthBand>(n.toInt())
+        repeat(n.toInt()) {
+            val band = u8(pos)
+            val full = u8(pos + 1) == 1
+            val (rings, p1) = paths(pos + 2)
+            pos = p1
+            out.add(DepthBand(band, full, rings))
+        }
+        return out
     }
 
     private fun paths(start: Int): Pair<List<IntArray>, Int> {
@@ -100,6 +137,12 @@ class MapTiles(private val data: ByteArray) {
         const val FLAG_FULL_LAND = 1
         fun key(z: Int, x: Int, y: Int): Long = (z.toLong() shl 48) or (x.toLong() shl 24) or y.toLong()
     }
+}
+
+/** Depth band edges in metres, as built by tools/map/build_depth.py: band i is EDGES[i] to EDGES[i + 1]. */
+object DepthBands {
+    val EDGES = intArrayOf(0, 5, 10, 20, 50, 100, 200, 500)
+    val count: Int get() = EDGES.size
 }
 
 /** Web Mercator in "world" units: x and y both run 0..1, y down from the north. */

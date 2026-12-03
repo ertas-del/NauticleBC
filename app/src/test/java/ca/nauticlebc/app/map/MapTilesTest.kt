@@ -56,3 +56,22 @@ class MapNamesTest {
         assertTrue(MapNames.parse("not json").isEmpty())
     }
 }
+
+class DepthTilesTest {
+    private val depth = MapTiles(javaClass.classLoader!!.getResourceAsStream("depth-fixture.bin")!!.readBytes())
+
+    @Test
+    fun decodesBandsAndFindsTheBandAtAPoint() {
+        val bands = depth.bands(10, 170, 330)!!
+        assertEquals(listOf(0, 2, 3), bands.map { it.band })
+        assertTrue(bands[0].contains(1000.0, 2000.0))
+        assertFalse(bands[0].contains(3000.0, 2000.0))
+        // The square hole in band 2 is band 3.
+        assertTrue(bands[2].contains(2500.0, 2000.0))
+        assertFalse(bands[2].contains(3200.0, 1200.0))
+        assertTrue(bands[3].contains(3200.0, 1200.0))
+        val full = depth.bands(9, 85, 165)!!
+        assertTrue(full.single().full && full.single().contains(5.0, 5.0))
+        assertNull(depth.bands(10, 0, 0))
+    }
+}
