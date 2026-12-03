@@ -37,36 +37,43 @@ jobs:
         if: contains(env.LAYERS, 'coast') || env.LAYERS == 'all'
         run: |
           if [ ! -f osm/land-polygons-split-4326/land_polygons.shp ]; then
-            curl -fsSL -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
+            curl -fsSL --retry 6 --retry-delay 30 --retry-all-errors -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
             (cd osm && unzip -q land.zip && rm land.zip)
           fi
           cd tools/map && python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin
 
-      - name: Cache OSM extracts
+      - name: Restore OSM extracts
         if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: pbf
           key: osm-extracts-${{ github.run_id }}
           restore-keys: osm-extracts-
       - name: Place names from OSM extracts (ODbL)
         if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
+        continue-on-error: true
         run: |
           sudo apt-get install -y -q osmium-tool
           pip install osmium
           mkdir -p pbf
           for r in north-america/canada/british-columbia north-america/us/washington north-america/us/alaska; do
             f="pbf/$(basename $r).osm.pbf"
-            [ -f "$f" ] || curl -fsSL --retry 3 -o "$f" "https://download.geofabrik.de/$r-latest.osm.pbf"
+            [ -f "$f" ] || curl -fsSL --retry 6 --retry-delay 30 --retry-all-errors -o "$f" "https://download.geofabrik.de/$r-latest.osm.pbf"
             osmium tags-filter "$f" nwr/place=city,town,village,hamlet,island,islet,archipelago,locality \
               nwr/natural=bay,cape,strait,peninsula,beach,reef,shoal,spit,bare_rock nwr/water=lagoon,bay \
               -o "pbf/names-$(basename $r).osm.pbf" --overwrite
           done
           cd tools/map && python3 names_from_pbf.py ../../out/names.json ../../pbf/names-*.osm.pbf
+      - name: Save OSM extracts
+        if: always() && (contains(env.LAYERS, 'names') || env.LAYERS == 'all')
+        uses: actions/cache/save@v4
+        with:
+          path: pbf
+          key: osm-extracts-${{ github.run_id }}
 
-      - name: Cache List of Lights PDFs
+      - name: Restore List of Lights PDFs
         if: contains(env.LAYERS, 'lights') || env.LAYERS == 'all'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: lights-pdf
           key: ccg-list-of-lights-${{ github.run_id }}
@@ -79,12 +86,18 @@ jobs:
           grep -v '^#' tools/map/lights_pdfs.txt | while read -r f; do
             [ -z "$f" ] && continue
             if [ -f "lights-pdf/$f" ] && [ "$(head -c 4 "lights-pdf/$f")" = "%PDF" ]; then continue; fi
-            curl -fsSL --retry 3 -o "lights-pdf/$f" "https://www.notmar.gc.ca/publications/list-lights/pac/$f" || echo "could not fetch $f"
+            curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors -o "lights-pdf/$f" "https://www.notmar.gc.ca/publications/list-lights/pac/$f" || echo "could not fetch $f"
             [ "$(head -c 4 "lights-pdf/$f" 2>/dev/null)" = "%PDF" ] || { echo "$f is not a PDF:"; head -c 300 "lights-pdf/$f"; echo; }
           done
           ls -la lights-pdf
           python3 tools/map/dump_pdf_text.py lights-pdf out/lights-debug.txt
           if [ -f tools/map/build_lights.py ]; then python3 tools/map/build_lights.py lights-pdf out/lights.json; fi
+      - name: Save List of Lights PDFs
+        if: always() && (contains(env.LAYERS, 'lights') || env.LAYERS == 'all')
+        uses: actions/cache/save@v4
+        with:
+          path: lights-pdf
+          key: ccg-list-of-lights-${{ github.run_id }}
 
       - name: Publish to the map-data release
         if: always()
