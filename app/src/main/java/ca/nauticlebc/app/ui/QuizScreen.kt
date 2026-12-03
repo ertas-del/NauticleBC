@@ -14,7 +14,9 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -25,6 +27,7 @@ import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
@@ -35,6 +38,9 @@ import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.Question
 import ca.nauticlebc.app.content.ReviewStatus
+import ca.nauticlebc.app.markdown.MdText
+import ca.nauticlebc.app.reading.ReadAloud
+import ca.nauticlebc.app.reading.ReadingPrefsStore
 import ca.nauticlebc.app.quiz.QuizScore
 import ca.nauticlebc.app.quiz.OptionOrder
 import ca.nauticlebc.app.quiz.QuizState
@@ -107,6 +113,13 @@ fun QuizScreen(
     }
     val timeLeft = if (timed && endsAt > 0L) (endsAt - now).coerceAtLeast(0L) else null
 
+    // Read the question to me: the phone's own voice at the learner's read-aloud speed.
+    val context = LocalContext.current
+    val voice = remember { ReadAloud(context) }
+    val rate = remember { ReadingPrefsStore(context).load().speechRate }
+    DisposableEffect(Unit) { onDispose { voice.shutdown() } }
+    LaunchedEffect(state.index, finished) { voice.stop() }
+
     NauticleScaffold(title = stringResource(R.string.quiz_screen_title), onBack = onBackToLesson) { padding ->
         Column(
             modifier = Modifier
@@ -161,6 +174,8 @@ fun QuizScreen(
                 else -> QuestionView(
                     state = state,
                     reveal = !closedBook,
+                    voice = voice,
+                    rate = rate,
                     onSelect = { choice -> state = state.select(choice) },
                     onNext = { state = state.next() },
                 )
@@ -184,6 +199,8 @@ private fun QuizReviewNote(questions: List<Question>) {
 private fun QuestionView(
     state: QuizState,
     reveal: Boolean,
+    voice: ReadAloud,
+    rate: Float,
     onSelect: (Int) -> Unit,
     onNext: () -> Unit,
 ) {
@@ -200,6 +217,25 @@ private fun QuestionView(
         style = MaterialTheme.typography.titleLarge,
         modifier = Modifier.semantics { heading() },
     )
+    if (!voice.unavailable) {
+        val optionWord = stringResource(R.string.quiz_read_option)
+        TextButton(onClick = {
+            if (voice.speaking) {
+                voice.stop()
+            } else {
+                val items = buildList {
+                    add(MdText.SpeechItem(MdText.speakable(question.stem), 800))
+                    question.options.forEachIndexed { i, o ->
+                        add(MdText.SpeechItem("$optionWord ${'A' + i}. " + MdText.speakable(o), 600))
+                    }
+                    if (answered && reveal) add(MdText.SpeechItem(MdText.speakable(question.explanation), 0))
+                }
+                voice.speak(items, rate)
+            }
+        }) {
+            Text(stringResource(if (voice.speaking) R.string.quiz_stop_reading else if (answered && reveal) R.string.quiz_read_with_explanation else R.string.quiz_read_aloud))
+        }
+    }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         question.options.forEachIndexed { i, option ->
