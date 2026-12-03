@@ -104,6 +104,7 @@ private enum class SignalsTab(val label: Int, val blurb: Int, val group: Int) {
     PASS(R.string.signals_tab_pass, R.string.tool_pass, R.string.tool_group_nav),
     FORECAST(R.string.signals_tab_forecast, R.string.tool_forecast, R.string.tool_group_nav),
     KNOTS(R.string.signals_tab_knots, R.string.tool_knots, R.string.tool_group_seamanship),
+    LOADING(R.string.signals_tab_loading, R.string.tool_loading, R.string.tool_group_stability),
 }
 
 /** A menu of practice tools; each opens on its own, and Back returns to the menu. */
@@ -135,6 +136,7 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.FORECAST -> ForecastDrill()
                 SignalsTab.PASS -> PassPlanDrill()
                 SignalsTab.KNOTS -> KnotPractice()
+                SignalsTab.LOADING -> LoadingCalculator()
                 SignalsTab.SOUND -> SoundDrill()
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
