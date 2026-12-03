@@ -1,0 +1,181 @@
+{
+  "module": "m150-stability-construction",
+  "questions": [
+    {
+      "id": "m150.scs.drydocking.q01",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "A vessel enters a drydock trimmed by the stern. Which part touches the blocks first?",
+      "options": [
+        "The whole keel at once",
+        "The bilge keels",
+        "The stern",
+        "The bow"
+      ],
+      "correct_index": 2,
+      "explanation": "Trimmed by the stern, she is deepest aft, so the stern lands on the blocks first and the upthrust starts there.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q02",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the upthrust P during docking?",
+      "options": [
+        "The buoyancy left once she is on the blocks",
+        "The force of the side shores",
+        "The weight of water pumped out of the dock",
+        "The part of her weight carried by the blocks"
+      ],
+      "correct_index": 3,
+      "explanation": "P is the share of her weight taken by the blocks. It grows as the water falls, and the rest (W - P) is still held up by buoyancy.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q03",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "MCTC 4.23 t·m/cm, trim 40 cm by the stern, LCF 13.36 m from the point of contact. What is P?",
+      "options": [
+        "12.7 t",
+        "1.27 t",
+        "126.6 t",
+        "22.6 t"
+      ],
+      "correct_index": 0,
+      "explanation": "P = MCTC x trim (cm) / distance of the LCF from the point of contact = 4.23 x 40 / 13.36 = 12.7 t. Using trim in metres gives 1.27 t.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q04",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "P = 12.7 t, KM 4.10 m, W 310 t. What is the virtual loss of GM?",
+      "options": [
+        "0.04 m",
+        "0.17 m",
+        "0.13 m",
+        "1.68 m"
+      ],
+      "correct_index": 1,
+      "explanation": "Virtual loss of GM = P x KM / W = 12.7 x 4.10 / 310 = 0.17 m. Effective GM is the original GM less this.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q05",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does the upthrust reduce stability?",
+      "options": [
+        "It increases the free surface in every slack tank on board",
+        "It trims her by the head, which lifts the propeller clear",
+        "It acts like removing weight from the keel, so G rises virtually",
+        "It moves the metacentre down toward the keel, so KM falls"
+      ],
+      "correct_index": 2,
+      "explanation": "An upward force at the keel has the same effect as taking weight off the bottom: G rises (virtually) and GM falls.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q06",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "When is the upthrust greatest during the critical period?",
+      "options": [
+        "The moment the stern first touches the keel blocks",
+        "When the dock is fully flooded and she is floating free",
+        "After the dock is pumped dry and the shores are in",
+        "Just before she touches the blocks along her whole length"
+      ],
+      "correct_index": 3,
+      "explanation": "P grows as the trim comes off. It is greatest just before she sits all along, and that is the moment to check her GM.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q07",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which preparation does NOT help stability during docking?",
+      "options": [
+        "Increasing the trim by the stern",
+        "Pressing tanks full or pumping them out",
+        "Keeping heavy weights out of the overhanging ends",
+        "Starting with plenty of positive GM"
+      ],
+      "correct_index": 0,
+      "explanation": "More trim means more upthrust, because P is proportional to the trim. Cutting free surface, keeping weights out of the ends and starting with good GM all help.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.drydocking.q08",
+      "lesson_id": "m150.scs.drydocking",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "The second method treats the blocks as taking weight off her. How is the virtual KG found?",
+      "options": [
+        "(W - P) x KG / W, compared with KM at displacement W",
+        "W x KG / (W - P), compared with KM at displacement W - P",
+        "W x KG / (W + P), compared with KM at displacement W + P",
+        "P x KM / W, added to the original KG at displacement W"
+      ],
+      "correct_index": 1,
+      "explanation": "Virtual KG = W x KG / (W - P), and the GM is found with KM at the reduced displacement (W - P). The usual method instead takes P x KM / W off the GM.",
+      "source_ids": [
+        "scs-marineinsight-drydock",
+        "scs-shipuniverse-drydock"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

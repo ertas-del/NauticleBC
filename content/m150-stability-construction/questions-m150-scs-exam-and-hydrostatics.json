@@ -1,0 +1,203 @@
+{
+  "module": "m150-stability-construction",
+  "questions": [
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q01",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "The SCS 3 exam described by one Canadian provider is worth 100 marks. Which part is worth the most?",
+      "options": [
+        "The 3 practical calculations, 30 marks",
+        "The 2 sketch-and-describe questions, 20 marks",
+        "The 2 multiple-choice calculations, 10 marks",
+        "The 20 multiple-choice questions, 40 marks"
+      ],
+      "correct_index": 3,
+      "explanation": "20 multiple-choice questions at 2 marks each make 40 marks. The practical calculations are 3 at 10 marks (30), the sketches 2 at 10 (20) and the multiple-choice calculations 2 at 5 (10).",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q02",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "SCS 3 is open book. What does that mean for how you prepare?",
+      "options": [
+        "Practise finding and using the data fast, because the books are given",
+        "Memorise the hydrostatic tables, because they are not provided",
+        "Skip the theory, because every answer is printed in the books",
+        "Bring your own vessel's booklet, because the exam uses it"
+      ],
+      "correct_index": 0,
+      "explanation": "The reference publications and stability data are provided, so the skill tested is using them quickly and correctly. Some questions still go beyond the books, so the theory matters too.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q03",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is NOT normally a column in a hydrostatic table?",
+      "options": [
+        "KM at each draft",
+        "KG of the loaded vessel",
+        "Displacement at each draft",
+        "TPC at each draft"
+      ],
+      "correct_index": 1,
+      "explanation": "KG depends on how she is loaded, not on her draft, so the table cannot give it. You work KG out from the loading. Displacement, TPC, KM, MCTC and LCF all depend only on the underwater shape, so they are tabulated against draft.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q04",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Using the training vessel's table (2.40 m: 300.0 t; 2.50 m: 319.1 t), what is the displacement at a mean draft of 2.46 m?",
+      "options": [
+        "305.7 t",
+        "317.2 t",
+        "311.5 t",
+        "309.6 t"
+      ],
+      "correct_index": 2,
+      "explanation": "Fraction = (2.46 - 2.40) / 0.10 = 0.6. Displacement = 300.0 + 0.6 x 19.1 = 311.5 t. 305.7 t uses a fraction of 0.3 and 317.2 t a fraction of 0.9.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q05",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "KM is 4.12 m at 2.40 m and 4.08 m at 2.50 m. What is KM at 2.46 m?",
+      "options": [
+        "4.14 m",
+        "4.11 m",
+        "4.06 m",
+        "4.10 m"
+      ],
+      "correct_index": 3,
+      "explanation": "KM falls with draft here, so the difference is negative: 4.12 + 0.6 x (4.08 - 4.12) = 4.12 - 0.024 = 4.10 m. 4.14 m adds the change instead of taking it off.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q06",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "The training vessel displaces 330 t (2.50 m: 319.1 t; 2.60 m: 338.4 t). What is her mean draft?",
+      "options": [
+        "2.56 m",
+        "2.53 m",
+        "2.58 m",
+        "2.65 m"
+      ],
+      "correct_index": 0,
+      "explanation": "Fraction = (330 - 319.1) / (338.4 - 319.1) = 10.9 / 19.3 = 0.565. Draft = 2.50 + 0.565 x 0.10 = 2.556, about 2.56 m.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q07",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "TPC is best described as:",
+      "options": [
+        "The change of KM for each centimetre of draft",
+        "The tonnes that change the mean draft by one centimetre",
+        "The tonne-metres that change the trim by one centimetre",
+        "The tonnes of cargo she may carry per centimetre of freeboard"
+      ],
+      "correct_index": 1,
+      "explanation": "TPC (tonnes per centimetre immersion) = waterplane area x density / 100. The trim one is MCTC, a moment, not a weight.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q08",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "TPC is 1.92 t/cm. She loads 15 t at the LCF. What is the parallel sinkage?",
+      "options": [
+        "1.3 cm",
+        "12.8 cm",
+        "7.8 cm",
+        "28.8 cm"
+      ],
+      "correct_index": 2,
+      "explanation": "Sinkage = weight / TPC = 15 / 1.92 = 7.8 cm. 28.8 multiplies instead of dividing. Loaded at the LCF, both ends go down by the same amount.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.exam-and-hydrostatics.q09",
+      "lesson_id": "m150.scs.exam-and-hydrostatics",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does a vessel with a fuller waterplane have a bigger TPC?",
+      "options": [
+        "TPC depends on the height of G above the keel",
+        "A fuller waterplane has a higher KM, which raises TPC",
+        "TPC depends on the length between perpendiculars only",
+        "TPC is waterplane area times density divided by 100"
+      ],
+      "correct_index": 3,
+      "explanation": "TPC = waterplane area x density / 100. More area at the waterline means more weight is needed to sink her each centimetre.",
+      "source_ids": [
+        "scs-holland-scs3",
+        "scs-snu-nac-hydrostatics"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
