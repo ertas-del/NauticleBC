@@ -39,6 +39,14 @@ fun firebaseConfig(): Map<String, String> {
     )
 }
 
+/**
+ * Google Play builds pass -PplayStore=true. Play handles updates there, so the GitHub update check is switched off,
+ * and the bundle is signed with the private upload key that CI writes from repository secrets (never committed).
+ */
+val playStore = project.findProperty("playStore") == "true"
+val uploadKeystore: String? = System.getenv("UPLOAD_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
+if (playStore && uploadKeystore == null) throw GradleException("Play builds need UPLOAD_KEYSTORE_PATH and the upload key secrets")
+
 android {
     namespace = "ca.nauticlebc.app"
     compileSdk = 36
@@ -50,8 +58,18 @@ android {
         // Alpha builds from CI pass -PbuildNumber (the workflow run number) so every release counts up and the
         // in-app update check can tell an older install from a newer one. Local and PR builds stay at 4.
         val buildNumber = (project.findProperty("buildNumber") as String?)?.toIntOrNull()
-        versionCode = if (buildNumber != null) 100 + buildNumber else 4
-        versionName = if (buildNumber != null) "0.2.$buildNumber" else "0.1.3"
+        // Play builds count from 10000 + their own workflow run number, so they never clash with alpha numbers.
+        versionCode = when {
+            buildNumber == null -> 4
+            playStore -> 10000 + buildNumber
+            else -> 100 + buildNumber
+        }
+        versionName = when {
+            buildNumber == null -> "0.1.3"
+            playStore -> "0.3.$buildNumber"
+            else -> "0.2.$buildNumber"
+        }
+        buildConfigField("boolean", "PLAY_STORE", playStore.toString())
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         val fb = firebaseConfig()
         for (key in listOf("FIREBASE_API_KEY", "FIREBASE_APP_ID", "FIREBASE_PROJECT_ID", "FIREBASE_SENDER_ID", "FIREBASE_STORAGE_BUCKET", "GOOGLE_WEB_CLIENT_ID")) {
@@ -66,6 +84,14 @@ android {
             keyAlias = "nauticlebc"
             keyPassword = "nauticlebc-alpha"
         }
+        if (uploadKeystore != null) {
+            create("upload") {
+                storeFile = file(uploadKeystore)
+                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("UPLOAD_KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "upload"
+                keyPassword = System.getenv("UPLOAD_KEY_PASSWORD")?.takeIf { it.isNotBlank() } ?: System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
@@ -74,7 +100,7 @@ android {
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("alpha")
+            signingConfig = if (playStore) signingConfigs.getByName("upload") else signingConfigs.getByName("alpha")
         }
     }
 

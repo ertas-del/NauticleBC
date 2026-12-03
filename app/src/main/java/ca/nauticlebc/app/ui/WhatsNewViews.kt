@@ -40,7 +40,8 @@ import ca.nauticlebc.app.update.ReleaseInfo
 import ca.nauticlebc.app.update.UpdateCheck
 
 /** Where an update check stands, for the what's new dialog. */
-enum class UpdateState { CHECKING, LATEST, AVAILABLE, OFFLINE }
+/** [STORE]: installed from Google Play, which handles updates itself, so the app does not check GitHub. */
+enum class UpdateState { CHECKING, LATEST, AVAILABLE, OFFLINE, STORE }
 
 /** The banner on Home when a newer build is out. The download replaces the app and keeps the learner's data. */
 @Composable
@@ -153,6 +154,7 @@ fun WhatsNewDialog(
                                     UpdateState.LATEST -> stringResource(R.string.news_latest)
                                     UpdateState.AVAILABLE -> stringResource(R.string.news_available, latest?.versionName ?: "")
                                     UpdateState.OFFLINE -> stringResource(R.string.news_offline)
+                                    UpdateState.STORE -> stringResource(R.string.news_play)
                                 },
                                 style = MaterialTheme.typography.bodyMedium,
                             )
@@ -177,7 +179,7 @@ fun WhatsNewDialog(
                         UpdateState.AVAILABLE -> TextButton(onClick = { runCatching { uri.openUri(UpdateCheck.APK_URL) } }) {
                             Text(stringResource(R.string.update_button))
                         }
-                        UpdateState.CHECKING -> {}
+                        UpdateState.CHECKING, UpdateState.STORE -> {}
                         else -> TextButton(onClick = onCheck) { Text(stringResource(R.string.news_check)) }
                     }
                     Spacer(Modifier.weight(1f))
