@@ -156,10 +156,11 @@ object ChartPlot {
 
     /**
      * True when the answer is worked out on paper and typed in, not measured off the plot:
-     * heights and times always, compass conversions, and reading a position off the scales.
+     * heights, times and plain numbers (such as a current's rate) always, compass conversions, and reading a
+     * position off the scales.
      */
     fun isTyped(exercise: ChartExercise, answer: ChartAnswer): Boolean =
-        answer.kind == "height" || answer.kind == "time" ||
+        answer.kind == "height" || answer.kind == "time" || answer.kind == "number" ||
             exercise.kind == "compass-conversion" ||
             (exercise.kind == "read-position" && answer.kind == "position")
 

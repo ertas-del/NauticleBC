@@ -1,0 +1,490 @@
+{
+  "chart_id": "kestrel-narrows",
+  "exercises": [
+    {
+      "id": "kestrel-narrows.read-tern-islet-light",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "read-position",
+      "difficulty": "easy",
+      "prompt": "Read the latitude and longitude of Tern Islet Light from the chart scales.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Position of Tern Islet Light",
+          "kind": "position",
+          "value": {
+            "lat": 35.0665,
+            "lon": -148.21932
+          },
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Draw a faint line from the light across to the side scale and read the latitude.",
+        "Draw a faint line from the light up to the top or bottom scale and read the longitude.",
+        "The light is at 35°04.0′N 148°13.2′W."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.plot-and-measure",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "plot-position",
+      "difficulty": "easy",
+      "prompt": "Plot the position 35°02.2′N 148°18.8′W. Then measure the true bearing and the distance from that position to Raven Point Light.",
+      "givens": {
+        "start_position": {
+          "lat": 35.03667,
+          "lon": -148.31297
+        }
+      },
+      "answers": [
+        {
+          "label": "True bearing to Raven Point Light",
+          "kind": "bearing",
+          "value": 57,
+          "tolerance": 2,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Distance to Raven Point Light",
+          "kind": "distance",
+          "value": 2.6,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Find the latitude on the side scale and the longitude on the top or bottom scale. Where the two faint lines cross is the position.",
+        "Lay the parallel rule from the position to the light, walk it to a compass rose and read the outer (true) ring.",
+        "Open the dividers from the position to the light and read the distance on the latitude scale beside it.",
+        "Bearing about 057° true, distance about 2.6 nautical miles."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.course-into-the-narrows",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "course-distance",
+      "difficulty": "easy",
+      "prompt": "From the West Approach Buoy a vessel heads for a waypoint in the middle of the narrows at 35°03.3′N 148°16.0′W. Find the true course and the distance, then check how far the track passes from Bell Rock.",
+      "givens": {
+        "start_position": {
+          "lat": 35.0525,
+          "lon": -148.31908
+        }
+      },
+      "answers": [
+        {
+          "label": "True course",
+          "kind": "bearing",
+          "value": 86,
+          "tolerance": 2,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Distance",
+          "kind": "distance",
+          "value": 2.6,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Plot the waypoint and draw the track from the buoy to it.",
+        "Walk the parallel rule to a compass rose and read the true course on the outer ring.",
+        "Step the dividers along the track for the distance.",
+        "Measure the course and distance first; they are what is marked. Then, as a check, measure square off the track from Bell Rock to the line.",
+        "Course about 086° true, 2.6 nautical miles, passing about 0.8 nautical miles from Bell Rock."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.compass-to-true",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "compass-conversion",
+      "difficulty": "medium",
+      "prompt": "A vessel steers 064° by compass. Deviation on this heading is 2° East. The year is 2026; the variation and its yearly change are on the compass rose. What is her true course?",
+      "givens": {
+        "course_compass": 64,
+        "deviation": {
+          "degrees": 2,
+          "direction": "E"
+        }
+      },
+      "answers": [
+        {
+          "label": "True course",
+          "kind": "bearing",
+          "value": 84,
+          "tolerance": 1,
+          "unit": "degrees true"
+        }
+      ],
+      "method": [
+        "Update the variation: the rose says 18°20′E in 2018, decreasing 6′ a year. Eight years is 48′, so the variation is 17°32′E.",
+        "Going up from Compass to Magnetic to True, East is added (Correcting Add East).",
+        "Compass 64° + 2° East deviation = 66° magnetic.",
+        "66° + 17°32′ East variation = 83.5°, so about 084° true."
+      ],
+      "assumptions": [
+        "Variation in 2026 is 17°32′E."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.dr-out-of-the-narrows",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "dr-position",
+      "difficulty": "medium",
+      "prompt": "At 10:20 a vessel is fixed at 35°03.3′N 148°15.8′W. She steers 095° true at 6 knots. Plot her dead reckoning position for 10:50.",
+      "givens": {
+        "start_position": {
+          "lat": 35.05583,
+          "lon": -148.26411
+        },
+        "start_time": "10:20",
+        "course_true": 95,
+        "speed_kn": 6,
+        "duration_min": 30
+      },
+      "answers": [
+        {
+          "label": "DR position at 10:50",
+          "kind": "position",
+          "value": {
+            "lat": 35.05147,
+            "lon": -148.20327
+          },
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Plot the fix and lay off 095° true from it.",
+        "Distance = 6 knots × 0.5 hour = 3.0 nautical miles. Step it off along the course line and mark the DR.",
+        "Look along the line before you trust it: Kelp Bank and Tern Islet lie to the north, on her port side, and the Long Island shore is to starboard.",
+        "The DR is about 35°03.1′N 148°12.2′W."
+      ],
+      "assumptions": [
+        "No current and no leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.set-and-drift",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "current-effect",
+      "difficulty": "medium",
+      "prompt": "At 09:00 a vessel is fixed at 35°00.4′N 148°19.4′W and steers 090° true at 6 knots. At 09:40 she is fixed at 35°01.0′N 148°14.3′W. Find the set and drift of the current, and its rate.",
+      "givens": {
+        "start_position": {
+          "lat": 35.00667,
+          "lon": -148.32315
+        },
+        "start_time": "09:00",
+        "course_true": 90,
+        "speed_kn": 6,
+        "duration_min": 40
+      },
+      "answers": [
+        {
+          "label": "Set",
+          "kind": "bearing",
+          "value": 20,
+          "tolerance": 3,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Drift in 40 minutes",
+          "kind": "distance",
+          "value": 0.6,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        },
+        {
+          "label": "Rate (knots)",
+          "kind": "number",
+          "value": 0.9,
+          "tolerance": 0.15,
+          "unit": "knots"
+        }
+      ],
+      "method": [
+        "Work the DR for 09:40: 6 knots for 40 minutes is 4.0 nautical miles along 090° from the 09:00 fix.",
+        "Plot the 09:40 fix. The current has carried her from the DR to the fix.",
+        "The set is the direction from the DR to the fix, read on the true ring. The drift is the distance between them.",
+        "Set about 020° true, drift 0.6 nautical miles in 40 minutes, so the rate is 0.6 × 60 ÷ 40 = 0.9 knots."
+      ],
+      "assumptions": [
+        "No leeway. The current is steady over the 40 minutes."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.course-to-steer",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "current-effect",
+      "difficulty": "hard",
+      "prompt": "At 14:10 a vessel leaves 35°01.1′N 148°19.0′W for 35°00.9′N 148°12.2′W, south of Long Island. Her speed through the water is 8 knots. The current sets 340° true at 1.5 knots. Find the true course to steer to stay on the track, her speed made good, and her time of arrival.",
+      "givens": {
+        "start_position": {
+          "lat": 35.01833,
+          "lon": -148.31704
+        },
+        "start_time": "14:10",
+        "speed_kn": 8,
+        "current": {
+          "set_true": 340.0,
+          "rate_kn": 1.5
+        }
+      },
+      "answers": [
+        {
+          "label": "Course to steer",
+          "kind": "bearing",
+          "value": 102,
+          "tolerance": 2,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Speed made good (knots)",
+          "kind": "number",
+          "value": 7.3,
+          "tolerance": 0.2,
+          "unit": "knots"
+        },
+        {
+          "label": "Arrival time, as minutes after midnight on the 24-hour clock",
+          "kind": "time",
+          "value": 896,
+          "tolerance": 4,
+          "unit": "minutes after midnight"
+        }
+      ],
+      "method": [
+        "Draw the track from the start to the destination and run it on past the destination.",
+        "From the start, lay off the current: 340° true for 1.5 nautical miles (one hour of current). Mark its end.",
+        "Open the dividers to 8 nautical miles (one hour of the vessel's speed). From the end of the current line, swing an arc to cut the track.",
+        "The line from the end of the current to where the arc cuts the track is the course to steer. Read it on the true ring.",
+        "The distance from the start to where the arc cut the track is the speed made good, in knots.",
+        "Course to steer about 102° true. Speed made good about 7.3 knots. 5.6 nautical miles at 7.3 knots takes about 46 minutes, so she arrives at about 14:56."
+      ],
+      "assumptions": [
+        "The current is steady for the whole passage. No leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.fix-two-lights",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "cross-bearing-fix",
+      "difficulty": "hard",
+      "prompt": "In the western approach a vessel takes compass bearings of Raven Point Light (073°) and Spit Point Light (116°) at the same moment. Deviation is 2° East and the year is 2026. Find her position.",
+      "givens": {
+        "deviation": {
+          "degrees": 2,
+          "direction": "E"
+        },
+        "bearings": [
+          {
+            "mark_id": "raven-point-light",
+            "bearing_compass": 73
+          },
+          {
+            "mark_id": "spit-point-light",
+            "bearing_compass": 116
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Position of the vessel",
+          "kind": "position",
+          "value": {
+            "lat": 35.06167,
+            "lon": -148.29872
+          },
+          "tolerance": 0.15,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Update the variation to 17°32′E, as in the compass-to-true exercise.",
+        "Compass to true: add East. 2° deviation + 17°32′ variation = 19.5° to add to each bearing.",
+        "Raven Point Light: 73 + 19.5 ≈ 093° true. Spit Point Light: 116 + 19.5 ≈ 136° true.",
+        "Draw each bearing line through its light, running back towards the vessel (the reciprocal direction from the light).",
+        "The lines cross at about 35°03.7′N 148°17.9′W. The angle between them is about 44°; a cut under 30° would give a poor fix."
+      ],
+      "assumptions": [
+        "Variation in 2026 is 17°32′E. Compass bearings are rounded to the nearest degree."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.tide-height-falling",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "tide-height",
+      "difficulty": "medium",
+      "prompt": "High water is at 08:00, height 4.4 m. Low water is at 14:00, height 0.8 m. Use the rule of twelfths to find the height of tide at 10:00.",
+      "givens": {
+        "high_water": {
+          "time": "08:00",
+          "height_m": 4.4
+        },
+        "low_water": {
+          "time": "14:00",
+          "height_m": 0.8
+        },
+        "query_time": "10:00"
+      },
+      "answers": [
+        {
+          "label": "Height of tide at 10:00",
+          "kind": "height",
+          "value": 3.5,
+          "tolerance": 0.1,
+          "unit": "metres"
+        }
+      ],
+      "method": [
+        "Range = 4.4 − 0.8 = 3.6 m. One twelfth is 0.3 m.",
+        "On a falling tide the water drops 1, 2, 3, 3, 2, 1 twelfths in the six hours after high water.",
+        "10:00 is two hours after high water: 1 + 2 = 3 twelfths have gone, 3 × 0.3 = 0.9 m.",
+        "Height = 4.4 − 0.9 = 3.5 m."
+      ],
+      "assumptions": [
+        "The rule of twelfths assumes a regular six-hour tide. These tide figures are invented for the exercise."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.under-keel-clearance",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "under-keel-clearance",
+      "difficulty": "medium",
+      "prompt": "At 10:00 a vessel drawing 2.4 m passes the sounding of 9.5 m at 35°03.1′N 148°14.5′W. The height of tide is 3.5 m. How much water is there, and what is the clearance under her keel?",
+      "givens": {
+        "start_position": {
+          "lat": 35.05243,
+          "lon": -148.24127
+        },
+        "height_of_tide_m": 3.5,
+        "draught_m": 2.4
+      },
+      "answers": [
+        {
+          "label": "Depth of water",
+          "kind": "height",
+          "value": 13.0,
+          "tolerance": 0.1,
+          "unit": "metres"
+        },
+        {
+          "label": "Under-keel clearance",
+          "kind": "height",
+          "value": 10.6,
+          "tolerance": 0.1,
+          "unit": "metres"
+        }
+      ],
+      "method": [
+        "Depth of water = charted depth + height of tide, because soundings are below chart datum.",
+        "9.5 + 3.5 = 13.0 m.",
+        "Clearance = depth − draught = 13.0 − 2.4 = 10.6 m."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "kestrel-narrows.window-over-kelp-bank",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "passage-window",
+      "difficulty": "hard",
+      "prompt": "Kelp Bank has 1.8 m over it at chart datum. A vessel drawing 2.4 m wants at least 0.6 m under her keel crossing it. High water is at 08:00, height 4.4 m; low water is at 14:00, height 0.8 m. What height of tide does she need, and what is the latest time on the falling tide that she can cross?",
+      "givens": {
+        "high_water": {
+          "time": "08:00",
+          "height_m": 4.4
+        },
+        "low_water": {
+          "time": "14:00",
+          "height_m": 0.8
+        },
+        "draught_m": 2.4,
+        "margin_m": 0.6
+      },
+      "answers": [
+        {
+          "label": "Height of tide needed",
+          "kind": "height",
+          "value": 1.2,
+          "tolerance": 0.05,
+          "unit": "metres"
+        },
+        {
+          "label": "Latest time, as minutes after midnight on the 24-hour clock",
+          "kind": "time",
+          "value": 770,
+          "tolerance": 10,
+          "unit": "minutes after midnight"
+        }
+      ],
+      "method": [
+        "Water needed over the bank = draught + clearance = 2.4 + 0.6 = 3.0 m.",
+        "The bank already has 1.8 m at datum, so the tide must be at least 3.0 − 1.8 = 1.2 m.",
+        "Work the falling tide hour by hour by the rule of twelfths: 08:00 4.4 m, 09:00 4.1 m, 10:00 3.5 m, 11:00 2.6 m, 12:00 1.7 m, 13:00 1.1 m, 14:00 0.8 m.",
+        "1.2 m falls between 12:00 and 13:00, about 50 minutes after 12:00.",
+        "So she must be across by about 12:50. After that the tide is too low."
+      ],
+      "assumptions": [
+        "Tide figures are invented for the exercise. Treat the fall within each hour as steady."
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

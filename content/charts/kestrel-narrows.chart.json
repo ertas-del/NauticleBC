@@ -1,0 +1,983 @@
+{
+  "id": "kestrel-narrows",
+  "title": "Kestrel Narrows",
+  "fictional": true,
+  "area_note": "Kestrel Narrows is an invented channel between a mainland shore and Long Island, in open ocean where no land exists. It is made only for chartwork practice with currents and tides, and must never be used for navigation.",
+  "module": "chartwork",
+  "datum": {
+    "description": "Soundings are in metres below chart datum, the lowest normal tide level in this fictional area. Drying heights are above chart datum.",
+    "depth_unit": "metres"
+  },
+  "extent": {
+    "south": 35.0,
+    "west": -148.33333,
+    "north": 35.1,
+    "east": -148.19082
+  },
+  "scale_ratio": 25000,
+  "variation": {
+    "degrees": 18,
+    "minutes": 20,
+    "direction": "E",
+    "year": 2018,
+    "annual_change_minutes": -6.0
+  },
+  "compass_roses": [
+    {
+      "id": "rose-west",
+      "position": {
+        "lat": 35.01667,
+        "lon": -148.31501
+      }
+    },
+    {
+      "id": "rose-east",
+      "position": {
+        "lat": 35.05333,
+        "lon": -148.20303
+      }
+    }
+  ],
+  "land": [
+    {
+      "name": "North Shore",
+      "kind": "mainland",
+      "ring": [
+        {
+          "lat": 35.07833,
+          "lon": -148.33333
+        },
+        {
+          "lat": 35.075,
+          "lon": -148.31501
+        },
+        {
+          "lat": 35.07667,
+          "lon": -148.29668
+        },
+        {
+          "lat": 35.07167,
+          "lon": -148.2804
+        },
+        {
+          "lat": 35.065,
+          "lon": -148.27225
+        },
+        {
+          "lat": 35.06,
+          "lon": -148.26818
+        },
+        {
+          "lat": 35.0625,
+          "lon": -148.26309
+        },
+        {
+          "lat": 35.07,
+          "lon": -148.258
+        },
+        {
+          "lat": 35.075,
+          "lon": -148.23968
+        },
+        {
+          "lat": 35.08167,
+          "lon": -148.22746
+        },
+        {
+          "lat": 35.08,
+          "lon": -148.20711
+        },
+        {
+          "lat": 35.08333,
+          "lon": -148.19082
+        },
+        {
+          "lat": 35.1,
+          "lon": -148.19082
+        },
+        {
+          "lat": 35.1,
+          "lon": -148.33333
+        }
+      ]
+    },
+    {
+      "name": "Long Island",
+      "kind": "island",
+      "ring": [
+        {
+          "lat": 35.03667,
+          "lon": -148.30076
+        },
+        {
+          "lat": 35.04583,
+          "lon": -148.29261
+        },
+        {
+          "lat": 35.05,
+          "lon": -148.28549
+        },
+        {
+          "lat": 35.05083,
+          "lon": -148.27429
+        },
+        {
+          "lat": 35.04917,
+          "lon": -148.26004
+        },
+        {
+          "lat": 35.05,
+          "lon": -148.24375
+        },
+        {
+          "lat": 35.045,
+          "lon": -148.22543
+        },
+        {
+          "lat": 35.04,
+          "lon": -148.20711
+        },
+        {
+          "lat": 35.03167,
+          "lon": -148.201
+        },
+        {
+          "lat": 35.025,
+          "lon": -148.21118
+        },
+        {
+          "lat": 35.02333,
+          "lon": -148.23561
+        },
+        {
+          "lat": 35.025,
+          "lon": -148.26207
+        },
+        {
+          "lat": 35.02667,
+          "lon": -148.28447
+        },
+        {
+          "lat": 35.03,
+          "lon": -148.29668
+        }
+      ]
+    },
+    {
+      "name": "Tern Islet",
+      "kind": "island",
+      "ring": [
+        {
+          "lat": 35.065,
+          "lon": -148.22238
+        },
+        {
+          "lat": 35.06417,
+          "lon": -148.21932
+        },
+        {
+          "lat": 35.06583,
+          "lon": -148.21627
+        },
+        {
+          "lat": 35.06833,
+          "lon": -148.21688
+        },
+        {
+          "lat": 35.06867,
+          "lon": -148.22034
+        }
+      ]
+    }
+  ],
+  "soundings": [
+    {
+      "position": {
+        "lat": 35.005,
+        "lon": -148.32873
+      },
+      "depth_m": 33.0
+    },
+    {
+      "position": {
+        "lat": 35.00343,
+        "lon": -148.31826
+      },
+      "depth_m": 32.0
+    },
+    {
+      "position": {
+        "lat": 35.00643,
+        "lon": -148.31155
+      },
+      "depth_m": 31.0
+    },
+    {
+      "position": {
+        "lat": 35.00377,
+        "lon": -148.30332
+      },
+      "depth_m": 31.0
+    },
+    {
+      "position": {
+        "lat": 35.00541,
+        "lon": -148.29119
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.00504,
+        "lon": -148.285
+      },
+      "depth_m": 29.0
+    },
+    {
+      "position": {
+        "lat": 35.00425,
+        "lon": -148.27526
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.00596,
+        "lon": -148.26884
+      },
+      "depth_m": 29.0
+    },
+    {
+      "position": {
+        "lat": 35.00504,
+        "lon": -148.25812
+      },
+      "depth_m": 29.0
+    },
+    {
+      "position": {
+        "lat": 35.00516,
+        "lon": -148.24898
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.00402,
+        "lon": -148.23976
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.00495,
+        "lon": -148.23295
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.00531,
+        "lon": -148.22521
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.00601,
+        "lon": -148.21714
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.00376,
+        "lon": -148.20602
+      },
+      "depth_m": 29.0
+    },
+    {
+      "position": {
+        "lat": 35.00426,
+        "lon": -148.1991
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.01332,
+        "lon": -148.32892
+      },
+      "depth_m": 32.0
+    },
+    {
+      "position": {
+        "lat": 35.01106,
+        "lon": -148.29994
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.011,
+        "lon": -148.29492
+      },
+      "depth_m": 27.0
+    },
+    {
+      "position": {
+        "lat": 35.0119,
+        "lon": -148.2851
+      },
+      "depth_m": 26.0
+    },
+    {
+      "position": {
+        "lat": 35.01266,
+        "lon": -148.27426
+      },
+      "depth_m": 24.0
+    },
+    {
+      "position": {
+        "lat": 35.01039,
+        "lon": -148.26802
+      },
+      "depth_m": 26.0
+    },
+    {
+      "position": {
+        "lat": 35.01365,
+        "lon": -148.2602
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.01264,
+        "lon": -148.25043
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.01045,
+        "lon": -148.24353
+      },
+      "depth_m": 24.0
+    },
+    {
+      "position": {
+        "lat": 35.01229,
+        "lon": -148.23176
+      },
+      "depth_m": 22.0
+    },
+    {
+      "position": {
+        "lat": 35.01139,
+        "lon": -148.22539
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.01091,
+        "lon": -148.21774
+      },
+      "depth_m": 25.0
+    },
+    {
+      "position": {
+        "lat": 35.01313,
+        "lon": -148.20945
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.01076,
+        "lon": -148.1991
+      },
+      "depth_m": 27.0
+    },
+    {
+      "position": {
+        "lat": 35.01797,
+        "lon": -148.30033
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.01739,
+        "lon": -148.29468
+      },
+      "depth_m": 22.0
+    },
+    {
+      "position": {
+        "lat": 35.01976,
+        "lon": -148.28531
+      },
+      "depth_m": 16.5
+    },
+    {
+      "position": {
+        "lat": 35.02018,
+        "lon": -148.27595
+      },
+      "depth_m": 15.4
+    },
+    {
+      "position": {
+        "lat": 35.01838,
+        "lon": -148.26852
+      },
+      "depth_m": 17.1
+    },
+    {
+      "position": {
+        "lat": 35.02059,
+        "lon": -148.2598
+      },
+      "depth_m": 11.8
+    },
+    {
+      "position": {
+        "lat": 35.01847,
+        "lon": -148.24847
+      },
+      "depth_m": 15.1
+    },
+    {
+      "position": {
+        "lat": 35.01838,
+        "lon": -148.24198
+      },
+      "depth_m": 14.3
+    },
+    {
+      "position": {
+        "lat": 35.01747,
+        "lon": -148.23216
+      },
+      "depth_m": 15.4
+    },
+    {
+      "position": {
+        "lat": 35.01868,
+        "lon": -148.22638
+      },
+      "depth_m": 14.7
+    },
+    {
+      "position": {
+        "lat": 35.02015,
+        "lon": -148.2171
+      },
+      "depth_m": 12.9
+    },
+    {
+      "position": {
+        "lat": 35.01915,
+        "lon": -148.20653
+      },
+      "depth_m": 17.2
+    },
+    {
+      "position": {
+        "lat": 35.01964,
+        "lon": -148.19831
+      },
+      "depth_m": 22.0
+    },
+    {
+      "position": {
+        "lat": 35.02743,
+        "lon": -148.32608
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.02642,
+        "lon": -148.3201
+      },
+      "depth_m": 28.0
+    },
+    {
+      "position": {
+        "lat": 35.02732,
+        "lon": -148.3004
+      },
+      "depth_m": 12.1
+    },
+    {
+      "position": {
+        "lat": 35.02445,
+        "lon": -148.29196
+      },
+      "depth_m": 12.2
+    },
+    {
+      "position": {
+        "lat": 35.02488,
+        "lon": -148.28504
+      },
+      "depth_m": 7.2
+    },
+    {
+      "position": {
+        "lat": 35.02481,
+        "lon": -148.27389
+      },
+      "depth_m": 4.9
+    },
+    {
+      "position": {
+        "lat": 35.02648,
+        "lon": -148.20823
+      },
+      "depth_m": 3.2
+    },
+    {
+      "position": {
+        "lat": 35.02477,
+        "lon": -148.19956
+      },
+      "depth_m": 14.9
+    },
+    {
+      "position": {
+        "lat": 35.03265,
+        "lon": -148.32797
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.03172,
+        "lon": -148.31699
+      },
+      "depth_m": 25.0
+    },
+    {
+      "position": {
+        "lat": 35.03321,
+        "lon": -148.31181
+      },
+      "depth_m": 20.6
+    },
+    {
+      "position": {
+        "lat": 35.03436,
+        "lon": -148.29968
+      },
+      "depth_m": 3.5
+    },
+    {
+      "position": {
+        "lat": 35.03378,
+        "lon": -148.19954
+      },
+      "depth_m": 7.5
+    },
+    {
+      "position": {
+        "lat": 35.041,
+        "lon": -148.32808
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.04018,
+        "lon": -148.31902
+      },
+      "depth_m": 26.0
+    },
+    {
+      "position": {
+        "lat": 35.04006,
+        "lon": -148.30942
+      },
+      "depth_m": 18.7
+    },
+    {
+      "position": {
+        "lat": 35.0416,
+        "lon": -148.30256
+      },
+      "depth_m": 12.3
+    },
+    {
+      "position": {
+        "lat": 35.03983,
+        "lon": -148.20636
+      },
+      "depth_m": 4.4
+    },
+    {
+      "position": {
+        "lat": 35.03854,
+        "lon": -148.19869
+      },
+      "depth_m": 13.4
+    },
+    {
+      "position": {
+        "lat": 35.04805,
+        "lon": -148.327
+      },
+      "depth_m": 31.0
+    },
+    {
+      "position": {
+        "lat": 35.04564,
+        "lon": -148.29354
+      },
+      "depth_m": 4.3
+    },
+    {
+      "position": {
+        "lat": 35.04687,
+        "lon": -148.22638
+      },
+      "depth_m": 5.9
+    },
+    {
+      "position": {
+        "lat": 35.04548,
+        "lon": -148.21413
+      },
+      "depth_m": 11.2
+    },
+    {
+      "position": {
+        "lat": 35.05471,
+        "lon": -148.32841
+      },
+      "depth_m": 30.0
+    },
+    {
+      "position": {
+        "lat": 35.0548,
+        "lon": -148.25073
+      },
+      "depth_m": 14.3
+    },
+    {
+      "position": {
+        "lat": 35.05243,
+        "lon": -148.24127
+      },
+      "depth_m": 9.5
+    },
+    {
+      "position": {
+        "lat": 35.05384,
+        "lon": -148.23502
+      },
+      "depth_m": 15.8
+    },
+    {
+      "position": {
+        "lat": 35.05538,
+        "lon": -148.22309
+      },
+      "depth_m": 20.6
+    },
+    {
+      "position": {
+        "lat": 35.05529,
+        "lon": -148.21661
+      },
+      "depth_m": 20.3
+    },
+    {
+      "position": {
+        "lat": 35.06125,
+        "lon": -148.32863
+      },
+      "depth_m": 26.0
+    },
+    {
+      "position": {
+        "lat": 35.06154,
+        "lon": -148.32036
+      },
+      "depth_m": 25.0
+    },
+    {
+      "position": {
+        "lat": 35.05972,
+        "lon": -148.30178
+      },
+      "depth_m": 26.0
+    },
+    {
+      "position": {
+        "lat": 35.06223,
+        "lon": -148.29138
+      },
+      "depth_m": 23.0
+    },
+    {
+      "position": {
+        "lat": 35.06131,
+        "lon": -148.28257
+      },
+      "depth_m": 18.7
+    },
+    {
+      "position": {
+        "lat": 35.06058,
+        "lon": -148.27521
+      },
+      "depth_m": 12.5
+    },
+    {
+      "position": {
+        "lat": 35.06044,
+        "lon": -148.21611
+      },
+      "depth_m": 12.1
+    },
+    {
+      "position": {
+        "lat": 35.06764,
+        "lon": -148.32913
+      },
+      "depth_m": 20.7
+    },
+    {
+      "position": {
+        "lat": 35.069,
+        "lon": -148.29979
+      },
+      "depth_m": 17.2
+    },
+    {
+      "position": {
+        "lat": 35.06808,
+        "lon": -148.29311
+      },
+      "depth_m": 16.4
+    },
+    {
+      "position": {
+        "lat": 35.06767,
+        "lon": -148.28489
+      },
+      "depth_m": 13.8
+    },
+    {
+      "position": {
+        "lat": 35.06873,
+        "lon": -148.25895
+      },
+      "depth_m": 2.7
+    },
+    {
+      "position": {
+        "lat": 35.06755,
+        "lon": -148.25053
+      },
+      "depth_m": 12.2
+    },
+    {
+      "position": {
+        "lat": 35.06688,
+        "lon": -148.24107
+      },
+      "depth_m": 17.4
+    },
+    {
+      "position": {
+        "lat": 35.06922,
+        "lon": -148.22449
+      },
+      "depth_m": 10.2
+    },
+    {
+      "position": {
+        "lat": 35.07376,
+        "lon": -148.32898
+      },
+      "depth_m": 10.5
+    },
+    {
+      "position": {
+        "lat": 35.07446,
+        "lon": -148.31918
+      },
+      "depth_m": 6.4
+    },
+    {
+      "position": {
+        "lat": 35.07395,
+        "lon": -148.30212
+      },
+      "depth_m": 7.6
+    },
+    {
+      "position": {
+        "lat": 35.07334,
+        "lon": -148.2927
+      },
+      "depth_m": 7.4
+    },
+    {
+      "position": {
+        "lat": 35.07405,
+        "lon": -148.24195
+      },
+      "depth_m": 3.2
+    },
+    {
+      "position": {
+        "lat": 35.07582,
+        "lon": -148.23158
+      },
+      "depth_m": 9.8
+    },
+    {
+      "position": {
+        "lat": 35.07607,
+        "lon": -148.22281
+      },
+      "depth_m": 14.3
+    },
+    {
+      "position": {
+        "lat": 35.07376,
+        "lon": -148.21436
+      },
+      "depth_m": 15.7
+    },
+    {
+      "position": {
+        "lat": 35.074,
+        "lon": -148.20949
+      },
+      "depth_m": 15.3
+    },
+    {
+      "position": {
+        "lat": 35.07563,
+        "lon": -148.19932
+      },
+      "depth_m": 14.8
+    },
+    {
+      "position": {
+        "lat": 35.08108,
+        "lon": -148.218
+      },
+      "depth_m": 2.7
+    }
+  ],
+  "hazards": [
+    {
+      "id": "bell-rock",
+      "kind": "drying-rock",
+      "name": "Bell Rock",
+      "position": {
+        "lat": 35.06583,
+        "lon": -148.30992
+      },
+      "drying_height_m": 0.9
+    },
+    {
+      "id": "kelp-bank",
+      "kind": "shoal",
+      "name": "Kelp Bank",
+      "position": {
+        "lat": 35.0625,
+        "lon": -148.23357
+      },
+      "depth_m": 1.8
+    }
+  ],
+  "aids": [
+    {
+      "id": "raven-point-light",
+      "name": "Raven Point Light",
+      "kind": "light",
+      "position": {
+        "lat": 35.06067,
+        "lon": -148.26818
+      },
+      "colour": "white",
+      "characteristic": "Fl W 5s",
+      "height_m": 18,
+      "range_nm": 10
+    },
+    {
+      "id": "spit-point-light",
+      "name": "Spit Point Light",
+      "kind": "light",
+      "position": {
+        "lat": 35.04967,
+        "lon": -148.28447
+      },
+      "colour": "white",
+      "characteristic": "Fl(3) W 10s",
+      "height_m": 12,
+      "range_nm": 8
+    },
+    {
+      "id": "tern-islet-light",
+      "name": "Tern Islet Light",
+      "kind": "light",
+      "position": {
+        "lat": 35.0665,
+        "lon": -148.21932
+      },
+      "colour": "white",
+      "characteristic": "Iso W 4s",
+      "height_m": 9,
+      "range_nm": 7
+    },
+    {
+      "id": "west-approach-buoy",
+      "name": "West Approach Buoy",
+      "kind": "buoy",
+      "position": {
+        "lat": 35.0525,
+        "lon": -148.31908
+      },
+      "colour": "red and white vertical stripes",
+      "characteristic": "Mo(A) W 6s",
+      "notes": "Safe-water mark at the western approach to the narrows."
+    }
+  ],
+  "legend": [
+    {
+      "symbol": "light",
+      "meaning": "Light. Fl = flashing, Fl(3) = group of three flashes, Iso = isophase (equal light and dark); then the period in seconds, height in metres and range in nautical miles."
+    },
+    {
+      "symbol": "buoy",
+      "meaning": "Buoy. Red and white vertical stripes mark safe water."
+    },
+    {
+      "symbol": "cross with underlined number",
+      "meaning": "Rock that dries. The underlined number is its height above chart datum, in metres."
+    },
+    {
+      "symbol": "dotted ring",
+      "meaning": "Shoal. The number is the least depth over it, in metres."
+    },
+    {
+      "symbol": "small numbers",
+      "meaning": "Soundings in metres below chart datum."
+    },
+    {
+      "symbol": "compass rose",
+      "meaning": "Outer ring is true north. Inner ring is magnetic, with the variation and its yearly change printed in the centre."
+    }
+  ],
+  "review_status": "draft"
+}
