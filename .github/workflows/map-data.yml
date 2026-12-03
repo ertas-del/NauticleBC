@@ -106,6 +106,26 @@ jobs:
           curl -fsSL --retry 3 -o nonna-licence.pdf "https://api-proxy.edh-cde.dfo-mpo.gc.ca/catalogue/records/d3881c4c-650d-4070-bf9b-1e00aabf0a1d/attachments/CHS_NONNA_LICENCE-LICENCE_NONNA_DU_SHC.pdf"
           python3 -c "import pdfplumber; pdf=pdfplumber.open('nonna-licence.pdf'); open('out/licence-nonna.txt','w').write('\n\n'.join((p.extract_text() or '') for p in pdf.pages))"
 
+      - name: Restore NONNA chunks
+        if: contains(env.LAYERS, 'depth') || env.LAYERS == 'all'
+        uses: actions/cache/restore@v4
+        with:
+          path: nonna-cache
+          key: nonna-100-${{ github.run_id }}
+          restore-keys: nonna-100-
+      - name: Depth shading from CHS NONNA-100 (non-navigational; CHS NONNA Licence)
+        if: contains(env.LAYERS, 'depth') || env.LAYERS == 'all'
+        continue-on-error: true
+        run: |
+          pip install rasterio contourpy
+          cd tools/map && python3 build_depth.py ../../out/depth.bin --cache ../../nonna-cache
+      - name: Save NONNA chunks
+        if: always() && (contains(env.LAYERS, 'depth') || env.LAYERS == 'all')
+        uses: actions/cache/save@v4
+        with:
+          path: nonna-cache
+          key: nonna-100-${{ github.run_id }}
+
       - name: Probe the CHS NONNA coverage service (developer aid)
         if: contains(env.LAYERS, 'probe')
         continue-on-error: true
