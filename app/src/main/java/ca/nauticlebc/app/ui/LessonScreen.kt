@@ -186,6 +186,11 @@ private fun ReadingControls(
                 Text(stringResource(if (prefs.relaxed) R.string.reading_spacing_on else R.string.reading_spacing_off))
             }
         }
+        var showLook by rememberSaveable { mutableStateOf(false) }
+        OutlinedButton(onClick = { showLook = true }, contentPadding = PaddingValues(horizontal = 12.dp)) {
+            Text(stringResource(R.string.reading_colours, stringResource(LookState.current.label)))
+        }
+        if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
             Button(onClick = onToggleSpeech, enabled = !speechUnavailable, modifier = Modifier.weight(1f)) {
                 Text(stringResource(if (speaking) R.string.read_aloud_stop else R.string.read_aloud_start))

@@ -348,6 +348,14 @@ fun HomeScreen(
                 onClick = onOpenSeaTime,
                 note = stringResource(R.string.today_seatime_note),
             )
+            var showLook by rememberSaveable { mutableStateOf(false) }
+            TodayRow(
+                title = stringResource(R.string.today_look),
+                enabled = true,
+                onClick = { showLook = true },
+                note = stringResource(R.string.today_look_note, stringResource(LookState.current.label)),
+            )
+            if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
             TodayRow(
                 title = stringResource(R.string.today_news),
                 enabled = true,

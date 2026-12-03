@@ -14,6 +14,12 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import ca.nauticlebc.app.ui.NauticleApp
 import ca.nauticlebc.app.ui.NauticleTheme
+import ca.nauticlebc.app.ui.Look
+import ca.nauticlebc.app.ui.LookState
+import ca.nauticlebc.app.ui.redLight
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.ui.Modifier
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -21,9 +27,12 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
         )
+        LookState.load(this)
         setContent {
             NauticleTheme {
-                NauticleApp()
+                Box(Modifier.fillMaxSize().redLight(LookState.current == Look.RED)) {
+                    NauticleApp()
+                }
             }
         }
     }

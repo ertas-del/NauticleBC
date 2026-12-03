@@ -24,6 +24,17 @@
         "Account now has Delete my account and a plain privacy page.",
         "The app now tells you when a newer version is out, with an Update button."
       ]
+    },
+    {
+      "id": "2026-12-02b",
+      "title": "Colours: day, night, paper and red light",
+      "items": [
+        "Choose the app's colours from Colours on Home, or the Colours button in any lesson.",
+        "Paper gives a cream page with soft dark text, which many dyslexic readers find calmer than black on white.",
+        "Red light turns everything black and red to keep your night vision in the wheelhouse. Turn the brightness down too.",
+        "Day and Night set light or dark whatever your phone is set to; Follow my phone is the default.",
+        "Your choice is saved with your reading settings and goes with your account."
+      ]
     }
   ]
 }

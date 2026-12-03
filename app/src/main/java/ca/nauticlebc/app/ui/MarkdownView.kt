@@ -183,6 +183,8 @@ private val LightHighlightBackground = Color(0xFFFFE08A)
 private val LightHighlightText = Color(0xFF1F1A00)
 private val DarkHighlightBackground = Color(0xFF5C4A00)
 private val DarkHighlightText = Color(0xFFFFE9A8)
+private val RedHighlightBackground = Color(0xFF5C0A06)
+private val RedHighlightText = Color(0xFFFFB3A8)
 
 /**
  * Text for parsed inline spans. Highlighted spans get a tinted background, bold weight and an underline, so the
@@ -192,8 +194,9 @@ private val DarkHighlightText = Color(0xFFFFE9A8)
 @Composable
 private fun InlineText(spans: List<MdSpan>, style: TextStyle, modifier: Modifier = Modifier) {
     val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
-    val background = if (dark) DarkHighlightBackground else LightHighlightBackground
-    val foreground = if (dark) DarkHighlightText else LightHighlightText
+    val red = LookState.current == Look.RED
+    val background = when { red -> RedHighlightBackground; dark -> DarkHighlightBackground; else -> LightHighlightBackground }
+    val foreground = when { red -> RedHighlightText; dark -> DarkHighlightText; else -> LightHighlightText }
     val spokenFormat = stringResource(R.string.md_highlight_spoken)
     val spoken = MdText.spoken(spans) { run -> String.format(spokenFormat, run) }
     val semanticsModifier = if (spoken != null) {
