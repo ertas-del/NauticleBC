@@ -15,6 +15,7 @@ data class ContentBundle(
     val charts: List<Chart> = emptyList(),
     @SerialName("chart_exercises") val chartExercises: List<ChartExercise> = emptyList(),
     val pathways: List<Pathway> = emptyList(),
+    val scenarios: List<OralScenario> = emptyList(),
 ) {
     /** Ways up from [ticket] to a higher ticket. */
     fun pathwaysFrom(ticket: String): List<Pathway> = pathways.filter { it.from == ticket }
@@ -28,6 +29,7 @@ data class ContentBundle(
             lessons = TicketSections.regroup(ticket, lessons.filter { ticket in it.tickets }),
             questions = questions.filter { ticket in it.tickets },
             mockExams = mockExams.filter { it.ticket == ticket },
+            scenarios = scenarios.filter { ticket in it.tickets },
         )
 
     companion object {
@@ -242,3 +244,23 @@ data class PathwayGroup(
 
 @Serializable
 data class PathwayItem(val name: String, val detail: String)
+
+/** An oral exam scenario: the examiner's situation, follow-up prompts and the points a good answer covers. */
+@Serializable
+data class OralScenario(
+    val id: String,
+    val module: String,
+    val tickets: List<String>,
+    val situation: String,
+    @SerialName("examiner_prompts") val examinerPrompts: List<String>,
+    @SerialName("expected_points") val expectedPoints: List<ExpectedPoint>,
+    @SerialName("source_ids") val sourceIds: List<String>,
+    @SerialName("review_status") val reviewStatus: String,
+)
+
+@Serializable
+data class ExpectedPoint(
+    val point: String,
+    val required: Boolean,
+    val keywords: List<String> = emptyList(),
+)

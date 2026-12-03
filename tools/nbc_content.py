@@ -40,6 +40,7 @@ class Content:
     charts: list[dict] = field(default_factory=list)  # synthetic charts + "path"
     chart_exercises: list[dict] = field(default_factory=list)  # exercise + "chart_id" + "path"
     pathways: list[dict] = field(default_factory=list)  # upgrade pathway + "path"
+    scenarios: list[dict] = field(default_factory=list)  # oral scenario + "module" + "path"
     report: Report = field(default_factory=Report)
 
 
@@ -123,6 +124,7 @@ def load_content() -> Content:
     v_chart = _validator("chart", registry)
     v_chart_ex = _validator("chart-exercise", registry)
     v_pathway = _validator("pathway", registry)
+    v_scenario = _validator("scenario", registry)
     modules = set(json.loads((SCHEMA_DIR / "common.schema.json").read_text())["$defs"]["module"]["enum"])
 
     # Sources: content/sources.json plus any content/sources/*.json (one file per lane avoids merge conflicts)
@@ -214,6 +216,25 @@ def load_content() -> Content:
         data = _load_json(path, r)
         if data is not None and _validate(v_pathway, data, where, r):
             c.pathways.append({**data, "path": where})
+
+    # Oral exam scenarios
+    for path in sorted(CONTENT_DIR.rglob("scenarios*.json")):
+        where = _rel(path)
+        data = _load_json(path, r)
+        if data is None or not _validate(v_scenario, data, where, r):
+            continue
+        folder = path.relative_to(CONTENT_DIR).parts[0]
+        if folder in modules and data["module"] != folder:
+            r.error(where, f"module '{data['module']}' does not match folder '{folder}'")
+        for sc in data["scenarios"]:
+            if not any(p["required"] for p in sc["expected_points"]):
+                r.warn(where, f"{sc['id']}: no required points")
+            for p in sc["expected_points"]:
+                if not p.get("keywords"):
+                    r.warn(where, f"{sc['id']}: point '{p['point'][:40]}' has no keywords, so it can only be self-marked")
+                elif any(k != k.lower() or not k.strip() for k in p["keywords"]):
+                    r.error(where, f"{sc['id']}: keywords must be lower case and not blank")
+            c.scenarios.append({**sc, "module": data["module"], "path": where})
 
     _cross_check(c)
     _check_charts(c)
@@ -359,6 +380,7 @@ def _cross_check(c: Content) -> None:
         *((les, les["id"]) for les in c.lessons),
         *((q, q["id"]) for q in c.questions),
         *((m, m["id"]) for m in c.mock_exams),
+        *((sc, sc["id"]) for sc in c.scenarios),
     ):
         for sid in item["source_ids"]:
             src = c.sources.get(sid)
@@ -368,6 +390,12 @@ def _cross_check(c: Content) -> None:
                 r.warn(item["path"], f"{label}: reviewed content cites '{sid}', which the author did not read directly")
 
     _check_mock_draws(c)
+
+    scenario_ids: dict[str, str] = {}
+    for sc in c.scenarios:
+        if sc["id"] in scenario_ids:
+            r.error(sc["path"], f"duplicate scenario id {sc['id']} (also in {scenario_ids[sc['id']]})")
+        scenario_ids[sc["id"]] = sc["path"]
 
     for les in c.lessons:
         for pre in les.get("prerequisites", []):

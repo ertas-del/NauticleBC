@@ -2,6 +2,7 @@ package ca.nauticlebc.app.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -9,6 +10,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
@@ -16,6 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -36,8 +39,11 @@ fun OralScreen(
     onBack: () -> Unit,
 ) {
     val questions = OralCards.forTicket(ticketId, bundle.questions)
+    val scenarios = remember(bundle, ticketId) { bundle.scenarios.filter { ticketId in it.tickets } }
     var index by rememberSaveable(ticketId) { mutableIntStateOf(0) }
     var showMarks by rememberSaveable(ticketId, index) { mutableStateOf(false) }
+    // Scenarios first when a ticket has them; the quick cards stay one tap away.
+    var useCards by rememberSaveable(ticketId) { mutableStateOf(false) }
 
     NauticleScaffold(title = stringResource(R.string.oral_screen_title), onBack = onBack) { padding ->
         Column(
@@ -48,6 +54,16 @@ fun OralScreen(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            if (scenarios.isNotEmpty() && questions.isNotEmpty()) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FilterChip(selected = !useCards, onClick = { useCards = false }, label = { Text(stringResource(R.string.oral_mode_scenarios)) })
+                    FilterChip(selected = useCards, onClick = { useCards = true }, label = { Text(stringResource(R.string.oral_mode_cards)) })
+                }
+            }
+            if (scenarios.isNotEmpty() && (!useCards || questions.isEmpty())) {
+                ScenarioPractice(scenarios)
+                return@Column
+            }
             if (questions.isEmpty()) {
                 Text(stringResource(R.string.oral_empty), style = MaterialTheme.typography.bodyLarge)
                 return@Column
