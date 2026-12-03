@@ -336,6 +336,7 @@
     <string name="quiz_read_option">Option</string>
     <string name="chart_read_with_method">Read it to me, with the method</string>
     <string name="drill_read_with_working">Read it to me, with the working</string>
+    <string name="oral_read_with_answer">Read it to me, with the answer</string>
     <string name="module_quiz_average">" · quiz average %1$d%%"</string>
     <string name="exam_plan_lessons">About %1$s gets every lesson done a week early. Use that last week for practice exams, missed questions and oral practice.</string>
     <string name="exam_plan_final_week">The final week. About %1$s finishes the lessons, but put practice exams, missed questions and oral practice first.</string>
