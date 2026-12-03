@@ -165,6 +165,14 @@
         "Every quiz and practice exam question now has a Read it to me button. The phone reads the question and each answer, and after you answer a quiz question it can read the explanation too. It uses your read-aloud speed.",
         "On each ticket page, every subject now shows how many of its lessons you have done and your quiz average, so you can see where to spend your time."
       ]
+    },
+    {
+      "id": "2026-12-03w",
+      "title": "Two new practice sums, and charts read aloud",
+      "items": [
+        "Practice drills has two new kinds of sum: how far off a light is when it first rises above the horizon, and the course or speed made good when a current is setting you. Each shows the working afterwards.",
+        "Practice chart exercises have a Read it to me button too, and it reads the method steps when you have them open."
+      ]
     }
   ]
 }

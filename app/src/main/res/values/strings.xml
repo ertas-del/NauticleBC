@@ -176,6 +176,16 @@
     <string name="drill_kind_rock">Drying rock</string>
     <string name="drill_kind_twelfths">Rule of twelfths</string>
     <string name="drill_kind_sdt">Speed, distance, time</string>
+    <string name="drill_kind_light_range">Light first seen</string>
+    <string name="drill_kind_cmg">Course made good</string>
+    <string name="drill_prompt_light_range">A light %1$s m high just rises above the horizon. Your eye is %2$s m above the water. How far off the light are you? Use 2.08 × √height for each horizon.</string>
+    <string name="drill_step_light_roots">√%1$s = %2$s for the light, and √%3$s = %4$s for your eye.</string>
+    <string name="drill_step_light_range">2.08 × (%1$s) = %2$s nautical miles. That is where the two horizons just meet.</string>
+    <string name="drill_prompt_cmg">Heading %1$s° true at %2$s knots through the water. The current sets %3$s° true at %4$s knots. What course is she making good over the ground?</string>
+    <string name="drill_prompt_smg">Heading %1$s° true at %2$s knots through the water. The current sets %3$s° true at %4$s knots. What speed is she making good over the ground?</string>
+    <string name="drill_step_cmg_draw">On paper: from a start point lay off %1$s° for %2$s miles (one hour through the water), then from its end lay off %3$s° for %4$s miles (one hour of current). The line from the start to the end is the course and speed made good.</string>
+    <string name="drill_step_cmg_parts">By sums: her own way is %1$s east and %2$s north; the current adds %3$s east and %4$s north (minus means west or south).</string>
+    <string name="drill_step_cmg_result">Together that is %1$s east and %2$s north: course made good about %3$s° true, speed made good about %4$s knots.</string>
     <string name="drill_kind_stability">Stability: KG, GM, list</string>
     <string name="drill_prompt_kg_load">A vessel of %1$s t displacement has a KG of %2$s m. She loads %3$s t with its centre %4$s m above the keel. What is her new KG, in metres?</string>
     <string name="drill_prompt_kg_discharge">A vessel of %1$s t displacement has a KG of %2$s m. She discharges %3$s t from %4$s m above the keel. What is her new KG, in metres?</string>
