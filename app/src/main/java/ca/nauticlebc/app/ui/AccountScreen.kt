@@ -14,6 +14,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -22,12 +23,17 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
@@ -44,6 +50,7 @@ import ca.nauticlebc.app.account.AccountRepository
 import ca.nauticlebc.app.account.AccountUser
 import ca.nauticlebc.app.account.Cloud
 import ca.nauticlebc.app.account.CloudSync
+import ca.nauticlebc.app.account.Testers
 import java.text.DateFormat
 import java.util.Date
 import kotlinx.coroutines.CoroutineScope
@@ -102,6 +109,8 @@ private fun SignedOut(repo: AccountRepository) {
     val scope = rememberCoroutineScope()
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
+    var nickname by remember { mutableStateOf("") }
+    var listMe by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     val problemText = problemMessages()
@@ -160,8 +169,15 @@ private fun SignedOut(repo: AccountRepository) {
         enabled = !busy && email.isNotBlank() && password.isNotEmpty(),
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.account_sign_in)) }
+    Text(
+        stringResource(R.string.account_new_heading),
+        style = MaterialTheme.typography.titleMedium,
+        modifier = Modifier.padding(top = 8.dp).semantics { heading() },
+    )
+    NicknameField(nickname) { nickname = it }
+    TesterOptIn(checked = listMe, enabled = Testers.clean(nickname).isNotEmpty()) { listMe = it }
     OutlinedButton(
-        onClick = { run { repo.createWithEmail(email, password) } },
+        onClick = { run { repo.createWithEmail(email, password, nickname, listMe && Testers.clean(nickname).isNotEmpty()) } },
         enabled = !busy && email.isNotBlank() && password.length >= 6,
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.account_create)) }
@@ -194,6 +210,7 @@ private fun SignedIn(repo: AccountRepository, user: AccountUser, screenScope: Co
         stringResource(R.string.account_signed_in_as, user.email ?: user.name ?: user.uid),
     )
     Text(stringResource(R.string.account_signed_in_body), style = MaterialTheme.typography.bodyLarge)
+    NicknameCard(repo, user)
     Text(
         if (lastSynced > 0L) stringResource(R.string.account_last_saved, DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(lastSynced)))
         else stringResource(R.string.account_never_saved),
@@ -232,6 +249,86 @@ private fun SignedIn(repo: AccountRepository, user: AccountUser, screenScope: Co
     Text(stringResource(R.string.account_sign_out_note), style = MaterialTheme.typography.bodyMedium)
     HorizontalDivider()
     DeleteAccount(repo, busy = busy, scope = screenScope, onDeleted = onDeleted)
+}
+
+@Composable
+private fun NicknameField(value: String, onChange: (String) -> Unit) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = { if (it.length <= 30) onChange(it) },
+        label = { Text(stringResource(R.string.account_nickname)) },
+        supportingText = { Text(stringResource(R.string.account_nickname_help)) },
+        singleLine = true,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}
+
+/** Opt-in, off by default: put the nickname (and nothing else) on the public beta testers list. */
+@Composable
+private fun TesterOptIn(checked: Boolean, enabled: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .toggleable(value = checked && enabled, enabled = enabled, role = Role.Checkbox, onValueChange = onChange),
+    ) {
+        Checkbox(checked = checked && enabled, onCheckedChange = null, enabled = enabled)
+        Column(Modifier.padding(start = 12.dp)) {
+            Text(stringResource(R.string.account_list_me), style = MaterialTheme.typography.bodyLarge)
+            Text(
+                stringResource(if (enabled) R.string.account_list_me_note else R.string.account_list_me_needs_name),
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        }
+    }
+}
+
+/** Change the nickname after signing up, and join or leave the public beta testers list. */
+@Composable
+private fun NicknameCard(repo: AccountRepository, user: AccountUser) {
+    val scope = rememberCoroutineScope()
+    var saved by remember(user.uid) { mutableStateOf(user.name.orEmpty()) }
+    var nickname by remember(user.uid) { mutableStateOf(user.name.orEmpty()) }
+    var listed by remember(user.uid) { mutableStateOf<Boolean?>(null) }
+    var working by remember { mutableStateOf(false) }
+    var note by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(user.uid) { listed = Testers.isListed(user.uid) }
+    val savedText = stringResource(R.string.account_nickname_saved)
+    val failText = stringResource(R.string.account_nickname_failed)
+    val clean = Testers.clean(nickname)
+
+    fun work(block: suspend () -> Unit) {
+        if (working) return
+        working = true
+        note = null
+        scope.launch {
+            note = try { block(); savedText } catch (e: Exception) { failText }
+            working = false
+        }
+    }
+
+    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(stringResource(R.string.account_nickname_title), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+            NicknameField(nickname) { nickname = it }
+            Button(
+                onClick = { work { repo.setNickname(nickname); saved = clean } },
+                enabled = !working && clean != saved,
+                modifier = Modifier.fillMaxWidth(),
+            ) { Text(stringResource(R.string.account_nickname_save)) }
+            listed?.let { isListed ->
+                TesterOptIn(checked = isListed, enabled = saved.isNotEmpty()) { want ->
+                    work {
+                        if (want) Testers.join(user.uid, saved) else Testers.leave(user.uid)
+                        listed = want
+                    }
+                }
+            }
+            note?.let {
+                Text(it, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
+            }
+        }
+    }
 }
 
 @Composable

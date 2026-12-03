@@ -17,6 +17,8 @@ import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseAuthException
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
+import com.google.firebase.auth.UserProfileChangeRequest
+import ca.nauticlebc.app.news.WhatsNew
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.tasks.await
@@ -73,7 +75,17 @@ class AccountRepository(private val context: Context) {
     /** Shows Google's own "Sign in with Google" sheet, then signs in to Firebase with the result. */
     suspend fun signInWithGoogle(activity: Activity): AccountUser = guard {
         val signed = auth.signInWithCredential(GoogleAuthProvider.getCredential(googleIdToken(activity), null)).await()
+        if (signed.additionalUserInfo?.isNewUser == true) WhatsNew.markThanksPending(context)
         signed.user?.toAccountUser() ?: throw AccountException(AccountProblem.OTHER)
+    }
+
+    /** Sets the name shown in the app and, if the person chose it, in the beta testers list. */
+    suspend fun setNickname(nickname: String) = guard {
+        val user = auth.currentUser ?: throw AccountException(AccountProblem.OTHER)
+        val clean = Testers.clean(nickname)
+        user.updateProfile(UserProfileChangeRequest.Builder().setDisplayName(clean.ifEmpty { null }).build()).await()
+        if (clean.isNotEmpty() && Testers.isListed(user.uid)) Testers.join(user.uid, clean)
+        Unit
     }
 
     private suspend fun googleIdToken(activity: Activity): String {
@@ -113,6 +125,7 @@ class AccountRepository(private val context: Context) {
         // Hold the sync lock so a background save cannot write the document back between the two deletes.
         CloudSync.exclusive {
             FirebaseFirestore.getInstance().collection("users").document(user.uid).delete().await()
+            runCatching { Testers.leave(user.uid) }
             CloudSync.forget(context)
             user.delete().await()
         }
@@ -125,9 +138,17 @@ class AccountRepository(private val context: Context) {
         result.user?.toAccountUser() ?: throw AccountException(AccountProblem.OTHER)
     }
 
-    suspend fun createWithEmail(email: String, password: String): AccountUser = guard {
+    /** Makes a new account. [nickname] is optional; [listMe] adds it to the public beta testers thanks. */
+    suspend fun createWithEmail(email: String, password: String, nickname: String = "", listMe: Boolean = false): AccountUser = guard {
         val result = auth.createUserWithEmailAndPassword(email.trim(), password).await()
-        result.user?.toAccountUser() ?: throw AccountException(AccountProblem.OTHER)
+        val user = result.user ?: throw AccountException(AccountProblem.OTHER)
+        val clean = Testers.clean(nickname)
+        if (clean.isNotEmpty()) {
+            runCatching { user.updateProfile(UserProfileChangeRequest.Builder().setDisplayName(clean).build()).await() }
+            if (listMe) runCatching { Testers.join(user.uid, clean) }
+        }
+        WhatsNew.markThanksPending(context)
+        user.toAccountUser().copy(name = clean.ifEmpty { user.displayName })
     }
 
     suspend fun sendPasswordReset(email: String) = guard {
@@ -173,3 +194,36 @@ class AccountRepository(private val context: Context) {
 }
 
 private fun FirebaseUser.toAccountUser() = AccountUser(uid = uid, email = email, name = displayName)
+
+/** One line in the beta testers thanks: a nickname the person chose to show, and when they joined. */
+data class Tester(val nickname: String, val joined: Long)
+
+/** The public beta testers list in Firestore, testers/{uid}. Opt-in only; see firestore.rules. */
+object Testers {
+    private const val MAX = 30
+    private fun col() = FirebaseFirestore.getInstance().collection("testers")
+
+    /** Trims, squeezes spaces and cuts to the 30 characters the rules allow. */
+    fun clean(nickname: String): String = nickname.trim().replace(Regex("\\s+"), " ").take(MAX).trim()
+
+    suspend fun join(uid: String, nickname: String) {
+        col().document(uid).set(mapOf("nickname" to clean(nickname), "joined" to System.currentTimeMillis())).await()
+    }
+
+    suspend fun leave(uid: String) {
+        col().document(uid).delete().await()
+    }
+
+    suspend fun isListed(uid: String): Boolean = runCatching { col().document(uid).get().await().exists() }.getOrDefault(false)
+
+    /** Everyone who opted in, first to join first. Empty with no signal or no Firebase settings. */
+    suspend fun list(context: Context): List<Tester> {
+        if (!Cloud.init(context)) return emptyList()
+        return runCatching {
+            col().get().await().documents.mapNotNull { d ->
+                val n = d.getString("nickname")?.takeIf { it.isNotBlank() } ?: return@mapNotNull null
+                Tester(n, d.getLong("joined") ?: 0L)
+            }.sortedBy { it.joined }
+        }.getOrDefault(emptyList())
+    }
+}

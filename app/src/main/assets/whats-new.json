@@ -63,6 +63,15 @@
         "Home is grouped into Practise, Your records, Reference and The app, with more room between them.",
         "Search, Colours and Account are icons in the top bar."
       ]
+    },
+    {
+      "id": "2026-12-03",
+      "title": "Nicknames, a thank-you to testers, and a dedication",
+      "items": [
+        "Pick a nickname when you make an account, or add one later on the account screen.",
+        "New accounts get a thank-you for beta testing. If you tick the box, your nickname joins the Beta testers list here in What's new. Only the nickname is shown, and you can take it off any time.",
+        "NauticleBC is dedicated to the late Captain Helen-Anne 🌹❤️"
+      ]
     }
   ]
 }

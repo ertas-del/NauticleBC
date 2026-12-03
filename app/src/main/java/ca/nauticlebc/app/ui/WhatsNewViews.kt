@@ -68,6 +68,8 @@ fun UpdateBanner(info: ReleaseInfo) {
 @Composable
 fun WhatsNewDialog(
     welcome: String?,
+    thanksTo: String?,
+    testers: List<String>,
     entries: List<NewsEntry>,
     update: UpdateState,
     latest: ReleaseInfo?,
@@ -99,7 +101,39 @@ fun WhatsNewDialog(
                             .padding(horizontal = 24.dp, vertical = 20.dp),
                         verticalArrangement = Arrangement.spacedBy(20.dp),
                     ) {
+                        thanksTo?.let { name ->
+                            Card(
+                                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    Text(
+                                        if (name.isBlank()) stringResource(R.string.thanks_title) else stringResource(R.string.thanks_title_named, name),
+                                        style = MaterialTheme.typography.titleMedium,
+                                        modifier = Modifier.semantics { heading() },
+                                    )
+                                    Text(stringResource(R.string.thanks_body), style = MaterialTheme.typography.bodyMedium)
+                                }
+                            }
+                        }
                         welcome?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
+                        Text(
+                            stringResource(R.string.dedication),
+                            style = MaterialTheme.typography.titleSmall,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        if (testers.isNotEmpty()) {
+                            Card(
+                                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    Text(stringResource(R.string.testers_title), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+                                    Text(stringResource(R.string.testers_body), style = MaterialTheme.typography.bodyMedium)
+                                    Text(testers.joinToString("  ·  "), style = MaterialTheme.typography.bodyLarge)
+                                }
+                            }
+                        }
                         entries.forEach { e ->
                             Card(
                                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),

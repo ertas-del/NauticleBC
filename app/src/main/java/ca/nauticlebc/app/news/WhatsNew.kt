@@ -18,6 +18,7 @@ data class NewsFile(val welcome: String, val entries: List<NewsEntry>)
 object WhatsNew {
     private const val PREFS = "app_news"
     private const val SEEN = "seen_id"
+    private const val THANKS = "thanks_pending"
     private val json = Json { ignoreUnknownKeys = true }
 
     fun parse(text: String): NewsFile? = runCatching { json.decodeFromString(NewsFile.serializer(), text) }.getOrNull()
@@ -30,6 +31,18 @@ object WhatsNew {
         file.entries.filter { seen == null || it.id > seen }.sortedByDescending { it.id }
 
     fun seen(context: Context): String? = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(SEEN, null)
+
+    /** Set when someone makes an account, so the next notes open with a thank-you for beta testing. */
+    fun markThanksPending(context: Context) {
+        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(THANKS, true).apply()
+    }
+
+    fun thanksPending(context: Context): Boolean =
+        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(THANKS, false)
+
+    fun clearThanks(context: Context) {
+        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(THANKS, false).apply()
+    }
 
     fun markSeen(context: Context, file: NewsFile) {
         val newest = file.entries.maxOfOrNull { it.id } ?: return
