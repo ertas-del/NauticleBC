@@ -126,7 +126,12 @@ fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(stringResource(R.string.chart_pick_intro), style = MaterialTheme.typography.bodyLarge)
-            bundle.charts.forEach { c ->
+            // Easiest first: by the average difficulty of each chart's exercises.
+            val level = mapOf("easy" to 0.0, "medium" to 1.0, "hard" to 2.0)
+            val ordered = bundle.charts.sortedBy { c ->
+                bundle.chartExercises.filter { it.chartId == c.id }.map { level[it.difficulty] ?: 1.0 }.average().takeIf { !it.isNaN() } ?: 1.0
+            }
+            ordered.forEach { c ->
                 val count = bundle.chartExercises.count { it.chartId == c.id }
                 Card(modifier = Modifier.fillMaxWidth().clickable { picked = c.id }) {
                     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
