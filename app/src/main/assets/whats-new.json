@@ -196,6 +196,13 @@
         "A new Speak your answer button lets you talk your answer straight into the box. The marking points still tick themselves from what you said.",
         "The privacy page says what happens to spoken answers: the phone's speech service turns them into text, and the app only keeps the text while you are on the screen."
       ]
+    },
+    {
+      "id": "2026-12-03p",
+      "title": "Nine more oral scenarios",
+      "items": [
+        "Oral exam practice now has 29 examiner scenarios. New ones: an anchor dragging at night, briefing passengers, drills for a new crew, answering a distress call with passengers on board, a heart attack offshore and a helicopter hoist, losing power off a lee shore, a parted towline, being towed by the Coast Guard, and planning a passage to a new port."
+      ]
     }
   ]
 }
