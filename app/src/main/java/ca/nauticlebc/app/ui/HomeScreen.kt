@@ -221,6 +221,7 @@ fun HomeScreen(
     onOpenChart: () -> Unit,
     onOpenOral: () -> Unit,
     onOpenAlmanac: () -> Unit,
+    onOpenMap: () -> Unit,
     onOpenSeaTime: () -> Unit,
     onOpenLogbook: () -> Unit = {},
     onOpenSignals: () -> Unit,
@@ -343,6 +344,7 @@ fun HomeScreen(
                 SectionRow(stringResource(R.string.today_seatime), stringResource(R.string.today_seatime_note), true, onOpenSeaTime, last = true)
             }
             HomeSection(stringResource(R.string.home_section_reference)) {
+                SectionRow(stringResource(R.string.today_map), stringResource(R.string.today_map_note), true, onOpenMap)
                 SectionRow(stringResource(R.string.today_almanac), stringResource(R.string.today_almanac_note), true, onOpenAlmanac, last = true)
             }
             HomeSection(stringResource(R.string.home_section_app)) {
