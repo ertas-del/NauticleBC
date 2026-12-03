@@ -10,10 +10,10 @@
       "difficulty": "medium",
       "stem": "Which radio channels do you watch during a helicopter evacuation, unless told otherwise?",
       "options": [
-        "Channel 13 only",
+        "Channel 13 only, the bridge-to-bridge channel",
         "Channel 16, Channel 70 DSC and 2182 kHz",
-        "Channel 21B and 83B",
-        "Channel 68"
+        "Channel 21B and Channel 83B for broadcasts",
+        "Channel 68, a working channel for small craft"
       ],
       "correct_index": 1,
       "explanation": "Keep a continuous guard on Channel 16, Channel 70 DSC and 2182 kHz, or the agreed frequency.",

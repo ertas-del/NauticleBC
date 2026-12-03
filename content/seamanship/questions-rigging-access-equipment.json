@@ -152,9 +152,9 @@
       "stem": "A pilot ladder is rigged so the climb from the water is 10.5 m. What is the correct judgement under the Canadian Notices to Mariners arrangements?",
       "options": [
         "Not acceptable alone: over 9 m needs an accommodation ladder too",
-        "Acceptable if man-ropes are fitted",
-        "Acceptable, since the maximum is 12 m",
-        "Acceptable if the pilot agrees"
+        "Acceptable, as long as man-ropes are fitted",
+        "Acceptable, since the maximum climb is 12 m",
+        "Acceptable, if the pilot agrees to it"
       ],
       "correct_index": 0,
       "explanation": "The pilot ladder climb must be not less than 1.5 m and not more than 9 m. Over 9 m, an accommodation ladder may be used in conjunction with the pilot ladder. Man-ropes and the pilot's agreement do not change the climb limit.",

@@ -92,10 +92,10 @@
       "difficulty": "medium",
       "stem": "Inside a traffic zone the watch channel is:",
       "options": [
-        "always Channel 13",
+        "always Channel 13, the bridge-to-bridge channel",
         "the appropriate VHF channel for that zone",
-        "Channel 70 for DSC",
-        "Channel 21B for weather"
+        "Channel 70, which carries DSC alerts",
+        "Channel 21B, for continuous weather"
       ],
       "correct_index": 1,
       "explanation": "Schedule 4 item 2(b) names the appropriate VHF channel, the one in Notices to Mariners or law for vessel traffic management.",

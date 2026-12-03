@@ -76,10 +76,10 @@
       "difficulty": "easy",
       "stem": "A rapidly falling barometer means:",
       "options": [
-        "A calm is coming",
+        "A calm spell is on the way",
         "Strong winds and worse weather likely",
-        "No change",
-        "Better weather"
+        "No change in the weather is likely",
+        "Better weather is coming in soon"
       ],
       "correct_index": 1,
       "explanation": "A barometer falling fast usually means a low is coming, with strong winds and worse weather. Watch the trend.",
@@ -164,10 +164,10 @@
       "difficulty": "easy",
       "stem": "You should get a marine forecast:",
       "options": [
-        "Only after returning",
-        "Only the night before",
+        "Only after you return, for the log",
+        "Only the night before you leave",
         "Before leaving, and again while underway",
-        "Only for long trips"
+        "Only for trips longer than a day"
       ],
       "correct_index": 2,
       "explanation": "Get the forecast before leaving and again while underway, because the weather can change.",

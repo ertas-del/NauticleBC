@@ -109,9 +109,9 @@
       "stem": "How should a marine VHF antenna stand?",
       "options": [
         "Upright, because marine VHF is vertically polarized",
-        "Flat along the deck",
-        "Pointing at the other vessel",
-        "It makes no difference"
+        "Flat along the deck, out of the wind",
+        "Pointing toward the station you are calling",
+        "At any angle, since it makes no difference"
       ],
       "correct_index": 0,
       "explanation": "Marine VHF antennas are vertically polarized, so they work best upright.",

@@ -11,9 +11,9 @@
       "stem": "Fetch is:",
       "options": [
         "The distance of open water the wind blows over",
-        "The depth of the water",
-        "The height of the waves",
-        "The tide height at the time"
+        "The depth of the water under the boat",
+        "The height of the waves from crest to trough",
+        "The height of the tide at the time"
       ],
       "correct_index": 0,
       "explanation": "Fetch is the distance of open water the wind blows over. The longer the fetch, the bigger the seas.",
@@ -54,9 +54,9 @@
       "difficulty": "medium",
       "stem": "A narrow channel between mountains can:",
       "options": [
-        "Reduce the wind",
-        "Block the wind",
-        "Turn the wind to calm",
+        "Reduce the wind, sheltered by the slopes",
+        "Block the wind completely from the water",
+        "Turn the wind calm in the middle of the day",
         "Funnel the wind to much higher speeds"
       ],
       "correct_index": 3,
@@ -76,10 +76,10 @@
       "difficulty": "easy",
       "stem": "A squall is:",
       "options": [
-        "A steady wind",
-        "A calm period",
+        "A steady wind that lasts for days",
+        "A calm period between two fronts",
         "A sudden sharp increase in wind speed",
-        "A fog bank"
+        "A bank of fog moving in off the sea"
       ],
       "correct_index": 2,
       "explanation": "A squall is a sudden, sharp rise in wind speed, often with rain, that dies away after a few minutes.",
@@ -98,10 +98,10 @@
       "difficulty": "medium",
       "stem": "A squall line is recognised by:",
       "options": [
-        "Clear blue sky",
+        "A clear blue sky and a light breeze",
         "A dark band of cloud and rain moving in",
-        "Light winds",
-        "A rising barometer"
+        "Light, variable winds and smooth water",
+        "A barometer rising steadily all day"
       ],
       "correct_index": 1,
       "explanation": "A squall line shows as a dark band of cloud and rain moving in. Get ready before it reaches you.",
@@ -165,9 +165,9 @@
       "stem": "In rough weather you should:",
       "options": [
         "Reduce load and speed, secure gear, keep weight low",
-        "Speed up to get home",
-        "Add more cargo to steady her",
-        "Open the hatches for air"
+        "Speed up to get home before it worsens",
+        "Add more cargo to steady her motion",
+        "Open the hatches to let air through"
       ],
       "correct_index": 0,
       "explanation": "In rough weather slow down, lighten the load, keep weight low and secure everything.",
@@ -186,10 +186,10 @@
       "difficulty": "medium",
       "stem": "Swell is:",
       "options": [
-        "Another name for tide",
+        "Another name for the rise of the tide",
         "Waves from distant weather, even when the wind is calm",
-        "A kind of sea fog",
-        "Waves from passing boats' wakes"
+        "A kind of sea fog that rolls in",
+        "Waves from the wakes of passing boats"
       ],
       "correct_index": 1,
       "explanation": "Swell can be big even without local wind.",

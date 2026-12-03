@@ -10,10 +10,10 @@
       "difficulty": "medium",
       "stem": "A crew member has chest pressure and is short of breath. What may they chew while you call for help?",
       "options": [
-        "2 acetaminophen tablets",
+        "2 acetaminophen tablets, swallowed with water",
         "1 regular-strength or 2 low-dose ASA tablets",
-        "2 ibuprofen tablets",
-        "Nothing at all"
+        "2 ibuprofen tablets, chewed, then lie flat",
+        "Nothing at all until a doctor has seen them"
       ],
       "correct_index": 1,
       "explanation": "Have them chew 1 regular-strength or 2 low-dose ASA tablets. Acetaminophen and ibuprofen are not substitutes.",

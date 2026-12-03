@@ -198,10 +198,10 @@
       "difficulty": "medium",
       "stem": "A station replies STAND BY. What should you do?",
       "options": [
-        "Call again at once",
+        "Call them again at once until they answer",
         "Wait until you hear further from them",
-        "Switch off your radio",
-        "Move to Channel 70"
+        "Switch off your radio and try later",
+        "Move to Channel 70 and send a DSC call"
       ],
       "correct_index": 1,
       "explanation": "STAND BY means wait until you hear further from me.",

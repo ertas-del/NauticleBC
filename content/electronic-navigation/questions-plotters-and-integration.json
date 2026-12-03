@@ -213,9 +213,9 @@
       "difficulty": "easy",
       "stem": "How often must manual steering be tested while the heading or track control system is not in use?",
       "options": [
-        "Only at the start of each voyage",
-        "Once a week, on a set day",
-        "Once a month, during drills",
+        "Only once, at the start of each voyage",
+        "Once a week, on a set day, logged by the master",
+        "Once a month, during the crew safety drills",
         "Before areas needing special caution, and at least daily"
       ],
       "correct_index": 3,

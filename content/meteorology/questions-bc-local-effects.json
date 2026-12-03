@@ -132,9 +132,9 @@
       "difficulty": "medium",
       "stem": "Which conditions make a sea breeze?",
       "options": [
-        "A deep low and a gale over the coast",
-        "Cold land and warm water in winter",
-        "Heavy fog lying over the water",
+        "A deep low with a gale blowing over the coast",
+        "Cold land and warm water on a winter night",
+        "Thick fog lying over cool water all day",
         "Sunny land well warmer than the water, high pressure, light wind"
       ],
       "correct_index": 3,
