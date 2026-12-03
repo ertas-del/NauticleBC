@@ -126,6 +126,11 @@ jobs:
           path: nonna-cache
           key: nonna-100-${{ github.run_id }}
 
+      - name: Sea temperature at the BC lightstations (DFO, OGL-Canada)
+        if: contains(env.LAYERS, 'sst') || env.LAYERS == 'all'
+        continue-on-error: true
+        run: python3 tools/map/build_sst.py out/sst.json out/sst-debug.txt
+
       - name: Probe the CHS NONNA coverage service (developer aid)
         if: contains(env.LAYERS, 'probe')
         continue-on-error: true
@@ -140,7 +145,7 @@ jobs:
         run: |
           if ! gh release view map-data >/dev/null 2>&1; then
             gh release create map-data --prerelease --title "BC learning map data" \
-              --notes "Data for the NauticleBC learning map. Learning map, not for navigation. coast.bin and names.json are derived from OpenStreetMap, (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright. Built by .github/workflows/map-data.yml with tools/map/."
+              --notes "Data for the NauticleBC learning map. Learning map, not for navigation. See tools/map/README.md for the source and licence of each file, including the CHS notice for depth.bin."
           fi
           ls -la out
           for f in out/*; do gh release upload map-data "$f" --clobber; done
