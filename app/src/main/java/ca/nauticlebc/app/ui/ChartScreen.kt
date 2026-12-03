@@ -453,6 +453,24 @@ private fun ExercisePanel(
         }
     }
     Text(exercise.prompt, style = MaterialTheme.typography.bodyLarge)
+    // Read the exercise (and the method, when it is open) aloud with the phone's own voice.
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val voice = remember { ca.nauticlebc.app.reading.ReadAloud(context) }
+    val rate = remember { ca.nauticlebc.app.reading.ReadingPrefsStore(context).load().speechRate }
+    androidx.compose.runtime.DisposableEffect(Unit) { onDispose { voice.shutdown() } }
+    androidx.compose.runtime.LaunchedEffect(exercise.id) { voice.stop() }
+    if (!voice.unavailable) {
+        TextButton(onClick = {
+            if (voice.speaking) {
+                voice.stop()
+            } else {
+                val say = { t: String -> ca.nauticlebc.app.markdown.MdText.SpeechItem(ca.nauticlebc.app.markdown.MdText.speakable(t), 700) }
+                voice.speak(listOf(say(exercise.prompt)) + if (showMethod) exercise.method.map(say) else emptyList(), rate)
+            }
+        }) {
+            Text(stringResource(if (voice.speaking) R.string.quiz_stop_reading else if (showMethod) R.string.chart_read_with_method else R.string.quiz_read_aloud))
+        }
+    }
     exercise.answers.forEachIndexed { i, answer ->
         if (!ChartPlot.isTyped(exercise, answer)) return@forEachIndexed
         when (answer.kind) {
