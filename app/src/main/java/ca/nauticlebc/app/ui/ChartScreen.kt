@@ -18,7 +18,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.activity.compose.BackHandler
 import androidx.compose.material3.Button
+import androidx.compose.material3.Card
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -44,6 +46,7 @@ import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.liveRegion
@@ -93,8 +96,7 @@ private enum class PlotTool { Point, Measure, LayOff }
  */
 @Composable
 fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
-    val chart = bundle.charts.firstOrNull()
-    if (chart == null) {
+    if (bundle.charts.isEmpty()) {
         MessageScreen(
             title = stringResource(R.string.chart_screen_title),
             message = stringResource(R.string.chart_none),
@@ -102,6 +104,48 @@ fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
         )
         return
     }
+    if (bundle.charts.size == 1) {
+        ChartView(bundle, bundle.charts.first(), onBack)
+        return
+    }
+    // More than one chart: a list first, and Back from a chart returns to the list.
+    var picked by rememberSaveable { mutableStateOf<String?>(null) }
+    val chart = bundle.charts.firstOrNull { it.id == picked }
+    if (chart != null) {
+        BackHandler { picked = null }
+        ChartView(bundle, chart, onBack = { picked = null })
+        return
+    }
+    NauticleScaffold(title = stringResource(R.string.chart_screen_title), onBack = onBack) { padding ->
+        Column(
+            modifier = Modifier
+                .padding(padding)
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text(stringResource(R.string.chart_pick_intro), style = MaterialTheme.typography.bodyLarge)
+            bundle.charts.forEach { c ->
+                val count = bundle.chartExercises.count { it.chartId == c.id }
+                Card(modifier = Modifier.fillMaxWidth().clickable { picked = c.id }) {
+                    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(c.title, style = MaterialTheme.typography.titleMedium)
+                        Text(c.areaNote, style = MaterialTheme.typography.bodyMedium)
+                        Text(
+                            pluralStringResource(R.plurals.chart_exercise_count, count, count),
+                            style = MaterialTheme.typography.labelLarge,
+                        )
+                    }
+                }
+            }
+            Text(stringResource(R.string.chart_fictional_banner), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+private fun ChartView(bundle: ContentBundle, chart: Chart, onBack: () -> Unit) {
     val geo = remember(chart) { ChartGeometry(chart.extent) }
     val exercises = remember(chart) { bundle.chartExercises.filter { it.chartId == chart.id } }
     val variationEast = remember(chart) { ChartPlot.variation(chart.variation) }
