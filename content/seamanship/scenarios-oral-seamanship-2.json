@@ -1,0 +1,789 @@
+{
+  "module": "seamanship",
+  "scenarios": [
+    {
+      "id": "seamanship.oral.anchor-dragging",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are anchored for the night in a small bay. At 0200 the wind backs and rises to 30 knots, blowing towards the rocks astern. The anchor alarm goes off.",
+      "examiner_prompts": [
+        "How do you know for sure she is dragging?",
+        "She is dragging. What do you do?",
+        "What would you do differently when you anchor next time?"
+      ],
+      "expected_points": [
+        {
+          "point": "Check by GPS track or anchor alarm and by bearings or transits of fixed marks",
+          "required": true,
+          "keywords": [
+            "bearing",
+            "transit",
+            "gps",
+            "track",
+            "anchor alarm",
+            "marks"
+          ]
+        },
+        {
+          "point": "Call the crew and start the engine straight away",
+          "required": true,
+          "keywords": [
+            "engine",
+            "start",
+            "call the crew",
+            "wake"
+          ]
+        },
+        {
+          "point": "Pay out more cable to increase the scope",
+          "required": false,
+          "keywords": [
+            "scope",
+            "more chain",
+            "pay out",
+            "veer"
+          ]
+        },
+        {
+          "point": "Let go a second anchor if needed",
+          "required": false,
+          "keywords": [
+            "second anchor",
+            "other anchor"
+          ]
+        },
+        {
+          "point": "Heave up and re-anchor in better holding, or put to sea and ride it out clear of the lee shore",
+          "required": true,
+          "keywords": [
+            "heave up",
+            "re-anchor",
+            "put to sea",
+            "sea room",
+            "clear of"
+          ]
+        },
+        {
+          "point": "Keep an anchor watch for the rest of the night",
+          "required": true,
+          "keywords": [
+            "anchor watch",
+            "keep watch"
+          ]
+        },
+        {
+          "point": "Next time: check the forecast, the holding ground and the swinging room, and use enough scope",
+          "required": false,
+          "keywords": [
+            "forecast",
+            "holding",
+            "swinging",
+            "scope"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-b-seamanship-examiner-anchorwork",
+        "sea-b-wikipedia-anchor",
+        "sea-c-tc-tp14070"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.passenger-briefing",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are about to leave the dock with 30 passengers for a three-hour whale-watching trip.",
+      "examiner_prompts": [
+        "What must you do before you leave the dock?",
+        "What goes into the safety briefing?",
+        "A passenger tells you she uses a wheelchair. What do you do with that?"
+      ],
+      "expected_points": [
+        {
+          "point": "Brief every passenger before leaving the place they boarded",
+          "required": true,
+          "keywords": [
+            "brief",
+            "before leaving",
+            "before departure",
+            "before we leave"
+          ]
+        },
+        {
+          "point": "Where the lifejackets are, including children's sizes",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "life jacket",
+            "children"
+          ]
+        },
+        {
+          "point": "Show how to put on a lifejacket",
+          "required": true,
+          "keywords": [
+            "demonstrat",
+            "show how",
+            "put on"
+          ]
+        },
+        {
+          "point": "Where the survival craft and the nearest life-saving gear are",
+          "required": false,
+          "keywords": [
+            "liferaft",
+            "survival craft",
+            "nearest"
+          ]
+        },
+        {
+          "point": "Keep clear of lines; how moving about and crowding one side affects stability",
+          "required": false,
+          "keywords": [
+            "lines",
+            "crowd",
+            "one side",
+            "stability"
+          ]
+        },
+        {
+          "point": "Fire prevention, including smoking",
+          "required": false,
+          "keywords": [
+            "fire",
+            "smoking"
+          ]
+        },
+        {
+          "point": "Count everyone on board and note anyone who needs help in an emergency",
+          "required": true,
+          "keywords": [
+            "count",
+            "number on board",
+            "special",
+            "need help",
+            "assistance"
+          ]
+        },
+        {
+          "point": "Plan who will help her in an emergency and where she will be",
+          "required": false,
+          "keywords": [
+            "assign",
+            "crew member",
+            "help her"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-svr-xml",
+        "sea-c-fbdr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.drills-overdue",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You take over as master of a vessel with eight crew. Half of them are new this month and none of the new crew has done a drill on board.",
+      "examiner_prompts": [
+        "What do you have to do about drills?",
+        "How often must each crew member take part?",
+        "How do you run and record a good drill?"
+      ],
+      "expected_points": [
+        {
+          "point": "Hold a fire drill and a survival craft (abandon ship) drill within 24 hours of sailing, because more than a quarter of the crew have not drilled this month",
+          "required": true,
+          "keywords": [
+            "24 hours",
+            "within a day",
+            "before sailing",
+            "quarter",
+            "25"
+          ]
+        },
+        {
+          "point": "Every crew member does at least one fire drill and one survival craft drill each month",
+          "required": true,
+          "keywords": [
+            "every month",
+            "each month",
+            "monthly",
+            "once a month"
+          ]
+        },
+        {
+          "point": "Hold extra drills until the whole crew is competent",
+          "required": false,
+          "keywords": [
+            "extra",
+            "more drills",
+            "competent",
+            "ready"
+          ]
+        },
+        {
+          "point": "Use the muster list: each person goes to their station and does their assigned job",
+          "required": true,
+          "keywords": [
+            "muster",
+            "station",
+            "assigned"
+          ]
+        },
+        {
+          "point": "Make it realistic, then debrief what went well and what did not",
+          "required": false,
+          "keywords": [
+            "realistic",
+            "debrief",
+            "scenario"
+          ]
+        },
+        {
+          "point": "Record the drill in the official log or deck log, with an evaluation of the crew",
+          "required": true,
+          "keywords": [
+            "log",
+            "record",
+            "write"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-fbdr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.distress-diversion",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "situation": "On passage you hear a MAYDAY: a fishing vessel 25 miles away is sinking with three on board. You have 12 passengers and the weather is worsening.",
+      "examiner_prompts": [
+        "What does the law require of you?",
+        "Can you decide not to go?",
+        "JRCC tells you another vessel closer to the casualty has been asked to go. What then?"
+      ],
+      "expected_points": [
+        {
+          "point": "A master who receives a distress signal must proceed with all speed to help, and tell them if possible",
+          "required": true,
+          "keywords": [
+            "all speed",
+            "proceed",
+            "must go",
+            "render assistance"
+          ]
+        },
+        {
+          "point": "Acknowledge and tell the coordinator (JRCC through MCTS) your position and time to reach them",
+          "required": true,
+          "keywords": [
+            "jrcc",
+            "mcts",
+            "acknowledge",
+            "eta",
+            "position"
+          ]
+        },
+        {
+          "point": "You may decide it is unreasonable or unnecessary, but you must write the reason in the official log",
+          "required": true,
+          "keywords": [
+            "log",
+            "reason",
+            "unreasonable"
+          ]
+        },
+        {
+          "point": "Weigh the risk to your passengers and vessel in that decision",
+          "required": false,
+          "keywords": [
+            "passengers",
+            "risk",
+            "weather"
+          ]
+        },
+        {
+          "point": "Follow the directions of the search and rescue mission coordinator",
+          "required": true,
+          "keywords": [
+            "coordinator",
+            "direction",
+            "smc",
+            "follow"
+          ]
+        },
+        {
+          "point": "Released once you learn another vessel has been requisitioned and is going",
+          "required": false,
+          "keywords": [
+            "released",
+            "requisition",
+            "another vessel",
+            "stand down"
+          ]
+        },
+        {
+          "point": "Keep listening on channel 16 and log everything",
+          "required": false,
+          "keywords": [
+            "channel 16",
+            "listen",
+            "log"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-csa-xml",
+        "oral150-notmar-d28-sar",
+        "oral150-oways-iamsar"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.medical-emergency",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Forty miles offshore, a crew member in his fifties says he has crushing chest pain going down his left arm. He is pale and sweating.",
+      "examiner_prompts": [
+        "What do you do first?",
+        "How do you get medical help out here?",
+        "A helicopter is coming to hoist him. How do you prepare?"
+      ],
+      "expected_points": [
+        {
+          "point": "Stop his work, sit him in a position of comfort and keep him calm",
+          "required": true,
+          "keywords": [
+            "rest",
+            "sit him",
+            "sit down",
+            "comfort",
+            "calm"
+          ]
+        },
+        {
+          "point": "Check breathing and pulse, and be ready to start CPR",
+          "required": true,
+          "keywords": [
+            "breathing",
+            "pulse",
+            "cpr",
+            "abc"
+          ]
+        },
+        {
+          "point": "Call MCTS with PAN-PAN (or MAYDAY if life-threatening) and ask for medical advice",
+          "required": true,
+          "keywords": [
+            "pan",
+            "mayday",
+            "mcts",
+            "medical advice",
+            "radio medical",
+            "coast guard"
+          ]
+        },
+        {
+          "point": "Head for the nearest port or a meeting point while you wait",
+          "required": false,
+          "keywords": [
+            "head for",
+            "nearest port",
+            "rendezvous",
+            "meet"
+          ]
+        },
+        {
+          "point": "Write down symptoms, times and what you have done",
+          "required": false,
+          "keywords": [
+            "write",
+            "record",
+            "times",
+            "log"
+          ]
+        },
+        {
+          "point": "For the hoist: clear the deck, secure loose gear and antennas, steer as told (usually wind on the bow)",
+          "required": true,
+          "keywords": [
+            "clear the deck",
+            "secure",
+            "loose",
+            "steer",
+            "wind"
+          ]
+        },
+        {
+          "point": "Do not touch the hoist line until it has been earthed by touching the deck or water",
+          "required": false,
+          "keywords": [
+            "earth",
+            "static",
+            "touch the water",
+            "touch the deck"
+          ]
+        }
+      ],
+      "source_ids": [
+        "fa-tc-tp13008",
+        "roc-ramn-2026-procedures",
+        "sea-c-ccg-tp11637"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.loss-of-power-lee-shore",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Your engine stops without warning. You are one mile off a rocky lee shore and a 25 knot onshore wind is pushing you towards it.",
+      "examiner_prompts": [
+        "What are your priorities?",
+        "The engineer says it will take an hour to fix. What now?",
+        "Who do you call, and what do you say?"
+      ],
+      "expected_points": [
+        {
+          "point": "Work out how fast you are drifting and how long until you reach the rocks",
+          "required": true,
+          "keywords": [
+            "drift",
+            "how long",
+            "how fast"
+          ]
+        },
+        {
+          "point": "Try a quick restart and find the fault (fuel, filters, air)",
+          "required": false,
+          "keywords": [
+            "restart",
+            "fuel",
+            "filter",
+            "fault"
+          ]
+        },
+        {
+          "point": "Get the anchor ready and let it go in time, with plenty of scope, before she is too close",
+          "required": true,
+          "keywords": [
+            "anchor",
+            "let go",
+            "scope"
+          ]
+        },
+        {
+          "point": "Call MCTS with PAN-PAN and ask nearby vessels for a tow; MAYDAY if grounding is imminent",
+          "required": true,
+          "keywords": [
+            "pan",
+            "mcts",
+            "tow",
+            "mayday",
+            "coast guard"
+          ]
+        },
+        {
+          "point": "Lifejackets on and everyone accounted for",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "account",
+            "pfd"
+          ]
+        },
+        {
+          "point": "Ready the liferaft and keep crew clear of lines and the bow when the anchor is let go",
+          "required": false,
+          "keywords": [
+            "liferaft",
+            "keep clear",
+            "stand clear"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-tp14070",
+        "roc-ramn-2026-procedures",
+        "sea-b-seamanship-examiner-anchorwork"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.towline-parted",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "You are towing a loaded barge on a long line when the wind gets up and the towline parts. The barge is now drifting.",
+      "examiner_prompts": [
+        "What do you do immediately?",
+        "How do you get the barge back under control?",
+        "Who needs to know?"
+      ],
+      "expected_points": [
+        {
+          "point": "Keep the crew clear of the parted line and the after deck",
+          "required": true,
+          "keywords": [
+            "stand clear",
+            "keep clear",
+            "after deck",
+            "snap"
+          ]
+        },
+        {
+          "point": "Stop or slow and watch the line does not foul the propeller",
+          "required": true,
+          "keywords": [
+            "propeller",
+            "foul",
+            "slow",
+            "stop"
+          ]
+        },
+        {
+          "point": "Work out where the barge is drifting and what hazards are downwind",
+          "required": true,
+          "keywords": [
+            "drift",
+            "downwind",
+            "hazard"
+          ]
+        },
+        {
+          "point": "Reconnect with a messenger or the spare towline when it is safe, starting with a short tow",
+          "required": false,
+          "keywords": [
+            "messenger",
+            "spare",
+            "reconnect",
+            "short tow"
+          ]
+        },
+        {
+          "point": "Anchor the barge if it has an anchor and it is drifting into danger",
+          "required": false,
+          "keywords": [
+            "anchor"
+          ]
+        },
+        {
+          "point": "Tell MCTS: a barge adrift is a hazard to other vessels",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "coast guard",
+            "securite",
+            "hazard",
+            "notify"
+          ]
+        },
+        {
+          "point": "Record it and check the gear before towing again",
+          "required": false,
+          "keywords": [
+            "record",
+            "log",
+            "inspect",
+            "check the gear"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-tp15491",
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.taking-a-tow",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "master-150gt-domestic"
+      ],
+      "situation": "Your vessel is disabled and a Coast Guard rescue boat arrives to tow you to port.",
+      "examiner_prompts": [
+        "How do you get ready to be towed?",
+        "What do you agree with the rescue boat before the tow starts?",
+        "What do you do during the tow?"
+      ],
+      "expected_points": [
+        {
+          "point": "Lifejackets on and crew briefed; nobody near the towline when it takes the strain",
+          "required": true,
+          "keywords": [
+            "lifejacket",
+            "keep clear",
+            "stand clear",
+            "brief",
+            "strain"
+          ]
+        },
+        {
+          "point": "Make the line fast to a strong point (bitts, samson post or a bridle), not a light cleat",
+          "required": true,
+          "keywords": [
+            "strong point",
+            "bitt",
+            "samson",
+            "bridle"
+          ]
+        },
+        {
+          "point": "Protect the line from chafe where it leads over the bow",
+          "required": false,
+          "keywords": [
+            "chafe"
+          ]
+        },
+        {
+          "point": "Agree the radio channel, signals and how to let go in an emergency",
+          "required": true,
+          "keywords": [
+            "channel",
+            "radio",
+            "signal",
+            "let go",
+            "release"
+          ]
+        },
+        {
+          "point": "Steer to follow the towing vessel and keep someone at the wheel",
+          "required": true,
+          "keywords": [
+            "steer",
+            "follow",
+            "wheel",
+            "helm"
+          ]
+        },
+        {
+          "point": "Keep watching the line and the tow, and report any problems at once",
+          "required": false,
+          "keywords": [
+            "watch the line",
+            "report",
+            "problem"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-ccg-tp11637",
+        "sea-c-tc-tp14070"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.passage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "situation": "The owner asks you to take the vessel to a port you have never been to, 120 miles up the coast.",
+      "examiner_prompts": [
+        "How do you plan the passage?",
+        "Which charts and publications must you have on board?",
+        "What do you check just before you sail?"
+      ],
+      "expected_points": [
+        {
+          "point": "Plan berth to berth: tracks, waypoints, distances, clearing distances and no-go areas",
+          "required": true,
+          "keywords": [
+            "waypoint",
+            "track",
+            "clearing",
+            "no-go",
+            "berth to berth"
+          ]
+        },
+        {
+          "point": "Up-to-date charts in the largest scale for the whole route, corrected from Notices to Mariners",
+          "required": true,
+          "keywords": [
+            "chart",
+            "largest scale",
+            "corrected",
+            "notices to mariners",
+            "notmar"
+          ]
+        },
+        {
+          "point": "Sailing Directions, tide and current tables, List of Lights, and Radio Aids to Marine Navigation",
+          "required": true,
+          "keywords": [
+            "sailing directions",
+            "tide",
+            "current",
+            "list of lights",
+            "radio aids"
+          ]
+        },
+        {
+          "point": "Tidal gates, currents in passes and the times to arrive at each",
+          "required": false,
+          "keywords": [
+            "tidal",
+            "slack",
+            "gate"
+          ]
+        },
+        {
+          "point": "Weather forecast and a plan B: places of refuge on the way",
+          "required": true,
+          "keywords": [
+            "forecast",
+            "weather",
+            "refuge",
+            "shelter",
+            "plan b"
+          ]
+        },
+        {
+          "point": "Fuel, crew rest and watches planned for the length of the trip",
+          "required": false,
+          "keywords": [
+            "fuel",
+            "rest",
+            "watches"
+          ]
+        },
+        {
+          "point": "Check equipment, latest warnings and forecast before departure, and brief the crew",
+          "required": false,
+          "keywords": [
+            "warnings",
+            "brief",
+            "equipment"
+          ]
+        }
+      ],
+      "source_ids": [
+        "chw-a-nsr-2020-xml",
+        "sea-a-chs-pac200-2025",
+        "roc-ramn-2026-procedures",
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
