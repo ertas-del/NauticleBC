@@ -199,6 +199,15 @@
         "Thousands of place names, towns, islands, straits, bays and points, appear as you zoom in. Lights from the Coast Guard List of Lights are being added: tap one to see its characteristic, what it means in plain words, and a lamp flashing its rhythm.",
         "It is a learning map, not for navigation. Use official charts and publications on the water."
       ]
+    },
+    {
+      "id": "2026-12-04c",
+      "title": "Depth shading on the learning map",
+      "items": [
+        "The BC learning map now shades the water by depth, from the Canadian Hydrographic Service's non-navigational survey data: darker blue for 0 to 5 metres, through 5, 10, 20, 50, 100 and 200, to white for water over 500 metres. Shoals stay visible when you zoom out.",
+        "The line under the map now shows the depth band at the centre cross. A legend sits under the zoom buttons, and a Depth switch turns the shading off.",
+        "This is for learning to read the shape of the bottom, not for navigation. The depth shading carries the Hydrographic Service's notice on the map credits page."
+      ]
     }
   ]
 }
