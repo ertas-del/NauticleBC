@@ -224,6 +224,8 @@ fun HomeScreen(
     onOpenAccount: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
 ) {
+    var showLook by rememberSaveable { mutableStateOf(false) }
+    if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
@@ -246,12 +248,9 @@ fun HomeScreen(
                     }
                 },
                 actions = {
-                    androidx.compose.material3.TextButton(onClick = onOpenSearch) {
-                        Text(stringResource(R.string.search_action), color = androidx.compose.ui.graphics.Color.White)
-                    }
-                    androidx.compose.material3.TextButton(onClick = onOpenAccount) {
-                        Text(stringResource(R.string.account_action), color = androidx.compose.ui.graphics.Color.White)
-                    }
+                    HeaderButton(HeaderIcon.SEARCH, stringResource(R.string.search_action), onOpenSearch)
+                    HeaderButton(HeaderIcon.COLOURS, stringResource(R.string.today_look), { showLook = true })
+                    HeaderButton(HeaderIcon.ACCOUNT, stringResource(R.string.account_action), onOpenAccount)
                 },
                 colors = nauticalTopAppBarColors(),
             )
@@ -348,14 +347,6 @@ fun HomeScreen(
                 onClick = onOpenSeaTime,
                 note = stringResource(R.string.today_seatime_note),
             )
-            var showLook by rememberSaveable { mutableStateOf(false) }
-            TodayRow(
-                title = stringResource(R.string.today_look),
-                enabled = true,
-                onClick = { showLook = true },
-                note = stringResource(R.string.today_look_note, stringResource(LookState.current.label)),
-            )
-            if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
             TodayRow(
                 title = stringResource(R.string.today_news),
                 enabled = true,

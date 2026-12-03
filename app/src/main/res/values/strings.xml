@@ -323,7 +323,6 @@
     <string name="news_check">Check for updates</string>
     <string name="news_ok">Got it</string>
     <string name="today_look">Colours</string>
-    <string name="today_look_note">Now: %1$s. Day, night, paper or red light for the wheelhouse.</string>
     <string name="reading_colours">Colours: %1$s</string>
     <string name="look_title">Colours</string>
     <string name="look_done">Done</string>
