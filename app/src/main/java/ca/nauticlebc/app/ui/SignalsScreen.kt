@@ -3,6 +3,7 @@ package ca.nauticlebc.app.ui
 import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioTrack
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -90,25 +91,31 @@ import ca.nauticlebc.app.drills.Whistle
 import kotlinx.coroutines.delay
 import kotlin.random.Random
 
-private enum class SignalsTab(val label: Int) {
-    FLAGS(R.string.signals_tab_flags),
-    LIGHTS(R.string.signals_tab_lights),
-    VESSELS(R.string.signals_tab_vessels),
-    ENCOUNTERS(R.string.signals_tab_encounters),
-    RISK(R.string.signals_tab_risk),
-    PLOT(R.string.signals_tab_plot),
-    FORECAST(R.string.signals_tab_forecast),
-    PASS(R.string.signals_tab_pass),
-    KNOTS(R.string.signals_tab_knots),
-    SOUND(R.string.signals_tab_sound),
-    MAYDAY(R.string.signals_tab_mayday),
+/** The trainer's tools, in the order the menu shows them, with the group each sits under. */
+private enum class SignalsTab(val label: Int, val blurb: Int, val group: Int) {
+    ENCOUNTERS(R.string.signals_tab_encounters, R.string.tool_encounters, R.string.tool_group_rules),
+    RISK(R.string.signals_tab_risk, R.string.tool_risk, R.string.tool_group_rules),
+    PLOT(R.string.signals_tab_plot, R.string.tool_plot, R.string.tool_group_rules),
+    VESSELS(R.string.signals_tab_vessels, R.string.tool_vessels, R.string.tool_group_rules),
+    SOUND(R.string.signals_tab_sound, R.string.tool_sound, R.string.tool_group_rules),
+    FLAGS(R.string.signals_tab_flags, R.string.tool_flags, R.string.tool_group_signals),
+    LIGHTS(R.string.signals_tab_lights, R.string.tool_lights, R.string.tool_group_signals),
+    MAYDAY(R.string.signals_tab_mayday, R.string.tool_mayday, R.string.tool_group_signals),
+    PASS(R.string.signals_tab_pass, R.string.tool_pass, R.string.tool_group_nav),
+    FORECAST(R.string.signals_tab_forecast, R.string.tool_forecast, R.string.tool_group_nav),
+    KNOTS(R.string.signals_tab_knots, R.string.tool_knots, R.string.tool_group_seamanship),
 }
 
-/** Recognition practice: code flags, light rhythms and putting a MAYDAY together in the right order. */
+/** A menu of practice tools; each opens on its own, and Back returns to the menu. */
 @Composable
 fun SignalsScreen(onBack: () -> Unit) {
-    var tab by rememberSaveable { mutableIntStateOf(0) }
-    NauticleScaffold(title = stringResource(R.string.signals_title), onBack = onBack) { padding ->
+    var tab by rememberSaveable { mutableIntStateOf(-1) }
+    val open = SignalsTab.entries.getOrNull(tab)
+    BackHandler(enabled = open != null) { tab = -1 }
+    NauticleScaffold(
+        title = open?.let { stringResource(it.label) } ?: stringResource(R.string.signals_title),
+        onBack = { if (open != null) tab = -1 else onBack() },
+    ) { padding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -117,15 +124,8 @@ fun SignalsScreen(onBack: () -> Unit) {
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Row(
-                modifier = Modifier.horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                SignalsTab.entries.forEachIndexed { i, t ->
-                    FilterChip(selected = tab == i, onClick = { tab = i }, label = { Text(stringResource(t.label)) })
-                }
-            }
-            when (SignalsTab.entries[tab]) {
+            when (open) {
+                null -> ToolMenu(onOpen = { tab = it.ordinal })
                 SignalsTab.FLAGS -> FlagDrill()
                 SignalsTab.LIGHTS -> LightDrill()
                 SignalsTab.VESSELS -> VesselDrill()
@@ -139,6 +139,26 @@ fun SignalsScreen(onBack: () -> Unit) {
                 SignalsTab.MAYDAY -> MaydayDrill()
             }
             Text(stringResource(R.string.signals_notice), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+private fun ToolMenu(onOpen: (SignalsTab) -> Unit) {
+    Text(stringResource(R.string.tool_intro), style = MaterialTheme.typography.bodyLarge)
+    SignalsTab.entries.groupBy { it.group }.forEach { (group, tools) ->
+        Text(
+            stringResource(group),
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier.padding(top = 8.dp).semantics { heading() },
+        )
+        tools.forEach { t ->
+            Card(modifier = Modifier.fillMaxWidth().clickable { onOpen(t) }) {
+                Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(stringResource(t.label), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(t.blurb), style = MaterialTheme.typography.bodyMedium)
+                }
+            }
         }
     }
 }
