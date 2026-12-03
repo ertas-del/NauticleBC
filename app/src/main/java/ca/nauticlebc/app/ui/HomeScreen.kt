@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
+import ca.nauticlebc.app.BuildConfig
 import ca.nauticlebc.app.content.ContentBundle
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.getValue
@@ -373,7 +374,7 @@ private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews:
     val scope = rememberCoroutineScope()
     val news = remember { WhatsNew.load(context) }
     var latest by remember { mutableStateOf<ReleaseInfo?>(null) }
-    var state by remember { mutableStateOf(UpdateState.CHECKING) }
+    var state by remember { mutableStateOf(if (BuildConfig.PLAY_STORE) UpdateState.STORE else UpdateState.CHECKING) }
     val seen = remember { WhatsNew.seen(context) }
     var showNews by rememberSaveable { mutableStateOf(news != null && WhatsNew.unseen(news, seen).isNotEmpty()) }
     var firstRun by rememberSaveable { mutableStateOf(seen == null) }
@@ -385,6 +386,7 @@ private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews:
     LaunchedEffect(showNews) { if (showNews) testers = Testers.list(context).map { it.nickname } }
 
     fun check(force: Boolean) {
+        if (BuildConfig.PLAY_STORE) return  // Play updates the app; it must not fetch builds from elsewhere.
         state = UpdateState.CHECKING
         scope.launch {
             val info = UpdateCheck.check(context, force)

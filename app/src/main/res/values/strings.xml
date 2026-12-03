@@ -319,6 +319,7 @@
     <string name="news_checking">Checking for a newer version…</string>
     <string name="news_latest">You have the latest version.</string>
     <string name="news_available">Version %1$s is ready to download.</string>
+    <string name="news_play">Updates come through Google Play.</string>
     <string name="news_offline">Could not check for updates. No signal?</string>
     <string name="news_check">Check for updates</string>
     <string name="news_ok">Got it</string>
