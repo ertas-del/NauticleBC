@@ -138,94 +138,24 @@
       ]
     },
     {
-      "id": "2026-12-03i",
-      "title": "NS 1 practice exam for the 150 GT",
+      "id": "2026-12-03t",
+      "title": "More practice: stability tools, charts and exams",
       "items": [
-        "The Master 150 GT ticket now has its own Navigation Safety level 1 practice exam: 100 questions in 120 minutes, drawn from the Collision Regulations, Bridge Watch and tides. NS 1 is the same exam as on the 60 ton route, so a pass there carries over."
+        "The Stability group in the Skills trainer now has a trim calculator and a GZ curve builder next to the loading calculator. Each one loads the worked example from its SCS 3 lesson with one tap, so you can check your own sums.",
+        "Practice charts has a list and three new fictional charts: Kestrel Narrows, Coastal Leg and Plover Islands. There are 36 exercises in all, covering set and drift, course to steer, running fixes, doubling the angle on the bow, clearing bearings, deviation by transit, leading lights, sextant angles and tide windows.",
+        "New practice exams: NS 1 for the 150 GT ticket, and the CP1 multiple-choice part for the 60 ton.",
+        "Like everything else in the app, these are for practice only, never for navigation, and are waiting for a ticketed master to check them."
       ]
     },
     {
-      "id": "2026-12-03j",
-      "title": "Trim calculator",
+      "id": "2026-12-03u",
+      "title": "Oral practice that talks, and your exam date",
       "items": [
-        "The Stability group in the Skills trainer has a trim calculator. Enter the drafts, LBP, LCF, TPC and MCTC and the weights loaded, discharged or shifted, and it works out the sinkage, the change of trim, how much each end goes down or comes up, and the new drafts.",
-        "It also tells you how far to move a weight to get the trim you want.",
-        "One tap loads the worked example from the SCS 3 trim lesson. It is for practising the exam method; a real vessel uses her approved stability booklet."
-      ]
-    },
-    {
-      "id": "2026-12-03k",
-      "title": "GZ curve builder",
-      "items": [
-        "The Stability group has a GZ curve builder. Enter the fluid KG and the KN values from the cross curves, and it works out GZ at each angle, draws the curve with the GM tangent, finds the maximum GZ and the range, and works the areas by Simpson's first rule.",
-        "It then checks the general intact criteria one by one and shows which pass and which fail. Add a downflooding angle and the areas stop there.",
-        "One tap loads the training vessel from the SCS 3 GZ lesson. It is for practising the exam method; her approved stability booklet sets the criteria a real vessel must meet."
-      ]
-    },
-    {
-      "id": "2026-12-03l",
-      "title": "A second practice chart: Kestrel Narrows",
-      "items": [
-        "Practice charts now has a list, and a new fictional chart: Kestrel Narrows, a narrow channel between a mainland shore and Long Island.",
-        "Eleven new exercises, a step up from Training Harbour: working out the set and drift of a current from a DR and a fix, the course to steer against a current with speed made good and arrival time, compass to true with easterly deviation, a fix from two lights, and the latest time to cross a shoal on a falling tide.",
-        "Like Training Harbour, it is an invented place for practice only, never for navigation, and the exercises are waiting for review by a ticketed master."
-      ]
-    },
-    {
-      "id": "2026-12-03m",
-      "title": "A third practice chart: Coastal Leg",
-      "items": [
-        "New fictional chart, Coastal Leg: a stretch of coast with a headland, an offshore reef and variation to the West.",
-        "Eight exercises on coastal skills the other charts leave out: a running fix on one light, distance off by doubling the angle on the bow, a clearing bearing to keep off a shoal, finding deviation from a transit, and an estimated position allowing for current.",
-        "The chart list puts the easiest chart first. All three are invented places for practice only, never for navigation."
-      ]
-    },
-    {
-      "id": "2026-12-03n",
-      "title": "A fourth practice chart: Plover Islands",
-      "items": [
-        "New fictional chart, Plover Islands, for pilotage between islands, with a passage marked by leading lights.",
-        "Eight exercises: the bearing of a leading line in true and magnetic, a three-bearing fix and the cocked hat, distance off by vertical sextant angle, the four-point bearing, a 'not less than' clearing bearing, holding a leading line against a cross current, and the rule of twelfths at the half hour."
-      ]
-    },
-    {
-      "id": "2026-12-03o",
-      "title": "Oral practice: the examiner speaks",
-      "items": [
-        "In oral exam practice, switch on Examiner reads the questions aloud and the phone reads you the situation and each question, like sitting across the table. Hear it again repeats it. It uses the voice already on your phone and your read-aloud speed.",
-        "A new Speak your answer button lets you talk your answer straight into the box. The marking points still tick themselves from what you said.",
-        "The privacy page says what happens to spoken answers: the phone's speech service turns them into text, and the app only keeps the text while you are on the screen."
-      ]
-    },
-    {
-      "id": "2026-12-03p",
-      "title": "Nine more oral scenarios",
-      "items": [
-        "Oral exam practice now has 29 examiner scenarios. New ones: an anchor dragging at night, briefing passengers, drills for a new crew, answering a distress call with passengers on board, a heart attack offshore and a helicopter hoist, losing power off a lee shore, a parted towline, being towed by the Coast Guard, and planning a passage to a new port."
-      ]
-    },
-    {
-      "id": "2026-12-03q",
-      "title": "Oral practice remembers your marks",
-      "items": [
-        "Each oral scenario now keeps your best mark and whether you have passed it, and the top of the screen shows how many you have passed.",
-        "After the debrief, Next one you have not passed takes you straight to the next scenario you still need to work on.",
-        "With an account, your oral marks travel to a new phone with the rest of your study progress."
-      ]
-    },
-    {
-      "id": "2026-12-03r",
-      "title": "Set your exam date",
-      "items": [
-        "Each ticket page has a new My exam date card. Put in the day of your exam and it shows the days to go, how many lessons you have done, and how many lessons a day get them all done a week early.",
-        "That last week is kept for practice exams, missed questions and oral practice. The date travels with your account like the rest of your progress."
-      ]
-    },
-    {
-      "id": "2026-12-03s",
-      "title": "CP1 practice for the 60 ton",
-      "items": [
-        "The Master Limited ticket now has a CP1 practice exam: the 10 multiple-choice questions, in 20 minutes, from chartwork and tides. Practise the plotting half on the four practice charts."
+        "In oral practice, switch on Examiner reads the questions aloud and the phone reads you each situation and question, like sitting across the table. Tap Speak your answer to talk instead of typing.",
+        "There are now 29 examiner scenarios, including a dragging anchor, a passenger briefing, a heart attack offshore, losing power off a lee shore, a parted towline and passage planning.",
+        "Your best mark on each scenario is saved, the screen shows how many you have passed, and one tap takes you to the next one you have not passed yet.",
+        "Each ticket page has a My exam date card. Put in your exam day and it tells you how many lessons a day get you there, keeping the last week for practice exams and review.",
+        "The privacy page now explains spoken answers, oral marks and exam dates. With an account, the marks and dates move to a new phone with the rest of your progress."
       ]
     }
   ]
