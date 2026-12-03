@@ -38,8 +38,8 @@ private fun fmt(v: Double, places: Int = 2) = "%.${places}f".format(v)
 private fun emptyRow() = arrayListOf("", "", "", "", "")
 
 private fun exampleRows(names: List<String>): ArrayList<ArrayList<String>> = ArrayList(
-    LoadingCalc.example.mapIndexed { i, it ->
-        arrayListOf(names.getOrElse(i) { it.name }, fmt(it.weight, 1), fmt(it.kg), if (it.fsm == 0.0) "" else fmt(it.fsm, 1), "")
+    LoadingCalc.example.mapIndexed { i, item ->
+        arrayListOf(names.getOrElse(i) { item.name }, fmt(item.weight, 1), fmt(item.kg), if (item.fsm == 0.0) "" else fmt(item.fsm, 1), "")
     },
 )
 
