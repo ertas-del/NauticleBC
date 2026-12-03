@@ -1,0 +1,159 @@
+{
+  "module": "m150-chartwork",
+  "questions": [
+    {
+      "id": "m150.cp2.fix-accuracy.q01",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "At what angle of cut does a constant bearing error move a two-bearing fix least?",
+      "options": [
+        "90 degrees",
+        "30 degrees",
+        "15 degrees",
+        "180 degrees"
+      ],
+      "correct_index": 0,
+      "explanation": "The error is smallest when the lines cross at right angles. Below about 30 degrees it roughly doubles and grows fast.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q02",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Three bearings make a cocked hat close to a rock. Which point do you use?",
+      "options": [
+        "Any corner, they are all equal",
+        "The corner closest to the rock",
+        "The centre of the triangle",
+        "The corner furthest from the rock"
+      ],
+      "correct_index": 1,
+      "explanation": "Near a danger, assume the worst: use the corner of the cocked hat closest to the danger.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q03",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Every fix this watch has a cocked hat about the same size and shape. What does it suggest?",
+      "options": [
+        "That the chart is drawn on the wrong datum",
+        "That every fix is exactly right this watch",
+        "A constant bearing error, such as compass error",
+        "That the vessel is stopped and not making way"
+      ],
+      "correct_index": 2,
+      "explanation": "Similar triangles fix after fix point to a constant error. If one correction closes them, apply it to later fixes after checking another way.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q04",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "Running fixes on a shore light are taken with a head current. Where is the true position compared with the plotted fix?",
+      "options": [
+        "Further off than plotted",
+        "Exactly where plotted",
+        "Astern of the plotted fix only",
+        "Closer to shore than plotted"
+      ],
+      "correct_index": 3,
+      "explanation": "Bowditch: with a head current the true position is closer to shore than the running fix shows. For safety, assume any current is slowing you.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q05",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "Why can a steady current running along your track go unnoticed in running fixes from one object?",
+      "options": [
+        "The running fixes still line up neatly",
+        "The current makes every cocked hat larger",
+        "The sounder readings change as she goes",
+        "The compass error changes with the current"
+      ],
+      "correct_index": 0,
+      "explanation": "A current along the track only changes your speed over ground, and the running fixes plot parallel to the course, so they look right but are wrong.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q06",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Why is a bearing of a buoy not counted as a true fix?",
+      "options": [
+        "Buoy bearings are always magnetic",
+        "Buoys move about on their moorings",
+        "Buoys are not shown on charts",
+        "Buoys cannot be seen on radar"
+      ],
+      "correct_index": 1,
+      "explanation": "Buoys swing on their moorings and can be off station, so bearings of them give only an estimated position.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.fix-accuracy.q07",
+      "lesson_id": "m150.cp2.fix-accuracy",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which is the best way to cross-check a fix from visual bearings?",
+      "options": [
+        "A dead reckoning position worked up an hour ago",
+        "The last position written in the deck logbook",
+        "A different kind of line, such as a radar range",
+        "A second set of bearings on the very same marks"
+      ],
+      "correct_index": 2,
+      "explanation": "An independent kind of position line catches errors that repeat in the same method. Radar range is more accurate than radar bearing.",
+      "source_ids": [
+        "chw-a-bowditch-2002-ch8-piloting",
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

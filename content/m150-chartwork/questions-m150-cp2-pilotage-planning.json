@@ -1,0 +1,173 @@
+{
+  "module": "m150-chartwork",
+  "questions": [
+    {
+      "id": "m150.cp2.pilotage-planning.q01",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the formula for the minimum charted depth to keep to?",
+      "options": [
+        "Draft + height of tide + safety margin + squat",
+        "Draft + safety margin - squat - height of tide",
+        "Height of tide - draft + squat",
+        "Draft - height of tide + safety margin + squat"
+      ],
+      "correct_index": 3,
+      "explanation": "Minimum charted depth = draft - height of tide + safety margin + squat. The tide adds water, so it is subtracted.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q02",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Draft 3.2 m, squat 0.3 m, margin 1.0 m, height of tide 1.5 m. What minimum charted depth do you highlight?",
+      "options": [
+        "3.0 m",
+        "6.0 m",
+        "4.5 m",
+        "2.0 m"
+      ],
+      "correct_index": 0,
+      "explanation": "3.2 - 1.5 + 1.0 + 0.3 = 3.0 m. 6.0 m adds the tide instead of subtracting it.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q03",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "How is a danger bearing drawn and marked?",
+      "options": [
+        "From the danger to the nearest buoy, labelled with its depth",
+        "From a mark tangent to the danger, hatched, labelled NMT or NLT",
+        "From the vessel to the danger, labelled with the distance off",
+        "Along the planned track, labelled with the course to steer"
+      ],
+      "correct_index": 1,
+      "explanation": "Draw it from a charted mark tangent to the edge of the danger, hatch the dangerous side and label it NMT or NLT.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q04",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A danger bearing is labelled NMT 040°. The mark now bears 043°. What does it mean?",
+      "options": [
+        "The bearing is irrelevant until the mark is abeam",
+        "You should slow down but hold course",
+        "You are on the dangerous side and must alter away",
+        "You are clear, with 3 degrees to spare"
+      ],
+      "correct_index": 2,
+      "explanation": "NMT means the bearing must be not more than 040°. 043° is more, so you are on the dangerous side.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q05",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What must be true of the planned track and any danger bearing?",
+      "options": [
+        "The track should run along the danger bearing",
+        "The track may cross it at high water",
+        "The track must cross it at right angles",
+        "The track must never cross a danger bearing"
+      ],
+      "correct_index": 3,
+      "explanation": "The planned track must stay on the safe side of every danger bearing. Use a more conservative bearing for extra margin.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q06",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a wheel-over point marked before each turn?",
+      "options": [
+        "She advances and transfers before settling on the new course",
+        "To show the point where the engines must be stopped",
+        "Because the chart datum changes where the course alters",
+        "To mark the place where the pilot boards or leaves"
+      ],
+      "correct_index": 0,
+      "explanation": "Turns are planned with advance and transfer, so the wheel goes over before the charted turn, marked by a bearing or range.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q07",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "You must arrive at 0600 after a 27-mile run at 9 knots. When must you leave?",
+      "options": [
+        "0330",
+        "0300",
+        "0900",
+        "0400"
+      ],
+      "correct_index": 1,
+      "explanation": "27 / 9 = 3 hours. Work back from the arrival time: 0600 - 3 h = 0300. Allow extra for weather and berthing.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.cp2.pilotage-planning.q08",
+      "lesson_id": "m150.cp2.pilotage-planning",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What does Bowditch say about timing an arrival?",
+      "options": [
+        "Work forward from the departure time and accept the result",
+        "Speed is the only factor worth considering in the timing",
+        "Slowing down to avoid arriving early is easier than making up time",
+        "Always plan to arrive exactly on time, with no margin"
+      ],
+      "correct_index": 2,
+      "explanation": "Work back from the required time and plan a little early. Weather is the biggest factor; also allow for pilots, tugs and traffic.",
+      "source_ids": [
+        "cp2-bowditch-2002-ch8-planning"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
