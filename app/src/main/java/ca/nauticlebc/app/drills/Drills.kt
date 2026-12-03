@@ -25,6 +25,7 @@ enum class DrillKind(@StringRes val label: Int) {
     DryingRock(R.string.drill_kind_rock),
     RuleOfTwelfths(R.string.drill_kind_twelfths),
     SpeedDistanceTime(R.string.drill_kind_sdt),
+    Stability(R.string.drill_kind_stability),
 }
 
 /** One generated question with its answer and the working shown after the learner checks. */
@@ -67,6 +68,7 @@ object Drills {
         DrillKind.DryingRock -> dryingRock(random)
         DrillKind.RuleOfTwelfths -> ruleOfTwelfths(random)
         DrillKind.SpeedDistanceTime -> speedDistanceTime(random)
+        DrillKind.Stability -> stability(random)
     }
 
     private fun wrap(v: Int): Int = ((v % 360) + 360) % 360
@@ -218,6 +220,89 @@ object Drills {
                     DrillText(R.string.drill_step_sdt_speed, listOf(DrillArg.Str(plain(distance)), DrillArg.Str(plain(hours)), DrillArg.Str(speed.toString()))),
                 ),
             )
+        }
+    }
+
+    private fun round2(v: Double): Double = BigDecimal(v).setScale(2, RoundingMode.HALF_UP).toDouble()
+    private fun s(v: Double) = DrillArg.Str(plain(v))
+
+    /**
+     * Stability sums from the FM4 stability lessons: KG after loading or discharging (moments about the keel),
+     * GM with a free surface correction, and the angle of list from shifting a weight across the deck.
+     */
+    private fun stability(random: Random): Drill {
+        val disp = random.nextInt(6, 25) * 5.0               // 30 to 120 t
+        val kg = random.nextInt(250, 421) / 100.0            // 2.50 to 4.20 m
+        return when (random.nextInt(4)) {
+            0 -> {
+                val w = random.nextInt(2, 13).toDouble()
+                val at = random.nextInt(10, 61) / 10.0
+                val m1 = round2(disp * kg)
+                val m2 = round2(w * at)
+                val newKg = round2((m1 + m2) / (disp + w))
+                Drill(
+                    DrillKind.Stability,
+                    DrillText(R.string.drill_prompt_kg_load, listOf(s(disp), s(kg), s(w), s(at))),
+                    newKg, 0.015, false, R.string.drill_unit_metres,
+                    listOf(
+                        DrillText(R.string.drill_step_moment, listOf(s(disp), s(kg), s(m1))),
+                        DrillText(R.string.drill_step_moment, listOf(s(w), s(at), s(m2))),
+                        DrillText(R.string.drill_step_kg_load, listOf(s(m1), s(m2), s(round2(m1 + m2)), s(disp), s(w), s(disp + w), s(newKg))),
+                    ),
+                )
+            }
+            1 -> {
+                val w = random.nextInt(2, 11).toDouble()
+                val at = random.nextInt(5, 41) / 10.0
+                val m1 = round2(disp * kg)
+                val m2 = round2(w * at)
+                val newKg = round2((m1 - m2) / (disp - w))
+                Drill(
+                    DrillKind.Stability,
+                    DrillText(R.string.drill_prompt_kg_discharge, listOf(s(disp), s(kg), s(w), s(at))),
+                    newKg, 0.015, false, R.string.drill_unit_metres,
+                    listOf(
+                        DrillText(R.string.drill_step_moment, listOf(s(disp), s(kg), s(m1))),
+                        DrillText(R.string.drill_step_moment, listOf(s(w), s(at), s(m2))),
+                        DrillText(R.string.drill_step_kg_discharge, listOf(s(m1), s(m2), s(round2(m1 - m2)), s(disp), s(w), s(disp - w), s(newKg))),
+                    ),
+                )
+            }
+            2 -> {
+                val km = round2(kg + random.nextInt(30, 91) / 100.0)
+                val solid = round2(km - kg)
+                // Free surface moment in t·m, kept small enough that the fluid GM stays positive.
+                val fsm = random.nextInt(1, maxOf(2, (disp * solid * 0.6).toInt()) + 1).toDouble()
+                val fsc = round2(fsm / disp)
+                val fluid = round2(solid - fsc)
+                Drill(
+                    DrillKind.Stability,
+                    DrillText(R.string.drill_prompt_gm_fluid, listOf(s(disp), s(kg), s(km), s(fsm))),
+                    fluid, 0.015, false, R.string.drill_unit_metres,
+                    listOf(
+                        DrillText(R.string.drill_step_gm_solid, listOf(s(km), s(kg), s(solid))),
+                        DrillText(R.string.drill_step_fsc, listOf(s(fsm), s(disp), s(fsc))),
+                        DrillText(R.string.drill_step_gm_fluid, listOf(s(solid), s(fsc), s(fluid))),
+                    ),
+                )
+            }
+            else -> {
+                val gm = random.nextInt(35, 91) / 100.0
+                val w = random.nextInt(1, 7).toDouble()
+                val d = random.nextInt(10, 41) / 10.0
+                val gg1 = w * d / disp
+                val tan = gg1 / gm
+                val angle = BigDecimal(Math.toDegrees(kotlin.math.atan(tan))).setScale(1, RoundingMode.HALF_UP).toDouble()
+                Drill(
+                    DrillKind.Stability,
+                    DrillText(R.string.drill_prompt_list, listOf(s(disp), s(gm), s(w), s(d))),
+                    angle, 0.3, false, R.string.drill_unit_degrees,
+                    listOf(
+                        DrillText(R.string.drill_step_gg1, listOf(s(w), s(d), s(disp), DrillArg.Str(BigDecimal(gg1).setScale(3, RoundingMode.HALF_UP).toPlainString()))),
+                        DrillText(R.string.drill_step_tan, listOf(DrillArg.Str(BigDecimal(gg1).setScale(3, RoundingMode.HALF_UP).toPlainString()), s(gm), DrillArg.Str(BigDecimal(tan).setScale(3, RoundingMode.HALF_UP).toPlainString()), s(angle))),
+                    ),
+                )
+            }
         }
     }
 
