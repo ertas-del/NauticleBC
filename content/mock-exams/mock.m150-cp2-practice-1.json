@@ -1,0 +1,25 @@
+{
+  "id": "mock.m150-cp2-practice-1",
+  "title": "Master 150 GT Chartwork and Pilotage (CP2) multiple-choice practice 1",
+  "ticket": "master-150gt-domestic",
+  "question_count": 15,
+  "time_limit_minutes": 30,
+  "pass_mark_percent": 70,
+  "blueprint": [
+    {
+      "module": "m150-chartwork",
+      "count": 8
+    },
+    {
+      "module": "chartwork",
+      "count": 7
+    }
+  ],
+  "notes": "Practice format, not the official exam. One provider describes CP2 as 15 multiple-choice questions (2 marks each) and 6 practical chartwork questions in three hours. This practice covers only the 15 multiple-choice questions, drawn 8 from the CP2 module and 7 from the chartwork module; practise the plotting on a paper chart. The 30 minute time limit is our own share of the three hours. The 70 per cent pass mark follows the 2019 draft TP 2293.",
+  "source_ids": [
+    "cp2-holland-cp2",
+    "cp2-tp2293-draft-s35",
+    "pw-tp2293-2019-draft-syllabi"
+  ],
+  "review_status": "needs_expert_review"
+}
