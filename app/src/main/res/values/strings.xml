@@ -619,7 +619,7 @@
 
     <!-- Signals trainer: flags, lights, MAYDAY -->
     <string name="today_signals">Skills trainer</string>
-    <string name="today_signals_note">Flags, lights, who gives way, collision risk, radar plotting, marine forecasts, whistle signals and the MAYDAY call</string>
+    <string name="today_signals_note">Flags, lights, who gives way, collision risk, radar plotting, marine forecasts, pass timing, whistle signals and the MAYDAY call</string>
     <string name="signals_title">Skills trainer</string>
     <string name="signals_tab_flags">Flags</string>
     <string name="signals_tab_lights">Lights</string>
@@ -660,6 +660,16 @@
     <string name="enc_why_they_lower">Rule 18: %1$s must keep out of your way, so you stand on under Rule 17, ready to act if she does not.</string>
     <string name="signals_tab_risk">Collision risk</string>
     <string name="signals_tab_forecast">Forecast</string>
+    <string name="signals_tab_pass">Pass timing</string>
+    <string name="pass_heading">Time the pass</string>
+    <string name="pass_table">The current table for the pass gives slack at %1$s, standard time.</string>
+    <string name="pass_dst_on">Daylight saving time is in effect.</string>
+    <string name="pass_dst_off">It is winter, so standard time is in effect.</string>
+    <string name="pass_trip">The pass entrance is %1$s miles away and you make good %2$d knots. You want to arrive %3$d minutes before slack and wait outside.</string>
+    <string name="pass_ask">When must you leave, by the clock?</string>
+    <string name="pass_working_dst">Table slack %1$s is standard time, so add an hour: %2$s by the clock. Arrive %3$d minutes early: %4$s. %5$s miles at %6$d knots takes %7$d minutes, so leave at %8$s.</string>
+    <string name="pass_working">In winter the table time is the clock time, so slack is %2$s. Arrive %3$d minutes early: %4$s. %5$s miles at %6$d knots takes %7$d minutes, so leave at %8$s.</string>
+    <string name="pass_note">Test the plan at a slower speed too, and know where you will wait if you miss the window. Strong wind can move slack.</string>
     <string name="fc_heading">Read the marine forecast</string>
     <string name="fc_issued">%1$s. Issued 4:00 a.m., %2$s %3$d. Invented for practice.</string>
     <string name="fc_warning_hidden">[Warning line left out]</string>
