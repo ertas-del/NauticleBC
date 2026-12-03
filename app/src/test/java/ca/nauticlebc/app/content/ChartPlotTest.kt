@@ -123,6 +123,21 @@ class ChartPlotTest {
     }
 
     @Test
+    fun aCurrentRateIsTypedWhileSetAndDriftComeOffThePlot() {
+        val exercise = ChartExercise(
+            id = "s", chartId = "c", kind = "current-effect", difficulty = "medium", prompt = "p",
+            answers = listOf(
+                answer("Set", "bearing", JsonPrimitive(20), 3.0),
+                answer("Rate (knots)", "number", JsonPrimitive(0.9), 0.15),
+            ),
+        )
+        assertTrue(!ChartPlot.isTyped(exercise, exercise.answers[0]))
+        assertTrue(ChartPlot.isTyped(exercise, exercise.answers[1]))
+        val rate = ChartPlot.grade(geo, exercise, Plot(), mapOf("1" to "0,9"))[1]
+        assertTrue(rate is PlotCheck.Result && rate.passed)
+    }
+
+    @Test
     fun aTypedPositionIsReadInDegreesAndMinutes() {
         val target = buildJsonObject { put("lat", 33.03833); put("lon", -149.99784) }
         val exercise = ChartExercise(

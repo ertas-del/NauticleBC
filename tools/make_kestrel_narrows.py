@@ -215,15 +215,14 @@ def build_exercises(chart):
                               F.xy(buoy)[1] + (wp[1] - F.xy(buoy)[1]) * t / 50 - BELL_ROCK[1]) for t in range(51))
     ex.append({
         "id": f"{CHART_ID}.course-into-the-narrows", "tickets": TICKETS, "kind": "course-distance", "difficulty": "easy",
-        "prompt": f"From the West Approach Buoy a vessel heads for a waypoint in the middle of the narrows at {fmt_pos(wp_pos)}. Find the true course and the distance, and say how far the track passes from Bell Rock.",
+        "prompt": f"From the West Approach Buoy a vessel heads for a waypoint in the middle of the narrows at {fmt_pos(wp_pos)}. Find the true course and the distance, then check how far the track passes from Bell Rock.",
         "givens": {"start_position": buoy},
         "answers": [{"label": "True course", "kind": "bearing", "value": round(c3), "tolerance": 2, "unit": "degrees true"},
-                    {"label": "Distance", "kind": "distance", "value": round(d3, 1), "tolerance": 0.1, "unit": "nautical miles"},
-                    {"label": "Closest distance to Bell Rock", "kind": "distance", "value": round(bell_off, 1), "tolerance": 0.1, "unit": "nautical miles"}],
+                    {"label": "Distance", "kind": "distance", "value": round(d3, 1), "tolerance": 0.1, "unit": "nautical miles"}],
         "method": ["Plot the waypoint and draw the track from the buoy to it.",
                    "Walk the parallel rule to a compass rose and read the true course on the outer ring.",
                    "Step the dividers along the track for the distance.",
-                   "For the clearance, measure square off the track from Bell Rock to the line.",
+                   "Measure the course and distance first; they are what is marked. Then, as a check, measure square off the track from Bell Rock to the line.",
                    f"Course about {round(c3):03d}° true, {d3:.1f} nautical miles, passing about {bell_off:.1f} nautical miles from Bell Rock."],
         "review_status": "needs_expert_review"})
 
@@ -273,7 +272,7 @@ def build_exercises(chart):
         "givens": {"start_position": s6p, "start_time": "09:00", "course_true": 90, "speed_kn": 6, "duration_min": 40},
         "answers": [{"label": "Set", "kind": "bearing", "value": round(set_m), "tolerance": 3, "unit": "degrees true"},
                     {"label": "Drift in 40 minutes", "kind": "distance", "value": round(drift_m, 1), "tolerance": 0.1, "unit": "nautical miles"},
-                    {"label": "Rate", "kind": "number", "value": round(drift_m * 60 / mins6, 1), "tolerance": 0.15, "unit": "knots"}],
+                    {"label": "Rate (knots)", "kind": "number", "value": round(drift_m * 60 / mins6, 1), "tolerance": 0.15, "unit": "knots"}],
         "method": ["Work the DR for 09:40: 6 knots for 40 minutes is 4.0 nautical miles along 090° from the 09:00 fix.",
                    "Plot the 09:40 fix. The current has carried her from the DR to the fix.",
                    "The set is the direction from the DR to the fix, read on the true ring. The drift is the distance between them.",
@@ -302,7 +301,7 @@ def build_exercises(chart):
         "prompt": f"At 14:10 a vessel leaves {fmt_pos(a7p)} for {fmt_pos(b7p)}, south of Long Island. Her speed through the water is 8 knots. The current sets 340° true at 1.5 knots. Find the true course to steer to stay on the track, her speed made good, and her time of arrival.",
         "givens": {"start_position": a7p, "start_time": "14:10", "speed_kn": 8, "current": {"set_true": set7, "rate_kn": rate7}},
         "answers": [{"label": "Course to steer", "kind": "bearing", "value": round(cts), "tolerance": 2, "unit": "degrees true"},
-                    {"label": "Speed made good", "kind": "number", "value": round(smg, 1), "tolerance": 0.2, "unit": "knots"},
+                    {"label": "Speed made good (knots)", "kind": "number", "value": round(smg, 1), "tolerance": 0.2, "unit": "knots"},
                     {"label": "Arrival time, as minutes after midnight on the 24-hour clock", "kind": "time", "value": round(eta), "tolerance": 4, "unit": "minutes after midnight"}],
         "method": ["Draw the track from the start to the destination and run it on past the destination.",
                    "From the start, lay off the current: 340° true for 1.5 nautical miles (one hour of current). Mark its end.",

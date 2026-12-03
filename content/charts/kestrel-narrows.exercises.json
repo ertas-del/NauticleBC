@@ -80,7 +80,7 @@
       ],
       "kind": "course-distance",
       "difficulty": "easy",
-      "prompt": "From the West Approach Buoy a vessel heads for a waypoint in the middle of the narrows at 35°03.3′N 148°16.0′W. Find the true course and the distance, and say how far the track passes from Bell Rock.",
+      "prompt": "From the West Approach Buoy a vessel heads for a waypoint in the middle of the narrows at 35°03.3′N 148°16.0′W. Find the true course and the distance, then check how far the track passes from Bell Rock.",
       "givens": {
         "start_position": {
           "lat": 35.0525,
@@ -101,20 +101,13 @@
           "value": 2.6,
           "tolerance": 0.1,
           "unit": "nautical miles"
-        },
-        {
-          "label": "Closest distance to Bell Rock",
-          "kind": "distance",
-          "value": 0.8,
-          "tolerance": 0.1,
-          "unit": "nautical miles"
         }
       ],
       "method": [
         "Plot the waypoint and draw the track from the buoy to it.",
         "Walk the parallel rule to a compass rose and read the true course on the outer ring.",
         "Step the dividers along the track for the distance.",
-        "For the clearance, measure square off the track from Bell Rock to the line.",
+        "Measure the course and distance first; they are what is marked. Then, as a check, measure square off the track from Bell Rock to the line.",
         "Course about 086° true, 2.6 nautical miles, passing about 0.8 nautical miles from Bell Rock."
       ],
       "review_status": "needs_expert_review"
@@ -235,7 +228,7 @@
           "unit": "nautical miles"
         },
         {
-          "label": "Rate",
+          "label": "Rate (knots)",
           "kind": "number",
           "value": 0.9,
           "tolerance": 0.15,
@@ -284,7 +277,7 @@
           "unit": "degrees true"
         },
         {
-          "label": "Speed made good",
+          "label": "Speed made good (knots)",
           "kind": "number",
           "value": 7.3,
           "tolerance": 0.2,
