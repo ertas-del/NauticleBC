@@ -53,6 +53,16 @@
         "Share the whole log as text, and it goes with your account when you are signed in.",
         "It is your own record and does not replace the vessel's official log."
       ]
+    },
+    {
+      "id": "2026-12-02e",
+      "title": "A full-screen chart and a calmer Home",
+      "items": [
+        "Plot a chart now fills the screen. The tools sit in a sheet at the bottom that folds down to a toolbar; pull it up for the exercise and the lat and long boxes.",
+        "Chart labels no longer pile on top of each other: soundings give way to names, lights and the grid, and more appear as you zoom in.",
+        "Home is grouped into Practise, Your records, Reference and The app, with more room between them.",
+        "Search, Colours and Account are icons in the top bar."
+      ]
     }
   ]
 }

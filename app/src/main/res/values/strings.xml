@@ -276,8 +276,8 @@
     <string name="chart_tool_measure">Rule and dividers</string>
     <string name="chart_tool_lay_off">Plotter</string>
     <string name="chart_undo">Undo</string>
-    <string name="chart_panel_hide">Bigger chart</string>
-    <string name="chart_panel_show">Show panel</string>
+    <string name="chart_panel_hide">Fold down</string>
+    <string name="chart_panel_show">Open</string>
     <string name="chart_measure_help">Tap where the line starts, then where it ends. A tap near a light, mark or rock snaps onto it. The parallel rule walks the line to the compass rose and reads the bearing; the dividers give the distance.</string>
     <string name="chart_measure_first">Tap where the line starts.</string>
     <string name="chart_measure_second">Now tap where the line ends.</string>
