@@ -43,6 +43,16 @@
         "Small Vessel Operator, Fishing Master Fourth-Class and MED Domestic Vessel Safety now show real BC working boats.",
         "NauticleBC has its own icon on your home screen: the Ocean Achiever's wheelhouse and bow."
       ]
+    },
+    {
+      "id": "2026-12-02d",
+      "title": "Logbook",
+      "items": [
+        "A new Logbook on Home for passages, fishing days, maintenance, fuel, drills, safety checks and notes.",
+        "Give a maintenance job or safety check a next-due date or engine hours and it shows under Coming due, in red when overdue. Tap it to log the job done.",
+        "Share the whole log as text, and it goes with your account when you are signed in.",
+        "It is your own record and does not replace the vessel's official log."
+      ]
     }
   ]
 }

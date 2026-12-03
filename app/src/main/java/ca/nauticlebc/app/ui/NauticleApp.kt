@@ -47,6 +47,7 @@ object Routes {
     const val CHARTS = "charts"
     const val ALMANAC = "almanac"
     const val SEA_TIME = "seatime"
+    const val LOGBOOK = "logbook"
     const val ACCOUNT = "account"
     const val SEARCH = "search"
     const val PRIVACY = "privacy"
@@ -103,6 +104,7 @@ fun NauticleApp() {
                 onOpenOral = { navController.navigate(Routes.oral(ticketId)) },
                 onOpenAlmanac = { navController.navigate(Routes.ALMANAC) },
                 onOpenSeaTime = { navController.navigate(Routes.SEA_TIME) },
+                onOpenLogbook = { navController.navigate(Routes.LOGBOOK) },
                 onOpenSignals = { navController.navigate(Routes.SIGNALS) },
                 onOpenTicket = {
                     chooseTicket(it)
@@ -198,6 +200,10 @@ fun NauticleApp() {
 
         composable(Routes.ALMANAC) {
             AlmanacScreen(onBack = { navController.popBackStack() })
+        }
+
+        composable(Routes.LOGBOOK) {
+            LogbookScreen(onBack = { navController.popBackStack() })
         }
 
         composable(Routes.SEA_TIME) {

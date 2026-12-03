@@ -2,6 +2,7 @@ package ca.nauticlebc.app.account
 
 import android.content.Context
 import android.content.SharedPreferences
+import ca.nauticlebc.app.logbook.LogbookStore
 import ca.nauticlebc.app.seatime.SeaTimeStore
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
@@ -29,7 +30,7 @@ object LocalData {
                 }
             }.toMap()
         }.filterValues { it.isNotEmpty() }
-        return LocalSnapshot(prefs = prefs, seaTime = SeaTimeStore(app).load())
+        return LocalSnapshot(prefs = prefs, seaTime = SeaTimeStore(app).load(), log = LogbookStore(app).load())
     }
 
     /** Replaces this phone's copy with [snapshot]. Callers recreate the screen afterwards so it reloads. */
@@ -41,6 +42,7 @@ object LocalData {
             editor.commit()
         }
         SeaTimeStore(app).save(snapshot.seaTime)
+        LogbookStore(app).save(snapshot.log)
     }
 
     private fun put(e: SharedPreferences.Editor, key: String, p: PrefValue) {
