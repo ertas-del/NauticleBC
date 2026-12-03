@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NauticleBc</string>
+    <string name="app_name">NauticleBC</string>
     <string name="module_colregs">Collision Regulations</string>
     <string name="module_colregs_desc">Rules of the road, lessons and drills</string>
     <string name="module_tides">Tides</string>
