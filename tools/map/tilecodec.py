@@ -12,6 +12,8 @@ Tile body:
   u8 flags: bit 0 = the whole tile is land
   varint ring count, then each ring: varint point count, then zigzag varint dx, dy pairs (land, filled even-odd)
   varint line count, then each line: the same (the coastline, stroked)
+Depth tiles (depth.bin, same container): varint band count, then for each band: u8 band index, u8 1 if the band
+fills the tile, and its rings as above.
 Coordinates are tile-local in units of EXTENT per tile side, starting from the tile's top-left corner, and may run
 a little outside 0..EXTENT (the buffer) so neighbouring tiles overlap and no seam shows.
 """
@@ -86,6 +88,28 @@ def encode_tile(full_land: bool, rings: list[list[tuple[int, int]]], lines: list
     return bytes(out)
 
 
+def encode_bands(bands: dict[int, tuple[bool, list[list[tuple[int, int]]]]]) -> bytes:
+    """A depth tile: for each band present, its index, whether it fills the tile, and its rings (even-odd)."""
+    out = bytearray()
+    put_varint(out, len(bands))
+    for i in sorted(bands):
+        full, rings = bands[i]
+        out.append(i)
+        out.append(1 if full else 0)
+        _put_paths(out, [] if full else rings)
+    return bytes(out)
+
+
+def decode_bands(body: bytes):
+    n, pos = get_varint(body, 0)
+    out = {}
+    for _ in range(n):
+        i, full = body[pos], body[pos + 1]
+        rings, pos = _get_paths(body, pos + 2)
+        out[i] = (bool(full), rings)
+    return out
+
+
 def _get_paths(buf: bytes, pos: int) -> tuple[list[list[tuple[int, int]]], int]:
     n, pos = get_varint(buf, pos)
     paths = []
@@ -154,4 +178,6 @@ if __name__ == "__main__":
     write_file(p, {(12, 600, 1300): body, (5, 3, 9): encode_tile(True, [], [])})
     back = read_file(p)
     assert decode_tile(back[(12, 600, 1300)])[1] == rings and decode_tile(back[(5, 3, 9)])[0]
+    b = encode_bands({0: (True, []), 3: (False, rings)})
+    assert decode_bands(b) == {0: (True, []), 3: (False, rings)}
     print("tilecodec ok", len(body), "bytes")
