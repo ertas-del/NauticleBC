@@ -35,8 +35,15 @@ jobs:
           UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
         run: |
           if [ -z "$UPLOAD_KEYSTORE_BASE64" ]; then echo "::error::The UPLOAD_KEYSTORE_BASE64 secret is missing"; exit 1; fi
-          # Strip any spaces or line breaks a phone keyboard adds when pasting.
-          printf '%s' "$UPLOAD_KEYSTORE_BASE64" | tr -d ' \r\n\t' | base64 -d > "$RUNNER_TEMP/upload.jks"
+          # Strip spaces, line breaks and any stray characters a phone adds when pasting.
+          CLEAN=$(printf '%s' "$UPLOAD_KEYSTORE_BASE64" | tr -cd 'A-Za-z0-9+/=')
+          # Length and a short checksum only (never the key) so a bad paste can be told apart from a missing one.
+          echo "Pasted key: ${#CLEAN} base64 characters (the right key has 3552)"
+          if ! printf '%s' "$CLEAN" | base64 -d > "$RUNNER_TEMP/upload.jks" 2>/dev/null; then
+            echo "::error::UPLOAD_KEYSTORE_BASE64 is not a whole key (${#CLEAN} of 3552 characters). Paste the full text of UPLOAD_KEYSTORE_BASE64.txt again."
+            exit 1
+          fi
+          echo "Key file checksum: $(sha256sum "$RUNNER_TEMP/upload.jks" | cut -c1-12) (the right key is 794ebb9f262a)"
           echo "UPLOAD_KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
       - name: Build the signed bundle
         env:
