@@ -184,11 +184,11 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
     var showNames by rememberSaveable { mutableStateOf(true) }
     var showDepth by rememberSaveable { mutableStateOf(true) }
     val depthCache = remember(depth) { LruCache<Long, List<Pair<Int, Path>>>(400) }
-    val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
     var showLights by rememberSaveable { mutableStateOf(true) }
     var selectedNo by rememberSaveable { mutableStateOf<String?>(null) }
     val selected = lights.firstOrNull { it.no == selectedNo }
     val dark = isSystemInDarkTheme()
+    val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
     val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
     val land = if (dark) Color(0xFF4A4436) else Color(0xFFF1E6C4)
     val shore = if (dark) Color(0xFFC9B77E) else Color(0xFF6B5B2A)
