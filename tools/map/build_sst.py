@@ -65,8 +65,10 @@ def main(out_path, debug_path):
     sites_txt = text_of(get(sites_url))
     dbg.write("\n--- sites csv head ---\n" + sites_txt[:3000] + "\n")
     rows = list(csv.reader(io.StringIO(sites_txt)))
+    hrow = next((k for k, r in enumerate(rows[:10]) if any("LATITUDE" in c.upper() for c in r)), 0)
+    rows = rows[hrow:]
     head = rows[0]
-    i_name = find(head, "NAME") if find(head, "NAME") is not None else 0
+    i_name = 0
     i_lat = find(head, "LAT")
     i_lon = find(head, "LON")
     sites = {}
@@ -83,7 +85,8 @@ def main(out_path, debug_path):
     z = zipfile.ZipFile(io.BytesIO(get(active_url)))
     stations = []
     for name in z.namelist():
-        if not name.lower().endswith(".csv"):
+        low = name.lower()
+        if not low.endswith(".csv") or "daily_sea_surface_temperature" not in low or "french" in low:
             continue
         txt = text_of(z.read(name))
         lines = txt.splitlines()
@@ -98,6 +101,8 @@ def main(out_path, debug_path):
         i_s = find(cols, "SALIN", exclude=("FLAG",))
         i_date = find(cols, "DATE")
         i_y, i_m = find(cols, "YEAR"), find(cols, "MONTH")
+        i_la, i_lo = find(cols, "LATITUDE"), find(cols, "LONGITUDE")
+        pos = None
         by_month = defaultdict(list)
         sal_month = defaultdict(list)
         years = set()
@@ -115,6 +120,11 @@ def main(out_path, debug_path):
                 continue
             if not (-3 < t < 30) or not (1 <= mo <= 12):
                 continue
+            if i_la is not None and i_lo is not None:
+                try:
+                    pos = (float(r[i_la]), -abs(float(r[i_lo])))
+                except (ValueError, IndexError):
+                    pass
             by_month[(y, mo)].append(t)
             years.add(y)
             if i_s is not None:
@@ -135,12 +145,15 @@ def main(out_path, debug_path):
         recent = [{"y": y, "m": m, "t": round(monthly[(y, m)], 1),
                    "s": round(sum(sal_month[(y, m)]) / len(sal_month[(y, m)]), 1) if sal_month.get((y, m)) else None}
                   for (y, m) in latest]
-        base = re.sub(r"(_|-)?(Daily|Sea|Surface|Temperature|Salinity|and|\d{4}|_|-)+.*$", "", name.split("/")[-1].rsplit(".", 1)[0], flags=re.I)
-        key = norm(base)
-        site = sites.get(key) or next((v for k, v in sites.items() if key and (key in k or k in key)), None)
-        dbg.write(f"station file {name} -> {base!r} key {key!r} site {site}\n")
-        if not site:
+        folder = name.split("/")[-2] if "/" in name else name.split("_-_")[0]
+        nice = folder.replace("_", " ").replace(" PBS", " (Pacific Biological Station)")
+        site = sites.get(norm(folder.replace("_", " ")))
+        if pos is None and site:
+            pos = (site[1], site[2])
+        dbg.write(f"station file {name} -> {nice!r} at {pos}\n")
+        if pos is None:
             continue
+        site = (nice, pos[0], pos[1])
         stations.append({"name": site[0], "lat": site[1], "lon": site[2], "from": min(years), "to": max(years),
                          "normal": normal, "recent": recent})
     json.dump({"source": "Fisheries and Oceans Canada, BC Lightstation Sea-Surface Temperature and Salinity Data",
