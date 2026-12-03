@@ -30,6 +30,10 @@ jobs:
           cache-dependency-path: tools/requirements.txt
       - run: pip install -r tools/requirements.txt
       # Gradle comes from the committed wrapper (gradle/wrapper/gradle-wrapper.properties, 8.13).
+      - name: Fetch learning map data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: tools/map/fetch_map_data.sh
       - uses: gradle/actions/setup-gradle@v4
       - name: Unit tests
         run: ./gradlew :app:testDebugUnitTest --stacktrace

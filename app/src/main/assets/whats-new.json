@@ -189,6 +189,16 @@
       "items": [
         "Oral practice has six new scenarios written for Fishing Master 4: a purse seine set putting her over on her side, your written safety procedures and drill records, a stability-changing refit, free surface in the fish hold, a deckhand caught in the drum, and a net in the propeller near a reef. That makes 35 scenarios, 25 of them for Fishing Master 4."
       ]
+    },
+    {
+      "id": "2026-12-04b",
+      "title": "The BC learning map",
+      "items": [
+        "New on the home page, under Reference: the BC learning map. It covers the whole BC coast, from Juan de Fuca to Dixon Entrance, with the Washington and Alaska shores around it. It is drawn from OpenStreetMap in a lot of detail, down to small islets, and it is all inside the app, so it works with no signal.",
+        "Pinch or use the buttons to zoom, and drag to move. Latitude and longitude lines and a scale in nautical miles come and go as you zoom, and the position of the cross in the middle is shown in degrees and minutes, so you can practise reading positions.",
+        "Thousands of place names, towns, islands, straits, bays and points, appear as you zoom in. Lights from the Coast Guard List of Lights are being added: tap one to see its characteristic, what it means in plain words, and a lamp flashing its rhythm.",
+        "It is a learning map, not for navigation. Use official charts and publications on the water."
+      ]
     }
   ]
 }
