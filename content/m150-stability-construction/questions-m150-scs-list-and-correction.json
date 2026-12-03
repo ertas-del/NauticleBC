@@ -1,0 +1,189 @@
+{
+  "module": "m150-stability-construction",
+  "questions": [
+    {
+      "id": "m150.scs.list-and-correction.q01",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "After several weight changes the net listing moment is 34 t·m and the final displacement is 313 t. How far has G moved off the centreline?",
+      "options": [
+        "0.034 m",
+        "0.109 m",
+        "0.110 m using the starting 310 t",
+        "3.4 m"
+      ],
+      "correct_index": 1,
+      "explanation": "GG' = net listing moment / final displacement = 34 / 313 = 0.109 m. Use the final displacement, after all the loading and discharging.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q02",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "GG' is 0.109 m and the final fluid GM is 0.71 m. What is the list?",
+      "options": [
+        "15.4 degrees",
+        "0.15 degrees",
+        "8.7 degrees",
+        "6.2 degrees"
+      ],
+      "correct_index": 2,
+      "explanation": "tan(list) = GG' / GM = 0.109 / 0.71 = 0.153, so the list is 8.7 degrees. 0.15 is the tangent, not the angle.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q03",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A vessel discharges 5 t from a hold 2 m to port. Which way does this tend to list her?",
+      "options": [
+        "To port",
+        "Neither, because weight came off",
+        "Forward",
+        "To starboard"
+      ],
+      "correct_index": 3,
+      "explanation": "Removing weight from the port side leaves her relatively heavier to starboard, so the moment is toward starboard. It counts with the same sign as weight added to starboard.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q04",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A list of 34 t·m to starboard is to be corrected by pumping ballast between wing tanks whose centres are 9 m apart. How much must move?",
+      "options": [
+        "3.8 t from starboard to port",
+        "3.8 t from port to starboard",
+        "8.5 t from starboard to port",
+        "30.6 t from starboard to port"
+      ],
+      "correct_index": 0,
+      "explanation": "Weight x distance = listing moment, so w = 34 / 9 = 3.8 t, moved from the low (starboard) side to port.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q05",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which statement about a list is correct?",
+      "options": [
+        "A list can only happen when there is free surface in a tank",
+        "G is off the centreline, GM is positive, and she lies toward the side G moved to",
+        "GM is negative and she may flop over to either side of upright",
+        "She lists because the metacentre has moved off the centreline"
+      ],
+      "correct_index": 1,
+      "explanation": "A list comes from G off the centreline with positive GM. A vessel at an angle of loll has negative GM with G on the centreline, and may flop to either side.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q06",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A vessel heels 6 degrees to port, then rolls to lie 6 degrees to starboard. Nothing on board has moved. What is the likely cause?",
+      "options": [
+        "Too much free surface correction in the sums",
+        "A positive GM that is too large",
+        "Negative GM, an angle of loll",
+        "A transverse shift of G"
+      ],
+      "correct_index": 2,
+      "explanation": "Lying first to one side and then the other with nothing moved is the sign of negative GM. tan(list) = GG' / GM does not apply. Lower G; do not add weight on the high side.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q07",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Loading 8 t on deck at Kg 4.20 m to a vessel of 310 t with KG 3.33 m does what to GM?",
+      "options": [
+        "Increases it, because displacement rises",
+        "No change, because the weight is off the centreline",
+        "Reduces KM only",
+        "Reduces it, because G rises"
+      ],
+      "correct_index": 3,
+      "explanation": "The weight is above G, so G rises: new KG = (1032.3 + 33.6) / 318 = 3.35 m before other changes. GM falls and any list grows.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.list-and-correction.q08",
+      "lesson_id": "m150.scs.list-and-correction",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is moving ballast across usually better than adding ballast to correct a list?",
+      "options": [
+        "Adding weight costs freeboard and changes the displacement and KG",
+        "Moving ballast creates no free surface at any stage of the job",
+        "Added ballast can never correct a list, whatever its position",
+        "Moving ballast across raises KM, which adds to the GM"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving weight leaves displacement unchanged. Added weight puts her deeper and changes KG, so the sum has to be checked again. Either way, a tank is slack while it fills or empties.",
+      "source_ids": [
+        "stab-mt4241-stability-trim",
+        "stab-swos-dca-4-2",
+        "scs-usna-en400"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

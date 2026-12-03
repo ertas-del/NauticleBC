@@ -1,0 +1,212 @@
+{
+  "module": "m150-stability-construction",
+  "questions": [
+    {
+      "id": "m150.scs.gz-from-cross-curves.q01",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What does a KN value from the cross curves represent?",
+      "options": [
+        "The righting lever worked out as if G were at the keel",
+        "The righting lever for the vessel's actual KG",
+        "The height of the metacentre above the keel at that heel",
+        "The heeling lever caused by the wind at that angle"
+      ],
+      "correct_index": 0,
+      "explanation": "Cross curves are drawn with G assumed at the keel. You correct them for the real KG with GZ = KN - KG sin(heel).",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q02",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "KN at 30 degrees is 2.16 m and the fluid KG is 3.33 m. What is GZ at 30 degrees?",
+      "options": [
+        "1.83 m",
+        "0.50 m",
+        "1.17 m",
+        "0.84 m"
+      ],
+      "correct_index": 1,
+      "explanation": "GZ = KN - KG sin 30 = 2.16 - 3.33 x 0.5 = 2.16 - 1.665 = 0.495, about 0.50 m.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q03",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "A vessel has G 0.10 m off the centreline. How is the GZ formula corrected for it?",
+      "options": [
+        "Add TCG times the tangent of the heel",
+        "No correction is needed",
+        "Subtract TCG times the cosine of the heel",
+        "Subtract TCG times the sine of the heel"
+      ],
+      "correct_index": 2,
+      "explanation": "GZ = KN - KG sin(heel) - TCG cos(heel). The cos term is largest near upright, which is why a listed vessel's curve starts below zero on the low side.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q04",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Simpson's first rule needs:",
+      "options": [
+        "An odd number of intervals between the readings",
+        "Exactly three readings, no more and no fewer",
+        "Readings taken every 5 degrees of heel only",
+        "An even number of intervals between the readings"
+      ],
+      "correct_index": 3,
+      "explanation": "The multipliers 1, 4, 2, 4, ... 4, 1 only fit an even number of intervals. From 0 to 30 degrees at 10 degree spacing there are three intervals, so use 15 degree spacing instead.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q05",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "GZ at 0, 10, 20, 30 and 40 degrees is 0, 0.202, 0.381, 0.495 and 0.480 m. Using Simpson's first rule, what is the area from 0 to 40 degrees?",
+      "options": [
+        "0.234 m·rad",
+        "13.4 m·rad",
+        "0.147 m·rad",
+        "0.403 m·rad"
+      ],
+      "correct_index": 0,
+      "explanation": "Sum = 0 + 4(0.202) + 2(0.381) + 4(0.495) + 0.480 = 4.030. h = 10 degrees = 0.1745 rad. Area = 0.1745 / 3 x 4.030 = 0.234 m·rad. 13.4 uses h in degrees.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q06",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Why must h be in radians when you work areas under the GZ curve?",
+      "options": [
+        "Radians remove the need for KG",
+        "The criteria are set in metre-radians",
+        "Degrees give a negative area",
+        "Simpson's rule only works for angles"
+      ],
+      "correct_index": 1,
+      "explanation": "The intact criteria are given in metre-radians. Using degrees would make the area about 57 times too large. 10 degrees is 0.1745 rad.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q07",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "The area from 0 to 30 degrees is 0.070 m·rad and from 0 to 40 degrees is 0.095 m·rad. Against the common intact criteria, which fails?",
+      "options": [
+        "The area from 0 to 40 degrees",
+        "None of them",
+        "The area from 30 to 40 degrees",
+        "The area from 0 to 30 degrees"
+      ],
+      "correct_index": 2,
+      "explanation": "30 to 40 degrees = 0.095 - 0.070 = 0.025 m·rad, under the 0.030 minimum. 0 to 30 passes (0.055 needed) and 0 to 40 passes (0.090 needed).",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q08",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which set matches the common intact stability criteria?",
+      "options": [
+        "GZ at least 0.15 m at 30 degrees or more, maximum GZ at 15 degrees or more, GM at least 0.20 m",
+        "GZ at least 0.30 m at 40 degrees, maximum GZ at 35 degrees or more, GM at least 0.35 m",
+        "GZ at least 0.20 m at 20 degrees, maximum GZ at 20 degrees or more, GM at least 0.05 m",
+        "GZ at least 0.20 m at 30 degrees or more, maximum GZ at 25 degrees or more, GM at least 0.15 m"
+      ],
+      "correct_index": 3,
+      "explanation": "The general criteria: area 0-30 at least 0.055 m·rad, 0-40 at least 0.090, 30-40 at least 0.030, GZ at least 0.20 m at 30 degrees or more, maximum GZ at 25 degrees or more and initial GM at least 0.15 m. Your booklet states the criteria your vessel must meet.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.scs.gz-from-cross-curves.q09",
+      "lesson_id": "m150.scs.gz-from-cross-curves",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is dynamic stability?",
+      "options": [
+        "Displacement times the area under the GZ curve",
+        "The maximum GZ multiplied by the displacement",
+        "GM times the sine of the angle of heel",
+        "The range of angles with a positive GZ"
+      ],
+      "correct_index": 0,
+      "explanation": "Dynamic stability is the work needed to heel her, the displacement times the area under the curve. The range of stability is the angle span with positive GZ.",
+      "source_ids": [
+        "scs-soton-cross-curves",
+        "scs-usna-en400",
+        "stab-wartsila-intact-criteria"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

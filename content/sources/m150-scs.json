@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "id": "scs-holland-scs3",
+      "title": "SCS3 Ship Construction and Stability, Level 3 (course page)",
+      "publisher": "Holland College Marine Training Centre",
+      "url": "https://hollandcollege.com/about/campuses-and-centres/marine-training-centre/scs3-ship-construction-and-stability-level-3.html",
+      "edition": "Accessed 2026-12-03",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the course covers stability calculations using a vessel stability booklet and basic ship construction; prerequisite maths are order of operations, algebra and trigonometry; the exam is 100 marks made of 20 multiple-choice questions at 2 marks, 2 multiple-choice calculation questions at 5 marks, 3 practical calculation questions at 10 marks and 2 sketch-and-describe construction questions at 10 marks; it is open book, with the publications provided as PDFs on a laptop, and some questions may go beyond those publications. The page does not give the pass mark or exam length."
+    },
+    {
+      "id": "scs-usna-en400",
+      "title": "EN400 Principles of Ship Performance, course notes",
+      "publisher": "United States Naval Academy, Naval Architecture and Ocean Engineering",
+      "url": "https://www.usna.edu/NAOE/_files/documents/Courses/EN400/EN400_Course_Notes_Summer_2020.pdf",
+      "edition": "Summer 2020, accessed 2026-12-03",
+      "kind": "textbook",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: Simpson's first rule, area = (station spacing / 3)(1 y0 + 4 y1 + 2 y2 + ... + 1 yn) with an even number of intervals (odd number of stations); corrected righting arm GZ = GZ(cross curves) - KG sin(heel) - TCG cos(heel) - FSC sin(heel); list angle = arctan(TCG / GM); dynamic stability is displacement times the area under the statical stability curve; range of stability; angle of maximum righting arm; free surface correction from the tank's second moment of area, i = l b cubed / 12; sagging puts the keel in tension and the weather deck in compression, hogging the reverse; ships longer than about 300 ft have more longitudinal elements, short ships use many transverse frames, combination framing has a deep web frame every third or fourth frame; definitions of keel, frame, floor (keel to turn of bilge), longitudinals, stringers, deck beams and girders, double bottom (two watertight bottoms with a void between) and watertight bulkheads; wave crests put the ship in hogging or sagging; torsion; transverse stress from hydrostatic pressure; slamming from forefoot emergence."
+    },
+    {
+      "id": "scs-snu-nac-hydrostatics",
+      "title": "Naval Architecture Calculations: hydrostatic values, trim and TPC (lecture notes)",
+      "publisher": "Seoul National University OpenCourseWare",
+      "url": "https://ocw.snu.ac.kr/sites/default/files/NOTE/7634.pdf",
+      "edition": "Accessed 2026-12-03",
+      "kind": "textbook",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: moment to change trim 1 cm, MTC = displacement x GML / (100 x LBP); change of trim (m) = trim moment / (100 x MTC), so in centimetres it is trim moment / MTC; trim moment = weight x lever; draft changes at the aft and forward perpendiculars are shared in proportion to the distance of the LCF from each; TPC = density x waterplane area / 100; parallel sinkage = change of displacement / TPC."
+    },
+    {
+      "id": "scs-soton-cross-curves",
+      "title": "Cross curves (Wolfson Unit technical note)",
+      "publisher": "Wolfson Unit for Marine Technology and Industrial Aerodynamics, University of Southampton",
+      "url": "https://wumtia.soton.ac.uk/wp-content/uploads/sites/508/2024/06/Cross-curves.pdf",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: cross curves are KN values tabulated for a range of displacements and heel angles, all worked out with the centre of gravity placed at the keel; KN = GZ + VCG x sin(heel), so GZ = KN - KG sin(heel); a GZ curve for a real loading is made by correcting each KN for the actual height of G."
+    },
+    {
+      "id": "scs-shipuniverse-drydock",
+      "title": "Drydock critical period and docking stability tool (explanatory notes)",
+      "publisher": "ShipUniverse",
+      "url": "https://www.shipuniverse.com/maritime-tools/drydock-critical-period-docking-stability-tool/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: block reaction P is about MCT1cm x change of trim / lever from the LCF to the point of first contact; conventional virtual loss of GM = P x KM / W; the alternative virtual KG = (W x KG + free surface moments) / (W - P), compared with KM at the reduced buoyant displacement. No worked example on the page."
+    },
+    {
+      "id": "scs-marineinsight-drydock",
+      "title": "Dry docking of ships: understanding stability and the docking plan",
+      "publisher": "Marine Insight",
+      "url": "https://www.marineinsight.com/dry-docking-ships-understanding-stability-docking-plan/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: a ship normally enters dock trimmed by the stern, so the stern touches the blocks first; the upthrust P is the part of the ship's weight carried by the blocks and grows as the water level falls; P acts like removing a weight, raising G virtually and reducing GM; the critical period runs from the stern touching the blocks until the ship sits on the blocks along her length, and the stability check is made for the moment just before she touches all along; pumping is slowed as the stern nears the blocks; enough positive GM must be kept before docking or she may heel or slip off the blocks; heavy weights should not be left in the overhanging ends."
+    },
+    {
+      "id": "scs-shipuniverse-fwa",
+      "title": "Fresh water allowance and dock water allowance tool (explanatory notes)",
+      "publisher": "ShipUniverse",
+      "url": "https://www.shipuniverse.com/maritime-tools/fresh-water-allowance-dock-water-allowance-tool-fwa-dwa-loading-draft/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the Load Line Convention fresh water freeboard deduction is displacement / (40 x TPC) centimetres, using the displacement and TPC at the summer load waterline, which is displacement / (4 x TPC) millimetres; a ship may submerge her load line by the full allowance in fresh water of density 1.000 and proportionally between 1.000 and 1.025; the dock water allowance does not override seasonal zones, stability, strength or draft limits."
+    },
+    {
+      "id": "scs-llr-sor-2007-99",
+      "title": "Load Line Regulations, SOR/2007-99",
+      "publisher": "Justice Canada (Canada Shipping Act, 2001)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-99/",
+      "edition": "Consolidated XML read 2026-12-03 (amendments to SOR/2023-257)",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": true,
+      "notes": "Read from the Justice Canada XML. Supports: Part 1 (circle load lines) applies to Canadian vessels everywhere and foreign vessels in Canadian waters (s. 3(1)), but not to pleasure craft, vessels ordinarily engaged in catching or harvesting fish, certified high-speed craft, new vessels under 24 m, existing vessels under 150 gross tonnage, vessels on sheltered waters voyages, vessels on domestic voyages not carrying passengers or cargo, or Canadian and US vessels on international voyages wholly within the West Coast Treaty Zone (s. 3(2)); the West Coast Treaty Zone includes the waters between Vancouver Island and the mainland east of the Port Angeles to Race Rocks line and of the line from Hope Island to Cape Calvert (s. 2); the deck line is a horizontal line 300 mm long and 25 mm wide marked amidships on each side (s. 2); certificates are the International Load Line Certificate, the Local Load Line Certificate and the International Load Line Exemption Certificate (ss. 4-5); in fresh water of specific gravity 1.0 the load line is adjusted by the fresh water allowance on the certificate, and between 1.0 and 1.025 by [(1.025 - A) / 0.025] x B, where A is the specific gravity and B the fresh water allowance (s. 8(1)); seasonal zones, areas and periods are set in s. 7."
+    },
+    {
+      "id": "scs-wikipedia-load-line",
+      "title": "Load line (watercraft)",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "url": "https://wikiwand.com/en/Load_line_(vessel)",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the load line mark letters TF (tropical fresh), F (fresh), T (tropical), S (summer), W (winter) and WNA (winter North Atlantic); the line through the circle is at the level of the summer load line; the tropical line is 1/48 of the summer draft above the summer line and the winter line 1/48 below it; WNA is 50 mm below the winter line; the fresh water lines sit above the matching salt water lines; letters beside the circle show the assigning authority (for example LR, AB, BV)."
+    },
+    {
+      "id": "scs-wikipedia-longitudinal-framing",
+      "title": "Longitudinal framing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Longitudinal_framing",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: traditional (transverse) framing uses closely spaced transverse frames, about 2 to 3 feet apart, made of floors and side frames, with longitudinal strength from the keel, keelson, tank top, decks and side plating; it gives good transverse strength in short vessels; the longitudinal (Isherwood) system uses heavy transverses about 12 feet apart and many light, closely spaced longitudinals, giving much greater longitudinal strength; Isherwood patented it in 1906."
+    },
+    {
+      "id": "scs-hyperwar-nomenclature",
+      "title": "Nomenclature of Naval Vessels (Part I-R)",
+      "publisher": "US Navy, transcribed by the HyperWar Foundation",
+      "url": "https://ibiblio.org/hyperwar/USN/ref/NNV/USN-NNV_IR.html",
+      "edition": "Accessed 2026-12-03 (original date not stated)",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: racking is the distortion of a transverse section so that one pair of diagonals shortens while the other lengthens; panting is the in-and-out working of the bow and stern plating as the ship rises and plunges; panting beams tie the panting frames together; the keel is the centreline strength member running fore and aft along the bottom; the shell plating forms the outer skin and adds much to the strength."
+    },
+    {
+      "id": "scs-britannica-strength",
+      "title": "Naval architecture: variation of buoyancy and weight along the length of the ship",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/technology/naval-architecture/Variation-of-buoyancy-and-weight-along-the-length-of-the-ship",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: weight loaded at the ends causes hogging (middle bent up, ends drooping) and weight loaded amidships with empty ends causes sagging; buoyancy peaks under a wave crest, which tends toward hogging when the crest is amidships, and dips under a trough, which tends toward sagging; slamming loads act mostly at or near the ends."
+    }
+  ]
+}

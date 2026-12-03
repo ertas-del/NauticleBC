@@ -1,0 +1,221 @@
+{
+  "module": "m150-stability-construction",
+  "questions": [
+    {
+      "id": "m150.constr.structure-and-stresses.q01",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "In hogging, which part of the hull girder is in tension?",
+      "options": [
+        "The keel",
+        "Both deck and keel",
+        "Neither; hogging is pure shear",
+        "The deck"
+      ],
+      "correct_index": 3,
+      "explanation": "When the middle bends up, the top of the girder is stretched: deck in tension, keel in compression. Sagging is the reverse.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q02",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A vessel is loaded heavily amidships with light ends, and a wave trough lies amidships. What is she most likely to do?",
+      "options": [
+        "Sag",
+        "Hog",
+        "Rack",
+        "Pant"
+      ],
+      "correct_index": 0,
+      "explanation": "Weight amidships with light ends, and a trough amidships, both let the middle bend down: sagging.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q03",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is racking?",
+      "options": [
+        "Twisting of the hull along its whole length in a quartering sea",
+        "Distortion of the cross-section so one pair of diagonals shortens and the other lengthens",
+        "The in-and-out working of the shell plating at the bow and stern",
+        "The bow lifting clear of the water and then slamming back down"
+      ],
+      "correct_index": 1,
+      "explanation": "Racking pushes the section out of square, mostly from rolling. Panting is the working of the end plating, slamming the bow hitting the water, torsion the twisting.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q04",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is panting, and what resists it?",
+      "options": [
+        "Rolling from side to side in a beam sea, resisted by bilge keels",
+        "Vibration from the main engine, resisted by heavy engine beds",
+        "In-and-out working of the bow and stern plating, resisted by panting beams and frames",
+        "Bending of the hull girder in a seaway, resisted by the keel and deck"
+      ],
+      "correct_index": 2,
+      "explanation": "Panting is the plating at the ends working in and out as she rises and plunges. Panting beams tie the panting frames together.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q05",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which framing system suits a short workboat best, and why?",
+      "options": [
+        "Longitudinal framing, because short vessels bend most along their length",
+        "Combination framing, because every vessel under 24 m must have it",
+        "No framing at all, because small hulls rely on the plating alone",
+        "Transverse framing, because it gives good transverse strength and is simple to build"
+      ],
+      "correct_index": 3,
+      "explanation": "Short vessels use many closely spaced transverse frames. Long ships, where bending along the length dominates, use longitudinal framing.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q06",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Longitudinal (Isherwood) framing is made of:",
+      "options": [
+        "Many light, closely spaced longitudinals carried by heavy transverses widely spaced",
+        "Many closely spaced transverse frames and no longitudinals at all",
+        "Heavy longitudinals widely spaced, with no transverse members at all",
+        "A double bottom and deck plating only, with no frames inside"
+      ],
+      "correct_index": 0,
+      "explanation": "Isherwood's system uses heavy transverses far apart and many light longitudinals close together, giving much greater longitudinal strength.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q07",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "In combination framing, how often is a deep web frame typically fitted?",
+      "options": [
+        "Only at the collision bulkhead",
+        "Every third or fourth frame",
+        "Every single frame",
+        "Once only, amidships"
+      ],
+      "correct_index": 1,
+      "explanation": "Combination framing has longitudinals in the bottom and deck, transverse side frames, and a deep web frame every third or fourth frame.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q08",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a floor in ship construction?",
+      "options": [
+        "The tank top plating laid over the double bottom tanks",
+        "A fore-and-aft stiffening member running along the side shell",
+        "A deep frame across the bottom from the keel to the turn of the bilge",
+        "The lowest deck plating in the engine room, above the bilges"
+      ],
+      "correct_index": 2,
+      "explanation": "A floor is a deep transverse member across the bottom, from the keel to the turn of the bilge. A fore-and-aft member on the side is a stringer.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.constr.structure-and-stresses.q09",
+      "lesson_id": "m150.constr.structure-and-stresses",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a double bottom?",
+      "options": [
+        "A second layer of plating bolted outside the hull",
+        "The bilge keel and the keel together",
+        "A deck fitted halfway up the hold",
+        "Two watertight bottoms with a space between"
+      ],
+      "correct_index": 3,
+      "explanation": "A double bottom is two watertight bottoms with a void or tank space between them. It protects her if the outer bottom is holed.",
+      "source_ids": [
+        "scs-usna-en400",
+        "scs-britannica-strength",
+        "scs-hyperwar-nomenclature",
+        "scs-wikipedia-longitudinal-framing"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
