@@ -207,9 +207,9 @@
       "stem": "Where does a warning appear in a regular forecast?",
       "options": [
         "Right after the area name, before the forecast, as 'in effect'",
-        "At the very end of the forecast text",
-        "Only in the technical synopsis",
-        "On the wave bulletin only"
+        "At the very end of the forecast, after the outlook",
+        "Only in the technical marine synopsis",
+        "Only in the wave height forecast bulletin"
       ],
       "correct_index": 0,
       "explanation": "The guide places warnings and watches after the zone name, before the forecast text.",

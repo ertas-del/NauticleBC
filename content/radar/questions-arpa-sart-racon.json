@@ -238,10 +238,10 @@
       "difficulty": "hard",
       "stem": "A 280 GT coastal freighter is not a towboat and not a passenger vessel. Which of these does s. 110 of the NSR require of it?",
       "options": [
-        "A 9-GHz radar",
-        "An echo sounder",
+        "A 9-GHz radar with a second display",
+        "An echo sounder fitted at the bridge",
         "None, as s. 110 starts at 300 GT",
-        "An ATA or ARPA"
+        "An ATA or ARPA plotting aid"
       ],
       "correct_index": 2,
       "explanation": "Section 110 applies to vessels of 300 GT or more. At 280 GT none of the radar, echo sounder or ATA/ARPA requirements in s. 110 applies, though a vessel may carry them voluntarily and other rules (such as the towboat rule) can apply.",

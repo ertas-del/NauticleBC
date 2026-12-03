@@ -165,10 +165,10 @@
       "difficulty": "medium",
       "stem": "How is service as a junior officer to the mate in charge of the deck watch credited toward a Master certificate?",
       "options": [
-        "In full, with no limit",
+        "In full, day for day, with no upper limit",
         "At two thirds of a day for each day, up to 9 months",
-        "At half a day, up to 6 months",
-        "It does not count at all"
+        "At half a day for each day, up to 6 months",
+        "It does not count toward a Master certificate"
       ],
       "correct_index": 1,
       "explanation": "Section 117 credits it at two thirds of a day for every day of actual sea service, up to a maximum of 9 months, for any Master or Mate certificate.",

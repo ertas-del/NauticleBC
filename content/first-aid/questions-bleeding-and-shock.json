@@ -10,10 +10,10 @@
       "difficulty": "easy",
       "stem": "What is the first step to control severe bleeding?",
       "options": [
-        "Apply a tourniquet",
+        "Put on a tourniquet above the wound straight away",
         "Firm, direct pressure on the wound",
-        "Raise the legs",
-        "Wash the wound"
+        "Raise the legs to treat for shock first",
+        "Wash the wound clean before anything else"
       ],
       "correct_index": 1,
       "explanation": "Apply firm, direct pressure, then a dressing and bandage.",

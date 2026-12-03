@@ -120,10 +120,10 @@
       "difficulty": "medium",
       "stem": "A displacement hull:",
       "options": [
-        "Cannot float at rest",
+        "Cannot float upright when at rest",
         "Pushes water aside and is limited in speed",
-        "Always planes at speed",
-        "Has no keel at all"
+        "Always lifts and planes once at speed",
+        "Has no keel or skeg of any kind"
       ],
       "correct_index": 1,
       "explanation": "Its speed is limited by its waterline length.",
@@ -186,10 +186,10 @@
       "difficulty": "medium",
       "stem": "An open vessel compared with an enclosed one is generally:",
       "options": [
-        "Better in rough weather",
-        "Heavier for its size",
+        "Better in rough weather, as water drains away",
+        "Heavier for its size, so more stable",
         "More exposed to weather and water coming aboard",
-        "Always safer to operate"
+        "Always the safer type to operate"
       ],
       "correct_index": 2,
       "explanation": "An enclosed hull gives more shelter and reserve buoyancy.",

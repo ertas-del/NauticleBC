@@ -195,10 +195,10 @@
       "difficulty": "medium",
       "stem": "The ROC-MC exam has which two parts?",
       "options": [
-        "An oral and a swimming test",
+        "An oral interview and a swimming test",
         "A written part and a practical part on a radio",
-        "A written part only",
-        "A practical part only"
+        "A written part only, taken online",
+        "A practical part only, on a radio set"
       ],
       "correct_index": 1,
       "explanation": "The ROC-MC is examined in writing and in a practical session on a VHF-DSC set.",

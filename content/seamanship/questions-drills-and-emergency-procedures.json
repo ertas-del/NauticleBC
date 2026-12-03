@@ -230,10 +230,10 @@
       "difficulty": "medium",
       "stem": "Which item must the master record for each drill under FBDR s. 37?",
       "options": [
-        "A list of the passengers' names",
+        "A list of every passenger's name on board",
         "A detailed report and an evaluation of crew readiness",
-        "The cost of the equipment used",
-        "The weather and sea state only"
+        "The cost of any equipment used up in the drill",
+        "The weather and sea state, and nothing more"
       ],
       "correct_index": 1,
       "explanation": "Section 37 requires the date of each muster, detailed drill reports, a report of any drill not held or only partly held (with reasons), and an evaluation of the crew's competency and operational readiness. Records outside the official log book are kept on board for five years.",

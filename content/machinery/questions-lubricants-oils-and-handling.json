@@ -10,10 +10,10 @@
       "difficulty": "medium",
       "stem": "The 'weight' of an oil refers to its:",
       "options": [
-        "Price per litre",
+        "Its price per litre at the supplier",
         "Viscosity, or resistance to flow",
-        "Mass per litre",
-        "Additive content"
+        "Its mass per litre at room temperature",
+        "The amount of additive blended into it"
       ],
       "correct_index": 1,
       "explanation": "Use the grade the manufacturer specifies.",

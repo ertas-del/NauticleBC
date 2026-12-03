@@ -98,10 +98,10 @@
       "difficulty": "easy",
       "stem": "Safe refuelling means:",
       "options": [
-        "Smoking is fine on the dock",
-        "Engine running is fine",
+        "Smoking is fine as long as you stay on the dock",
+        "Leaving the engine running so it starts easily",
         "Engines and flames off, no smoking, no overfilling",
-        "Filling until it overflows"
+        "Filling right up until fuel shows at the vent"
       ],
       "correct_index": 2,
       "explanation": "Engines and flames off, no smoking and no overfilling. Fuel vapour is explosive.",

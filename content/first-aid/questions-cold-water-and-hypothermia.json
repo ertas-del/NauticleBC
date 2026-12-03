@@ -77,9 +77,9 @@
       "difficulty": "medium",
       "stem": "Which signs fit mild hypothermia?",
       "options": [
-        "Unresponsive",
-        "No shivering, not moving",
-        "Not breathing",
+        "Unresponsive, with slow, shallow breathing",
+        "No shivering, not moving, confused or drowsy",
+        "Not breathing and with no signs of life",
         "Complains of cold, shivering, clumsy movement"
       ],
       "correct_index": 3,

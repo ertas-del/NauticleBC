@@ -54,10 +54,10 @@
       "difficulty": "medium",
       "stem": "What must every crew member receive before starting any duty on board?",
       "options": [
-        "A Master's certificate",
-        "A radio certificate",
+        "A Master certificate valid for the vessel",
+        "A Restricted Operator Certificate for the radio",
         "On-board familiarization and safety training",
-        "A first aid certificate"
+        "A Marine Basic First Aid certificate"
       ],
       "correct_index": 2,
       "explanation": "MPR s. 205(1): familiarization and safety training before performing any duty.",
@@ -181,9 +181,9 @@
       "stem": "Which of these is part of the DVS fire training?",
       "options": [
         "Putting out a live fire with a portable extinguisher",
-        "Designing a fixed CO2 system",
-        "Inspecting a boiler",
-        "Rewiring a panel"
+        "Designing a fixed CO2 system for the engine room",
+        "Inspecting and certifying a boiler",
+        "Rewiring the main switchboard panel"
       ],
       "correct_index": 0,
       "explanation": "Students select and use a portable extinguisher on a live fire and use a small-bore hose for boundary cooling.",

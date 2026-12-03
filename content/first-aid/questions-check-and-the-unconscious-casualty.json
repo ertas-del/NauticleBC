@@ -199,10 +199,10 @@
       "difficulty": "medium",
       "stem": "Where does the person who is unresponsive and NOT breathing normally go in your plan?",
       "options": [
-        "Recovery position",
+        "Into the recovery position, then keep checking",
         "Straight to CPR, with someone sent for the AED",
-        "Sitting up against the rail",
-        "Into a bunk to rest"
+        "Sitting up against the rail, out of the wind",
+        "Into a bunk below to rest and warm up"
       ],
       "correct_index": 1,
       "explanation": "Unresponsive and not breathing normally means get help and an AED, and start CPR.",

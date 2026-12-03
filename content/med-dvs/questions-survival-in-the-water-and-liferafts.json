@@ -94,9 +94,9 @@
       "difficulty": "medium",
       "stem": "You are alone in cold water in a lifejacket. Which position slows heat loss?",
       "options": [
-        "Swimming hard",
-        "Floating flat with arms spread",
-        "Treading water",
+        "Swimming hard toward shore to stay warm",
+        "Floating flat on your back with arms spread",
+        "Treading water to keep your head well up",
         "The HELP position: arms crossed tight, knees drawn up"
       ],
       "correct_index": 3,

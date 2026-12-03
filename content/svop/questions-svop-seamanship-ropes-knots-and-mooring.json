@@ -164,10 +164,10 @@
       "difficulty": "easy",
       "stem": "You should never stand:",
       "options": [
-        "Near the cleat",
-        "Beside the bow",
+        "Near the cleat when the line is made fast",
+        "Beside the bow while coming alongside",
         "In the bight of a rope under strain",
-        "On the dock"
+        "On the dock while handing lines across"
       ],
       "correct_index": 2,
       "explanation": "Never stand in the bight of a rope under strain. If it moves or parts it can catch you or whip back.",

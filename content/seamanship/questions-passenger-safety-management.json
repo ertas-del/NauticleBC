@@ -35,10 +35,10 @@
       "difficulty": "medium",
       "stem": "Which of these must the s. 401(1) briefing cover?",
       "options": [
-        "The vessel's fuel consumption",
+        "The vessel's fuel consumption on the trip",
         "How passengers moving and grouping affects stability",
-        "The master's qualifications",
-        "The price of the return trip"
+        "The qualifications and sea time of the master",
+        "The fare and times of the return trip"
       ],
       "correct_index": 1,
       "explanation": "Section 401(1) lists lifejacket and survival craft locations, the use of life-saving appliances and signals, safety measures including the effect of movement and grouping on stability, and fire and explosion prevention.",
