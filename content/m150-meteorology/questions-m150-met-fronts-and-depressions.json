@@ -1,0 +1,189 @@
+{
+  "module": "m150-meteorology",
+  "questions": [
+    {
+      "id": "m150.met.fronts-and-depressions.q01",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a front?",
+      "options": [
+        "A line of equal pressure on a weather map",
+        "The centre of a low-pressure system",
+        "The boundary between two different air masses",
+        "The leading edge of any bank of cloud"
+      ],
+      "correct_index": 2,
+      "explanation": "A front is the boundary between air masses of different temperature. A line of equal pressure is an isobar.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q02",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "In what order do clouds usually arrive ahead of a warm front?",
+      "options": [
+        "Nimbostratus, altostratus, cirrostratus, then cirrus",
+        "Cumulonimbus first, then clearing skies and showers",
+        "Stratus, then cumulus, then cirrus at the front itself",
+        "Cirrus, cirrostratus, altostratus, then lowering cloud and rain"
+      ],
+      "correct_index": 3,
+      "explanation": "Warm air slides up a shallow slope, so the high cloud appears first, then it lowers and thickens to altostratus and rain.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q03",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What usually happens to the air temperature as a cold front passes?",
+      "options": [
+        "It drops suddenly",
+        "It rises sharply",
+        "It stays the same",
+        "It rises slowly for several hours"
+      ],
+      "correct_index": 0,
+      "explanation": "Cold air replaces the warm air, so the temperature falls suddenly. Heavy rain or showers and a wind shift usually come with it.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q04",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which statement about the speed of fronts is correct?",
+      "options": [
+        "Stationary fronts move fastest of all the fronts",
+        "Cold fronts move faster, up to about twice as fast as warm fronts",
+        "Warm fronts move about twice as fast as cold fronts",
+        "Both kinds move at the same speed as the low itself"
+      ],
+      "correct_index": 1,
+      "explanation": "Cold fronts are faster, which is why they catch warm fronts and form occlusions.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q05",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "How does an occluded front form?",
+      "options": [
+        "Two areas of high pressure meet and the air between them rises",
+        "A sea breeze meets a land breeze along the shore in the evening",
+        "A cold front catches up with a warm front and lifts the warm air",
+        "A warm front stops moving and sits over one place for days"
+      ],
+      "correct_index": 2,
+      "explanation": "The faster cold front overtakes the warm front. A stopped front is a stationary front.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q06",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What weather is typical at a cold front?",
+      "options": [
+        "A long sheet of cirrostratus with a halo round the sun",
+        "Steady drizzle from low stratus lasting a day or more",
+        "Clear skies, light winds and a steady barometer",
+        "Cumulus or cumulonimbus with heavy rain, possibly hail and thunder"
+      ],
+      "correct_index": 3,
+      "explanation": "Cold air lifts the warm air sharply, building cumulus or cumulonimbus with heavy rain, sometimes hail and thunder.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q07",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "On a weather map, a blue line with triangles shows:",
+      "options": [
+        "A cold front",
+        "A warm front",
+        "An occluded front",
+        "A stationary front"
+      ],
+      "correct_index": 0,
+      "explanation": "Cold: blue with triangles. Warm: red with semicircles. Occluded: purple with both. Stationary: alternating red semicircles and blue triangles on opposite sides.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fronts-and-depressions.q08",
+      "lesson_id": "m150.met.fronts-and-depressions",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is a stationary front?",
+      "options": [
+        "A front with no cloud or precipitation along it at all",
+        "A front that has stopped because neither air mass can push the other",
+        "A front that has just reached the coast and slowed down",
+        "The centre of a high, where the winds are light"
+      ],
+      "correct_index": 1,
+      "explanation": "A stationary front sits in place, often with cloud and rain for days, until it moves off again or fades.",
+      "source_ids": [
+        "met1-ucar-fronts",
+        "rmet-nws-fronts",
+        "met1-noaa-ten-clouds"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "module": "m150-meteorology",
+  "questions": [
+    {
+      "id": "m150.met.clouds-and-precipitation.q01",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which three are the high clouds?",
+      "options": [
+        "Cirrus, cirrocumulus and cirrostratus",
+        "Altocumulus, altostratus and nimbostratus",
+        "Stratus, stratocumulus and cumulus",
+        "Cirrus, altostratus and cumulonimbus"
+      ],
+      "correct_index": 0,
+      "explanation": "The high clouds, mostly ice crystals, are cirrus, cirrocumulus and cirrostratus.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q02",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which clouds are in the middle level?",
+      "options": [
+        "Cumulus, cumulonimbus and cirrus",
+        "Altocumulus, altostratus and nimbostratus",
+        "Cirrus, cirrostratus and cirrocumulus",
+        "Stratus, stratocumulus and fog"
+      ],
+      "correct_index": 1,
+      "explanation": "Altocumulus, altostratus and nimbostratus are middle clouds, though the base of nimbostratus can sink low in heavy rain.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q03",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "A thin white veil covers the sky and there is a ring of light round the sun. Which cloud?",
+      "options": [
+        "Nimbostratus",
+        "Stratocumulus",
+        "Cirrostratus",
+        "Altostratus"
+      ],
+      "correct_index": 2,
+      "explanation": "Cirrostratus usually makes a halo. Through altostratus the sun looks like a blur through frosted glass, with no halo.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q04",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which two clouds are the main producers of precipitation?",
+      "options": [
+        "Cirrus and cirrostratus",
+        "Altocumulus and cumulus",
+        "Stratocumulus and cirrocumulus",
+        "Nimbostratus and cumulonimbus"
+      ],
+      "correct_index": 3,
+      "explanation": "Nimbostratus gives steady rain or snow; cumulonimbus gives heavy showers, hail and thunder.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q05",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which cloud brings steady rain or snow, often for hours, from a thick dark grey layer?",
+      "options": [
+        "Nimbostratus",
+        "Cumulonimbus",
+        "Cirrostratus",
+        "Cumulus"
+      ],
+      "correct_index": 0,
+      "explanation": "Nimbostratus is a thick, dark layer that hides the sun and gives steady precipitation; its base lowers as it goes on. Cumulonimbus gives showers.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q06",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Precipitation of very small drops that seem to float in the air is:",
+      "options": [
+        "Ice pellets",
+        "Drizzle",
+        "Rain",
+        "Showers"
+      ],
+      "correct_index": 1,
+      "explanation": "Drizzle is very small droplets that appear to float, usually from stratus. Rain has larger drops; showers start and stop suddenly.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q07",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the difference between freezing rain and ice pellets?",
+      "options": [
+        "They are the same precipitation under two different names",
+        "Ice pellets fall only from cirrus; freezing rain from stratus",
+        "Freezing rain lands as liquid and freezes on contact; ice pellets are already frozen",
+        "Freezing rain is already frozen; ice pellets land as liquid"
+      ],
+      "correct_index": 2,
+      "explanation": "Freezing rain falls as liquid and freezes on the deck and rigging. Ice pellets (sleet) are small clear grains of ice that bounce.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.clouds-and-precipitation.q08",
+      "lesson_id": "m150.met.clouds-and-precipitation",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Precipitation that starts and stops suddenly, with medium to large drops, is called:",
+      "options": [
+        "Drizzle, from a low, even layer of stratus",
+        "Steady rain, from a thick sheet of nimbostratus",
+        "Freezing drizzle, from altostratus in winter",
+        "Showers, typically from cumuliform cloud"
+      ],
+      "correct_index": 3,
+      "explanation": "Showers begin and end abruptly and come from heaped cloud such as cumulus and cumulonimbus.",
+      "source_ids": [
+        "met1-noaa-ten-clouds",
+        "met1-nws-precip-types"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

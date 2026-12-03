@@ -1,0 +1,159 @@
+{
+  "module": "m150-meteorology",
+  "questions": [
+    {
+      "id": "m150.met.ocean-currents.q01",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What mainly drives ocean surface currents?",
+      "options": [
+        "Heavy rainfall",
+        "The moon's gravity alone",
+        "Persistent winds",
+        "Tides at the coast"
+      ],
+      "correct_index": 2,
+      "explanation": "Persistent winds drag the surface water; the earth's rotation, coastlines and seafloor then steer it.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q02",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "In the northern hemisphere, a surface current flows in which direction relative to the wind?",
+      "options": [
+        "Slightly to the left of the wind",
+        "Directly against the wind",
+        "Exactly downwind of it",
+        "Slightly to the right of the wind"
+      ],
+      "correct_index": 3,
+      "explanation": "The earth's rotation deflects moving water to the right in the northern hemisphere and to the left in the southern.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q03",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "What is Ekman transport in the northern hemisphere?",
+      "options": [
+        "Average flow of the wind-driven layer, 90 degrees right of the wind",
+        "Water moving directly downwind at the speed of the wind",
+        "The tidal stream that runs off a headland at mid-tide",
+        "A slow current that runs east to west along the equator"
+      ],
+      "correct_index": 0,
+      "explanation": "Each layer is dragged by the one above and turned further right, so the average flow is about 90 degrees right of the wind.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q04",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which way do the large ocean gyres turn in the northern hemisphere?",
+      "options": [
+        "Clockwise in winter, counterclockwise in summer",
+        "Clockwise",
+        "Counterclockwise",
+        "They do not turn"
+      ],
+      "correct_index": 1,
+      "explanation": "The rightward deflection plus the big wind belts makes the northern hemisphere gyres turn clockwise.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q05",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which current is part of the North Pacific gyre and is warm?",
+      "options": [
+        "The Alaska Current",
+        "The Labrador Current",
+        "The Kuroshio, off Japan",
+        "The California Current"
+      ],
+      "correct_index": 2,
+      "explanation": "The North Pacific gyre is the North Pacific Current, the cool California Current, the North Equatorial Current and the warm Kuroshio.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q06",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Where does the North Pacific Current split, and into which currents?",
+      "options": [
+        "Off Japan, into the warm Kuroshio and the cold Oyashio",
+        "Off Hawaii, into two currents running along the equator",
+        "Off California, into the Alaska and the Davidson Currents",
+        "Off Vancouver Island, into the Alaska and California Currents"
+      ],
+      "correct_index": 3,
+      "explanation": "It reaches North America near southern BC and splits off Vancouver Island: the Alaska Current goes north and the California Current south.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.ocean-currents.q07",
+      "lesson_id": "m150.met.ocean-currents",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "Why does summer bring cold, upwelled water to the outer BC coast?",
+      "options": [
+        "Northwesterlies move surface water offshore and deep water rises",
+        "Southwesterly winds pile warm surface water against the coast",
+        "Rivers carry cold snowmelt out to the open coast in summer",
+        "The warm Kuroshio turns south in summer, away from BC"
+      ],
+      "correct_index": 0,
+      "explanation": "The North Pacific High brings northwesterlies along the coast. Water moves about 90 degrees to the right, offshore, and cold, nutrient-rich water wells up.",
+      "source_ids": [
+        "met1-ubc-ocean-currents",
+        "met1-dfo-flow-patterns"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

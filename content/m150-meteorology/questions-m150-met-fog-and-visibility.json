@@ -1,0 +1,181 @@
+{
+  "module": "m150-meteorology",
+  "questions": [
+    {
+      "id": "m150.met.fog-and-visibility.q01",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Droplets reduce horizontal visibility to 600 m. What is it called?",
+      "options": [
+        "Haze",
+        "Drizzle",
+        "Fog",
+        "Mist"
+      ],
+      "correct_index": 2,
+      "explanation": "Fog is droplets reducing visibility to less than 1 km. Mist is the same with visibility of 1 km or more.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q02",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Droplets reduce visibility to 1.5 km. What is it called?",
+      "options": [
+        "Fog",
+        "Haze",
+        "Smoke",
+        "Mist"
+      ],
+      "correct_index": 3,
+      "explanation": "With visibility of 1 km or more, the droplets are mist, treated as light fog.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q03",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Fog forms on a clear, calm night over land as the ground loses heat. Which type?",
+      "options": [
+        "Radiation fog",
+        "Advection fog",
+        "Steam fog",
+        "Frontal fog"
+      ],
+      "correct_index": 0,
+      "explanation": "Radiation fog forms under clear skies and light winds as the ground cools the air on it to its dew point.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q04",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Warm, moist air blows over cold coastal water and fog forms, even with a moderate breeze. Which type?",
+      "options": [
+        "Upslope fog",
+        "Advection fog",
+        "Radiation fog",
+        "Steam fog"
+      ],
+      "correct_index": 1,
+      "explanation": "Advection fog forms when moist air moves over a colder surface and is cooled to its dew point. It can form and persist in wind.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q05",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Very cold, dry air pours down an inlet in winter over much warmer sea water, and wisps of fog rise from the surface. Which type?",
+      "options": [
+        "Radiation fog, from the ground cooling at night",
+        "Frontal fog, from rain falling through cool air",
+        "Steam fog (sea smoke)",
+        "Advection fog, from warm air over cold water"
+      ],
+      "correct_index": 2,
+      "explanation": "Steam fog forms when cold, dry air moves over warmer water: the water evaporates into the cold air and condenses at once.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q06",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Fog forms ahead of a warm front as rain falls through cooler air near the surface. Which type?",
+      "options": [
+        "Radiation fog, from the ground cooling on a clear night",
+        "Steam fog, from cold air moving over warmer water",
+        "Ice fog, from droplets freezing in very cold air",
+        "Frontal (precipitation) fog"
+      ],
+      "correct_index": 3,
+      "explanation": "Rain evaporating into cooler air raises its dew point until it saturates. This is common with warm fronts.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q07",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Moist air is pushed up the side of a mountain and fog forms on the slope. Which type?",
+      "options": [
+        "Upslope fog",
+        "Advection fog",
+        "Steam fog",
+        "Radiation fog"
+      ],
+      "correct_index": 0,
+      "explanation": "Upslope fog forms as rising air cools to its dew point on the slope.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.met.fog-and-visibility.q08",
+      "lesson_id": "m150.met.fog-and-visibility",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "hard",
+      "stem": "Why does stronger wind often fail to clear advection fog?",
+      "options": [
+        "Wind turns advection fog into radiation fog",
+        "The wind keeps bringing more moist air over the cold water",
+        "Wind lowers the sea temperature still further",
+        "Wind raises the barometer and so the dew point"
+      ],
+      "correct_index": 1,
+      "explanation": "Advection fog is caused by moist air moving over cold water. More wind of the same air just brings more of it; a change of air mass is needed.",
+      "source_ids": [
+        "met1-wmo-fog-mist",
+        "met1-nws-fog-types"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

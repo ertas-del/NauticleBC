@@ -1,0 +1,147 @@
+{
+  "sources": [
+    {
+      "id": "met1-bcit-naut1850",
+      "title": "MET 1 Meteorology 1 (NAUT 1850), course outcomes",
+      "publisher": "British Columbia Institute of Technology",
+      "url": "https://www.bcit.ca/courses/met-1-meteorology-1-naut-1850/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: topics are the atmosphere, atmospheric pressure, wind, cloud, precipitation, visibility, frontal systems, ocean currents, depressions and storms; outcomes include the atmosphere's makeup, cloud types and how they form, precipitation types, fog, haze and mist, basic meteorological instruments, frontal systems and their weather, and recording weather with the ship code and decode book; offered in the Master 150 GT Domestic program."
+    },
+    {
+      "id": "met1-umn-atmosphere",
+      "title": "Composition and structure of the atmosphere (Environmental Biology, open textbook)",
+      "publisher": "University of Minnesota Libraries Publishing",
+      "url": "https://open.lib.umn.edu/environmentalbiology/chapter/composition-and-structure-of-the-atmosphere/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "textbook",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: dry air is about 78% nitrogen, 21% oxygen, 0.93% argon and a small fraction of carbon dioxide, with water vapour varying up to about 4%; the troposphere holds about 75% of the atmosphere's mass and is where weather happens, with temperature falling with height; the tropopause caps it; the stratosphere above holds the ozone layer and warms with height; then the mesosphere and thermosphere. The text gives the troposphere's top as roughly 18 km, within a range of about 6 to 20 km."
+    },
+    {
+      "id": "met1-noaa-air-pressure",
+      "title": "JetStream: Air pressure",
+      "publisher": "NOAA National Weather Service",
+      "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: air pressure is the force of air molecules striking a surface; standard sea-level pressure is 1013.25 mb (hPa, numerically equal) or 29.92 inches of mercury; pressure falls with height, and about half the air molecules are below about 5.6 km; station readings are converted to sea-level values so stations can be compared; weather maps use millibars and mark highs and lows."
+    },
+    {
+      "id": "met1-ams-aneroid",
+      "title": "Aneroid barometer (Glossary of Meteorology)",
+      "publisher": "American Meteorological Society",
+      "url": "https://glossary.ametsoc.org/wiki/Aneroid_barometer",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: an aneroid barometer uses a thin, corrugated, hollow capsule partly emptied of air and held against collapse by a spring; the spring's deflection is nearly proportional to the difference between the inside and outside pressure, and it is magnified by capsules in series and mechanical linkages."
+    },
+    {
+      "id": "met1-nwcg-humidity",
+      "title": "Relative humidity (Fire Behavior Field Reference / course 7.4)",
+      "publisher": "National Wildfire Coordinating Group (US)",
+      "url": "https://www.nwcg.gov/course/ffm/atmospheric-moisture/74-relative-humidity",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: relative humidity is the water vapour in the air compared with the amount if it were saturated, as a percentage; dew point stays nearly constant while moisture content is unchanged, while relative humidity changes with temperature; dry-bulb and wet-bulb temperatures are read and used with psychrometric tables to find dew point and relative humidity (example 40 F dry, 35 F wet gives dew point 29 F and 65%); as temperature nears the dew point relative humidity rises, and saturated air at the surface is fog."
+    },
+    {
+      "id": "met1-eccc-manmar",
+      "title": "Manual of Marine Weather Observations (MANMAR)",
+      "publisher": "Environment and Climate Change Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/weather-manuals-documentation/marine-observations.html",
+      "edition": "Eighth edition, effective January 2017; page accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: MANMAR sets procedures, equipment and coding for marine weather observations and reports; reports use the WMO FM 13 SHIP code form; observed elements include visibility, wind, dry-bulb, wet-bulb, dew point and sea surface temperature, pressure, present and past weather, cloud, ship's course and speed, waves, ice accretion and sea or land ice; Canada's manual Voluntary Observing Ship program has been discontinued and the Meteorological Service of Canada now supports an automated program (AVOS) and visiting foreign VOS ships on a best-efforts basis."
+    },
+    {
+      "id": "met1-noaa-ten-clouds",
+      "title": "JetStream: The ten basic clouds",
+      "publisher": "NOAA National Weather Service",
+      "url": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: high clouds (mostly ice) cirrus, cirrocumulus, cirrostratus (cirrostratus usually gives a halo round the sun or moon); middle clouds altocumulus, altostratus (sun seen as through frosted glass, no halo, may give light precipitation or virga), nimbostratus (thick, dark grey, steady rain or snow, base lowers as precipitation continues); low clouds stratocumulus, stratus (can drizzle); cumulus and cumulonimbus (towering, anvil top, rain, hail and thunder, reaching high levels); nimbostratus and cumulonimbus are the main precipitation producers."
+    },
+    {
+      "id": "met1-nws-precip-types",
+      "title": "Precipitation types and details",
+      "publisher": "NOAA National Weather Service, Jackson MS office",
+      "url": "https://www.weather.gov/jan/precipitation_types_and_details",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: rain is steady (not showery) liquid precipitation of small and medium drops; drizzle is very small droplets that seem to float; freezing rain or drizzle freezes on contact with surfaces; sleet (ice pellets) are almost clear grains of ice, often mixed with rain; snow is crystalline flakes; showers are medium to large drops that begin and end abruptly."
+    },
+    {
+      "id": "met1-wmo-fog-mist",
+      "title": "International Cloud Atlas: fog compared with mist",
+      "publisher": "World Meteorological Organization",
+      "url": "https://cloudatlas.wmo.int/en/fog-compared-with-mist.html",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: fog is microscopic droplets reducing horizontal visibility at the surface to less than 1 km; mist is when the droplets do not reduce visibility below 1 km, and is treated as light fog."
+    },
+    {
+      "id": "met1-nws-fog-types",
+      "title": "Fog definitions (training page)",
+      "publisher": "NOAA National Weather Service, Houston/Galveston office",
+      "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/fog_definitions/Fog_definitions.html",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read via automated summariser. US government work. Supports: radiation fog forms under clear skies as the ground loses heat and the air cools to its dew point, helped by moist ground and light winds; advection fog forms when moist air moves over a colder surface and cools to its dew point, and can form in wind; steam (evaporation) fog forms when cold, dry air moves over warmer water; upslope fog forms when moist air is pushed up a slope and cools; frontal or precipitation fog forms when rain falling through cooler air evaporates and saturates it, common with warm fronts; ice fog forms at very low temperatures in polar regions."
+    },
+    {
+      "id": "met1-ucar-fronts",
+      "title": "Weather fronts",
+      "publisher": "UCAR Center for Science Education",
+      "url": "https://scied.ucar.edu/learning-zone/how-weather-works/weather-fronts",
+      "edition": "Accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: a cold front is cold air pushing under warm air, bringing cumulus or cumulonimbus, heavy rain, sometimes hail and thunder, a sudden temperature drop, and often clearer skies or stratus and stratocumulus after; it moves up to twice as fast as a warm front; symbol a blue line with triangles; a warm front is warm air pushing over cooler air, with cirrus and cirrostratus, then altostratus ahead, clouds lowering and rain likely, warmer after; symbol a red line with semicircles; an occluded front forms when a cold front overtakes a warm front, with cumulonimbus or nimbostratus and precipitation, then usually clearer skies, and a wind shift; symbol a purple line with alternating triangles and semicircles; a stationary front is one that has stopped, often cloudy with rain or snow, symbol alternating red semicircles and blue triangles on opposite sides."
+    },
+    {
+      "id": "met1-ubc-ocean-currents",
+      "title": "ATSC 113 9d: Ocean surface currents",
+      "publisher": "University of British Columbia, Earth, Ocean and Atmospheric Sciences",
+      "url": "https://www.eoas.ubc.ca/courses/atsc113/sailing/met_concepts/09-met-winds/9d-ocean-surface-currents/",
+      "edition": "Accessed 2026-12-03",
+      "kind": "textbook",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: persistent winds drive persistent surface currents; in the northern hemisphere surface currents flow slightly to the right of the wind, giving clockwise gyres; Ekman transport averages about 90 degrees to the right of the wind in the northern hemisphere; the North Pacific gyre is made of the North Pacific Current, the cold California Current, the North Equatorial Current and the warm Kuroshio; the North Pacific Current reaches North America near southern BC and splits into the northward Alaska Current and the southward California Current."
+    },
+    {
+      "id": "met1-dfo-flow-patterns",
+      "title": "Canada's Oceans Now: Pacific Ecosystems 2021, flow patterns off Canada's west coast",
+      "publisher": "Fisheries and Oceans Canada",
+      "url": "https://www.dfo-mpo.gc.ca/about-notre-sujet/publications/infographics-infographies/soto-rceo/2021/flow-patterns-regimes-ecoulement-eng.html",
+      "edition": "2021, accessed 2026-12-03",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read via automated summariser. Supports: the North Pacific and Subarctic Currents carry water east and split off Vancouver Island into the northward Alaska Current and southward California Current, with variable currents where they split; currents are driven mainly by wind plus the earth's rotation, land and seafloor shape; in winter, southwesterly winds from the Aleutian Low push surface water onto the coast (Davidson Current listed); in summer, the North Pacific High gives northwesterly winds along the coast and upwelling of nutrients; the Vancouver Island Coastal Current is shown in both seasons."
+    }
+  ]
+}
