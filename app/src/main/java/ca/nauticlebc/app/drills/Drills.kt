@@ -26,6 +26,8 @@ enum class DrillKind(@StringRes val label: Int) {
     RuleOfTwelfths(R.string.drill_kind_twelfths),
     SpeedDistanceTime(R.string.drill_kind_sdt),
     Stability(R.string.drill_kind_stability),
+    LightRange(R.string.drill_kind_light_range),
+    CourseMadeGood(R.string.drill_kind_cmg),
 }
 
 /** One generated question with its answer and the working shown after the learner checks. */
@@ -69,6 +71,8 @@ object Drills {
         DrillKind.RuleOfTwelfths -> ruleOfTwelfths(random)
         DrillKind.SpeedDistanceTime -> speedDistanceTime(random)
         DrillKind.Stability -> stability(random)
+        DrillKind.LightRange -> lightRange(random)
+        DrillKind.CourseMadeGood -> courseMadeGood(random)
     }
 
     private fun wrap(v: Int): Int = ((v % 360) + 360) % 360
@@ -219,6 +223,69 @@ object Drills {
                     DrillText(R.string.drill_step_sdt_time, listOf(DrillArg.Str(minutes.toString()), DrillArg.Str(plain(hours)))),
                     DrillText(R.string.drill_step_sdt_speed, listOf(DrillArg.Str(plain(distance)), DrillArg.Str(plain(hours)), DrillArg.Str(speed.toString()))),
                 ),
+            )
+        }
+    }
+
+    /**
+     * Distance off a light as it first rises or just dips, from chartwork.distance-off-lights:
+     * 2.08 x (square root of the light's height + square root of the eye's height), heights in metres.
+     */
+    private fun lightRange(random: Random): Drill {
+        val light = random.nextInt(8, 61)
+        val eye = random.nextInt(2, 16)
+        val a = kotlin.math.sqrt(light.toDouble())
+        val b = kotlin.math.sqrt(eye.toDouble())
+        val d = 2.08 * (a + b)
+        val answer = BigDecimal(d).setScale(1, RoundingMode.HALF_UP).toDouble()
+        return Drill(
+            DrillKind.LightRange,
+            DrillText(R.string.drill_prompt_light_range, listOf(DrillArg.Str(light.toString()), DrillArg.Str(eye.toString()))),
+            answer, 0.15, false, R.string.drill_unit_nm,
+            listOf(
+                DrillText(R.string.drill_step_light_roots, listOf(DrillArg.Str(light.toString()), s(a), DrillArg.Str(eye.toString()), s(b))),
+                DrillText(R.string.drill_step_light_range, listOf(s(a + b), DrillArg.Str(plain(answer)))),
+            ),
+        )
+    }
+
+    /**
+     * Course and speed made good from the heading and speed through the water plus the current, from
+     * chartwork.set-and-drift: add one hour of each as vectors.
+     */
+    private fun courseMadeGood(random: Random): Drill {
+        val heading = random.nextInt(0, 72) * 5
+        val speed = random.nextInt(5, 11)
+        var set = random.nextInt(0, 36) * 10
+        if (set == heading || set == wrap(heading + 180)) set = wrap(set + 40)
+        val rate = random.nextInt(1, 7) * 0.5
+        val hr = Math.toRadians(heading.toDouble())
+        val sr = Math.toRadians(set.toDouble())
+        val e1 = speed * kotlin.math.sin(hr)
+        val n1 = speed * kotlin.math.cos(hr)
+        val e2 = rate * kotlin.math.sin(sr)
+        val n2 = rate * kotlin.math.cos(sr)
+        val e = e1 + e2
+        val n = n1 + n2
+        val cmg = wrap(Math.round(Math.toDegrees(kotlin.math.atan2(e, n))).toInt())
+        val smg = BigDecimal(kotlin.math.hypot(e, n)).setScale(1, RoundingMode.HALF_UP).toDouble()
+        val askSpeed = random.nextBoolean()
+        val steps = listOf(
+            DrillText(R.string.drill_step_cmg_draw, listOf(DrillArg.Str(heading.toString()), DrillArg.Str(speed.toString()), DrillArg.Str(set.toString()), s(rate))),
+            DrillText(R.string.drill_step_cmg_parts, listOf(s(e1), s(n1), s(e2), s(n2))),
+            DrillText(R.string.drill_step_cmg_result, listOf(s(e), s(n), DrillArg.Str(cmg.toString().padStart(3, '0')), DrillArg.Str(plain(smg)))),
+        )
+        return if (askSpeed) {
+            Drill(
+                DrillKind.CourseMadeGood,
+                DrillText(R.string.drill_prompt_smg, listOf(DrillArg.Str(heading.toString().padStart(3, '0')), DrillArg.Str(speed.toString()), DrillArg.Str(set.toString().padStart(3, '0')), s(rate))),
+                smg, 0.2, false, R.string.drill_unit_knots, steps,
+            )
+        } else {
+            Drill(
+                DrillKind.CourseMadeGood,
+                DrillText(R.string.drill_prompt_cmg, listOf(DrillArg.Str(heading.toString().padStart(3, '0')), DrillArg.Str(speed.toString()), DrillArg.Str(set.toString().padStart(3, '0')), s(rate))),
+                cmg.toDouble(), 2.0, true, R.string.drill_unit_degrees, steps,
             )
         }
     }
