@@ -8,6 +8,9 @@ import pdfplumber
 
 src, out = pathlib.Path(sys.argv[1]), open(sys.argv[2], "w")
 for pdf_path in sorted(src.glob("*.pdf")):
+    if pdf_path.read_bytes()[:4] != b"%PDF":
+        out.write(f"\n\n######## {pdf_path.name}: not a PDF, skipped\n")
+        continue
     with pdfplumber.open(pdf_path) as pdf:
         out.write(f"\n\n######## {pdf_path.name}: {len(pdf.pages)} pages\n")
         for i, page in enumerate(pdf.pages[:3] if pdf_path.name != "pac2652e.pdf" else pdf.pages[:6]):
