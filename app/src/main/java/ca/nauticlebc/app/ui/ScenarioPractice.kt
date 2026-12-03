@@ -1,5 +1,12 @@
 package ca.nauticlebc.app.ui
 
+import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.speech.RecognizerIntent
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -13,8 +20,13 @@ import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -22,6 +34,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
@@ -32,7 +45,29 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.OralScenario
+import ca.nauticlebc.app.markdown.MdText
 import ca.nauticlebc.app.oral.ScenarioScoring
+import ca.nauticlebc.app.reading.ReadAloud
+import ca.nauticlebc.app.reading.ReadingPrefsStore
+
+private const val ORAL_PREFS = "oral"
+private const val KEY_VOICE = "examiner_voice"
+
+private fun speechInputIntent(prompt: String) = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+    putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+    putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-CA")
+    putExtra(RecognizerIntent.EXTRA_PROMPT, prompt)
+    putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
+}
+
+private fun canTakeSpeech(context: Context): Boolean =
+    speechInputIntent("").resolveActivity(context.packageManager) != null
+
+/** What the examiner says at this step: the situation first, then the question. */
+private fun examinerItems(scenario: OralScenario, step: Int): List<MdText.SpeechItem> = buildList {
+    if (step == 0) add(MdText.SpeechItem(MdText.speakable(scenario.situation), 900))
+    scenario.examinerPrompts.getOrNull(step)?.let { add(MdText.SpeechItem(MdText.speakable(it), 0)) }
+}
 
 /**
  * Examiner-style oral practice: the situation, then each follow-up prompt in turn. The learner types or
@@ -50,6 +85,24 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     val prompts = scenario.examinerPrompts
     val finished = step >= prompts.size
 
+    // The examiner's voice: the phone's own text-to-speech, switched on or off here and remembered.
+    val context = LocalContext.current
+    val prefs = remember { context.getSharedPreferences(ORAL_PREFS, Context.MODE_PRIVATE) }
+    var voiceOn by remember { mutableStateOf(prefs.getBoolean(KEY_VOICE, false)) }
+    val rate = remember { ReadingPrefsStore(context).load().speechRate }
+    val voice = remember { ReadAloud(context) }
+    DisposableEffect(Unit) { onDispose { voice.shutdown() } }
+    LaunchedEffect(scenario.id, step, voiceOn) {
+        if (voiceOn && !finished) voice.speak(examinerItems(scenario, step), rate) else voice.stop()
+    }
+    val speechInput = remember { canTakeSpeech(context) }
+    val listen = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            val heard = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull().orEmpty().trim()
+            if (heard.isNotEmpty()) draft = if (draft.isBlank()) heard else draft.trimEnd() + " " + heard
+        }
+    }
+
     fun restart(next: Int) {
         index = next
         step = 0
@@ -59,6 +112,21 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     }
 
     Text(stringResource(R.string.scenario_progress, index + 1, scenarios.size), style = MaterialTheme.typography.labelLarge)
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .toggleable(value = voiceOn, role = Role.Switch) { on ->
+                voiceOn = on
+                prefs.edit().putBoolean(KEY_VOICE, on).apply()
+            },
+    ) {
+        Text(stringResource(R.string.scenario_voice_toggle), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Switch(checked = voiceOn, onCheckedChange = null)
+    }
+    if (voiceOn && voice.unavailable) {
+        Text(stringResource(R.string.scenario_voice_unavailable), style = MaterialTheme.typography.bodyMedium)
+    }
     Card(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
         modifier = Modifier.fillMaxWidth(),
@@ -87,7 +155,31 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
             style = MaterialTheme.typography.titleLarge,
             modifier = Modifier.semantics { heading() },
         )
-        Text(stringResource(R.string.scenario_answer_hint), style = MaterialTheme.typography.bodyMedium)
+        if (voiceOn && !voice.unavailable) {
+            TextButton(onClick = { voice.speak(examinerItems(scenario, step), rate) }) {
+                Text(stringResource(R.string.scenario_hear_again))
+            }
+        }
+        Text(
+            stringResource(if (speechInput) R.string.scenario_answer_hint_mic else R.string.scenario_answer_hint),
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        if (speechInput) {
+            val promptText = prompts[step]
+            OutlinedButton(
+                onClick = {
+                    voice.stop()
+                    try {
+                        listen.launch(speechInputIntent(promptText))
+                    } catch (_: ActivityNotFoundException) {
+                        // The check above found a speech service; if it has gone since, typing still works.
+                    }
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text(stringResource(R.string.scenario_speak_answer))
+            }
+        }
         OutlinedTextField(
             value = draft,
             onValueChange = { draft = it },

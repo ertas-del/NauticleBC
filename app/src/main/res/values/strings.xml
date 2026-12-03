@@ -281,6 +281,11 @@
     <string name="scenario_progress">Scenario %1$d of %2$d</string>
     <string name="scenario_situation">The examiner says</string>
     <string name="scenario_answer_hint">Answer as you would across the table. Type it, tap the microphone on your keyboard to speak it, or say it out loud and leave the box empty.</string>
+    <string name="scenario_answer_hint_mic">Answer as you would across the table. Tap Speak your answer and talk, type it, or say it out loud and leave the box empty.</string>
+    <string name="scenario_voice_toggle">Examiner reads the questions aloud</string>
+    <string name="scenario_voice_unavailable">No text-to-speech voice is set up on this phone, so the examiner cannot speak. You can add one in the phone settings under text-to-speech.</string>
+    <string name="scenario_hear_again">Hear it again</string>
+    <string name="scenario_speak_answer">Speak your answer</string>
     <string name="scenario_answer_label">Your answer</string>
     <string name="scenario_answered_aloud">(answered out loud)</string>
     <string name="scenario_next_prompt">Next question</string>
@@ -733,7 +738,7 @@
     <string name="privacy_title">Privacy</string>
     <string name="privacy_intro">NauticleBC is an independent study aid. It is not connected with Transport Canada. It has no ads, no tracking and no analytics. This page says plainly what the app keeps, where it keeps it, and how to remove it.</string>
     <string name="privacy_h_phone">Without an account</string>
-    <string name="privacy_b_phone">Everything stays on this phone: the lessons you have finished, your quiz scores, the questions saved for review, your reading settings, the ticket you chose, your knot practice, your sea time log and your logbook. None of it is sent anywhere. Read-aloud only uses voices that run on the phone itself, so lesson text is not sent out to be spoken.</string>
+    <string name="privacy_b_phone">Everything stays on this phone: the lessons you have finished, your quiz scores, the questions saved for review, your reading settings, the ticket you chose, your knot practice, your sea time log and your logbook. None of it is sent anywhere. Read-aloud and the examiner\'s voice only use voices that run on the phone itself, so text is not sent out to be spoken. Your oral practice answers are not saved. If you tap Speak your answer, the phone\'s own speech recognition service (often Google\'s) turns your words into text; depending on the phone\'s settings, it may do that on its maker\'s servers. NauticleBC only receives the text.</string>
     <string name="privacy_h_account">With an account</string>
     <string name="privacy_b_account">An account is optional. If you make one, the app keeps your email address, the name Google gives it if you sign in with Google, a nickname if you choose one, and an account number made by the sign-in service. A copy of the study data listed above is saved to your account, including everything you type into the sea time log and the logbook, such as vessel names, official numbers, dates, ranks, engine hours, maintenance and notes. It is used only to give your data back to you on this or another phone.</string>
     <string name="privacy_h_where">Where it is kept</string>
