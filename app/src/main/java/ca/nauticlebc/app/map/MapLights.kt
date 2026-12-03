@@ -19,6 +19,7 @@ data class MapLight(
     val r: Double? = null,
     val desc: String = "",
     val rem: String = "",
+    val loc: String = "",
 ) {
     val x: Double by lazy { Mercator.x(lon) }
     val y: Double by lazy { Mercator.y(lat) }

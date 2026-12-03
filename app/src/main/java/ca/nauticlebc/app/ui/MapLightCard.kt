@@ -87,8 +87,8 @@ internal fun describeLight(c: LightCharacter): String {
 
 /** Shows the light's rhythm by switching a lamp on and off in time with its characteristic. */
 @Composable
-private fun Lamp(c: LightCharacter) {
-    val steps = remember(c) { c.timeline() }
+private fun Lamp(c: LightCharacter, exact: List<LightCharacter.Phase>?) {
+    val steps = remember(c, exact) { exact ?: c.timeline() }
     val total = remember(steps) { steps.sumOf { it.seconds }.coerceAtLeast(0.1) }
     var colour by remember(c) { mutableStateOf<String?>(steps.firstOrNull()?.colour) }
     LaunchedEffect(c) {
@@ -115,6 +115,7 @@ private fun Lamp(c: LightCharacter) {
 @Composable
 internal fun LightCard(light: MapLight, positionText: String, onClose: () -> Unit, modifier: Modifier = Modifier) {
     val c = remember(light) { light.character }
+    val exact = remember(light) { c.exactTimeline(light.rem) }
     val meaning = describeLight(c)
     Card(modifier.fillMaxWidth()) {
         Column(
@@ -123,15 +124,16 @@ internal fun LightCard(light: MapLight, positionText: String, onClose: () -> Uni
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 val lampWords = stringResource(R.string.light_lamp_description, light.ch)
-                Column(Modifier.semantics { contentDescription = lampWords }) { Lamp(c) }
+                Column(Modifier.semantics { contentDescription = lampWords }) { Lamp(c, exact) }
                 Column(Modifier.weight(1f)) {
                     Text(light.name, style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
                     Text(light.ch, style = MaterialTheme.typography.titleSmall)
                 }
                 TextButton(onClick = onClose) { Text(stringResource(R.string.light_close)) }
             }
+            if (light.loc.isNotBlank()) Text(light.loc, style = MaterialTheme.typography.bodyMedium)
             Text(meaning, style = MaterialTheme.typography.bodyLarge)
-            Text(stringResource(R.string.light_timing_note), style = MaterialTheme.typography.bodySmall)
+            Text(stringResource(if (exact != null) R.string.light_timing_exact else R.string.light_timing_note), style = MaterialTheme.typography.bodySmall)
             Text(stringResource(R.string.light_number, light.no), style = MaterialTheme.typography.bodyMedium)
             Text(positionText, style = MaterialTheme.typography.bodyMedium)
             light.h?.let { Text(stringResource(R.string.light_height, fmtNum(it)), style = MaterialTheme.typography.bodyMedium) }

@@ -49,4 +49,15 @@ class LightCharacterTest {
         assertEquals(Kind.ALTERNATING, al.kind)
         assertEquals(listOf("W", "R"), al.colours)
     }
+
+    @Test
+    fun exactTimingFromRemarks() {
+        val c = LightCharacter.parse("Fl(3) G 12s")
+        val t = c.exactTimeline("Year round. Flash 0.5 s; eclipse 2 s; flash 0.5 s; eclipse 2 s; flash 0.5 s; eclipse 6.5 s.")!!
+        assertEquals(6, t.size)
+        assertEquals(12.0, t.sumOf { it.seconds }, 1e-9)
+        assertEquals("G", t[0].colour)
+        assertEquals(null, t[1].colour)
+        assertEquals(null, c.exactTimeline("Year round. Radar reflector."))
+    }
 }

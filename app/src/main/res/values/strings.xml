@@ -601,6 +601,7 @@
     <string name="light_hint_south">Quick in sixes plus a long flash is the rhythm used on south cardinal marks: 6 o\'clock.</string>
     <string name="light_hint_west">Quick in nines is the rhythm used on west cardinal marks: 9 o\'clock.</string>
     <string name="light_timing_note">The flashing lamp shows the pattern with typical timings, not the exact ones. The List of Lights gives the exact timing for each light.</string>
+    <string name="light_timing_exact">The flashing lamp uses the exact flash and eclipse times given in the List of Lights for this light.</string>
     <string name="light_number">Canadian Coast Guard List of Lights number %1$s</string>
     <string name="light_height">Height %1$s m</string>
     <string name="light_range">Nominal range %1$s nautical miles</string>

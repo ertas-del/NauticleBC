@@ -88,7 +88,21 @@ data class LightCharacter(
         return out
     }
 
+    /**
+     * The exact rhythm when the List of Lights remarks spell it out ("Flash 0.5 s; eclipse 2 s; flash 0.5 s;
+     * eclipse 6.5 s"), or null when they do not.
+     */
+    fun exactTimeline(remarks: String): List<Phase>? {
+        val c = colours.firstOrNull() ?: "W"
+        val steps = TIMING.findAll(remarks).map {
+            Phase(if (it.groupValues[1].equals("flash", true) || it.groupValues[1].equals("light", true)) c else null, it.groupValues[2].toDouble())
+        }.toList()
+        return steps.takeIf { s -> s.size >= 2 && s.any { it.colour != null } && s.any { it.colour == null } }
+    }
+
     companion object {
+        private val TIMING = Regex("""(?i)\b(flash|light|eclipse)\s+(\d+(?:\.\d+)?)\s*s\b""")
+
         private val MORSE = mapOf(
             'A' to ".-", 'B' to "-...", 'C' to "-.-.", 'D' to "-..", 'E' to ".", 'F' to "..-.", 'G' to "--.",
             'H' to "....", 'I' to "..", 'J' to ".---", 'K' to "-.-", 'L' to ".-..", 'M' to "--", 'N' to "-.",
