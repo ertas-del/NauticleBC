@@ -65,7 +65,7 @@ def main(out_path, debug_path):
     sites_txt = text_of(get(sites_url))
     dbg.write("\n--- sites csv head ---\n" + sites_txt[:3000] + "\n")
     rows = list(csv.reader(io.StringIO(sites_txt)))
-    hrow = next((k for k, r in enumerate(rows[:10]) if any("LATITUDE" in c.upper() for c in r)), 0)
+    hrow = next((k for k, r in enumerate(rows[:10]) if any(c.strip().upper().startswith("LATITUDE") for c in r)), 0)
     rows = rows[hrow:]
     head = rows[0]
     i_name = 0
@@ -92,7 +92,8 @@ def main(out_path, debug_path):
         lines = txt.splitlines()
         dbg.write(f"\n--- {name}: {len(lines)} lines ---\n" + "\n".join(lines[:12]) + "\n")
         # Find the header row: the first one that names a temperature column.
-        hi = next((k for k, l in enumerate(lines[:40]) if "TEMP" in l.upper()), None)
+        # (The title row above it also says "temperature", so look for a row that starts with the date column.)
+        hi = next((k for k, l in enumerate(lines[:40]) if l.strip().upper().startswith(("DATE", "YEAR"))), None)
         if hi is None:
             continue
         rdr = list(csv.reader(lines[hi:]))
@@ -122,7 +123,9 @@ def main(out_path, debug_path):
                 continue
             if i_la is not None and i_lo is not None:
                 try:
-                    pos = (float(r[i_la]), -abs(float(r[i_lo])))
+                    la, lo = float(r[i_la]), -abs(float(r[i_lo]))
+                    if 47 < la < 57 and -137 < lo < -122:  # one file has a garbled latitude; the site list covers it
+                        pos = (la, lo)
                 except (ValueError, IndexError):
                     pass
             by_month[(y, mo)].append(t)
