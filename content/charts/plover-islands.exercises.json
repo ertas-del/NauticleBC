@@ -1,0 +1,332 @@
+{
+  "chart_id": "plover-islands",
+  "exercises": [
+    {
+      "id": "plover-islands.read-east-island-light",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "read-position",
+      "difficulty": "easy",
+      "prompt": "Read the latitude and longitude of East Island Light from the chart scales.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Position of East Island Light",
+          "kind": "position",
+          "value": {
+            "lat": 39.02917,
+            "lon": -143.85941
+          },
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Run a faint line from the light to the side scale for the latitude, and to the top or bottom scale for the longitude.",
+        "The light is at 39°01.8′N 143°51.6′W."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.leading-line",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "course-distance",
+      "difficulty": "easy",
+      "prompt": "Middle Passage is entered from the south on the leading lights. Measure the true bearing of the leading line (the Front and Rear Range in line), then give it as a magnetic bearing for a hand-bearing compass. The year is 2026.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "True bearing of the leading line",
+          "kind": "bearing",
+          "value": 354,
+          "tolerance": 1,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Magnetic bearing (degrees)",
+          "kind": "number",
+          "value": 333,
+          "tolerance": 1,
+          "unit": "degrees magnetic"
+        }
+      ],
+      "method": [
+        "Draw a line from a point south of the passage through the Front Range and on to the Rear Range. Read its bearing on the true ring.",
+        "The leading line is about 354° true.",
+        "Update the variation: 21°10′E in 2022, decreasing 3′ a year, gives 20°58′E in 2026.",
+        "True to magnetic: East is least, so subtract. 354.1° − 20°58′ ≈ 333° magnetic.",
+        "Steering in, keep the two lights one above the other. If the rear light opens to the right of the front, you have strayed to the right of the line: come back to the left until they close up. The reverse if it opens to the left."
+      ],
+      "assumptions": [
+        "Variation in 2026 is 20°58′E."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.three-bearing-fix",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "cross-bearing-fix",
+      "difficulty": "medium",
+      "prompt": "South of the islands a vessel takes three bearings in quick succession: West Island Light 298° true, Middle Island Light 022° true and East Island Light 091° true. Plot the fix.",
+      "givens": {
+        "bearings": [
+          {
+            "mark_id": "west-island-light",
+            "bearing_true": 298
+          },
+          {
+            "mark_id": "middle-island-light",
+            "bearing_true": 22
+          },
+          {
+            "mark_id": "east-island-light",
+            "bearing_true": 91
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Position of the vessel",
+          "kind": "position",
+          "value": {
+            "lat": 39.03,
+            "lon": -143.90341
+          },
+          "tolerance": 0.15,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "Draw all three position lines, each through its light and back towards the vessel.",
+        "Three lines rarely meet at one point. They usually make a small triangle, the cocked hat.",
+        "A small cocked hat means good bearings; take the fix in its middle, or at the corner nearest danger if you are close to a hazard.",
+        "A large cocked hat means a mistake: a wrong light, a misread bearing or a compass error. Take the bearings again.",
+        "Here the lines meet at about 39°01.8′N 143°54.2′W, with a very small cocked hat."
+      ],
+      "assumptions": [
+        "Bearings are true and rounded to the nearest degree. Taking them quickly, the run between them is ignored."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.vertical-sextant-angle",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "distance-off",
+      "difficulty": "hard",
+      "prompt": "West Island Light is charted 42 m high. A vessel measures its vertical sextant angle as 0°48.4′ (index error already applied) and its bearing as 026° true. How far off the light is she, and where is she?",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Distance off the light (nautical miles)",
+          "kind": "number",
+          "value": 1.61,
+          "tolerance": 0.05,
+          "unit": "nautical miles"
+        },
+        {
+          "label": "Position of the vessel",
+          "kind": "position",
+          "value": {
+            "lat": 39.0367,
+            "lon": -143.99369
+          },
+          "tolerance": 0.12,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "The light's height and the angle it makes above the shoreline give the distance: distance = height ÷ tan(angle).",
+        "Angle = 48.4′ = 0.8067°. tan of that is 0.01408.",
+        "Distance = 42 m ÷ 0.01408 = 2983 m, and ÷ 1852 m to the mile = 1.61 nautical miles.",
+        "From the light, lay off the reciprocal of the bearing, 206°, for 1.61 miles. That point is the fix: a bearing and a distance from the same mark.",
+        "She is about 39°02.2′N 143°59.6′W."
+      ],
+      "assumptions": [
+        "Treat the charted height as the height above the water at the time. In practice correct for the height of tide, and check the light's height datum on your chart.",
+        "The shoreline under the light is nearer than the horizon, so the angle is measured to the shoreline."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.four-point-bearing",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "distance-off",
+      "difficulty": "medium",
+      "prompt": "East of Middle Island a vessel steers 000° true at 6 knots with no current. At 16:12 Middle Island Light is 45° on the port bow. At 16:20 it is abeam to port. How far off the light is she when it is abeam?",
+      "givens": {
+        "course_true": 0,
+        "speed_kn": 6,
+        "bearings": [
+          {
+            "mark_id": "middle-island-light",
+            "bearing_true": 315,
+            "time": "16:12"
+          },
+          {
+            "mark_id": "middle-island-light",
+            "bearing_true": 270,
+            "time": "16:20"
+          }
+        ]
+      },
+      "answers": [
+        {
+          "label": "Distance off when abeam (nautical miles)",
+          "kind": "number",
+          "value": 0.8,
+          "tolerance": 0.1,
+          "unit": "nautical miles"
+        }
+      ],
+      "method": [
+        "The four-point bearing is a special case of doubling the angle on the bow: 45° doubles to 90°, abeam.",
+        "The triangle has a right angle and two 45° angles, so the distance off when abeam equals the distance run.",
+        "Run = 6 knots × 8 minutes = 0.8 nautical miles, so she passes 0.8 miles off the light.",
+        "It tells you the passing distance only once you are abeam. To know it sooner, use 22½° and 45°, or 30° and 60°."
+      ],
+      "assumptions": [
+        "No current and no leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.clearing-bearing-nlt",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "clearing-bearing",
+      "difficulty": "medium",
+      "prompt": "Approaching Middle Passage from the south, you want to keep at least 0.3 nautical miles west of Brant Shoal. Using Middle Island Light, find the clearing bearing and decide whether the light must bear not more than or not less than it.",
+      "givens": {},
+      "answers": [
+        {
+          "label": "Clearing bearing on Middle Island Light",
+          "kind": "bearing",
+          "value": 48,
+          "tolerance": 2,
+          "unit": "degrees true"
+        }
+      ],
+      "method": [
+        "Mark a point 0.3 nautical miles west of Brant Shoal.",
+        "Draw a line from that point to Middle Island Light and read its bearing on the true ring.",
+        "The clearing bearing is about 048° true. Hatch the side towards the shoal.",
+        "On the safe side, west of the line, the light bears more (about 054° from the leading line abreast the shoal). So the light must bear not less than 048° true.",
+        "Compare the Coastal Leg chart: there the danger was to port and the bearing was 'not more than'. Which one it is depends on which side the danger lies and where the mark is, so always check by looking at the chart."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.hold-the-leading-line",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "current-effect",
+      "difficulty": "hard",
+      "prompt": "A vessel on the leading line south of Middle Passage, at 39°00.7′N 143°55.4′W, makes 6 knots through the water. A cross current sets 080° true at 1.2 knots. What true course must she steer to stay on the leading line, and what is her speed made good?",
+      "givens": {
+        "start_position": {
+          "lat": 39.01167,
+          "lon": -143.92298
+        },
+        "speed_kn": 6.0,
+        "current": {
+          "set_true": 80.0,
+          "rate_kn": 1.2
+        }
+      },
+      "answers": [
+        {
+          "label": "Course to steer",
+          "kind": "bearing",
+          "value": 343,
+          "tolerance": 2,
+          "unit": "degrees true"
+        },
+        {
+          "label": "Speed made good (knots)",
+          "kind": "number",
+          "value": 6.0,
+          "tolerance": 0.2,
+          "unit": "knots"
+        }
+      ],
+      "method": [
+        "The track to make good is the leading line, 354° true.",
+        "From the start, lay off one hour of current: 080° true, 1.2 miles.",
+        "From the end of the current line, swing 6 miles (one hour at her speed) to cut the leading line.",
+        "The line from the end of the current to that cut is the course to steer: about 343° true, into the current.",
+        "The start to the cut is the speed made good, about 6.0 knots.",
+        "On the water you would simply steer to keep the leading lights in line, and the heading that does it shows you the allowance. The chart work tells you what to expect."
+      ],
+      "assumptions": [
+        "The current is steady and the same along the line. No leeway."
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "plover-islands.tide-height-half-hour",
+      "tickets": [
+        "master-limited-60gt",
+        "fishing-master-4",
+        "master-150gt-domestic"
+      ],
+      "kind": "tide-height",
+      "difficulty": "medium",
+      "prompt": "Low water is at 11:00, height 0.7 m. High water is at 17:00, height 4.7 m. Use the rule of twelfths to find the height of tide at 13:30.",
+      "givens": {
+        "low_water": {
+          "time": "11:00",
+          "height_m": 0.7
+        },
+        "high_water": {
+          "time": "17:00",
+          "height_m": 4.7
+        },
+        "query_time": "13:30"
+      },
+      "answers": [
+        {
+          "label": "Height of tide at 13:30",
+          "kind": "height",
+          "value": 2.2,
+          "tolerance": 0.1,
+          "unit": "metres"
+        }
+      ],
+      "method": [
+        "Range = 4.7 − 0.7 = 4.0 m, so one twelfth is about 0.33 m.",
+        "In the first two hours the tide rises 1 + 2 = 3 twelfths. The third hour brings 3 twelfths; half of it is 1½.",
+        "Twelfths by 13:30: 1 + 2 + 1½ = 4½. That is 4.5 × 4.0 ÷ 12 = 1.5 m.",
+        "Height = 0.7 + 1.5 = 2.2 m."
+      ],
+      "assumptions": [
+        "The rule of twelfths assumes a regular six-hour tide. Within an hour, treat the rise as steady. The tide figures are invented."
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

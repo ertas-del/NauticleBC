@@ -179,6 +179,14 @@
         "Eight exercises on coastal skills the other charts leave out: a running fix on one light, distance off by doubling the angle on the bow, a clearing bearing to keep off a shoal, finding deviation from a transit, and an estimated position allowing for current.",
         "The chart list puts the easiest chart first. All three are invented places for practice only, never for navigation."
       ]
+    },
+    {
+      "id": "2026-12-03n",
+      "title": "A fourth practice chart: Plover Islands",
+      "items": [
+        "New fictional chart, Plover Islands, for pilotage between islands, with a passage marked by leading lights.",
+        "Eight exercises: the bearing of a leading line in true and magnetic, a three-bearing fix and the cocked hat, distance off by vertical sextant angle, the four-point bearing, a 'not less than' clearing bearing, holding a leading line against a cross current, and the rule of twelfths at the half hour."
+      ]
     }
   ]
 }
