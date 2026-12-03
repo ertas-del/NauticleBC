@@ -54,6 +54,15 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.text.font.FontWeight
 import ca.nauticlebc.app.content.Pathway
+import ca.nauticlebc.app.update.UpdateCheck
+import ca.nauticlebc.app.update.ReleaseInfo
+import ca.nauticlebc.app.news.WhatsNew
+import kotlinx.coroutines.launch
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.sp
 
 private data class TicketCard(
     val id: String,
@@ -219,7 +228,23 @@ fun HomeScreen(
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.today_title)) },
+                title = {
+                    Column {
+                        Text(
+                            stringResource(R.string.home_hero_title),
+                            maxLines = 1,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                            modifier = Modifier.semantics { heading() },
+                        )
+                        Text(
+                            stringResource(R.string.home_hero_sub),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Color(0xFFCFE0EA),
+                            maxLines = 1,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                        )
+                    }
+                },
                 actions = {
                     androidx.compose.material3.TextButton(onClick = onOpenSearch) {
                         Text(stringResource(R.string.search_action), color = androidx.compose.ui.graphics.Color.White)
@@ -232,6 +257,7 @@ fun HomeScreen(
             )
         },
     ) { padding ->
+        NewsAndUpdates { latest, openNews ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -240,6 +266,7 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            if (latest != null) UpdateBanner(latest)
             HeroBanner()
             Text(
                 stringResource(R.string.home_tickets_heading),
@@ -321,16 +348,76 @@ fun HomeScreen(
                 onClick = onOpenSeaTime,
                 note = stringResource(R.string.today_seatime_note),
             )
+            TodayRow(
+                title = stringResource(R.string.today_news),
+                enabled = true,
+                onClick = openNews,
+                note = stringResource(R.string.today_news_note),
+            )
             Text(
                 text = stringResource(R.string.study_aid_notice),
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(bottom = 16.dp),
             )
         }
+        }
     }
 }
 
-/** The painting across the top, with the app name over a soft dark fade so the words stay readable. */
+/**
+ * Checks quietly for a newer build and shows the welcome or what's new dialog once after an update. Passes the
+ * newer release (or null) and a way to open the dialog again to [content].
+ */
+@Composable
+private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews: () -> Unit) -> Unit) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val news = remember { WhatsNew.load(context) }
+    var latest by remember { mutableStateOf<ReleaseInfo?>(null) }
+    var state by remember { mutableStateOf(UpdateState.CHECKING) }
+    val seen = remember { WhatsNew.seen(context) }
+    var showNews by rememberSaveable { mutableStateOf(news != null && WhatsNew.unseen(news, seen).isNotEmpty()) }
+    var firstRun by rememberSaveable { mutableStateOf(seen == null) }
+    var shownEntries by remember { mutableStateOf(news?.let { WhatsNew.unseen(it, seen) }.orEmpty()) }
+
+    fun check(force: Boolean) {
+        state = UpdateState.CHECKING
+        scope.launch {
+            val info = UpdateCheck.check(context, force)
+            latest = info?.takeIf { UpdateCheck.isNewer(it) }
+            state = when {
+                info == null -> UpdateState.OFFLINE
+                UpdateCheck.isNewer(info) -> UpdateState.AVAILABLE
+                else -> UpdateState.LATEST
+            }
+        }
+    }
+    LaunchedEffect(Unit) { check(force = false) }
+
+    content(latest) {
+        firstRun = false
+        shownEntries = news?.entries?.sortedByDescending { it.id }.orEmpty()
+        showNews = true
+        check(force = true)
+    }
+
+    if (showNews && news != null) {
+        WhatsNewDialog(
+            welcome = if (firstRun) news.welcome else null,
+            entries = shownEntries,
+            update = state,
+            latest = latest,
+            onCheck = { check(force = true) },
+            onDismiss = {
+                WhatsNew.markSeen(context, news)
+                showNews = false
+                firstRun = false
+            },
+        )
+    }
+}
+
+/** The painting across the top, with the painter's credit in the bottom right corner. */
 @Composable
 private fun HeroBanner() {
     Box(
@@ -345,45 +432,18 @@ private fun HeroBanner() {
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize(),
         )
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(
-                    Brush.verticalGradient(
-                        0.45f to Color.Transparent,
-                        1f to Color(0xCC07283F),
-                    ),
-                ),
-        )
         Text(
             stringResource(R.string.home_art_credit),
-            style = MaterialTheme.typography.labelSmall,
+            style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
             color = Color(0xE6FFFFFF),
             modifier = Modifier
-                .align(Alignment.TopEnd)
+                .align(Alignment.BottomEnd)
                 .padding(8.dp)
                 .background(Color(0x66000000), RoundedCornerShape(6.dp))
                 .padding(horizontal = 6.dp, vertical = 2.dp)
                 // The credit is already read out with the picture's description.
                 .clearAndSetSemantics { },
         )
-        Column(
-            modifier = Modifier
-                .align(Alignment.BottomStart)
-                .padding(16.dp),
-        ) {
-            Text(
-                stringResource(R.string.home_hero_title),
-                style = MaterialTheme.typography.headlineMedium,
-                color = Color.White,
-                modifier = Modifier.semantics { heading() },
-            )
-            Text(
-                stringResource(R.string.home_hero_sub),
-                style = MaterialTheme.typography.bodyLarge,
-                color = Color(0xFFE5F0F4),
-            )
-        }
     }
 }
 

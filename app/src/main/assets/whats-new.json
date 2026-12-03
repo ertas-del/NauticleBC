@@ -1,0 +1,29 @@
+{
+  "welcome": "Welcome aboard. NauticleBC helps you study for Transport Canada marine tickets in BC: lessons, quizzes, mock exams, oral practice and hands-on drills, and it all works with no signal. It is a study aid, not a navigation aid, and the content is still waiting for a ticketed master to check it.",
+  "entries": [
+    {
+      "id": "2026-12-01",
+      "title": "Accounts and four new courses",
+      "items": [
+        "Sign in with Google or email to keep your progress and sea time log in the cloud and move it to a new phone. It is optional; everything still works without it.",
+        "New courses: ROC-M and ROC-MC radio, Marine Basic First Aid and MED Domestic Vessel Safety, with pictures and practice exams.",
+        "Courses and sections now use their real names.",
+        "The exam focus card is now a slim bar you can open when you want it."
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "title": "Skills trainer, search and smarter quizzes",
+      "items": [
+        "New Skills trainer on Home: who gives way, collision risk, radar plotting, vessel lights and shapes, whistle signals, code flags, light rhythms, the MAYDAY call, pass timing, forecast reading and knot practice.",
+        "Stability sums in Practice drills: new KG, fluid GM and angle of list, with the working shown.",
+        "Search every lesson from the top of Home.",
+        "Quiz answers come in a new order every time, so you learn the answer, not its place.",
+        "486 quiz explanations rewritten to say why the answer is right, and a few wrong ones fixed.",
+        "Pictures made smaller, so the app takes less space.",
+        "Account now has Delete my account and a plain privacy page.",
+        "The app now tells you when a newer version is out, with an Update button."
+      ]
+    }
+  ]
+}
