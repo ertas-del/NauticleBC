@@ -1,0 +1,48 @@
+name: Map data
+
+# Builds the BC learning map's data from open sources and publishes it to the "map-data" release, which the
+# Android builds download into assets/map/. Run by hand (Actions tab, "Run workflow"). See tools/map/README.md.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install shapely==2.0.6 pyogrio==0.10.0 numpy
+      - name: Cache OSM land polygons
+        uses: actions/cache@v4
+        with:
+          path: osm
+          key: osm-land-polygons-${{ github.run_id }}
+          restore-keys: osm-land-polygons-
+      - name: Download OSM land polygons (ODbL)
+        run: |
+          mkdir -p osm
+          if [ ! -f osm/land-polygons-split-4326/land_polygons.shp ]; then
+            curl -fsSL -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
+            (cd osm && unzip -q land.zip && rm land.zip)
+          fi
+          ls -la osm/land-polygons-split-4326
+      - name: Build coast tiles
+        working-directory: tools/map
+        run: |
+          mkdir -p ../../out
+          python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin
+      - name: Publish to the map-data release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view map-data >/dev/null 2>&1; then
+            gh release create map-data --prerelease --title "BC learning map data" \
+              --notes "Data for the NauticleBC learning map. Learning map, not for navigation. coast.bin is derived from OpenStreetMap land polygons, (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright. Built by .github/workflows/map-data.yml with tools/map/."
+          fi
+          gh release upload map-data out/coast.bin --clobber

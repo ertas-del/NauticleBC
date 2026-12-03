@@ -1,0 +1,16 @@
+# BC learning map data
+
+The learning map is drawn in the app from data built here. It is a **learning map, not for navigation**.
+
+`.github/workflows/map-data.yml` (run by hand from the Actions tab) downloads the open data, runs the builders in
+this folder and uploads the results to the `map-data` release. The Android workflows download those files into
+`app/src/main/assets/map/` before building (`tools/map/fetch_map_data.sh`). Nothing generated is committed.
+
+| File | Built by | Source and licence |
+|---|---|---|
+| `coast.bin` | `build_coast_tiles.py` | OpenStreetMap land polygons (osmdata.openstreetmap.de), (c) OpenStreetMap contributors, ODbL 1.0. The derived file is published openly on the release, as ODbL asks. |
+
+`tilecodec.py` describes the tile format and checks itself (`python3 tilecodec.py`). The Kotlin reader is
+`app/src/main/java/ca/nauticlebc/app/map/MapTiles.kt`.
+
+Licence decisions are in `docs/licence-checklist.md`.
