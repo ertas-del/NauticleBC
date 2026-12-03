@@ -605,9 +605,9 @@
     <string name="module_med_rescue_desc">Distress signals, man overboard and helicopter rescue</string>
 
     <!-- Signals trainer: flags, lights, MAYDAY -->
-    <string name="today_signals">Signals trainer</string>
-    <string name="today_signals_note">Flags, lights, who gives way, collision risk, whistle signals and the MAYDAY call</string>
-    <string name="signals_title">Signals trainer</string>
+    <string name="today_signals">Rules and signals trainer</string>
+    <string name="today_signals_note">Flags, lights, who gives way, collision risk, radar plotting, whistle signals and the MAYDAY call</string>
+    <string name="signals_title">Rules and signals</string>
     <string name="signals_tab_flags">Flags</string>
     <string name="signals_tab_lights">Lights</string>
     <string name="signals_tab_mayday">MAYDAY</string>
