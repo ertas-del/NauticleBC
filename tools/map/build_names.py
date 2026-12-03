@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn an Overpass result (tools/map/names.overpassql) into the learning map's place names, names.json.
+"""Turn OSM features into the learning map's place names, names.json (from Overpass, or names_from_pbf.py).
 
 Each name gets a kind and the zoom from which it is shown: towns early, then big islands, straits and bays by size,
 then villages, points and small islets. (c) OpenStreetMap contributors, ODbL 1.0.
@@ -42,10 +42,14 @@ def zoom_for_size(km: float) -> int:
 
 
 def main(src: str, out: str) -> None:
-    data = json.load(open(src))
+    build(json.load(open(src))["elements"], out)
+
+
+def build(elements, out: str) -> None:
+    """elements: Overpass-style dicts with tags and either lat/lon or center, and bounds for areas and lines."""
     names = []
     seen = set()
-    for e in data["elements"]:
+    for e in elements:
         t = e.get("tags", {})
         name = t.get("name")
         kind = kind_of(t)
