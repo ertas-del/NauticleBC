@@ -42,7 +42,7 @@ In practice in British Columbia, the usual route for a Master, Limited < 60 GT i
 | **CP1: Chartwork and Pilotage Level 1** | Chart plotting, position fixing, courses, tides and currents in pilotage | ==3 hours==: ==10 multiple-choice questions at 3 marks each== plus ==5 practical chartwork questions at 5 to 15 marks each== | ==70 %== |
 | **Oral** | General seamanship and master's knowledge, in person with a Transport Canada examiner | Not a fixed paper; examiner judgement | Examiner judgement |
 
-The NS1 and CP1 formats come from training-provider pages, and the 70 % figure comes from a 2019 draft of TP 2293. TP 2293 itself should be checked before you rely on any number here. The app's NS1 practice exam uses the same shape (100 questions, 120 minutes, 70 %) but is a practice format only.
+The NS1 and CP1 formats come from training-provider pages, and the 70 % figure comes from a 2019 draft of TP 2293. TP 2293 itself should be checked before you rely on any number here. The app's NS1 practice exam uses the same shape (100 questions, 120 minutes, 70 %), and its CP1 practice gives the 10 multiple-choice questions; the plotting half is practised on the practice charts. Both are practice formats only.
 
 ## How you can show competence
 
