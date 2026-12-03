@@ -47,8 +47,11 @@ android {
         applicationId = "ca.nauticlebc.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "0.1.3"
+        // Alpha builds from CI pass -PbuildNumber (the workflow run number) so every release counts up and the
+        // in-app update check can tell an older install from a newer one. Local and PR builds stay at 4.
+        val buildNumber = (project.findProperty("buildNumber") as String?)?.toIntOrNull()
+        versionCode = if (buildNumber != null) 100 + buildNumber else 4
+        versionName = if (buildNumber != null) "0.2.$buildNumber" else "0.1.3"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         val fb = firebaseConfig()
         for (key in listOf("FIREBASE_API_KEY", "FIREBASE_APP_ID", "FIREBASE_PROJECT_ID", "FIREBASE_SENDER_ID", "FIREBASE_STORAGE_BUCKET", "GOOGLE_WEB_CLIENT_ID")) {
