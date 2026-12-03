@@ -337,7 +337,7 @@
     <string name="look_red">Red light</string>
     <string name="look_red_note">Black and red, to keep your night vision in the wheelhouse. Turn the brightness down too.</string>
     <string name="today_logbook">Logbook</string>
-    <string name="today_logbook_note">Passages, fishing, maintenance, fuel, drills and safety checks, with reminders</string>
+    <string name="today_logbook_note">Passages, fishing, maintenance, fuel, drills and checks.</string>
     <string name="log_title">Logbook</string>
     <string name="log_intro">Your own record of the boat: passages, fishing days, maintenance, fuel, drills, safety checks and notes. Set a next-due date or engine hours on a job and it comes back as a reminder.</string>
     <string name="log_not_official">This is a personal record. It does not replace the vessel\'s official log or any record the regulations require.</string>
@@ -420,8 +420,15 @@
     <string name="log_next_due_at">next due at %1$s hours</string>
     <string name="log_share_subject">My logbook</string>
     <string name="log_share_header">Logbook (personal record, from NauticleBC)</string>
+    <string name="home_section_practise">Practise</string>
+    <string name="home_section_records">Your records</string>
+    <string name="home_section_reference">Reference</string>
+    <string name="home_section_app">The app</string>
+    <string name="today_mock_note">A full practice exam, answers at the end.</string>
+    <string name="today_chart_note">Lay off courses and fix positions on a practice chart.</string>
+    <string name="today_oral_note">Examiner-style questions to answer out loud.</string>
     <string name="today_news">What\'s new and updates</string>
-    <string name="today_news_note">Latest changes, your version, and a check for a newer one</string>
+    <string name="today_news_note">Latest changes, your version, check for updates.</string>
     <string name="today_to_go_over">to go over</string>
     <string name="today_nothing">Nothing to go over</string>
     <string name="today_start">Start</string>
@@ -466,7 +473,7 @@
     <string name="home_upgrade_line">%1$s: see what carries over</string>
     <string name="ticket_cover_check">Always check your own certificate and the issuing authority (Transport Canada, or ISED for radio) for the exact limits.</string>
     <string name="today_almanac">Nautical almanac</string>
-    <string name="today_almanac_note">Invented Sun page, for a higher ticket. Not for navigation.</string>
+    <string name="today_almanac_note">A practice Sun page with made-up figures. Not for navigation.</string>
     <string name="almanac_screen_title">Nautical almanac</string>
     <string name="almanac_banner">Invented figures. Not the real Nautical Almanac. Not for navigation.</string>
     <string name="almanac_sun">Sun</string>
@@ -496,7 +503,7 @@
 
     <!-- Sea time log -->
     <string name="today_seatime">Sea time log</string>
-    <string name="today_seatime_note">Log your trips, see how close you are to each ticket, and share testimonial drafts.</string>
+    <string name="today_seatime_note">Your trips, and how close you are to each ticket.</string>
     <string name="seatime_title">Sea time log</string>
     <string name="seatime_intro">Log every trip the day it ends. The app counts your sea time the way the Marine Personnel Regulations do: 8 hours is 1 day, a 12-hour watch is 1.5 days, nothing extra past 12 hours, and 30 days make a month.</string>
     <string name="seatime_not_official">This is your own record, kept only on this phone. It is not an official discharge book. Transport Canada goes by testimonials signed by your master and by discharge books, so get each trip signed while you can.</string>
@@ -731,7 +738,7 @@
 
     <!-- Signals trainer: flags, lights, MAYDAY -->
     <string name="today_signals">Skills trainer</string>
-    <string name="today_signals_note">Flags, lights, who gives way, collision risk, radar plotting, marine forecasts, pass timing, knots, whistle signals and the MAYDAY call</string>
+    <string name="today_signals_note">Rules of the road, signals, radar plotting, weather and knots.</string>
     <string name="signals_title">Skills trainer</string>
     <string name="tool_intro">Hands-on practice that goes past the quizzes. Every question is made fresh, so you can keep going as long as you like.</string>
     <string name="tool_group_rules">Rules of the road</string>

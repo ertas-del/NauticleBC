@@ -322,44 +322,28 @@ fun HomeScreen(
                     }
                 }
             }
-            TodayRow(stringResource(R.string.today_mock), mockEnabled, onOpenMock)
-            TodayRow(stringResource(R.string.today_chart), true, onOpenChart)
-            TodayRow(
-                title = stringResource(R.string.today_signals),
-                enabled = true,
-                onClick = onOpenSignals,
-                note = stringResource(R.string.today_signals_note),
-            )
-            TodayRow(
-                title = stringResource(R.string.today_oral),
-                enabled = oralEnabled,
-                onClick = onOpenOral,
-                note = if (oralEnabled) null else stringResource(R.string.today_oral_unavailable),
-            )
-            TodayRow(
-                title = stringResource(R.string.today_almanac),
-                enabled = true,
-                onClick = onOpenAlmanac,
-                note = stringResource(R.string.today_almanac_note),
-            )
-            TodayRow(
-                title = stringResource(R.string.today_seatime),
-                enabled = true,
-                onClick = onOpenSeaTime,
-                note = stringResource(R.string.today_seatime_note),
-            )
-            TodayRow(
-                title = stringResource(R.string.today_logbook),
-                enabled = true,
-                onClick = onOpenLogbook,
-                note = stringResource(R.string.today_logbook_note),
-            )
-            TodayRow(
-                title = stringResource(R.string.today_news),
-                enabled = true,
-                onClick = openNews,
-                note = stringResource(R.string.today_news_note),
-            )
+            HomeSection(stringResource(R.string.home_section_practise)) {
+                SectionRow(stringResource(R.string.today_mock), stringResource(R.string.today_mock_note), mockEnabled, onOpenMock)
+                SectionRow(stringResource(R.string.today_signals), stringResource(R.string.today_signals_note), true, onOpenSignals)
+                SectionRow(stringResource(R.string.today_chart), stringResource(R.string.today_chart_note), true, onOpenChart)
+                SectionRow(
+                    stringResource(R.string.today_oral),
+                    stringResource(if (oralEnabled) R.string.today_oral_note else R.string.today_oral_unavailable),
+                    oralEnabled,
+                    onOpenOral,
+                    last = true,
+                )
+            }
+            HomeSection(stringResource(R.string.home_section_records)) {
+                SectionRow(stringResource(R.string.today_logbook), stringResource(R.string.today_logbook_note), true, onOpenLogbook)
+                SectionRow(stringResource(R.string.today_seatime), stringResource(R.string.today_seatime_note), true, onOpenSeaTime, last = true)
+            }
+            HomeSection(stringResource(R.string.home_section_reference)) {
+                SectionRow(stringResource(R.string.today_almanac), stringResource(R.string.today_almanac_note), true, onOpenAlmanac, last = true)
+            }
+            HomeSection(stringResource(R.string.home_section_app)) {
+                SectionRow(stringResource(R.string.today_news), stringResource(R.string.today_news_note), true, openNews, last = true)
+            }
             Text(
                 text = stringResource(R.string.study_aid_notice),
                 style = MaterialTheme.typography.bodySmall,
@@ -516,20 +500,41 @@ fun TicketCoverNotice(ticketId: String, modifier: Modifier = Modifier) {
     }
 }
 
+/** A heading with breathing room above it, and its rows grouped in one card with thin lines between. */
 @Composable
-private fun TodayRow(title: String, enabled: Boolean, onClick: () -> Unit, note: String? = null) {
-    Card(
+private fun HomeSection(title: String, rows: @Composable () -> Unit) {
+    Text(
+        title,
+        style = MaterialTheme.typography.titleLarge,
+        modifier = Modifier.padding(top = 20.dp).semantics { heading() },
+    )
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column { rows() }
+    }
+}
+
+@Composable
+private fun SectionRow(title: String, note: String, enabled: Boolean, onClick: () -> Unit, last: Boolean = false) {
+    val faded = if (enabled) 1f else 0.5f
+    Row(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable(enabled = enabled, onClick = onClick),
+            .clickable(enabled = enabled, onClick = onClick)
+            .padding(horizontal = 18.dp, vertical = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 18.dp)) {
-            Text(title, style = MaterialTheme.typography.titleLarge)
-            if (note != null) {
-                Text(note, style = MaterialTheme.typography.bodyMedium)
-            }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurface.copy(alpha = faded))
+            Text(note, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = faded))
         }
+        Text(
+            "›",
+            style = MaterialTheme.typography.headlineSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = faded),
+            modifier = Modifier.padding(start = 12.dp).clearAndSetSemantics { },
+        )
     }
+    if (!last) androidx.compose.material3.HorizontalDivider(Modifier.padding(horizontal = 18.dp), color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f))
 }
 
 @Composable
