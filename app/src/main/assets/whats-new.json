@@ -212,6 +212,14 @@
         "After the debrief, Next one you have not passed takes you straight to the next scenario you still need to work on.",
         "With an account, your oral marks travel to a new phone with the rest of your study progress."
       ]
+    },
+    {
+      "id": "2026-12-03r",
+      "title": "Set your exam date",
+      "items": [
+        "Each ticket page has a new My exam date card. Put in the day of your exam and it shows the days to go, how many lessons you have done, and how many lessons a day get them all done a week early.",
+        "That last week is kept for practice exams, missed questions and oral practice. The date travels with your account like the rest of your progress."
+      ]
     }
   ]
 }

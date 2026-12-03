@@ -39,9 +39,10 @@ data class LocalSnapshot(
         const val TICKET = "ticket_choice"
         const val KNOTS = "knot_practice"
         const val ORAL = "oral_practice"
+        const val EXAM_PLAN = "exam_plan"
 
         /** The preference files that travel with the account. Sync bookkeeping itself does not. */
-        val FILES = listOf(PROGRESS, RECALL, READING, TICKET, KNOTS, ORAL)
+        val FILES = listOf(PROGRESS, RECALL, READING, TICKET, KNOTS, ORAL, EXAM_PLAN)
     }
 }
 

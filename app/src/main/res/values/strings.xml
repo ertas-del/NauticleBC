@@ -302,6 +302,28 @@
     <string name="scenario_best">Your best on this one: %1$d%%.</string>
     <string name="scenario_best_passed">Your best on this one: %1$d%%, passed.</string>
     <string name="scenario_next_unpassed">Next one you have not passed</string>
+    <string name="exam_plan_title">My exam date</string>
+    <string name="exam_plan_none">Booked your exam? Put the date in and the app will tell you how many lessons a day gets you there, with the last week kept for practice exams and review.</string>
+    <string name="exam_plan_set">Set my exam date</string>
+    <string name="exam_plan_change">Change date</string>
+    <string name="exam_plan_clear">Clear</string>
+    <string name="exam_plan_when">Exam on %1$s: %2$s to go.</string>
+    <string name="exam_plan_today">Your exam is today.</string>
+    <string name="exam_plan_past">Your exam date, %1$s, has passed.</string>
+    <string name="exam_plan_progress">%1$d of %2$d lessons done for this ticket.</string>
+    <string name="exam_plan_lessons">About %1$s gets every lesson done a week early. Use that last week for practice exams, missed questions and oral practice.</string>
+    <string name="exam_plan_final_week">The final week. About %1$s finishes the lessons, but put practice exams, missed questions and oral practice first.</string>
+    <string name="exam_plan_revise">Every lesson is done. Keep sharp with practice exams, missed questions and oral practice until the day.</string>
+    <string name="exam_plan_good_luck">Get a good sleep, take your documents and photo ID, and read each question twice. Good luck.</string>
+    <string name="exam_plan_after">Set a new date if you have another exam coming up, or clear it.</string>
+    <plurals name="exam_plan_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="exam_plan_lessons_a_day">
+        <item quantity="one">%1$d lesson a day</item>
+        <item quantity="other">%1$d lessons a day</item>
+    </plurals>
     <string name="chart_tool_point">Point</string>
     <string name="chart_grade">Grade</string>
     <string name="chart_tool_measure">Rule and dividers</string>
@@ -742,7 +764,7 @@
     <string name="privacy_title">Privacy</string>
     <string name="privacy_intro">NauticleBC is an independent study aid. It is not connected with Transport Canada. It has no ads, no tracking and no analytics. This page says plainly what the app keeps, where it keeps it, and how to remove it.</string>
     <string name="privacy_h_phone">Without an account</string>
-    <string name="privacy_b_phone">Everything stays on this phone: the lessons you have finished, your quiz scores, the questions saved for review, your reading settings, the ticket you chose, your knot practice, your oral practice marks, your sea time log and your logbook. None of it is sent anywhere. Read-aloud and the examiner\'s voice only use voices that run on the phone itself, so text is not sent out to be spoken. Your oral practice answers are not saved, only the mark you gave yourself. If you tap Speak your answer, the phone\'s own speech recognition service (often Google\'s) turns your words into text; depending on the phone\'s settings, it may do that on its maker\'s servers. NauticleBC only receives the text.</string>
+    <string name="privacy_b_phone">Everything stays on this phone: the lessons you have finished, your quiz scores, the questions saved for review, your reading settings, the ticket you chose, your knot practice, your oral practice marks, any exam dates you set, your sea time log and your logbook. None of it is sent anywhere. Read-aloud and the examiner\'s voice only use voices that run on the phone itself, so text is not sent out to be spoken. Your oral practice answers are not saved, only the mark you gave yourself. If you tap Speak your answer, the phone\'s own speech recognition service (often Google\'s) turns your words into text; depending on the phone\'s settings, it may do that on its maker\'s servers. NauticleBC only receives the text.</string>
     <string name="privacy_h_account">With an account</string>
     <string name="privacy_b_account">An account is optional. If you make one, the app keeps your email address, the name Google gives it if you sign in with Google, a nickname if you choose one, and an account number made by the sign-in service. A copy of the study data listed above is saved to your account, including everything you type into the sea time log and the logbook, such as vessel names, official numbers, dates, ranks, engine hours, maintenance and notes. It is used only to give your data back to you on this or another phone.</string>
     <string name="privacy_h_where">Where it is kept</string>

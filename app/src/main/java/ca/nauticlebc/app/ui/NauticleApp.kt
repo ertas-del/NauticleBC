@@ -176,6 +176,7 @@ fun NauticleApp() {
                     onOpenCharts = { navController.navigate(Routes.CHARTS) },
                     onOpenOral = { navController.navigate(Routes.oral(ticketId)) },
                     onBack = { navController.popBackStack() },
+                    progress = progress,
                 )
             }
         }

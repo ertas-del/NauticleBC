@@ -8,7 +8,7 @@ analytics. This page says plainly what the app keeps, where it keeps it, and how
 ## Without an account
 
 Everything stays on the phone: the lessons you have finished, your quiz scores, the questions saved for review, your
-reading settings, the ticket you chose, your knot practice, your oral practice marks, your sea time log and your logbook. None of it is sent
+reading settings, the ticket you chose, your knot practice, your oral practice marks, any exam dates you set, your sea time log and your logbook. None of it is sent
 anywhere. Read-aloud and the examiner's voice in oral practice only use voices that run on the phone itself, so text is
 not sent out to be spoken. Oral practice answers are not saved, only the mark you gave yourself. If you tap Speak your answer, the phone's own speech
 recognition service (often Google's) turns your words into text; depending on the phone's settings it may do that on its
