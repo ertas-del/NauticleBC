@@ -99,6 +99,13 @@ jobs:
           path: lights-pdf
           key: ccg-list-of-lights-${{ github.run_id }}
 
+      - name: Licence texts to read (CHS NONNA, for the depth layer)
+        if: contains(env.LAYERS, 'licences')
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 3 -o nonna-licence.pdf "https://api-proxy.edh-cde.dfo-mpo.gc.ca/catalogue/records/d3881c4c-650d-4070-bf9b-1e00aabf0a1d/attachments/CHS_NONNA_LICENCE-LICENCE_NONNA_DU_SHC.pdf"
+          python3 -c "import pdfplumber; pdf=pdfplumber.open('nonna-licence.pdf'); open('out/licence-nonna.txt','w').write('\n\n'.join((p.extract_text() or '') for p in pdf.pages))"
+
       - name: Publish to the map-data release
         if: always()
         env:
