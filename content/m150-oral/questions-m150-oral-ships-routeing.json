@@ -1,0 +1,181 @@
+{
+  "module": "m150-oral",
+  "questions": [
+    {
+      "id": "m150.oral.ships-routeing.q01",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the purpose of ships' routeing?",
+      "options": [
+        "To collect harbour dues from ships using the lanes",
+        "To improve safety where traffic converges or is dense",
+        "To shorten passages for large ships on long voyages",
+        "To keep fishing vessels out of busy shipping areas"
+      ],
+      "correct_index": 1,
+      "explanation": "The General Provisions say routeing improves safety in converging areas and where traffic is dense or room is limited.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q02",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a traffic lane?",
+      "options": [
+        "The area between a scheme and the coast",
+        "An area that ships should avoid entirely",
+        "A defined area where traffic is one-way",
+        "A route with traffic going both ways"
+      ],
+      "correct_index": 2,
+      "explanation": "A traffic lane is one-way. A two-way route has traffic both ways; an inshore traffic zone lies between the scheme and the coast.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q03",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What is an inshore traffic zone?",
+      "options": [
+        "The lane that lies nearest the shore",
+        "A zone where only pilots may navigate",
+        "A deep-water route that runs close to land",
+        "The area between a TSS and the coast"
+      ],
+      "correct_index": 3,
+      "explanation": "An inshore traffic zone lies between the landward boundary of a traffic separation scheme and the coast.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q04",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Who should normally use a deep-water route?",
+      "options": [
+        "Mainly deep-draught ships",
+        "All vessels, to keep clear of shoals",
+        "Fishing vessels while towing gear",
+        "Only vessels under 20 m"
+      ],
+      "correct_index": 0,
+      "explanation": "Deep-water routes are surveyed for clearance and are mainly for deep-draught ships. Other through traffic should avoid them where practicable.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q05",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "A power-driven vessel is following a traffic lane. Does that give her right of way over a crossing vessel?",
+      "options": [
+        "Only at night or in restricted visibility",
+        "No; the steering rules still apply",
+        "Yes, always, whatever the situation",
+        "Yes, if she is more than 20 m long"
+      ],
+      "correct_index": 1,
+      "explanation": "Rule 10 governs conduct in a scheme, but all the other rules still apply. Following a lane or through route gives no right of way.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q06",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Under Canada's modification to rule 10, may a fishing vessel fish in or near a TSS?",
+      "options": [
+        "Only inside the inshore traffic zone",
+        "Only while heading the same way as the lane",
+        "Yes, any direction, but must not impede lane traffic",
+        "No, never, anywhere in or near a scheme"
+      ],
+      "correct_index": 2,
+      "explanation": "Canada allows fishing vessels to fish in any direction in or near a TSS, as long as they do not impede vessels following a lane.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q07",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which BC routeing schemes are compulsory and IMO-adopted?",
+      "options": [
+        "Johnstone Strait and Broughton Strait",
+        "Vancouver and Approaches only",
+        "None; all BC schemes are recommended",
+        "Juan de Fuca and Haro Strait/Boundary Pass"
+      ],
+      "correct_index": 3,
+      "explanation": "Juan de Fuca and Haro Strait/Boundary Pass are compulsory. Johnstone Strait, Broughton Strait and Vancouver and Approaches have recommended schemes.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.ships-routeing.q08",
+      "lesson_id": "m150.oral.ships-routeing",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Are routeing systems compulsory for all ships?",
+      "options": [
+        "Recommended for all ships unless stated otherwise",
+        "Yes, every routeing system is compulsory",
+        "Only for ships of 500 GT or more",
+        "Only at night or in restricted visibility"
+      ],
+      "correct_index": 0,
+      "explanation": "The General Provisions say routeing systems are recommended for use by all ships unless stated otherwise. Some, like Juan de Fuca, are compulsory.",
+      "source_ids": [
+        "oral150-imo-a572-routeing",
+        "oral150-notmar-a10-routeing"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

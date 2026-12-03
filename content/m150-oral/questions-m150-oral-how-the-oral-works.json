@@ -1,0 +1,131 @@
+{
+  "module": "m150-oral",
+  "questions": [
+    {
+      "id": "m150.oral.how-the-oral-works.q01",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Where does the oral exam on general seamanship come in the Master 150 GT route?",
+      "options": [
+        "It replaces the written exams",
+        "Last, after the written exams",
+        "First, before any written exam",
+        "Halfway, between CP2 and SCS 3"
+      ],
+      "correct_index": 1,
+      "explanation": "The oral is the final step, taken once the written exams and other requirements are met.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.how-the-oral-works.q02",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "Which topic is in the 150 GT oral syllabus but new compared with the Fishing Master 4 oral?",
+      "options": [
+        "Pollution prevention rules",
+        "Weather forecasts and warnings",
+        "Search and rescue under IAMSAR",
+        "Distress and lifesaving signals"
+      ],
+      "correct_index": 2,
+      "explanation": "New ground includes IAMSAR and search and rescue, ships' routeing, passengers in emergencies, towing and emergency steering.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.how-the-oral-works.q03",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "Which seamanship item does the 2007 syllabus name specifically?",
+      "options": [
+        "Splicing wire rope",
+        "Painting and maintenance",
+        "Net mending",
+        "Mooring lines"
+      ],
+      "correct_index": 3,
+      "explanation": "The seamanship competence names mooring lines.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.how-the-oral-works.q04",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "medium",
+      "stem": "What time limit does the 2007 edition of TP 2293 set for the Master 150 GT oral?",
+      "options": [
+        "None; it is unlimited",
+        "30 minutes, fixed",
+        "One hour, fixed",
+        "Three hours, fixed"
+      ],
+      "correct_index": 0,
+      "explanation": "The 2007 edition lists the oral as unlimited in duration. Check the current edition.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.how-the-oral-works.q05",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "In an oral answer about an emergency, what should come first?",
+      "options": [
+        "The log entry you would make",
+        "The first action you would take",
+        "The section number of the regulation",
+        "Who you would tell afterwards"
+      ],
+      "correct_index": 1,
+      "explanation": "Start with the first action, then the steps in order, then who you tell and what you record.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "m150.oral.how-the-oral-works.q06",
+      "lesson_id": "m150.oral.how-the-oral-works",
+      "tickets": [
+        "master-150gt-domestic"
+      ],
+      "difficulty": "easy",
+      "stem": "You are asked a question in the oral and do not know the rule. What is the best response?",
+      "options": [
+        "Change the subject to what you know",
+        "Ask the examiner to skip the question",
+        "Say so, and where you would look it up",
+        "Guess a rule number, confidently"
+      ],
+      "correct_index": 2,
+      "explanation": "Examiners respect a master who knows where to find the answer. Never make up a rule.",
+      "source_ids": [
+        "oral150-tp2293-2007-ch11"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
