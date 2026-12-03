@@ -143,6 +143,15 @@
       "items": [
         "The Master 150 GT ticket now has its own Navigation Safety level 1 practice exam: 100 questions in 120 minutes, drawn from the Collision Regulations, Bridge Watch and tides. NS 1 is the same exam as on the 60 ton route, so a pass there carries over."
       ]
+    },
+    {
+      "id": "2026-12-03j",
+      "title": "Trim calculator",
+      "items": [
+        "The Stability group in the Skills trainer has a trim calculator. Enter the drafts, LBP, LCF, TPC and MCTC and the weights loaded, discharged or shifted, and it works out the sinkage, the change of trim, how much each end goes down or comes up, and the new drafts.",
+        "It also tells you how far to move a weight to get the trim you want.",
+        "One tap loads the worked example from the SCS 3 trim lesson. It is for practising the exam method; a real vessel uses her approved stability booklet."
+      ]
     }
   ]
 }
