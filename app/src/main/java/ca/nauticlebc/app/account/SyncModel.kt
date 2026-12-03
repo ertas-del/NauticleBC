@@ -38,9 +38,10 @@ data class LocalSnapshot(
         const val READING = "reading_prefs"
         const val TICKET = "ticket_choice"
         const val KNOTS = "knot_practice"
+        const val ORAL = "oral_practice"
 
         /** The preference files that travel with the account. Sync bookkeeping itself does not. */
-        val FILES = listOf(PROGRESS, RECALL, READING, TICKET, KNOTS)
+        val FILES = listOf(PROGRESS, RECALL, READING, TICKET, KNOTS, ORAL)
     }
 }
 
@@ -80,11 +81,30 @@ object SyncModel {
         val prefs = files.associateWith { file ->
             val a = local.prefs[file].orEmpty()
             val b = cloud.prefs[file].orEmpty()
-            if (file == LocalSnapshot.PROGRESS) mergeProgress(a, b) else b + a
+            when (file) {
+                LocalSnapshot.PROGRESS -> mergeProgress(a, b)
+                LocalSnapshot.ORAL -> mergeOral(a, b)
+                else -> b + a
+            }
         }
         val trips = (cloud.seaTime.associateBy { it.id } + local.seaTime.associateBy { it.id }).values
             .sortedWith(compareBy({ it.signedOn }, { it.id }))
         return LocalSnapshot(prefs = prefs, seaTime = trips, log = Logbook.merge(local.log, cloud.log))
+    }
+
+    /** Oral scenarios: the better mark from either phone, and a pass on either counts. */
+    private fun mergeOral(local: Map<String, PrefValue>, cloud: Map<String, PrefValue>): Map<String, PrefValue> {
+        val out = (cloud + local).toMutableMap()
+        for (key in local.keys intersect cloud.keys) {
+            val a = local.getValue(key)
+            val b = cloud.getValue(key)
+            out[key] = when {
+                key.startsWith("pass.") -> PrefValue("b", (a.v == "true" || b.v == "true").toString())
+                key.startsWith("best.") -> if ((b.v.toIntOrNull() ?: 0) > (a.v.toIntOrNull() ?: 0)) b else a
+                else -> a
+            }
+        }
+        return out
     }
 
     private fun mergeProgress(local: Map<String, PrefValue>, cloud: Map<String, PrefValue>): Map<String, PrefValue> {

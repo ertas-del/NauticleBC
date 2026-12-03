@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.dp
 import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.OralScenario
 import ca.nauticlebc.app.markdown.MdText
+import ca.nauticlebc.app.oral.OralResultStore
 import ca.nauticlebc.app.oral.ScenarioScoring
 import ca.nauticlebc.app.reading.ReadAloud
 import ca.nauticlebc.app.reading.ReadingPrefsStore
@@ -95,6 +96,10 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     LaunchedEffect(scenario.id, step, voiceOn) {
         if (voiceOn && !finished) voice.speak(examinerItems(scenario, step), rate) else voice.stop()
     }
+    val results = remember { OralResultStore(context) }
+    var saved by remember { mutableIntStateOf(0) } // bumps after each save so the counts below refresh
+    val passedCount = remember(saved, scenarios) { scenarios.count { results.passed(it.id) } }
+    val best = remember(saved, scenario.id) { results.best(scenario.id) }
     val speechInput = remember { canTakeSpeech(context) }
     val listen = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         if (result.resultCode == Activity.RESULT_OK) {
@@ -112,6 +117,16 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     }
 
     Text(stringResource(R.string.scenario_progress, index + 1, scenarios.size), style = MaterialTheme.typography.labelLarge)
+    Text(
+        buildString {
+            append(stringResource(R.string.scenario_passed_count, passedCount, scenarios.size))
+            if (best != null) {
+                append(" ")
+                append(stringResource(if (results.passed(scenario.id)) R.string.scenario_best_passed else R.string.scenario_best, best))
+            }
+        },
+        style = MaterialTheme.typography.bodyMedium,
+    )
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier = Modifier
@@ -206,6 +221,13 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     // Debrief
     val marks = ticked.orEmpty().toSet()
     val result = ScenarioScoring.result(scenario.expectedPoints, marks)
+    LaunchedEffect(scenario.id, result) {
+        results.record(scenario.id, result)
+        saved += 1
+    }
+    val nextUnpassed = remember(saved, index) {
+        (1 until scenarios.size).map { (index + it) % scenarios.size }.firstOrNull { !results.passed(scenarios[it].id) }
+    }
     Card(
         colors = CardDefaults.cardColors(
             containerColor = if (result.pass) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.errorContainer,
@@ -258,6 +280,11 @@ internal fun ScenarioPractice(scenarios: List<OralScenario>) {
     }
     Button(onClick = { restart((index + 1) % scenarios.size) }, modifier = Modifier.fillMaxWidth()) {
         Text(stringResource(R.string.scenario_next))
+    }
+    if (nextUnpassed != null && nextUnpassed != (index + 1) % scenarios.size) {
+        OutlinedButton(onClick = { restart(nextUnpassed) }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.scenario_next_unpassed))
+        }
     }
     OutlinedButton(onClick = { restart(index) }, modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
         Text(stringResource(R.string.scenario_again))
