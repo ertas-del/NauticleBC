@@ -90,6 +90,59 @@ private val DarkColors = darkColorScheme(
     onErrorContainer = Color(0xFFFFDAD6),
 )
 
+/** Cream page and soft dark brown-grey text, which many dyslexic readers find calmer than black on white. */
+private val PaperBg = Color(0xFFF6EFDF)
+private val PaperCard = Color(0xFFFBF6EA)
+private val PaperInk = Color(0xFF2F2A24)
+
+private val PaperColors = LightColors.copy(
+    background = PaperBg,
+    onBackground = PaperInk,
+    surface = PaperCard,
+    onSurface = PaperInk,
+    surfaceVariant = Color(0xFFEBE1CA),
+    onSurfaceVariant = Color(0xFF574E40),
+    surfaceContainerLowest = Color(0xFFFDFAF2),
+    surfaceContainerLow = Color(0xFFF9F3E5),
+    surfaceContainer = Color(0xFFF7F0E0),
+    surfaceContainerHigh = Color(0xFFFAF5E8),
+    surfaceContainerHighest = PaperCard,
+    outline = Color(0xFF9A8E78),
+)
+
+/** Night vision: black, deep red and soft red text, after the night mode of chart plotters. */
+private val RedInk = Color(0xFFFF8F80)
+private val RedColors = darkColorScheme(
+    primary = Color(0xFFE53935),
+    onPrimary = Color.Black,
+    primaryContainer = Color(0xFF4A0A06),
+    onPrimaryContainer = RedInk,
+    secondary = Color(0xFFC62828),
+    onSecondary = Color.Black,
+    secondaryContainer = Color(0xFF3A0604),
+    onSecondaryContainer = RedInk,
+    tertiary = Color(0xFFFF6F5E),
+    onTertiary = Color.Black,
+    tertiaryContainer = Color(0xFF4A0A06),
+    onTertiaryContainer = RedInk,
+    background = Color.Black,
+    onBackground = RedInk,
+    surface = Color(0xFF1C0000),
+    onSurface = RedInk,
+    surfaceVariant = Color(0xFF2E0402),
+    onSurfaceVariant = Color(0xFFE07468),
+    surfaceContainerLowest = Color.Black,
+    surfaceContainerLow = Color(0xFF140000),
+    surfaceContainer = Color(0xFF1C0000),
+    surfaceContainerHigh = Color(0xFF240100),
+    surfaceContainerHighest = Color(0xFF2E0402),
+    outline = Color(0xFF8C2A22),
+    error = Color(0xFFFF5449),
+    onError = Color.Black,
+    errorContainer = Color(0xFF5C0A06),
+    onErrorContainer = RedInk,
+)
+
 private val NauticalShapes = Shapes(
     extraSmall = RoundedCornerShape(8.dp),
     small = RoundedCornerShape(12.dp),
@@ -120,9 +173,16 @@ fun nauticalTopAppBarColors(): TopAppBarColors = TopAppBarDefaults.topAppBarColo
 )
 
 @Composable
-fun NauticleTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+fun NauticleTheme(look: Look = LookState.current, content: @Composable () -> Unit) {
+    val scheme = when (look) {
+        Look.FOLLOW_PHONE -> if (isSystemInDarkTheme()) DarkColors else LightColors
+        Look.DAY -> LightColors
+        Look.NIGHT -> DarkColors
+        Look.PAPER -> PaperColors
+        Look.RED -> RedColors
+    }
     MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
+        colorScheme = scheme,
         shapes = NauticalShapes,
         typography = NauticalType,
         content = content,
