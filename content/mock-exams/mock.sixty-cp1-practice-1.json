@@ -1,0 +1,25 @@
+{
+  "id": "mock.sixty-cp1-practice-1",
+  "title": "CP1 multiple-choice practice (Master, Limited < 60 GT)",
+  "ticket": "master-limited-60gt",
+  "question_count": 10,
+  "time_limit_minutes": 20,
+  "pass_mark_percent": 70,
+  "blueprint": [
+    {
+      "module": "chartwork",
+      "count": 7
+    },
+    {
+      "module": "tides",
+      "count": 3
+    }
+  ],
+  "notes": "Practice format, not the official exam. Training providers report CP1 as three hours: 10 multiple-choice questions worth 3 marks each, plus 5 practical chartwork questions worth 5 to 15 marks each. This practice covers only the 10 multiple-choice questions, drawn 7 from the chartwork module and 3 from the tides module; practise the plotting on the app's practice charts or a paper training chart. The 20 minute time limit is our own share of the three hours. The 70 per cent pass mark follows the 2019 draft of TP 2293 and has not been confirmed against the current TP 2293. Questions are original practice items, not Transport Canada questions. Study aid, not a navigation aid.",
+  "source_ids": [
+    "sixty-holland-cp1",
+    "sixty-nauticalmind-cp1",
+    "sixty-tp2293-2019-draft"
+  ],
+  "review_status": "needs_expert_review"
+}
