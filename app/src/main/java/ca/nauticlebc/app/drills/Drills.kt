@@ -28,6 +28,7 @@ enum class DrillKind(@StringRes val label: Int) {
     Stability(R.string.drill_kind_stability),
     LightRange(R.string.drill_kind_light_range),
     CourseMadeGood(R.string.drill_kind_cmg),
+    AngleOnTheBow(R.string.drill_kind_bow_angle),
 }
 
 /** One generated question with its answer and the working shown after the learner checks. */
@@ -73,6 +74,7 @@ object Drills {
         DrillKind.Stability -> stability(random)
         DrillKind.LightRange -> lightRange(random)
         DrillKind.CourseMadeGood -> courseMadeGood(random)
+        DrillKind.AngleOnTheBow -> angleOnTheBow(random)
     }
 
     private fun wrap(v: Int): Int = ((v % 360) + 360) % 360
@@ -287,6 +289,57 @@ object Drills {
                 DrillText(R.string.drill_prompt_cmg, listOf(DrillArg.Str(heading.toString().padStart(3, '0')), DrillArg.Str(speed.toString()), DrillArg.Str(set.toString().padStart(3, '0')), s(rate))),
                 cmg.toDouble(), 2.0, true, R.string.drill_unit_degrees, steps,
             )
+        }
+    }
+
+    private val BOW_ANGLES = intArrayOf(20, 25, 30, 35, 40)
+
+    /**
+     * Distance off without a plot, from chartwork.running-fix: when the angle on the bow doubles, the run equals
+     * the distance off at the second bearing, and the distance abeam is that times the sine of the second angle.
+     * The four-point bearing (45° then abeam) gives the distance abeam as the run.
+     */
+    private fun angleOnTheBow(random: Random): Drill {
+        val speed = random.nextInt(5, 13)
+        val minutes = MINUTES[random.nextInt(MINUTES.size)] / 3 // 10 to 40 minutes
+        val run = speed * minutes / 60.0
+        return when (random.nextInt(3)) {
+            0 -> Drill(
+                DrillKind.AngleOnTheBow,
+                DrillText(R.string.drill_prompt_four_point, listOf(DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()))),
+                round2(run), 0.05, false, R.string.drill_unit_nm,
+                listOf(
+                    DrillText(R.string.drill_step_bow_run, listOf(DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()), s(run))),
+                    DrillText(R.string.drill_step_four_point, listOf(s(run))),
+                ),
+            )
+            1 -> {
+                val a = BOW_ANGLES[random.nextInt(BOW_ANGLES.size)]
+                Drill(
+                    DrillKind.AngleOnTheBow,
+                    DrillText(R.string.drill_prompt_doubling, listOf(DrillArg.Str(a.toString()), DrillArg.Str((2 * a).toString()), DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()))),
+                    round2(run), 0.05, false, R.string.drill_unit_nm,
+                    listOf(
+                        DrillText(R.string.drill_step_bow_run, listOf(DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()), s(run))),
+                        DrillText(R.string.drill_step_doubling, listOf(s(run))),
+                    ),
+                )
+            }
+            else -> {
+                val a = BOW_ANGLES[random.nextInt(BOW_ANGLES.size)]
+                val sine = kotlin.math.sin(Math.toRadians(2.0 * a))
+                val abeam = run * sine
+                Drill(
+                    DrillKind.AngleOnTheBow,
+                    DrillText(R.string.drill_prompt_doubling_abeam, listOf(DrillArg.Str(a.toString()), DrillArg.Str((2 * a).toString()), DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()))),
+                    round2(abeam), 0.05, false, R.string.drill_unit_nm,
+                    listOf(
+                        DrillText(R.string.drill_step_bow_run, listOf(DrillArg.Str(speed.toString()), DrillArg.Str(minutes.toString()), s(run))),
+                        DrillText(R.string.drill_step_doubling, listOf(s(run))),
+                        DrillText(R.string.drill_step_abeam, listOf(s(run), DrillArg.Str((2 * a).toString()), s(sine), s(abeam))),
+                    ),
+                )
+            }
         }
     }
 

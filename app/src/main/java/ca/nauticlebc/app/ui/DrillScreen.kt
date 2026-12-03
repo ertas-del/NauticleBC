@@ -16,13 +16,17 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.heading
@@ -36,6 +40,9 @@ import ca.nauticlebc.app.drills.DrillArg
 import ca.nauticlebc.app.drills.DrillKind
 import ca.nauticlebc.app.drills.DrillText
 import ca.nauticlebc.app.drills.Drills
+import ca.nauticlebc.app.markdown.MdText
+import ca.nauticlebc.app.reading.ReadAloud
+import ca.nauticlebc.app.reading.ReadingPrefsStore
 import kotlin.random.Random
 
 /** Turns a [DrillText] into display text, looking up East/West and add/subtract words in the string resources. */
@@ -71,6 +78,12 @@ fun DrillScreen(onBack: () -> Unit) {
 
     val kind = DrillKind.entries.getOrNull(kindIndex)
     val drill: Drill = remember(kindIndex, seed) { Drills.forSeed(kind, seed) }
+
+    val context = LocalContext.current
+    val voice = remember { ReadAloud(context) }
+    val rate = remember { ReadingPrefsStore(context).load().speechRate }
+    DisposableEffect(Unit) { onDispose { voice.shutdown() } }
+    LaunchedEffect(kindIndex, seed) { voice.stop() }
 
     fun next() {
         seed = Random.nextLong()
@@ -111,7 +124,21 @@ fun DrillScreen(onBack: () -> Unit) {
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.semantics { heading() },
             )
-            Text(text = drillString(drill.prompt), style = MaterialTheme.typography.bodyLarge)
+            val promptText = drillString(drill.prompt)
+            Text(text = promptText, style = MaterialTheme.typography.bodyLarge)
+            val stepTexts = drill.steps.map { drillString(it) }
+            if (!voice.unavailable) {
+                TextButton(onClick = {
+                    if (voice.speaking) {
+                        voice.stop()
+                    } else {
+                        val say = { t: String -> MdText.SpeechItem(MdText.speakable(t), 700) }
+                        voice.speak(listOf(say(promptText)) + if (checked) stepTexts.map(say) else emptyList(), rate)
+                    }
+                }) {
+                    Text(stringResource(if (voice.speaking) R.string.quiz_stop_reading else if (checked) R.string.drill_read_with_working else R.string.quiz_read_aloud))
+                }
+            }
 
             val unit = stringResource(drill.unit)
             OutlinedTextField(
@@ -164,8 +191,8 @@ fun DrillScreen(onBack: () -> Unit) {
                             style = MaterialTheme.typography.titleSmall,
                             modifier = Modifier.semantics { heading() },
                         )
-                        drill.steps.forEach { step ->
-                            Text(drillString(step), style = MaterialTheme.typography.bodyMedium)
+                        stepTexts.forEach { step ->
+                            Text(step, style = MaterialTheme.typography.bodyMedium)
                         }
                     }
                 }
