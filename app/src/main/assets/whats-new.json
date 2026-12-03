@@ -208,6 +208,15 @@
         "The line under the map now shows the depth band at the centre cross. A legend sits under the zoom buttons, and a Depth switch turns the shading off.",
         "This is for learning to read the shape of the bottom, not for navigation. The depth shading carries the Hydrographic Service's notice on the map credits page."
       ]
+    },
+    {
+      "id": "2026-12-04d",
+      "title": "Sea temperature on the map",
+      "items": [
+        "The BC learning map has a new Sea temp layer: the twelve DFO lightstations that sample the sea every day, from Langara and Bonilla in the north to Race Rocks in the south.",
+        "Each tag shows the latest monthly sea temperature. Tap one to see how that month compared with a usual year, the salinity, and a small chart of the whole year.",
+        "These are monthly averages from samples taken near high tide, updated about every three months. They are for learning, not live readings."
+      ]
     }
   ]
 }
