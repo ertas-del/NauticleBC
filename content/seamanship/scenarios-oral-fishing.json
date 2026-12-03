@@ -1,0 +1,525 @@
+{
+  "module": "seamanship",
+  "scenarios": [
+    {
+      "id": "seamanship.oral.seine-set-heavy-list",
+      "tickets": [
+        "fishing-master-4"
+      ],
+      "situation": "You are purse seining herring. The set is bigger than you expected and, as the crew dry up the net alongside, the vessel takes a heavy list towards the net and water is coming over the rail.",
+      "examiner_prompts": [
+        "What do you do right now?",
+        "The list is getting worse. What is your last resort?",
+        "What should already be in place on board before a set like this?"
+      ],
+      "expected_points": [
+        {
+          "point": "Stop hauling and drying up, and ease the load on the net and the block",
+          "required": true,
+          "keywords": [
+            "stop hauling",
+            "stop drying",
+            "ease",
+            "slack",
+            "stop the block"
+          ]
+        },
+        {
+          "point": "Release the load with the quick-release gear if she keeps going over",
+          "required": true,
+          "keywords": [
+            "quick release",
+            "release",
+            "let go",
+            "cut"
+          ]
+        },
+        {
+          "point": "Let fish out of the net (open the bag or roll the corkline) rather than lose the vessel",
+          "required": true,
+          "keywords": [
+            "let the fish go",
+            "let fish out",
+            "open the net",
+            "roll",
+            "release the fish",
+            "lose the set"
+          ]
+        },
+        {
+          "point": "Close weathertight doors, hatches and openings on the low side",
+          "required": true,
+          "keywords": [
+            "close",
+            "doors",
+            "hatch",
+            "weathertight",
+            "watertight"
+          ]
+        },
+        {
+          "point": "Crew in lifejackets and clear of the low side and the gear",
+          "required": false,
+          "keywords": [
+            "lifejacket",
+            "pfd",
+            "high side",
+            "keep clear"
+          ]
+        },
+        {
+          "point": "Written procedures for purse seining include a quick release of loads usable in an emergency, and the crew are drilled on it",
+          "required": true,
+          "keywords": [
+            "written procedure",
+            "procedure",
+            "drill",
+            "quick release"
+          ]
+        },
+        {
+          "point": "Know and stay within the safe limits in the stability notice and booklet",
+          "required": false,
+          "keywords": [
+            "stability notice",
+            "booklet",
+            "safe operating",
+            "limits"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sixty-fvsr-crc-1486-xml",
+        "stab-fvsr-crc-1486-stability",
+        "sea-c-fao-ftp517",
+        "med-tc-tp10038"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.written-safety-procedures",
+      "tickets": [
+        "fishing-master-4"
+      ],
+      "situation": "You have just bought a 14 m seiner and will be master. A Transport Canada inspector asks to see your written safety procedures and your drill records.",
+      "examiner_prompts": [
+        "What must your written safety procedures cover?",
+        "What do you have to do about drills?",
+        "How long do you keep the records?"
+      ],
+      "expected_points": [
+        {
+          "point": "Where all the safety equipment is and how to use it",
+          "required": true,
+          "keywords": [
+            "safety equipment",
+            "location",
+            "how to use"
+          ]
+        },
+        {
+          "point": "Preventing falls overboard and recovering a person who goes over",
+          "required": true,
+          "keywords": [
+            "overboard",
+            "fall",
+            "recover",
+            "retrieve"
+          ]
+        },
+        {
+          "point": "Protecting limbs from rotating equipment, and keeping clear of ropes, lines and nets",
+          "required": true,
+          "keywords": [
+            "rotating",
+            "winch",
+            "drum",
+            "block",
+            "ropes",
+            "nets",
+            "bight"
+          ]
+        },
+        {
+          "point": "For purse seining: a quick release of loads usable in an emergency",
+          "required": true,
+          "keywords": [
+            "quick release"
+          ]
+        },
+        {
+          "point": "Preventing fires and explosions",
+          "required": false,
+          "keywords": [
+            "fire",
+            "explosion"
+          ]
+        },
+        {
+          "point": "Keeping her watertight and weathertight to prevent flooding",
+          "required": false,
+          "keywords": [
+            "watertight",
+            "weathertight",
+            "flooding",
+            "down flooding"
+          ]
+        },
+        {
+          "point": "Safe loading, stowing and unloading of catch, bait and stores, and using towing and lifting gear without overloading",
+          "required": false,
+          "keywords": [
+            "loading",
+            "stow",
+            "overload",
+            "lifting"
+          ]
+        },
+        {
+          "point": "Hold drills often enough that the crew stays proficient, and record every drill",
+          "required": true,
+          "keywords": [
+            "drill",
+            "proficient",
+            "record",
+            "practice"
+          ]
+        },
+        {
+          "point": "Keep the maintenance and drill records for seven years",
+          "required": true,
+          "keywords": [
+            "seven years",
+            "7 years"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sixty-fvsr-crc-1486-xml",
+        "sea-c-tc-templates-page",
+        "med-tc-tp10038"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.stability-modification",
+      "tickets": [
+        "fishing-master-4"
+      ],
+      "situation": "The owner wants to fit a bigger net drum, a heavier crane and a refrigerated seawater plant on your 17 m fishing vessel before next season.",
+      "examiner_prompts": [
+        "Can you just go ahead and fish with the new gear?",
+        "What paperwork has to be on board, and who must know it?",
+        "How do you operate her afterwards?"
+      ],
+      "expected_points": [
+        {
+          "point": "This is a major modification likely to affect stability, so she needs a new stability assessment by a competent person before she fishes",
+          "required": true,
+          "keywords": [
+            "stability assessment",
+            "competent person",
+            "naval architect",
+            "assessment"
+          ]
+        },
+        {
+          "point": "Keep a record of every modification that affects stability until a new assessment covers it",
+          "required": true,
+          "keywords": [
+            "record",
+            "modification"
+          ]
+        },
+        {
+          "point": "A free surface from tanks like RSW can call for a full assessment",
+          "required": false,
+          "keywords": [
+            "free surface",
+            "full assessment",
+            "rsw",
+            "tank"
+          ]
+        },
+        {
+          "point": "Carry the stability booklet or record of stability on board",
+          "required": true,
+          "keywords": [
+            "booklet",
+            "record of stability"
+          ]
+        },
+        {
+          "point": "Post the stability notice where it can be seen, and make sure the crew know what it says",
+          "required": true,
+          "keywords": [
+            "stability notice",
+            "posted",
+            "crew know",
+            "familiar"
+          ]
+        },
+        {
+          "point": "Operate within the safe operating limits in the booklet or record, and pass the records to any new owner",
+          "required": true,
+          "keywords": [
+            "safe operating",
+            "limits"
+          ]
+        }
+      ],
+      "source_ids": [
+        "stab-fvsr-crc-1486-stability",
+        "sixty-fvsr-crc-1486-xml",
+        "sixty-tc-stability-training"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.fish-hold-free-surface",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt"
+      ],
+      "situation": "You are loading herring in bulk into an undivided fish hold. One of the RSW tanks is half full and the vessel feels tender and slow to come back from a roll.",
+      "examiner_prompts": [
+        "Why does she feel tender?",
+        "What do you do about it now?",
+        "How should the hold be set up so this does not happen?"
+      ],
+      "expected_points": [
+        {
+          "point": "Free surface in the slack tank and the loose catch raises the effective centre of gravity and cuts GM",
+          "required": true,
+          "keywords": [
+            "free surface",
+            "slack",
+            "gm",
+            "centre of gravity",
+            "center of gravity"
+          ]
+        },
+        {
+          "point": "Fill the slack tank or pump it out so it is not half full",
+          "required": true,
+          "keywords": [
+            "fill",
+            "pump out",
+            "press up",
+            "empty"
+          ]
+        },
+        {
+          "point": "Stop loading and keep the weight low and on the centreline",
+          "required": true,
+          "keywords": [
+            "stop loading",
+            "keep it low",
+            "centreline",
+            "centerline",
+            "trim"
+          ]
+        },
+        {
+          "point": "Check the list and freeboard against the stability notice and her safe operating limits",
+          "required": false,
+          "keywords": [
+            "freeboard",
+            "stability notice",
+            "limits",
+            "list"
+          ]
+        },
+        {
+          "point": "Divide the hold with fishtight longitudinal divisions (pen boards), or carry catch in containers no wider than a third of her breadth",
+          "required": true,
+          "keywords": [
+            "pen board",
+            "division",
+            "longitudinal",
+            "third",
+            "containers",
+            "totes"
+          ]
+        },
+        {
+          "point": "A vessel carrying bulk catch with a free surface needs a full stability assessment unless the hold is divided or the catch is in small containers",
+          "required": false,
+          "keywords": [
+            "full assessment",
+            "stability assessment"
+          ]
+        }
+      ],
+      "source_ids": [
+        "stab-fvsr-crc-1486-stability",
+        "stab-swos-dca-4-3",
+        "sea-c-fao-ftp517"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.caught-in-gear",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt"
+      ],
+      "situation": "Hauling gear, a deckhand's sleeve is caught and his arm is pulled into the turning drum. He is screaming and bleeding badly.",
+      "examiner_prompts": [
+        "What is the very first thing you do?",
+        "How do you treat him and get help?",
+        "Afterwards, what do you report and change?"
+      ],
+      "expected_points": [
+        {
+          "point": "Stop the machinery at once with the emergency stop or the controls",
+          "required": true,
+          "keywords": [
+            "emergency stop",
+            "stop the",
+            "shut down",
+            "kill"
+          ]
+        },
+        {
+          "point": "Do not reverse the drum blindly; free him carefully once it is stopped and safe",
+          "required": false,
+          "keywords": [
+            "reverse",
+            "carefully",
+            "free him"
+          ]
+        },
+        {
+          "point": "Control the bleeding with direct pressure, and treat for shock",
+          "required": true,
+          "keywords": [
+            "pressure",
+            "bleeding",
+            "shock",
+            "tourniquet"
+          ]
+        },
+        {
+          "point": "Call MCTS for medical advice and a medevac (PAN-PAN, or MAYDAY if life-threatening)",
+          "required": true,
+          "keywords": [
+            "mcts",
+            "medevac",
+            "pan",
+            "mayday",
+            "medical advice",
+            "coast guard"
+          ]
+        },
+        {
+          "point": "Report a serious injury to the Transportation Safety Board",
+          "required": true,
+          "keywords": [
+            "tsb",
+            "transportation safety",
+            "report"
+          ]
+        },
+        {
+          "point": "Review guards, the written procedure for rotating equipment and crew training, and record what happened",
+          "required": false,
+          "keywords": [
+            "guard",
+            "procedure",
+            "training",
+            "record"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sixty-fvsr-crc-1486-xml",
+        "sixty-tsb-regs-sor-2014-37-xml",
+        "fa-tc-tp13008",
+        "roc-ramn-2026-procedures"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "seamanship.oral.net-in-propeller",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt"
+      ],
+      "situation": "Setting the seine in a strong tide near a reef, the net drifts under the stern and wraps the propeller. The engine stalls and you are drifting towards the reef.",
+      "examiner_prompts": [
+        "What are your first actions?",
+        "How do you stop the drift?",
+        "Can you send someone over the side to clear it?"
+      ],
+      "expected_points": [
+        {
+          "point": "Shut down the engine and keep it from being restarted while the prop is fouled",
+          "required": true,
+          "keywords": [
+            "shut down",
+            "engine off",
+            "don't restart",
+            "do not restart"
+          ]
+        },
+        {
+          "point": "Work out how fast you are drifting towards the reef",
+          "required": true,
+          "keywords": [
+            "drift",
+            "how fast",
+            "how long"
+          ]
+        },
+        {
+          "point": "Use the skiff to tow her off, or anchor in time",
+          "required": true,
+          "keywords": [
+            "skiff",
+            "tow",
+            "anchor"
+          ]
+        },
+        {
+          "point": "Call MCTS and nearby vessels with PAN-PAN; MAYDAY if grounding is imminent",
+          "required": true,
+          "keywords": [
+            "pan",
+            "mcts",
+            "mayday",
+            "coast guard",
+            "nearby"
+          ]
+        },
+        {
+          "point": "Lifejackets on, crew clear of the net and lines under strain",
+          "required": false,
+          "keywords": [
+            "lifejacket",
+            "keep clear",
+            "strain"
+          ]
+        },
+        {
+          "point": "No diving in a strong tide, cold water and a net; clear it from deck or in shelter with proper precautions",
+          "required": true,
+          "keywords": [
+            "not dive",
+            "no diving",
+            "don't dive",
+            "cold water",
+            "current",
+            "shelter"
+          ]
+        }
+      ],
+      "source_ids": [
+        "sea-c-tc-tp14070",
+        "roc-ramn-2026-procedures",
+        "sixty-fvsr-crc-1486-xml"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
