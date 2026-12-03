@@ -1,0 +1,29 @@
+{
+  "id": "mock.m150-ns1-practice-1",
+  "title": "Master 150 GT Navigation Safety (NS 1) practice exam",
+  "ticket": "master-150gt-domestic",
+  "question_count": 100,
+  "time_limit_minutes": 120,
+  "pass_mark_percent": 70,
+  "blueprint": [
+    {
+      "module": "colregs",
+      "count": 80
+    },
+    {
+      "module": "bridge-watch",
+      "count": 15
+    },
+    {
+      "module": "tides",
+      "count": 5
+    }
+  ],
+  "notes": "Practice format, not the official Transport Canada exam. Navigation Safety level 1 is the same exam for the 60 ton route, Fishing Master 4 and Master 150 GT, Domestic, so this uses the same shape as the 60 ton NS1 practice exam: 100 multiple-choice questions, 120 minutes and 70 per cent, as training providers report and the 2019 draft of TP 2293 sets out. Neither has been confirmed against the current TP 2293, and the real exam may differ. The weighting (80 COLREGs, 15 bridge watch, 5 tides) is our own choice. Questions are original practice items, not Transport Canada questions. Study aid, not a navigation aid.",
+  "source_ids": [
+    "sixty-holland-ns1",
+    "sixty-tp2293-2019-draft",
+    "pw-tp2293-2019-draft-syllabi"
+  ],
+  "review_status": "needs_expert_review"
+}
