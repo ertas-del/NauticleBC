@@ -311,6 +311,8 @@
     <string name="exam_plan_today">Your exam is today.</string>
     <string name="exam_plan_past">Your exam date, %1$s, has passed.</string>
     <string name="exam_plan_progress">%1$d of %2$d lessons done for this ticket.</string>
+    <string name="module_progress">%1$d of %2$d lessons done</string>
+    <string name="module_quiz_average">" · quiz average %1$d%%"</string>
     <string name="exam_plan_lessons">About %1$s gets every lesson done a week early. Use that last week for practice exams, missed questions and oral practice.</string>
     <string name="exam_plan_final_week">The final week. About %1$s finishes the lessons, but put practice exams, missed questions and oral practice first.</string>
     <string name="exam_plan_revise">Every lesson is done. Keep sharp with practice exams, missed questions and oral practice until the day.</string>

@@ -97,8 +97,21 @@ fun TicketScreen(
                         moduleDescRes(module)?.let { desc ->
                             Text(stringResource(desc), style = MaterialTheme.typography.bodyMedium)
                         }
+                        val inModule = ticketBundle.lessons.filter { it.module == module }
+                        val done = inModule.count { progress[it.id]?.completed == true }
+                        val scores = inModule.mapNotNull { progress[it.id]?.best }.filter { it.total > 0 }
+                        val line = buildString {
+                            append(
+                                if (done == 0) androidx.compose.ui.platform.LocalContext.current.resources.getQuantityString(R.plurals.ticket_lesson_count, count, count)
+                                else stringResource(R.string.module_progress, done, count),
+                            )
+                            if (scores.isNotEmpty()) {
+                                val avg = scores.sumOf { it.percent } / scores.size
+                                append(stringResource(R.string.module_quiz_average, avg))
+                            }
+                        }
                         Text(
-                            androidx.compose.ui.platform.LocalContext.current.resources.getQuantityString(R.plurals.ticket_lesson_count, count, count),
+                            line,
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
