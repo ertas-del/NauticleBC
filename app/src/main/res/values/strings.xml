@@ -239,6 +239,11 @@
     <string name="chart_card_desc">Fictional charts for real chartwork: plot positions, measure with a parallel rule and dividers, lay off courses and bearings, then get marked.</string>
     <string name="chart_screen_title">Practice charts</string>
     <string name="chart_none">No practice charts are in this build.</string>
+    <string name="chart_pick_intro">Pick a chart. Each one is an invented place with its own exercises, from reading a position to working a passage.</string>
+    <plurals name="chart_exercise_count">
+        <item quantity="one">%1$d exercise</item>
+        <item quantity="other">%1$d exercises</item>
+    </plurals>
     <string name="chart_fictional_banner">Fictional training chart. Not for navigation.</string>
     <string name="chart_tap_hint">Tap the chart to read a position.</string>
     <string name="chart_cursor">%1$s  %2$s</string>
