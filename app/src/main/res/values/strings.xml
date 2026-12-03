@@ -178,6 +178,14 @@
     <string name="drill_kind_sdt">Speed, distance, time</string>
     <string name="drill_kind_light_range">Light first seen</string>
     <string name="drill_kind_cmg">Course made good</string>
+    <string name="drill_kind_bow_angle">Angle on the bow</string>
+    <string name="drill_prompt_four_point">Steady course and speed of %1$s knots. A light is 45° on the bow, and %2$s minutes later it is abeam. How far off is it when abeam?</string>
+    <string name="drill_prompt_doubling">Steady course and speed of %3$s knots. A light is %1$s° on the bow, and %4$s minutes later it is %2$s° on the bow. How far off is it at the second bearing?</string>
+    <string name="drill_prompt_doubling_abeam">Steady course and speed of %3$s knots. A light is %1$s° on the bow, and %4$s minutes later it is %2$s° on the bow. Keeping on, how far off will it be when abeam?</string>
+    <string name="drill_step_bow_run">Run between the bearings = %1$s knots × %2$s minutes ÷ 60 = %3$s nautical miles.</string>
+    <string name="drill_step_four_point">Four-point bearing: from 45° to abeam, the distance off when abeam equals the run, %1$s nautical miles.</string>
+    <string name="drill_step_doubling">The angle on the bow has doubled, so the distance off at the second bearing equals the run, %1$s nautical miles.</string>
+    <string name="drill_step_abeam">Distance abeam = %1$s × sin %2$s° = %1$s × %3$s = %4$s nautical miles.</string>
     <string name="drill_prompt_light_range">A light %1$s m high just rises above the horizon. Your eye is %2$s m above the water. How far off the light are you? Use 2.08 × √height for each horizon.</string>
     <string name="drill_step_light_roots">√%1$s = %2$s for the light, and √%3$s = %4$s for your eye.</string>
     <string name="drill_step_light_range">2.08 × (%1$s) = %2$s nautical miles. That is where the two horizons just meet.</string>
@@ -327,6 +335,7 @@
     <string name="quiz_stop_reading">Stop reading</string>
     <string name="quiz_read_option">Option</string>
     <string name="chart_read_with_method">Read it to me, with the method</string>
+    <string name="drill_read_with_working">Read it to me, with the working</string>
     <string name="module_quiz_average">" · quiz average %1$d%%"</string>
     <string name="exam_plan_lessons">About %1$s gets every lesson done a week early. Use that last week for practice exams, missed questions and oral practice.</string>
     <string name="exam_plan_final_week">The final week. About %1$s finishes the lessons, but put practice exams, missed questions and oral practice first.</string>
