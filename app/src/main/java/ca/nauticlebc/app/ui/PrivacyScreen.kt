@@ -23,6 +23,7 @@ fun PrivacyScreen(onBack: () -> Unit) {
         R.string.privacy_h_phone to R.string.privacy_b_phone,
         R.string.privacy_h_account to R.string.privacy_b_account,
         R.string.privacy_h_where to R.string.privacy_b_where,
+        R.string.privacy_h_testers to R.string.privacy_b_testers,
         R.string.privacy_h_never to R.string.privacy_b_never,
         R.string.privacy_h_delete to R.string.privacy_b_delete,
         R.string.privacy_h_contact to R.string.privacy_b_contact,

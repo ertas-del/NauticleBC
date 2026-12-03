@@ -14,7 +14,7 @@ that run on the phone itself, so lesson text is not sent out to be spoken.
 ## With an account
 
 An account is optional. If you make one, the app keeps your email address, the name Google gives it if you sign in with
-Google, and an account number made by the sign-in service. A copy of the study data listed above is saved to your
+Google, a nickname if you choose one, and an account number made by the sign-in service. A copy of the study data listed above is saved to your
 account, including everything you type into the sea time log, such as vessel names, official numbers, dates, ranks and
 notes. It is used only to give your data back to you on this or another phone.
 
@@ -22,7 +22,15 @@ notes. It is used only to give your data back to you on this or another phone.
 
 Accounts and the cloud copy use Google Firebase (Firebase Authentication and Cloud Firestore). Google runs those
 services under its own privacy terms. The database rules (`firestore.rules` in this repository) let only the signed-in
-owner read or change their own copy. Nobody else using the app can see it.
+owner read or change their own copy. Nobody else using the app can see it. The one exception is the beta testers list
+below, and only if you turn it on.
+
+## The beta testers list
+
+This is off unless you tick it. If you do, your nickname and the date you joined are shown to everyone who opens
+What's new, as a thank-you for testing. Nothing else about you goes on the list: no email, no study data. Untick it on
+the account screen to come off the list, and deleting your account takes you off it too. Pick a nickname you are happy
+for others to see.
 
 ## What the app never does
 
@@ -31,7 +39,8 @@ camera.
 
 ## Removing your data
 
-On the account screen, **Delete my account** removes the account and its cloud copy straight away. Signing out keeps
+On the account screen, **Delete my account** removes the account, its cloud copy and any place on
+the beta testers list straight away. Signing out keeps
 the cloud copy so you can sign back in later. To remove what is on the phone, uninstall the app or clear its storage in
 the phone settings.
 

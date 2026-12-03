@@ -57,6 +57,9 @@ import ca.nauticlebc.app.content.Pathway
 import ca.nauticlebc.app.update.UpdateCheck
 import ca.nauticlebc.app.update.ReleaseInfo
 import ca.nauticlebc.app.news.WhatsNew
+import ca.nauticlebc.app.account.AccountRepository
+import ca.nauticlebc.app.account.Cloud
+import ca.nauticlebc.app.account.Testers
 import kotlinx.coroutines.launch
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.LaunchedEffect
@@ -345,6 +348,12 @@ fun HomeScreen(
                 SectionRow(stringResource(R.string.today_news), stringResource(R.string.today_news_note), true, openNews, last = true)
             }
             Text(
+                text = stringResource(R.string.dedication),
+                style = MaterialTheme.typography.titleSmall,
+                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().padding(top = 24.dp, bottom = 4.dp),
+            )
+            Text(
                 text = stringResource(R.string.study_aid_notice),
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(bottom = 16.dp),
@@ -369,6 +378,11 @@ private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews:
     var showNews by rememberSaveable { mutableStateOf(news != null && WhatsNew.unseen(news, seen).isNotEmpty()) }
     var firstRun by rememberSaveable { mutableStateOf(seen == null) }
     var shownEntries by remember { mutableStateOf(news?.let { WhatsNew.unseen(it, seen) }.orEmpty()) }
+    // A new account brings a thank-you for beta testing the next time Home opens.
+    var thanks by remember { mutableStateOf(WhatsNew.thanksPending(context)) }
+    LaunchedEffect(thanks) { if (thanks && news != null) showNews = true }
+    var testers by remember { mutableStateOf<List<String>>(emptyList()) }
+    LaunchedEffect(showNews) { if (showNews) testers = Testers.list(context).map { it.nickname } }
 
     fun check(force: Boolean) {
         state = UpdateState.CHECKING
@@ -394,12 +408,16 @@ private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews:
     if (showNews && news != null) {
         WhatsNewDialog(
             welcome = if (firstRun) news.welcome else null,
+            thanksTo = if (thanks) (currentNickname(context) ?: "") else null,
+            testers = testers,
             entries = shownEntries,
             update = state,
             latest = latest,
             onCheck = { check(force = true) },
             onDismiss = {
                 WhatsNew.markSeen(context, news)
+                WhatsNew.clearThanks(context)
+                thanks = false
                 showNews = false
                 firstRun = false
             },
@@ -719,3 +737,7 @@ fun PathwayCard(pathway: Pathway, headingRes: Int, onOpenTicket: ((String) -> Un
         }
     }
 }
+
+/** The signed-in person's nickname, if they have an account and set one. */
+private fun currentNickname(context: android.content.Context): String? =
+    if (Cloud.init(context)) AccountRepository(context.applicationContext).current()?.name?.takeIf { it.isNotBlank() } else null
