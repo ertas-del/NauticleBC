@@ -8,15 +8,16 @@ analytics. This page says plainly what the app keeps, where it keeps it, and how
 ## Without an account
 
 Everything stays on the phone: the lessons you have finished, your quiz scores, the questions saved for review, your
-reading settings, the ticket you chose and your sea time log. None of it is sent anywhere. Read-aloud only uses voices
+reading settings, the ticket you chose, your knot practice, your sea time log and your logbook. None of it is sent
+anywhere. Read-aloud only uses voices
 that run on the phone itself, so lesson text is not sent out to be spoken.
 
 ## With an account
 
 An account is optional. If you make one, the app keeps your email address, the name Google gives it if you sign in with
 Google, a nickname if you choose one, and an account number made by the sign-in service. A copy of the study data listed above is saved to your
-account, including everything you type into the sea time log, such as vessel names, official numbers, dates, ranks and
-notes. It is used only to give your data back to you on this or another phone.
+account, including everything you type into the sea time log and the logbook, such as vessel names, official numbers, dates,
+ranks, engine hours, maintenance and notes. It is used only to give your data back to you on this or another phone.
 
 ## Where it is kept
 
