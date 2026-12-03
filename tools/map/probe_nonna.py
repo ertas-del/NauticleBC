@@ -3,6 +3,7 @@
 written against what the service really returns.  python3 probe_nonna.py OUT.txt"""
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 BASE = "https://nonna-geoserver.data.chs-shc.ca/geoserver/wcs"
@@ -26,7 +27,7 @@ out.write("formats: " + repr(fmts) + "\n")
 out.write(caps[:4000] + "\n")
 for cid in ids:
     try:
-        ct, d = get(BASE + f"?service=WCS&version=2.0.1&request=DescribeCoverage&coverageId={cid}")
+        ct, d = get(BASE + f"?service=WCS&version=2.0.1&request=DescribeCoverage&coverageId={urllib.parse.quote(cid)}")
         out.write(f"\n==== describe {cid} ({ct})\n" + d.decode("utf-8", "replace")[:5000] + "\n")
     except Exception as e:
         out.write(f"describe {cid} failed: {e}\n")
@@ -34,7 +35,7 @@ for cid in ids:
     if "100" not in cid:
         continue
     for axes in (("Long", "Lat"), ("Lon", "Lat"), ("E", "N"), ("x", "y")):
-        url = (BASE + f"?service=WCS&version=2.0.1&request=GetCoverage&coverageId={cid}&format=image/tiff"
+        url = (BASE + f"?service=WCS&version=2.0.1&request=GetCoverage&coverageId={urllib.parse.quote(cid)}&format=image/tiff"
                f"&subset={axes[0]}(-130.5,-130.3)&subset={axes[1]}(54.2,54.3)")
         try:
             ct, d = get(url)
