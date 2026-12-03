@@ -73,17 +73,21 @@ jobs:
           restore-keys: ccg-list-of-lights-
       - name: Lights from the CCG List of Lights, Pacific (CCG Open Information Licence)
         if: contains(env.LAYERS, 'lights') || env.LAYERS == 'all'
+        continue-on-error: true
         run: |
           mkdir -p lights-pdf
           grep -v '^#' tools/map/lights_pdfs.txt | while read -r f; do
             [ -z "$f" ] && continue
-            [ -f "lights-pdf/$f" ] || curl -fsSL --retry 3 -o "lights-pdf/$f" "https://www.notmar.gc.ca/publications/list-lights/pac/$f" || echo "could not fetch $f"
+            if [ -f "lights-pdf/$f" ] && [ "$(head -c 4 "lights-pdf/$f")" = "%PDF" ]; then continue; fi
+            curl -fsSL --retry 3 -o "lights-pdf/$f" "https://www.notmar.gc.ca/publications/list-lights/pac/$f" || echo "could not fetch $f"
+            [ "$(head -c 4 "lights-pdf/$f" 2>/dev/null)" = "%PDF" ] || { echo "$f is not a PDF:"; head -c 300 "lights-pdf/$f"; echo; }
           done
           ls -la lights-pdf
           python3 tools/map/dump_pdf_text.py lights-pdf out/lights-debug.txt
           if [ -f tools/map/build_lights.py ]; then python3 tools/map/build_lights.py lights-pdf out/lights.json; fi
 
       - name: Publish to the map-data release
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
