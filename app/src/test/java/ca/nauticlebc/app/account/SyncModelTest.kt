@@ -53,6 +53,21 @@ class SyncModelTest {
     }
 
     @Test
+    fun oralResultsKeepTheBetterMarkAndAnyPass() {
+        val local = LocalSnapshot(prefs = mapOf(LocalSnapshot.ORAL to mapOf(
+            "best.s1" to PrefValue("i", "60"), "pass.s2" to PrefValue("b", "true"), "best.s3" to PrefValue("i", "90"),
+        )))
+        val cloud = LocalSnapshot(prefs = mapOf(LocalSnapshot.ORAL to mapOf(
+            "best.s1" to PrefValue("i", "80"), "pass.s1" to PrefValue("b", "true"), "pass.s2" to PrefValue("b", "false"), "best.s3" to PrefValue("i", "40"),
+        )))
+        val o = SyncModel.merge(local, cloud).prefs.getValue(LocalSnapshot.ORAL)
+        assertEquals("80", o.getValue("best.s1").v)
+        assertEquals("true", o.getValue("pass.s1").v)
+        assertEquals("true", o.getValue("pass.s2").v)
+        assertEquals("90", o.getValue("best.s3").v)
+    }
+
+    @Test
     fun canonicalTextIgnoresOrderAndRoundTrips() {
         val a = snap(progress = mapOf("done.a" to PrefValue("b", "true"), "done.b" to PrefValue("b", "true")), trips = listOf(trip("t2", "B"), trip("t1", "A")))
         val b = snap(progress = mapOf("done.b" to PrefValue("b", "true"), "done.a" to PrefValue("b", "true")), trips = listOf(trip("t1", "A"), trip("t2", "B")))
