@@ -22,7 +22,7 @@ import sys
 # Column left edges in PDF points, read from the 2026 edition's layout.
 COL_NAME = 70
 COL_LOC = 165
-COL_CHAR = 240
+COL_CHAR = 228
 COL_HEIGHT = 300
 COL_RANGE = 340
 COL_DESC = 368
@@ -76,6 +76,12 @@ def char_string(rows):
         return None
     kind = toks[0]
     rest = toks[1:]
+    # "Q(6) + W 15s" with "LFl" on the next row: the south cardinal rhythm.
+    if "+" in rest:
+        rest = [t for t in rest if t != "+"]
+        later = " ".join(w["text"] for r in rows[1:3] for w in in_col(r, COL_CHAR, COL_HEIGHT))
+        if "LFl" in later:
+            kind += "+LFl"
     period = next((t for t in rest if re.match(r"^\d+(\.\d+)?s$", t)), None)
     colours = [t for t in rest if re.match(r"^[WRGYBu]+$", t)]
     for r in rows[1:4]:
@@ -91,9 +97,8 @@ def parse_entry(rows):
     name, loc, desc, rem = [], [], [], []
     lat = lon = None
     for i, r in enumerate(rows):
-        if r and r[0]["x0"] >= COL_NAME and r[0]["text"].startswith(("Racon", "X &", "S Band")):
-            continue
-        name_ws = in_col(r, COL_NAME, COL_LOC)
+        racon = bool(r) and r[0]["x0"] >= COL_NAME and r[0]["text"].startswith(("Racon", "X", "S Band"))
+        name_ws = [] if racon else in_col(r, COL_NAME, COL_LOC)
         loc_ws = in_col(r, COL_LOC, COL_CHAR)
         lt = text(loc_ws)
         m_lat = LAT.search(lt)
