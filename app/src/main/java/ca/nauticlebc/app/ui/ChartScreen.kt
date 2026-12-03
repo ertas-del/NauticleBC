@@ -1,6 +1,7 @@
 package ca.nauticlebc.app.ui
 
 import android.graphics.Paint
+import android.graphics.RectF
 import android.graphics.Typeface
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -50,6 +51,15 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Surface
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.text.style.TextOverflow
 import ca.nauticlebc.app.R
 import ca.nauticlebc.app.content.Chart
 import ca.nauticlebc.app.content.ChartExercise
@@ -100,7 +110,7 @@ fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
     var exerciseIndex by rememberSaveable { mutableStateOf(0) }
     var showMethod by rememberSaveable(exerciseIndex) { mutableStateOf(false) }
     var showAnswer by rememberSaveable(exerciseIndex) { mutableStateOf(false) }
-    var panelOpen by rememberSaveable { mutableStateOf(true) }
+    var panelOpen by rememberSaveable { mutableStateOf(false) }
     var zoom by remember { mutableFloatStateOf(1f) }
     var pan by remember { mutableStateOf(Offset.Zero) }
     var cursor by remember { mutableStateOf<ChartPos?>(null) }
@@ -118,14 +128,10 @@ fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
         grade = emptyList()
     }
 
+    val maxPanel = (LocalConfiguration.current.screenHeightDp * 0.5f).dp
     NauticleScaffold(title = chart.title, onBack = onBack) { padding ->
-        Column(modifier = Modifier.padding(padding).fillMaxSize()) {
-            Text(
-                text = stringResource(R.string.chart_fictional_banner),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.error,
-                modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
-            )
+        // The chart fills the screen; the tools ride over it in a sheet that folds down to a toolbar.
+        Box(modifier = Modifier.padding(padding).fillMaxSize()) {
             ChartCanvas(
                 chart = chart,
                 geo = geo,
@@ -145,66 +151,112 @@ fun ChartScreen(bundle: ContentBundle, onBack: () -> Unit) {
                         PlotTool.LayOff -> apply(plot.withStart(p))
                     }
                 },
-                modifier = Modifier.weight(1f).fillMaxWidth(),
+                modifier = Modifier.fillMaxSize(),
             )
             Row(
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 2.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth().padding(8.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
             ) {
-                ToolReadout(geo, plot, tool, cursor, variationEast, Modifier.weight(1f))
-                TextButton(onClick = { zoom = 1f; pan = Offset.Zero }) {
-                    Text(stringResource(R.string.chart_reset))
+                Surface(shape = RoundedCornerShape(50), color = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f)) {
+                    Text(
+                        text = stringResource(R.string.chart_fictional_banner),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    )
+                }
+                Surface(shape = RoundedCornerShape(50), color = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f)) {
+                    TextButton(onClick = { zoom = 1f; pan = Offset.Zero }) { Text(stringResource(R.string.chart_reset)) }
                 }
             }
-            Column(
-                modifier = Modifier.fillMaxWidth().heightIn(max = if (panelOpen) 360.dp else 120.dp)
-                    .background(MaterialTheme.colorScheme.surfaceVariant)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
+            Surface(
+                modifier = Modifier.align(Alignment.BottomCenter).fillMaxWidth().animateContentSize(),
+                shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp),
+                color = MaterialTheme.colorScheme.surface.copy(alpha = 0.96f),
+                shadowElevation = 8.dp,
             ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                Column(
+                    modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 10.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
                 ) {
-                    FilterChip(tool == PlotTool.Point, { tool = PlotTool.Point }, { Text(stringResource(R.string.chart_tool_point)) })
-                    FilterChip(tool == PlotTool.Measure, { tool = PlotTool.Measure }, { Text(stringResource(R.string.chart_tool_measure)) })
-                    FilterChip(tool == PlotTool.LayOff, { tool = PlotTool.LayOff }, { Text(stringResource(R.string.chart_tool_lay_off)) })
-                    TextButton(
-                        onClick = { history.lastOrNull()?.let { plot = it; history = history.dropLast(1); grade = emptyList() } },
-                        enabled = history.isNotEmpty(),
-                    ) { Text(stringResource(R.string.chart_undo)) }
-                    TextButton(onClick = { apply(Plot()); cursor = null }) { Text(stringResource(R.string.chart_clear_plot)) }
-                    TextButton(onClick = { panelOpen = !panelOpen }) {
-                        Text(stringResource(if (panelOpen) R.string.chart_panel_hide else R.string.chart_panel_show))
+                    val handleLabel = stringResource(if (panelOpen) R.string.chart_panel_hide else R.string.chart_panel_show)
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable(onClickLabel = handleLabel) { panelOpen = !panelOpen }
+                            .padding(top = 10.dp, bottom = 4.dp),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Box(
+                            Modifier
+                                .size(width = 44.dp, height = 5.dp)
+                                .background(MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f), RoundedCornerShape(50)),
+                        )
                     }
-                }
-                when (tool) {
-                    PlotTool.Point -> PointPanel(chart, onPlot = { apply(plot.point(it)); cursor = it })
-                    PlotTool.Measure -> Text(stringResource(R.string.chart_measure_help), style = MaterialTheme.typography.bodyMedium)
-                    PlotTool.LayOff -> LayOffPanel(
-                        start = plot.start,
-                        onDraw = { bearing, distance -> apply(ChartPlot.layOff(geo, plot, bearing, distance)) },
-                    )
-                }
-                if (exercise == null) {
-                    Text(stringResource(R.string.chart_no_exercises), style = MaterialTheme.typography.bodyMedium)
-                } else {
-                    ExercisePanel(
-                        chart = chart,
-                        exercises = exercises,
-                        exercise = exercise,
-                        index = exerciseIndex,
-                        onIndex = { exerciseIndex = it },
-                        typed = typed,
-                        onTyped = { key, value -> typed = typed + (key to value); grade = emptyList() },
-                        onGrade = { grade = ChartPlot.grade(geo, exercise, plot, typed, chart.extent) },
-                        grade = grade,
-                        showMethod = showMethod,
-                        onShowMethod = { showMethod = it },
-                        showAnswer = showAnswer,
-                        onShowAnswer = { showAnswer = it },
-                    )
+                    ToolReadout(geo, plot, tool, cursor, variationEast, Modifier.fillMaxWidth())
+                    Row(
+                        modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        FilterChip(tool == PlotTool.Point, { tool = PlotTool.Point }, { Text(stringResource(R.string.chart_tool_point)) })
+                        FilterChip(tool == PlotTool.Measure, { tool = PlotTool.Measure }, { Text(stringResource(R.string.chart_tool_measure)) })
+                        FilterChip(tool == PlotTool.LayOff, { tool = PlotTool.LayOff }, { Text(stringResource(R.string.chart_tool_lay_off)) })
+                        TextButton(
+                            onClick = { history.lastOrNull()?.let { plot = it; history = history.dropLast(1); grade = emptyList() } },
+                            enabled = history.isNotEmpty(),
+                        ) { Text(stringResource(R.string.chart_undo)) }
+                        TextButton(onClick = { apply(Plot()); cursor = null }) { Text(stringResource(R.string.chart_clear_plot)) }
+                    }
+                    if (!panelOpen) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(
+                                exercise?.prompt ?: stringResource(R.string.chart_no_exercises),
+                                style = MaterialTheme.typography.bodyMedium,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f),
+                            )
+                            TextButton(onClick = { panelOpen = true }) { Text(stringResource(R.string.chart_panel_show)) }
+                        }
+                    } else {
+                        Column(
+                            modifier = Modifier.fillMaxWidth().heightIn(max = maxPanel).verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            when (tool) {
+                                PlotTool.Point -> PointPanel(chart, onPlot = { apply(plot.point(it)); cursor = it })
+                                PlotTool.Measure -> Text(stringResource(R.string.chart_measure_help), style = MaterialTheme.typography.bodyMedium)
+                                PlotTool.LayOff -> LayOffPanel(
+                                    start = plot.start,
+                                    onDraw = { bearing, distance -> apply(ChartPlot.layOff(geo, plot, bearing, distance)) },
+                                )
+                            }
+                            if (exercise == null) {
+                                Text(stringResource(R.string.chart_no_exercises), style = MaterialTheme.typography.bodyMedium)
+                            } else {
+                                ExercisePanel(
+                                    chart = chart,
+                                    exercises = exercises,
+                                    exercise = exercise,
+                                    index = exerciseIndex,
+                                    onIndex = { exerciseIndex = it },
+                                    typed = typed,
+                                    onTyped = { key, value -> typed = typed + (key to value); grade = emptyList() },
+                                    onGrade = { grade = ChartPlot.grade(geo, exercise, plot, typed, chart.extent) },
+                                    grade = grade,
+                                    showMethod = showMethod,
+                                    onShowMethod = { showMethod = it },
+                                    showAnswer = showAnswer,
+                                    onShowAnswer = { showAnswer = it },
+                                )
+                            }
+                            TextButton(onClick = { panelOpen = false }, modifier = Modifier.align(Alignment.End)) {
+                                Text(stringResource(R.string.chart_panel_hide))
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -518,7 +570,7 @@ private fun ChartCanvas(
                     // Keep the chart point under the fingers fixed while zooming, then follow the drag.
                     val newOrigin = centroid - (centroid - oldOrigin) * ratio + drag
                     val newPan = Offset(newOrigin.x - fitOffsetX(geo, w, k2), newOrigin.y - fitOffsetY(geo, h, k2))
-                    onTransform(newZoom, clampPan(newPan, newZoom, w, h))
+                    onTransform(newZoom, clampPan(newPan, geo, newZoom, w, h))
                 }
             }
             .pointerInput(geo, zoom, pan, snapTargets) {
@@ -552,7 +604,10 @@ private fun ChartCanvas(
         aidPaint.textSize = 11f * density
         rulePaint.textSize = 13f * density
 
-        drawGraticule(chart, ::sx, ::sy, textPaint)
+        // Labels are placed in order of importance; soundings that would collide with one already placed are
+        // left out at this zoom and appear as the learner zooms in.
+        val taken = mutableListOf<RectF>()
+        drawGraticule(chart, ::sx, ::sy, textPaint, taken)
 
         chart.land.forEach { land ->
             val path = Path()
@@ -560,12 +615,10 @@ private fun ChartCanvas(
             path.close()
             drawPath(path, LandFill)
             drawPath(path, LandEdge, style = Stroke(width = 1.5f * density))
-            val c = land.ring.let { r -> ChartPos(r.map { it.lat }.average(), r.map { it.lon }.average()) }
-            drawLabel(land.name, sx(c), sy(c), namePaint)
         }
-
-        chart.soundings.forEach { s ->
-            drawLabel(depthText(s.depthM), sx(s.position), sy(s.position), textPaint, centered = true)
+        chart.compassRoses.forEach { r ->
+            val outer = (0.55 * k).toFloat()
+            taken += RectF(sx(r.position) - outer, sy(r.position) - outer * 1.2f, sx(r.position) + outer, sy(r.position) + outer)
         }
 
         chart.hazards.forEach { hz ->
@@ -576,17 +629,18 @@ private fun ChartCanvas(
                 "drying-rock" -> {
                     drawLine(ChartInk, Offset(x - r, y), Offset(x + r, y), strokeWidth = 1.5f * density)
                     drawLine(ChartInk, Offset(x, y - r), Offset(x, y + r), strokeWidth = 1.5f * density)
-                    hz.dryingHeightM?.let { drawLabel(depthText(it), x + r, y - r, textPaint, underline = true) }
+                    hz.dryingHeightM?.let { drawLabel(depthText(it), x + r, y - r, textPaint, underline = true, taken = taken) }
                 }
                 else -> {
                     drawCircle(
                         ChartInk, radius = r * 1.6f, center = Offset(x, y),
                         style = Stroke(width = 1.2f * density, pathEffect = PathEffect.dashPathEffect(floatArrayOf(4f * density, 4f * density))),
                     )
-                    hz.depthM?.let { drawLabel(depthText(it), x, y, textPaint, centered = true) }
+                    hz.depthM?.let { drawLabel(depthText(it), x, y, textPaint, centered = true, taken = taken) }
                 }
             }
-            drawLabel(hz.name, x + r * 1.8f, y + r * 2.4f, namePaint)
+            taken += RectF(x - r * 1.8f, y - r * 1.8f, x + r * 1.8f, y + r * 1.8f)
+            drawLabel(hz.name, x + r * 1.8f, y + r * 2.4f, namePaint, taken = taken)
         }
 
         chart.aids.forEach { aid ->
@@ -608,8 +662,18 @@ private fun ChartCanvas(
                     drawPath(d, Magenta, style = Stroke(width = 1.5f * density))
                 }
             }
-            drawLabel(aid.name, x + r * 2.2f, y - r, aidPaint)
-            aid.characteristic?.let { drawLabel(it, x + r * 2.2f, y + r * 1.8f, aidPaint) }
+            taken += RectF(x - r * 2f, y - r * 2f, x + r * 2f, y + r * 2f)
+            drawLabel(aid.name, x + r * 2.2f, y - r, aidPaint, taken = taken)
+            aid.characteristic?.let { drawLabel(it, x + r * 2.2f, y + r * 1.8f, aidPaint, taken = taken) }
+        }
+
+        chart.land.forEach { land ->
+            val c = land.ring.let { r -> ChartPos(r.map { it.lat }.average(), r.map { it.lon }.average()) }
+            drawLabel(land.name, sx(c), sy(c), namePaint, centered = true, taken = taken, yieldTo = true)
+        }
+
+        chart.soundings.forEach { s ->
+            drawLabel(depthText(s.depthM), sx(s.position), sy(s.position), textPaint, centered = true, taken = taken, yieldTo = true)
         }
 
         chart.compassRoses.forEach { r -> drawRose(r.position, variationEast, k, ::sx, ::sy, textPaint) }
@@ -679,28 +743,47 @@ private fun DrawScope.drawArrowHead(from: Offset, to: Offset, color: Color, size
     drawLine(color, to, Offset(back.x + uy * size * 0.5f, back.y - ux * size * 0.5f), strokeWidth = width)
 }
 
-private fun clampPan(pan: Offset, zoom: Float, w: Float, h: Float): Offset {
-    // Allow the chart to slide until its edge reaches the middle of the view.
-    val maxX = w * zoom / 2f
-    val maxY = h * zoom / 2f
+private fun clampPan(pan: Offset, geo: ChartGeometry, zoom: Float, w: Float, h: Float): Offset {
+    // Slide until the sheet's edge is a quarter of the way into the view, never further.
+    val k = baseScale(geo, w, h) * zoom
+    val maxX = maxOf(0f, (geo.widthNm.toFloat() * k - w) / 2f) + w * 0.25f
+    val maxY = maxOf(0f, (geo.heightNm.toFloat() * k - h) / 2f) + h * 0.25f
     return Offset(pan.x.coerceIn(-maxX, maxX), pan.y.coerceIn(-maxY, maxY))
 }
 
-private fun baseScale(geo: ChartGeometry, w: Float, h: Float): Float =
-    min(w / geo.widthNm.toFloat(), h / geo.heightNm.toFloat())
+/**
+ * Starting scale: large enough to fill most of a tall phone screen rather than leave bands of empty water above
+ * and below a wide chart, but never so large that more than a little of the sheet starts off screen.
+ */
+private fun baseScale(geo: ChartGeometry, w: Float, h: Float): Float {
+    val fit = min(w / geo.widthNm.toFloat(), h / geo.heightNm.toFloat())
+    val fill = maxOf(w / geo.widthNm.toFloat(), h / geo.heightNm.toFloat())
+    return minOf(fill, fit * 1.6f)
+}
 
 private fun fitOffsetX(geo: ChartGeometry, w: Float, k: Float): Float = (w - geo.widthNm.toFloat() * k) / 2f
 private fun fitOffsetY(geo: ChartGeometry, h: Float, k: Float): Float = (h - geo.heightNm.toFloat() * k) / 2f
 
 private fun depthText(m: Double): String = if (m == Math.rint(m)) m.toLong().toString() else "%.1f".format(java.util.Locale.US, m)
 
+/**
+ * Draws one label. With [taken], the label's box is remembered; with [yieldTo] as well, a label that would land on
+ * one already drawn is left out, so soundings give way to names, lights and the grid instead of piling up.
+ */
 private fun DrawScope.drawLabel(
     text: String, x: Float, y: Float, paint: Paint, centered: Boolean = false, underline: Boolean = false,
+    taken: MutableList<RectF>? = null, yieldTo: Boolean = false,
 ) {
+    val width = paint.measureText(text)
+    val left = if (centered) x - width / 2f else x
+    val base = if (centered) y + paint.textSize * 0.35f else y
+    if (taken != null) {
+        val pad = paint.textSize * 0.15f
+        val box = RectF(left - pad, base - paint.textSize * 0.85f - pad, left + width + pad, base + paint.textSize * 0.25f + pad)
+        if (yieldTo && taken.any { RectF.intersects(it, box) }) return
+        taken += box
+    }
     drawIntoCanvas { canvas ->
-        val width = paint.measureText(text)
-        val left = if (centered) x - width / 2f else x
-        val base = if (centered) y + paint.textSize * 0.35f else y
         canvas.nativeCanvas.drawText(text, left, base, paint)
         if (underline) canvas.nativeCanvas.drawLine(left, base + 3f, left + width, base + 3f, paint)
     }
@@ -712,6 +795,7 @@ private fun DrawScope.drawGraticule(
     sx: (ChartPos) -> Float,
     sy: (ChartPos) -> Float,
     paint: Paint,
+    taken: MutableList<RectF>,
 ) {
     val e = chart.extent
     val stepDeg = 1.0 / 60.0
@@ -720,7 +804,7 @@ private fun DrawScope.drawGraticule(
         val a = ChartPos(lat, e.west)
         val b = ChartPos(lat, e.east)
         drawLine(GridInk, Offset(sx(a), sy(a)), Offset(sx(b), sy(b)), strokeWidth = 1f)
-        drawLabel(ChartGeometry.formatLat(lat), sx(a) + 4f, sy(a) - 3f, paint)
+        drawLabel(ChartGeometry.formatLat(lat), sx(a) + 4f, sy(a) - 3f, paint, taken = taken)
         lat += stepDeg
     }
     var lon = Math.ceil(e.west / stepDeg) * stepDeg
@@ -728,7 +812,7 @@ private fun DrawScope.drawGraticule(
         val a = ChartPos(e.south, lon)
         val b = ChartPos(e.north, lon)
         drawLine(GridInk, Offset(sx(a), sy(a)), Offset(sx(b), sy(b)), strokeWidth = 1f)
-        drawLabel(ChartGeometry.formatLon(lon), sx(b) + 3f, sy(b) + paint.textSize + 2f, paint)
+        drawLabel(ChartGeometry.formatLon(lon), sx(b) + 3f, sy(b) + paint.textSize + 2f, paint, taken = taken)
         lon += stepDeg
     }
 }
