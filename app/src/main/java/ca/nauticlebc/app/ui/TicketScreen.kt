@@ -43,6 +43,7 @@ fun TicketScreen(
     onOpenOral: () -> Unit,
     onBack: () -> Unit,
     onOpenTicket: ((String) -> Unit)? = null,
+    progress: Map<String, ca.nauticlebc.app.progress.LessonProgress> = emptyMap(),
 ) {
     val ticketBundle = remember(bundle, ticketId) { bundle.forTicket(ticketId) }
     val modules = remember(ticketBundle) {
@@ -60,6 +61,12 @@ fun TicketScreen(
         ) {
             item(key = "cover") {
                 TicketCoverNotice(ticketId, modifier = Modifier.padding(top = 8.dp))
+            }
+            if (ticketBundle.lessons.isNotEmpty()) {
+                item(key = "exam-date") {
+                    val done = ticketBundle.lessons.count { progress[it.id]?.completed == true }
+                    ExamDateCard(ticketId, ticketBundle.lessons.size, done)
+                }
             }
             items(bundle.pathwaysFrom(ticketId), key = { "up-" + it.id }) { p ->
                 PathwayCard(p, R.string.pathway_moving_up, onOpenTicket)
