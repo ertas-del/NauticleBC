@@ -44,3 +44,15 @@ class MapTilesTest {
         assertEquals(0.5, Mercator.y(0.0), 1e-12)
     }
 }
+
+class MapNamesTest {
+    @Test
+    fun parsesAndFiltersByZoom() {
+        val text = """{"attribution":"x","names":[{"n":"Prince Rupert","k":"town","lat":54.31,"lon":-130.32,"z":6,"s":0.0},{"n":"Cape Caution","k":"point","lat":52.0,"lon":-128.0,"z":12}]}"""
+        val names = MapNames.parse(text)
+        assertEquals(2, names.size)
+        assertEquals(listOf("Prince Rupert"), MapNames.visibleAt(names, 6.0).map { it.n })
+        assertEquals(2, MapNames.visibleAt(names, 11.8).size)
+        assertTrue(MapNames.parse("not json").isEmpty())
+    }
+}

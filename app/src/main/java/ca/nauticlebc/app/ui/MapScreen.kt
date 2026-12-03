@@ -17,6 +17,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -43,12 +44,21 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import ca.nauticlebc.app.R
+import ca.nauticlebc.app.map.MapLight
+import ca.nauticlebc.app.map.MapLights
+import ca.nauticlebc.app.map.MapLightsFile
+import ca.nauticlebc.app.map.MapName
+import ca.nauticlebc.app.map.MapNames
 import ca.nauticlebc.app.map.MapTiles
 import ca.nauticlebc.app.map.Mercator
 import kotlinx.coroutines.Dispatchers
@@ -71,7 +81,7 @@ private const val START_ZOOM = 5.6
 private sealed interface MapLoad {
     data object Loading : MapLoad
     data object Missing : MapLoad
-    class Ready(val tiles: MapTiles) : MapLoad
+    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?) : MapLoad
 }
 
 private class TileDraw(val full: Boolean, val fill: Path?, val shore: Path?)
@@ -112,11 +122,18 @@ fun MapScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val load by produceState<MapLoad>(MapLoad.Loading) {
         value = withContext(Dispatchers.IO) {
-            runCatching { context.assets.open("map/coast.bin").use { MapLoad.Ready(MapTiles(it.readBytes())) } }
-                .getOrElse { MapLoad.Missing }
+            runCatching {
+                val tiles = context.assets.open("map/coast.bin").use { MapTiles(it.readBytes()) }
+                val names = runCatching { context.assets.open("map/names.json").bufferedReader().use { MapNames.parse(it.readText()) } }
+                    .getOrDefault(emptyList())
+                val lights = runCatching { context.assets.open("map/lights.json").bufferedReader().use { MapLights.parse(it.readText()) } }
+                    .getOrNull()
+                MapLoad.Ready(tiles, names, lights)
+            }.getOrElse { MapLoad.Missing }
         }
     }
     var showCredits by rememberSaveable { mutableStateOf(false) }
+    val lightsEdition = (load as? MapLoad.Ready)?.lights?.takeIf { it.lights.isNotEmpty() }?.edition
 
     NauticleScaffold(title = stringResource(R.string.map_title), onBack = onBack) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
@@ -132,7 +149,7 @@ fun MapScreen(onBack: () -> Unit) {
             when (val l = load) {
                 MapLoad.Loading -> Text(stringResource(R.string.map_loading), Modifier.padding(16.dp))
                 MapLoad.Missing -> Text(stringResource(R.string.map_missing), Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
-                is MapLoad.Ready -> MapView(l.tiles, onCredits = { showCredits = true })
+                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), onCredits = { showCredits = true })
             }
         }
     }
@@ -144,6 +161,7 @@ fun MapScreen(onBack: () -> Unit) {
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(stringResource(R.string.map_credits_osm), style = MaterialTheme.typography.bodyMedium)
+                    lightsEdition?.let { Text(stringResource(R.string.map_credits_lights, it), style = MaterialTheme.typography.bodyMedium) }
                     Text(stringResource(R.string.map_credits_not_nav), style = MaterialTheme.typography.bodyMedium)
                 }
             },
@@ -152,11 +170,15 @@ fun MapScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun MapView(tiles: MapTiles, onCredits: () -> Unit) {
+private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, onCredits: () -> Unit) {
     var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(START_LON)) }
     var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(START_LAT)) }
     var zoom by rememberSaveable { mutableDoubleStateOf(START_ZOOM) }
     val cache = remember(tiles) { LruCache<Long, TileDraw>(600) }
+    var showNames by rememberSaveable { mutableStateOf(true) }
+    var showLights by rememberSaveable { mutableStateOf(true) }
+    var selectedNo by rememberSaveable { mutableStateOf<String?>(null) }
+    val selected = lights.firstOrNull { it.no == selectedNo }
     val dark = isSystemInDarkTheme()
     val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
     val land = if (dark) Color(0xFF4A4436) else Color(0xFFF1E6C4)
@@ -167,6 +189,18 @@ private fun MapView(tiles: MapTiles, onCredits: () -> Unit) {
     val labelBack = if (dark) Color(0xCC0E2A3A) else Color(0xCCFFFFFF)
     val measurer = rememberTextMeasurer()
     val labelStyle = TextStyle(fontSize = 11.sp, color = ink)
+    val nameStyles = remember(dark) {
+        mapOf(
+            "town" to TextStyle(fontSize = 13.sp, fontWeight = FontWeight.Bold, color = ink),
+            "village" to TextStyle(fontSize = 11.sp, color = ink),
+            "locality" to TextStyle(fontSize = 10.sp, color = ink),
+            "water" to TextStyle(fontSize = 13.sp, fontStyle = FontStyle.Italic, color = if (dark) Color(0xFF9FD0EE) else Color(0xFF1F5F8B)),
+            "island" to TextStyle(fontSize = 12.sp, fontStyle = FontStyle.Italic, color = if (dark) Color(0xFFE9DCAE) else Color(0xFF5A4A1E)),
+            "point" to TextStyle(fontSize = 10.sp, fontStyle = FontStyle.Italic, color = if (dark) Color(0xFFE9DCAE) else Color(0xFF5A4A1E)),
+        )
+    }
+    val layouts = remember(dark) { HashMap<Int, TextLayoutResult>() }
+    val halo = if (dark) Color(0x990E2A3A) else Color(0x99FFFFFF)
 
     val xMin = Mercator.x(WEST)
     val xMax = Mercator.x(EAST)
@@ -201,8 +235,22 @@ private fun MapView(tiles: MapTiles, onCredits: () -> Unit) {
                         clampView()
                     }
                 }
-                .pointerInput(Unit) {
-                    detectTapGestures(onDoubleTap = { p ->
+                .pointerInput(lights) {
+                    detectTapGestures(onTap = { p ->
+                        if (!showLights) return@detectTapGestures
+                        val s = 256.dp.toPx() * 2.0.pow(zoom)
+                        val reach = 28.dp.toPx()
+                        val hit = lights.filter { it.minZoom <= zoom + 0.25 }.minByOrNull {
+                            val dx = (it.x - cx) * s + size.width / 2 - p.x
+                            val dy = (it.y - cy) * s + size.height / 2 - p.y
+                            dx * dx + dy * dy
+                        }
+                        selectedNo = hit?.takeIf {
+                            val dx = (it.x - cx) * s + size.width / 2 - p.x
+                            val dy = (it.y - cy) * s + size.height / 2 - p.y
+                            dx * dx + dy * dy <= reach * reach
+                        }?.no
+                    }, onDoubleTap = { p ->
                         val tile = 256.dp.toPx()
                         val s = tile * 2.0.pow(zoom)
                         cx += (p.x - size.width / 2) / s
@@ -256,6 +304,8 @@ private fun MapView(tiles: MapTiles, onCredits: () -> Unit) {
             if (bt > 0) drawRect(outside, Offset.Zero, Size(w, bt))
             if (bb < h) drawRect(outside, Offset(0f, bb), Size(w, h - bb))
 
+            if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo)
+            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink)
             graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
             // Centre cross: the position read out below.
@@ -277,6 +327,14 @@ private fun MapView(tiles: MapTiles, onCredits: () -> Unit) {
             FilledTonalButton(onClick = { zoom += 1.0; clampView() }, modifier = Modifier.semantics { contentDescription = zin }) { Text("+") }
             FilledTonalButton(onClick = { zoom -= 1.0; clampView() }, modifier = Modifier.semantics { contentDescription = zout }) { Text("−") }
             FilledTonalButton(onClick = { cx = Mercator.x(START_LON); cy = Mercator.y(START_LAT); zoom = START_ZOOM }) { Text(home) }
+        }
+        Row(Modifier.align(Alignment.TopStart).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            if (names.isNotEmpty()) FilterChip(selected = showNames, onClick = { showNames = !showNames }, label = { Text(stringResource(R.string.map_layer_names)) })
+            if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
+        }
+        selected?.let { light ->
+            val pos = stringResource(R.string.map_position, dm(light.lat, "N", "S"), dm(light.lon, "E", "W"))
+            LightCard(light, pos, onClose = { selectedNo = null }, modifier = Modifier.align(Alignment.BottomCenter).padding(start = 8.dp, end = 8.dp, bottom = 52.dp))
         }
         Row(
             Modifier
@@ -353,4 +411,82 @@ private fun DrawScope.scaleBar(
     drawLine(ink, Offset(x0, y0 - 5f), Offset(x0, y0 + 5f), strokeWidth = 2.dp.toPx())
     drawLine(ink, Offset(x0 + len, y0 - 5f), Offset(x0 + len, y0 + 5f), strokeWidth = 2.dp.toPx())
     drawText(layout, topLeft = Offset(x0, y0 - layout.size.height - 4f))
+}
+
+private const val MAX_LABELS = 160
+
+/**
+ * Place names, most important first; a name is skipped if it would overlap one already drawn. Towns, villages and
+ * points get a dot; waters and islands are centred on the feature.
+ */
+private fun DrawScope.placeNames(
+    names: List<MapName>, zoom: Double, cx: Double, cy: Double, s: Double,
+    measurer: TextMeasurer, styles: Map<String, TextStyle>, layouts: HashMap<Int, TextLayoutResult>,
+    halo: Color, ink: Color,
+) {
+    val w = size.width
+    val h = size.height
+    val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
+    val pad = 3.dp.toPx()
+    val dot = 2.5.dp.toPx()
+    var drawn = 0
+    for ((i, name) in names.withIndex()) {
+        if (name.z > zoom + 0.25) continue
+        val px = ((name.x - cx) * s + w / 2).toFloat()
+        val py = ((name.y - cy) * s + h / 2).toFloat()
+        if (px < -200 || px > w + 200 || py < -50 || py > h + 50) continue
+        val style = styles[name.k] ?: continue
+        val layout = layouts.getOrPut(i) { measurer.measure(name.n, style) }
+        val marked = name.k == "town" || name.k == "village" || name.k == "point" || name.k == "locality"
+        val tl = if (marked) {
+            Offset(px + dot + pad, py - layout.size.height / 2f)
+        } else {
+            Offset(px - layout.size.width / 2f, py - layout.size.height / 2f)
+        }
+        val rect = androidx.compose.ui.geometry.Rect(tl.x - pad, tl.y - pad, tl.x + layout.size.width + pad, tl.y + layout.size.height + pad)
+        if (rect.right < 0 || rect.left > w || rect.bottom < 0 || rect.top > h) continue
+        if (placed.any { it.overlaps(rect) }) continue
+        placed.add(rect)
+        drawRect(halo, Offset(tl.x - 2f, tl.y), Size(layout.size.width + 4f, layout.size.height.toFloat()))
+        if (marked) drawCircle(ink, dot, Offset(px, py))
+        drawText(layout, topLeft = tl)
+        if (++drawn >= MAX_LABELS) break
+    }
+}
+
+/**
+ * Lights as a dot with a coloured flare, the way charts draw them; bigger lights show from further out. At closer
+ * zooms the characteristic is written beside each light.
+ */
+private fun DrawScope.lightSymbols(
+    lights: List<MapLight>, zoom: Double, cx: Double, cy: Double, s: Double, selected: String?, ink: Color,
+    measurer: TextMeasurer, style: TextStyle, halo: Color,
+) {
+    val w = size.width
+    val h = size.height
+    val r = 3.dp.toPx()
+    val flare = 13.dp.toPx()
+    val showText = zoom >= 11.0
+    for (l in lights) {
+        if (l.minZoom > zoom + 0.25) continue
+        val px = ((l.x - cx) * s + w / 2).toFloat()
+        val py = ((l.y - cy) * s + h / 2).toFloat()
+        if (px < -40 || px > w + 40 || py < -40 || py > h + 40) continue
+        val colour = lightColour(l.character.colours.firstOrNull() ?: "W").let { if (it == lightColour("W")) Color(0xFFC2399A) else it }
+        val tear = Path().apply {
+            moveTo(px, py)
+            lineTo(px - flare * 0.35f, py - flare * 0.8f)
+            quadraticTo(px, py - flare * 1.25f, px + flare * 0.35f, py - flare * 0.8f)
+            close()
+        }
+        drawPath(tear, colour.copy(alpha = 0.85f))
+        drawCircle(ink, r, Offset(px, py))
+        if (l.no == selected) drawCircle(ink, r * 4, Offset(px, py), style = Stroke(width = 2.dp.toPx()))
+        if (showText) {
+            val layout = measurer.measure(l.ch, style)
+            val at = Offset(px + 8.dp.toPx(), py - flare * 0.9f)
+            drawRect(halo, at, Size(layout.size.width + 4f, layout.size.height.toFloat()))
+            drawText(layout, topLeft = at + Offset(2f, 0f))
+        }
+    }
 }
