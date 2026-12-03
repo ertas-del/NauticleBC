@@ -74,4 +74,29 @@ class DrillsTest {
             assertTrue(d.answer > 0.0)
         }
     }
+
+    @Test
+    fun stabilityAnswersFollowTheFormulas() {
+        for (seed in 1L..400L) {
+            val d = Drills.forSeed(DrillKind.Stability, seed)
+            assertTrue("$seed ${d.answer}", d.answer > 0.0)
+            when (d.prompt.res) {
+                ca.nauticlebc.app.R.string.drill_prompt_kg_load, ca.nauticlebc.app.R.string.drill_prompt_kg_discharge -> {
+                    val a = d.prompt.args.map { (it as DrillArg.Str).value.toDouble() }
+                    val sign = if (d.prompt.res == ca.nauticlebc.app.R.string.drill_prompt_kg_load) 1 else -1
+                    val expected = (a[0] * a[1] + sign * a[2] * a[3]) / (a[0] + sign * a[2])
+                    assertEquals(expected, d.answer, 0.011)
+                }
+                ca.nauticlebc.app.R.string.drill_prompt_gm_fluid -> {
+                    val a = d.prompt.args.map { (it as DrillArg.Str).value.toDouble() }
+                    assertEquals(a[2] - a[1] - a[3] / a[0], d.answer, 0.011)
+                }
+                ca.nauticlebc.app.R.string.drill_prompt_list -> {
+                    val a = d.prompt.args.map { (it as DrillArg.Str).value.toDouble() }
+                    val expected = Math.toDegrees(Math.atan(a[2] * a[3] / a[0] / a[1]))
+                    assertEquals(expected, d.answer, 0.06)
+                }
+            }
+        }
+    }
 }

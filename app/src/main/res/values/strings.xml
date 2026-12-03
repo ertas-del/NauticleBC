@@ -176,6 +176,19 @@
     <string name="drill_kind_rock">Drying rock</string>
     <string name="drill_kind_twelfths">Rule of twelfths</string>
     <string name="drill_kind_sdt">Speed, distance, time</string>
+    <string name="drill_kind_stability">Stability: KG, GM, list</string>
+    <string name="drill_prompt_kg_load">A vessel of %1$s t displacement has a KG of %2$s m. She loads %3$s t with its centre %4$s m above the keel. What is her new KG, in metres?</string>
+    <string name="drill_prompt_kg_discharge">A vessel of %1$s t displacement has a KG of %2$s m. She discharges %3$s t from %4$s m above the keel. What is her new KG, in metres?</string>
+    <string name="drill_prompt_gm_fluid">A vessel of %1$s t has a KG of %2$s m and a KM of %3$s m. A slack tank has a free surface moment of %4$s t·m. What is her fluid GM, in metres?</string>
+    <string name="drill_prompt_list">A vessel of %1$s t has a GM of %2$s m. A %3$s t weight is moved %4$s m across the deck. What angle of list does she take, in degrees to one decimal place?</string>
+    <string name="drill_step_moment">Moment = weight × height = %1$s × %2$s = %3$s t·m.</string>
+    <string name="drill_step_kg_load">Add the moments and the weights: %1$s + %2$s = %3$s t·m, and %4$s + %5$s = %6$s t. New KG = %3$s ÷ %6$s = %7$s m.</string>
+    <string name="drill_step_kg_discharge">Take away the moment and the weight: %1$s − %2$s = %3$s t·m, and %4$s − %5$s = %6$s t. New KG = %3$s ÷ %6$s = %7$s m.</string>
+    <string name="drill_step_gm_solid">Solid GM = KM − KG = %1$s − %2$s = %3$s m.</string>
+    <string name="drill_step_fsc">Free surface correction = free surface moment ÷ displacement = %1$s ÷ %2$s = %3$s m. This is the virtual rise of G.</string>
+    <string name="drill_step_gm_fluid">Fluid GM = %1$s − %2$s = %3$s m.</string>
+    <string name="drill_step_gg1">G moves across: GG1 = weight × distance ÷ displacement = %1$s × %2$s ÷ %3$s = %4$s m.</string>
+    <string name="drill_step_tan">tan θ = GG1 ÷ GM = %1$s ÷ %2$s = %3$s, so θ = %4$s degrees.</string>
     <string name="drill_east">East</string>
     <string name="drill_west">West</string>
     <string name="drill_op_add">add</string>
