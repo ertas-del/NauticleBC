@@ -13,8 +13,8 @@
       "options": [
         "1 hour of useful movement",
         "About 1 minute of cold shock",
-        "1 lifejacket per person",
-        "1 degree of cooling"
+        "1 lifejacket for each person",
+        "1 degree of body cooling"
       ],
       "correct_index": 1,
       "explanation": "About 1 minute of cold shock, about 10 minutes of useful movement, and about 1 hour before hypothermia causes unconsciousness.",
@@ -99,10 +99,10 @@
       "difficulty": "hard",
       "stem": "A rescued person has stopped shivering but has not been warmed. What does this suggest?",
       "options": [
-        "They are recovering",
+        "They are warming up and recovering",
         "They may be getting worse",
-        "They are just tired",
-        "Nothing important"
+        "They are only tired from the cold",
+        "Nothing important; shivering stops"
       ],
       "correct_index": 1,
       "explanation": "Stopping shivering without being rewarmed can mean moderate hypothermia, which is worse, not better.",
@@ -167,9 +167,9 @@
       "stem": "After rescue, a person with mild hypothermia wants to walk to the cabin. What does the Red Cross advise?",
       "options": [
         "Let them walk to the cabin to get the blood moving",
-        "Have them jog on the spot to warm up faster",
+        "Have them jog on the spot for a few minutes to warm up faster",
         "Keep them horizontal; no standing or walking for 30 minutes",
-        "Sit them up on deck in the wind to dry off"
+        "Sit them up on deck in the wind so their clothes dry off"
       ],
       "correct_index": 2,
       "explanation": "Keep the person horizontal and avoid standing or walking for at least 30 minutes.",
@@ -211,7 +211,7 @@
       "stem": "Which of these should you NOT do for a hypothermic casualty?",
       "options": [
         "Handle them gently",
-        "Insulate them",
+        "Insulate them well",
         "Keep them horizontal",
         "Rub their skin briskly"
       ],

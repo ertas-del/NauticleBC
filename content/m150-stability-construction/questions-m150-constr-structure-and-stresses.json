@@ -58,7 +58,7 @@
       "difficulty": "medium",
       "stem": "What is racking?",
       "options": [
-        "Twisting of the hull along its whole length in a quartering sea",
+        "Twisting of the hull along its whole length, end to end, when she is in a quartering sea",
         "Distortion of the cross-section so one pair of diagonals shortens and the other lengthens",
         "The in-and-out working of the shell plating at the bow and stern",
         "The bow lifting clear of the water and then slamming back down"
@@ -82,7 +82,7 @@
       "difficulty": "easy",
       "stem": "What is panting, and what resists it?",
       "options": [
-        "Rolling from side to side in a beam sea, resisted by bilge keels",
+        "Rolling from side to side in a heavy beam sea, which is resisted by the bilge keels fitted",
         "Vibration from the main engine, resisted by heavy engine beds",
         "In-and-out working of the bow and stern plating, resisted by panting beams and frames",
         "Bending of the hull girder in a seaway, resisted by the keel and deck"

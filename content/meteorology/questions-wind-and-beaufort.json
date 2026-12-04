@@ -157,8 +157,8 @@
       "difficulty": "hard",
       "stem": "When does a marine forecast state gusts?",
       "options": [
-        "Whenever the mean wind is over force 6",
-        "Only inside gale and storm warnings",
+        "Whenever the mean wind is over force 6 on the Beaufort scale",
+        "Only inside gale and storm warnings, never in a normal forecast",
         "When short rises of 10 knots or more over the mean are expected",
         "Never; gusts are left out of marine forecasts"
       ],
@@ -231,8 +231,8 @@
       "difficulty": "medium",
       "stem": "What is significant wave height?",
       "options": [
-        "The height of the single largest wave",
-        "The average of all the waves",
+        "The height of the single largest wave that has been measured",
+        "The average height of all the waves, large and small",
         "The height of the swell only",
         "The mean of the highest third of waves, in metres"
       ],
@@ -259,7 +259,7 @@
         "do nothing, as there is no warning",
         "return to port and say nothing",
         "notify nearby vessels and the authorities ashore",
-        "log it at the end of the voyage only, as a note"
+        "log it at the end of the voyage only, as a note for the owner"
       ],
       "correct_index": 2,
       "explanation": "Section 112 covers winds of force 10 or more for which no storm warning has been received.",

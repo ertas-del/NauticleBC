@@ -67,7 +67,7 @@
       "stem": "How does a radar SART appear on a rescuer's radar within about 8 nautical miles?",
       "options": [
         "As a single steady echo at the range of the raft",
-        "As a flashing red spot on the edge of the screen",
+        "As a flashing red spot on the edge of the screen, at its maximum range",
         "As 12 dots in a line, becoming arcs then circles close in",
         "As a circle that grows wider as you get closer"
       ],
@@ -142,7 +142,7 @@
       "difficulty": "hard",
       "stem": "Where must a manual EPIRB, PLB or DSC handheld used under s. 209(3) be kept?",
       "options": [
-        "Locked in the engine room so it stays dry",
+        "Locked in the engine room so that it stays warm and dry",
         "In the chart table drawer on the bridge",
         "With the passengers in the main cabin",
         "Worn by the person on watch, or stowed ready to abandon"
@@ -244,7 +244,7 @@
       "stem": "What does s. 208 require for one of the SARTs on board?",
       "options": [
         "It must be sealed in the life raft",
-        "It must be tested every day at sea",
+        "It must be tested every day at sea by the master",
         "It must be kept ashore at the office",
         "It must be readily accessible for immediate use"
       ],
@@ -271,7 +271,7 @@
         "only at the six-month test, whatever its date",
         "only when the vessel is sold to a new owner",
         "after use, after a false alert, for a test, or at expiry",
-        "never, as long as the self-test still passes"
+        "never, as long as the monthly self-test still passes each time"
       ],
       "correct_index": 2,
       "explanation": "Section 230(2): replace the battery after the EPIRB has been used, after a false alert or a test that ran it, or at its expiry date.",
@@ -320,7 +320,7 @@
       "stem": "Which is a requirement for a float-free EPIRB under s. 209(2)?",
       "options": [
         "It must float free and also be releasable by hand to take away",
-        "It must be bolted to the mast so it cannot be lost",
+        "It must be bolted firmly to the mast so it can never be lost",
         "It must be switched off at sea to save the battery",
         "It must be stowed in the engine room, well away from spray"
       ],

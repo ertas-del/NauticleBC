@@ -104,7 +104,7 @@
       "options": [
         "A list can only happen when there is free surface in a tank",
         "G is off the centreline, GM is positive, and she lies toward the side G moved to",
-        "GM is negative and she may flop over to either side of upright",
+        "GM is negative, and she may flop over to either side of upright and lie there at an angle",
         "She lists because the metacentre has moved off the centreline"
       ],
       "correct_index": 1,

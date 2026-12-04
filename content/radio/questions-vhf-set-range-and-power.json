@@ -38,7 +38,7 @@
       "options": [
         "VHF travels roughly in straight lines and the earth's curve blocks it",
         "VHF works best at night and fades out in daylight",
-        "The coast guard blocks distant signals to keep channels clear",
+        "The coast guard blocks distant signals so that the busy channels stay clear",
         "Salt water soaks up radio waves after a few miles"
       ],
       "correct_index": 0,
@@ -109,7 +109,7 @@
       "stem": "How should a marine VHF antenna stand?",
       "options": [
         "Upright, because marine VHF is vertically polarized",
-        "Flat along the deck, out of the wind",
+        "Flat along the deck, out of the wind and spray",
         "Pointing toward the station you are calling",
         "At any angle, since it makes no difference"
       ],
@@ -131,7 +131,7 @@
       "difficulty": "medium",
       "stem": "Why can't you hear another station while you hold the transmit button?",
       "options": [
-        "The squelch closes while you transmit",
+        "The squelch closes all the way while you are transmitting",
         "Ship-to-ship VHF uses one frequency both ways (simplex)",
         "The antenna switches off its receiving side",
         "Channel 16 is set to receive-only on most sets"
@@ -180,7 +180,7 @@
       "options": [
         "A loud speaker and a spare battery",
         "A station licence and a call sign",
-        "Channel 70 voice and a handheld",
+        "Channel 70 voice working and a second handheld radio on board",
         "Its own MMSI programmed in and a GPS feed or built-in GPS"
       ],
       "correct_index": 3,
@@ -205,7 +205,7 @@
       "options": [
         "Send a DSC test call to a coast station; it replies automatically",
         "Press the distress button briefly, then cancel by voice",
-        "Call MAYDAY on Channel 16 and cancel it straight away",
+        "Call MAYDAY on Channel 16 as a test and then cancel it straight away",
         "Switch to Channel 70 and ask for a radio check by voice"
       ],
       "correct_index": 0,
@@ -226,7 +226,7 @@
       "difficulty": "easy",
       "stem": "Why is a cell phone not a substitute for a marine radio in a distress?",
       "options": [
-        "Cell phones are banned on commercial vessels under way",
+        "Cell phones are banned on commercial vessels that are under way, by law",
         "It does not alert nearby vessels, may lose signal and can fail when wet",
         "Cell phones cannot reach 911 from on the water",
         "A call to the coast guard by phone always costs money"

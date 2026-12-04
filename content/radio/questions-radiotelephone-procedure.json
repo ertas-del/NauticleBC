@@ -15,10 +15,10 @@
       "difficulty": "easy",
       "stem": "Why must a first call to an MCTS centre be made on Channel 16?",
       "options": [
-        "Channel 16 has the longest range",
+        "Channel 16 has the longest range of all",
         "MCTS centres do not monitor working channels",
         "Working channels are only for DSC",
-        "It is cheaper to call on 16"
+        "It is cheaper to call on Channel 16"
       ],
       "correct_index": 1,
       "explanation": "RAMN says initial calls go directly on Channel 16 because the MCTS centres do not monitor working frequencies.",
@@ -42,9 +42,9 @@
       "stem": "You have made contact with another vessel on Channel 16 for a routine chat. What next?",
       "options": [
         "Carry on talking on 16",
-        "Switch to Channel 70",
+        "Switch to Channel 70 and keep talking",
         "Agree a working channel and move to it",
-        "End the call and phone them"
+        "End the call and phone them instead"
       ],
       "correct_index": 2,
       "explanation": "Channel 16 is only for distress, urgency and safety traffic and calling. Once in contact, move to a working channel.",
@@ -120,8 +120,8 @@
       "difficulty": "easy",
       "stem": "What does OVER mean?",
       "options": [
-        "The conversation is finished",
-        "Wait for me",
+        "This conversation is finished and I am signing off",
+        "Wait for me; I will call you back shortly",
         "I have received all of your message",
         "My transmission is ended and I expect a response"
       ],
@@ -148,7 +148,7 @@
       "options": [
         "This conversation is ended and no response is expected",
         "Please repeat all of your last message",
-        "Change to the working channel we agreed",
+        "Change to the working channel we agreed on, and call me there",
         "I am about to spell a word letter by letter"
       ],
       "correct_index": 0,
@@ -172,8 +172,8 @@
       "difficulty": "medium",
       "stem": "What does ROGER mean?",
       "options": [
-        "I will comply",
-        "Wait until you hear from me",
+        "I understand and I will comply with your instructions",
+        "Wait until you hear from me again",
         "I have received all of your last transmission",
         "Please say that again"
       ],
@@ -225,7 +225,7 @@
       "stem": "You give the wrong position in a message. Which procedure word introduces the right one?",
       "options": [
         "ROGER",
-        "OUT",
+        "SILENCE FINI",
         "STAND BY",
         "CORRECTION"
       ],
@@ -302,8 +302,8 @@
       "difficulty": "medium",
       "stem": "You want to talk to a boat about a mile away. Which power setting should you start on?",
       "options": [
-        "25 W, so you are sure to be heard",
-        "Whatever the last person left it on",
+        "25 W, so that you are sure to be heard at once",
+        "Whatever setting the last person left it on",
         "1 W, going up only if you are not heard",
         "Power does not matter on VHF"
       ],

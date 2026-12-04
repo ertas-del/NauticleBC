@@ -164,7 +164,7 @@
       "difficulty": "medium",
       "stem": "Several vessels must search a large area where the target's position is uncertain. Which pattern suits?",
       "options": [
-        "A single track line search",
+        "A single track line search along the route",
         "Parallel sweep (track) search",
         "Expanding square search",
         "Sector search"

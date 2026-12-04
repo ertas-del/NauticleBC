@@ -76,7 +76,7 @@
       "difficulty": "medium",
       "stem": "Why does the wet-bulb thermometer read lower than the dry bulb?",
       "options": [
-        "Water conducts heat away from it into the deck",
+        "Water conducts heat away from the bulb and down into the deck below it",
         "It measures the sea temperature, not the air",
         "Water evaporating from its wick cools it, more so in drier air",
         "It is mounted in the shade, away from the sun"
@@ -98,9 +98,9 @@
       "difficulty": "easy",
       "stem": "Dry-bulb and wet-bulb readings are used with what to find the dew point and relative humidity?",
       "options": [
-        "The Beaufort scale",
+        "The Beaufort wind scale",
         "Tide tables",
-        "A barograph trace",
+        "A barograph's pressure trace",
         "Psychrometric tables"
       ],
       "correct_index": 3,

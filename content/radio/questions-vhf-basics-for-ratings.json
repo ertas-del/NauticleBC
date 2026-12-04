@@ -41,8 +41,8 @@
       "stem": "What is Channel 70 used for?",
       "options": [
         "Voice calls between bridges",
-        "The continuous weather broadcast",
-        "Calls to marinas and fuel docks",
+        "The continuous marine weather broadcast for the area",
+        "Calls to marinas, harbours and fuel docks",
         "Digital selective calling (DSC) alerts and calls"
       ],
       "correct_index": 3,
@@ -254,7 +254,7 @@
       "options": [
         "Full power at all times",
         "Exactly 1 W on every channel",
-        "25 W on any channel at all",
+        "25 W on any channel at all, whenever you like",
         "No more than needed for clear communication"
       ],
       "correct_index": 3,
@@ -278,8 +278,8 @@
       "difficulty": "hard",
       "stem": "On lookout you hear 'PAN PAN, PAN PAN, PAN PAN' on Channel 16 from a vessel with engine failure. What do you do?",
       "options": [
-        "Reply on Channel 16 yourself to help",
-        "Wait until the end of the watch to mention it",
+        "Reply on Channel 16 yourself to help, without telling anyone",
+        "Wait until the end of your watch to mention what you heard",
         "Tell the officer of the watch at once, with name and position",
         "Switch the radio to Channel 70 to listen"
       ],
@@ -333,7 +333,7 @@
       "options": [
         "PAN PAN: urgent safety of a vessel or person; SECURITE: navigational or weather warning",
         "PAN PAN: a weather warning; SECURITE: a vessel sinking and needing help",
-        "SECURITE: grave and imminent danger to a vessel; MAYDAY: an important weather warning",
+        "SECURITE: grave and imminent danger to a vessel; MAYDAY: an important weather warning for all ships",
         "PAN PAN: a routine call to a station; SECURITE: a request for a berth"
       ],
       "correct_index": 0,

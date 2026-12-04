@@ -85,9 +85,9 @@
       "difficulty": "medium",
       "stem": "What is the correct order of items in a regular forecast?",
       "options": [
-        "Wind, warnings, area name, fog, then temperature",
+        "Wind, warnings, area name, fog statement, then the air temperature last",
         "Title, fog, area, warnings, then wind, weather, spray and temperature",
-        "Air temperature, wind, warnings, title, then the area name",
+        "Air temperature, wind, warnings, then the title, then the area name",
         "Warnings, wind, area name, then the fog statement and visibility"
       ],
       "correct_index": 1,
@@ -207,9 +207,9 @@
       "stem": "On the BC coast the Coast Guard continuous marine broadcast is on:",
       "options": [
         "Channel 21B, looping through all areas",
-        "Channel 16 only, after a call",
+        "Channel 16 only, after a call to the station",
         "Channel 70, as a DSC message",
-        "518 kHz, on NAVTEX only"
+        "518 kHz, broadcast on NAVTEX only"
       ],
       "correct_index": 0,
       "explanation": "RAMN Part 2 shows Channel 21B; UBC describes the loop and the update times.",
@@ -283,7 +283,7 @@
         "Early in the morning",
         "After 9:00 p.m. (late evening)",
         "Around noon today",
-        "At 5:00 p.m. this afternoon"
+        "At 5:00 p.m., in the late afternoon"
       ],
       "correct_index": 1,
       "explanation": "Late evening is 9:00 to 11:59 p.m., so the shift is expected then.",

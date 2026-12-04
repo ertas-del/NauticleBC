@@ -52,7 +52,7 @@
       "difficulty": "medium",
       "stem": "When should you consider a tourniquet?",
       "options": [
-        "For every cut that bleeds through its first dressing",
+        "For every cut that bleeds through its first dressing, wherever it is",
         "Before trying direct pressure, to save time",
         "For a nosebleed that lasts more than 10 minutes",
         "When direct pressure does not control bleeding from a limb"
@@ -73,10 +73,10 @@
       "difficulty": "hard",
       "stem": "Where should a tourniquet be placed?",
       "options": [
-        "On the nearest joint, so it grips the bone",
-        "Directly over the wound, to press on it",
+        "On the nearest joint, so it grips the bone underneath",
+        "Directly over the wound, so it presses on the bleeding",
         "5 to 10 cm above the wound and at least 2.5 cm above a joint",
-        "Below the wound, between it and the hand or foot"
+        "Below the wound, between it and the hand or the foot"
       ],
       "correct_index": 2,
       "explanation": "Place it 5 to 10 cm above the injury and at least 2.5 cm above any joint.",
@@ -136,10 +136,10 @@
       "difficulty": "medium",
       "stem": "After bandaging a wound, how do you know if the bandage is too tight?",
       "options": [
-        "The bleeding starts again",
-        "The person feels sleepy",
+        "The bleeding soaks through and starts again",
+        "The person starts to feel sleepy and quiet",
         "Circulation below the injury is reduced",
-        "The bandage looks neat"
+        "The bandage looks neat and lies flat"
       ],
       "correct_index": 2,
       "explanation": "Check circulation below the injury before and after bandaging, and loosen the bandage if circulation is reduced.",
@@ -179,7 +179,7 @@
       "stem": "Which is part of the care for shock?",
       "options": [
         "Keep them from getting chilled or overheated, and keep checking them",
-        "Give a small drink of alcohol to settle them and warm them up",
+        "Give a small drink of alcohol to settle them and warm them up from inside",
         "Walk them around the deck to keep the blood moving",
         "Leave them alone to rest quietly and check back later"
       ],
@@ -199,10 +199,10 @@
       "difficulty": "medium",
       "stem": "How do you care for a nosebleed?",
       "options": [
-        "Tilt the head well back and pinch the bridge of the nose",
+        "Tilt the head well back and pinch the bony bridge of the nose firmly",
         "Sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes",
-        "Lie flat on the back with a cold cloth over the face",
-        "Blow the nose hard to clear the clot, then pack it with gauze"
+        "Lie flat on the back with a cold, wet cloth laid over the face",
+        "Blow the nose hard to clear the clot out, then pack the nostrils firmly with gauze"
       ],
       "correct_index": 1,
       "explanation": "Have the person sit with the head slightly forward and pinch the nostrils for 10 to 15 minutes.",

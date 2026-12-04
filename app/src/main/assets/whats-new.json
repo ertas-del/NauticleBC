@@ -244,6 +244,14 @@
         "The NS1 practice exam (60 ton) and the Bridge Watch Rating practice exam now each come in two versions, practice 1 and practice 2, with no question in both.",
         "Each one is a fixed set of questions spread evenly across every lesson, like the SVOP, SVMO and Fishing Master exams, so a practice exam no longer leans on a few lessons by chance. The order still changes every time you sit it."
       ]
+    },
+    {
+      "id": "2026-12-04h",
+      "title": "Fairer answer choices",
+      "items": [
+        "In about 190 questions in First Aid, MED, Radio, Weather, Electronic Navigation and Master 150 GT, the right answer was often the longest choice, so you could guess it without knowing the subject. The wrong choices have been rewritten so length no longer gives the answer away.",
+        "No right answers were changed."
+      ]
     }
   ]
 }

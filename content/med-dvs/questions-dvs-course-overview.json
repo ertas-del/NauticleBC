@@ -75,9 +75,9 @@
       "difficulty": "medium",
       "stem": "On the vessels in the MPR s. 205(3) table, by when must crew needed for safe manning get their MED certificate?",
       "options": [
-        "Before their first day",
-        "Within 5 years",
-        "Before applying for a Master's ticket",
+        "Before their first day on board any vessel",
+        "Within 5 years of joining the vessel",
+        "Before they apply for a Master's ticket",
         "Before they have 6 months of sea service"
       ],
       "correct_index": 3,
@@ -97,9 +97,9 @@
       "stem": "Which online course must DVS students also complete under Ship Safety Bulletin 01/2026?",
       "options": [
         "CCOHS fatigue management at sea",
-        "WHMIS",
-        "Pleasure Craft Operator Card",
-        "ROC-M"
+        "WHMIS workplace hazardous materials",
+        "Pleasure Craft Operator Card test",
+        "ROC-M maritime radio certificate"
       ],
       "correct_index": 0,
       "explanation": "SSB 01/2026 requires the free CCOHS fatigue management e-course for DVS, STCW Basic Safety, SDV-BS and other listed MED courses.",
@@ -119,8 +119,8 @@
       "options": [
         "You fail DVS and must sit the whole course again",
         "The MED certificate waits until the school has your fatigue certificate",
-        "Nothing happens; the fatigue course is optional",
-        "You keep the certificate but it expires after 6 months"
+        "Nothing happens, because the fatigue course is optional",
+        "You keep the MED certificate, but it expires after only 6 months"
       ],
       "correct_index": 1,
       "explanation": "The revised bulletin lets you do the e-course after MED training, but the certificate must reach the recognized institution before the MED certificate is issued.",
@@ -159,10 +159,10 @@
       "difficulty": "easy",
       "stem": "Which of these is a practical exercise on the DVS course?",
       "options": [
-        "Steering by radar",
+        "Steering a course by radar alone",
         "Righting an upside-down liferaft",
-        "Taking a noon sight",
-        "Splicing wire"
+        "Taking a noon sight with a sextant",
+        "Splicing an eye into steel wire"
       ],
       "correct_index": 1,
       "explanation": "The practical part includes launching, boarding and righting a liferaft, among other exercises.",
@@ -182,8 +182,8 @@
       "options": [
         "Putting out a live fire with a portable extinguisher",
         "Designing a fixed CO2 system for the engine room",
-        "Inspecting and certifying a boiler",
-        "Rewiring the main switchboard panel"
+        "Inspecting and certifying a boiler for service",
+        "Rewiring the main electrical switchboard panel"
       ],
       "correct_index": 0,
       "explanation": "Students select and use a portable extinguisher on a live fire and use a small-bore hose for boundary cooling.",
@@ -201,9 +201,9 @@
       "difficulty": "medium",
       "stem": "Which DVS learning outcome deals with people who are not crew?",
       "options": [
-        "Splicing and whipping ropes and lines",
+        "Splicing, whipping and seizing ropes and lines",
         "Chartwork and passage planning",
-        "Engine overhaul and machinery care",
+        "Overhauling the main engine and caring for its machinery",
         "Controlling and assisting passengers in an emergency"
       ],
       "correct_index": 3,

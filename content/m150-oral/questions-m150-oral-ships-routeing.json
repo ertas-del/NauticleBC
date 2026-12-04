@@ -121,7 +121,7 @@
       "stem": "Under Canada's modification to rule 10, may a fishing vessel fish in or near a TSS?",
       "options": [
         "Only inside the inshore traffic zone",
-        "Only while heading the same way as the lane",
+        "Only while heading the same way as the traffic in the lane",
         "Yes, any direction, but must not impede lane traffic",
         "No, never, anywhere in or near a scheme"
       ],
@@ -166,7 +166,7 @@
       "options": [
         "Recommended for all ships unless stated otherwise",
         "Yes, every routeing system is compulsory",
-        "Only for ships of 500 GT or more",
+        "Only for ships of 500 GT or more, on any voyage",
         "Only at night or in restricted visibility"
       ],
       "correct_index": 0,

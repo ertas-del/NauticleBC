@@ -39,7 +39,7 @@
       "stem": "Which is the correct set of cancel steps for a VHF DSC false alert (RAMN)?",
       "options": [
         "Switch to Channel 70 and wait for MCTS to call",
-        "Call the owner by phone and let them tell MCTS",
+        "Call the owner by phone and let them tell the MCTS centre for you",
         "Press the distress button again to cancel it",
         "Switch off, go to Channel 16, and broadcast a cancellation"
       ],
@@ -164,7 +164,7 @@
       "stem": "What must be recorded about an inadvertent distress transmission?",
       "options": [
         "Nothing, if it was cancelled quickly",
-        "Only the vessel's position at the time",
+        "Only the vessel's position at the time it was sent",
         "The time sent, and the time and method of cancelling",
         "Only the MMSI and the channel used"
       ],
@@ -191,7 +191,7 @@
         "UTC only, in the 12-hour system",
         "Local 24-hour time, four figures, with the zone",
         "Tide-table time for the nearest port",
-        "Ship's clock time, with no zone given"
+        "Ship's clock time, read off the bridge clock, with no zone given"
       ],
       "correct_index": 1,
       "explanation": "Section 246: UTC on an international voyage, local time otherwise; 24-hour, four figures, followed by the time zone identifier.",
@@ -263,7 +263,7 @@
       "difficulty": "medium",
       "stem": "What does s. 245 say about transmitter power?",
       "options": [
-        "Always use full power to be heard",
+        "Always use full power, so that you are sure to be heard",
         "Use low power only at night",
         "Except in distress, use no more power than needed",
         "Power may not be adjusted by the operator"

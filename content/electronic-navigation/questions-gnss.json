@@ -79,8 +79,8 @@
       "options": [
         "The guaranteed position error of every phone",
         "The satellite signals only, not the error of your own receiver",
-        "The error of a chart plotter after datum correction",
-        "The maximum error allowed on a paper chart"
+        "The error of a chart plotter's position after its chart datum is corrected",
+        "The largest error allowed when a paper chart is printed"
       ],
       "correct_index": 1,
       "explanation": "The commitment covers signals in space, not user equipment. A receiver on a boat adds its own errors from blocked or reflected signals, atmosphere and hardware.",
@@ -123,9 +123,9 @@
       "difficulty": "medium",
       "stem": "Which of these is a typical cause of GNSS position error?",
       "options": [
-        "Magnetic variation in the area",
-        "The state of the tide at the time",
-        "The rudder angle during a turn",
+        "Magnetic variation in the area you are in",
+        "The state of the tide at the time of the fix",
+        "The rudder angle while the vessel is turning",
         "Signals reflected off a hard surface (multipath)"
       ],
       "correct_index": 3,
@@ -193,9 +193,9 @@
       "stem": "What is the difference between GNSS jamming and spoofing?",
       "options": [
         "Jamming blocks the signal; spoofing feeds false signals with no alarm",
-        "Jamming is always accidental, and spoofing is a satellite failure",
-        "Jamming affects only AIS and spoofing affects only radar",
-        "They are two names for multipath error"
+        "Jamming is always accidental; spoofing is a satellite failing",
+        "Jamming affects only AIS, and spoofing affects only the radar",
+        "They are two names for the same multipath error from reflections"
       ],
       "correct_index": 0,
       "explanation": "Jamming degrades or denies the signal. Spoofing replaces genuine signals with counterfeit ones so the receiver's position is offset slowly and may look normal.",
@@ -217,7 +217,7 @@
       "options": [
         "Trust the plotter, because there is no alarm showing",
         "Trust the radar on principle and stop cross-checking",
-        "Wait until the next scheduled position check in an hour",
+        "Wait until the next scheduled position check, about an hour from now",
         "Keep well clear of the shore and check sources until it is explained"
       ],
       "correct_index": 3,
