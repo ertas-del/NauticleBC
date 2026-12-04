@@ -166,3 +166,20 @@ val buildContentBundle by tasks.registering(Exec::class) {
 tasks.named("preBuild") {
     dependsOn(buildContentBundle)
 }
+
+// Map screenshots (MAP_SHOTS=1, .github/workflows/map-shots.yml): fetch Robolectric's Android jar through Gradle,
+// which retries and caches, instead of Robolectric's own downloader, which kept failing on the build server.
+if (System.getenv("MAP_SHOTS") == "1") {
+    val robolectricJars by configurations.creating
+    dependencies { robolectricJars("org.robolectric:android-all-instrumented:14-robolectric-10818077-i7") }
+    val robolectricDir = layout.buildDirectory.dir("robolectric-jars")
+    val copyRobolectricJars by tasks.registering(Copy::class) {
+        from(robolectricJars)
+        into(robolectricDir)
+    }
+    tasks.withType<Test>().configureEach {
+        dependsOn(copyRobolectricJars)
+        systemProperty("robolectric.offline", "true")
+        systemProperty("robolectric.dependency.dir", robolectricDir.get().asFile.absolutePath)
+    }
+}
