@@ -37,6 +37,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -239,9 +240,9 @@ private fun DueCard(d: DueItem, onClick: () -> Unit) {
         d.daysLeft?.let {
             add(
                 when {
-                    it < 0 -> stringResource(R.string.log_due_days_over, -it)
+                    it < 0 -> pluralStringResource(R.plurals.log_due_days_over, (-it).toInt(), -it)
                     it == 0L -> stringResource(R.string.log_due_today)
-                    else -> stringResource(R.string.log_due_days, it)
+                    else -> pluralStringResource(R.plurals.log_due_days, it.toInt(), it)
                 },
             )
         }
@@ -270,7 +271,7 @@ private fun summary(e: LogEntry): String {
         LogKind.PASSAGE -> if (e.from.isNotBlank() || e.to.isNotBlank()) bits += stringResource(R.string.log_from_to, e.from, e.to)
         LogKind.FISHING -> {
             if (e.area.isNotBlank()) bits += e.area
-            e.sets?.let { bits += stringResource(R.string.log_sets_n, it) }
+            e.sets?.let { bits += pluralStringResource(R.plurals.log_sets_n, it, it) }
             if (e.catch.isNotBlank()) bits += e.catch
         }
         LogKind.MAINTENANCE, LogKind.SAFETY_CHECK -> e.system?.let { bits += stringResource(systemLabel(it)) }
@@ -483,7 +484,7 @@ private fun shareLog(context: Context, entries: List<LogEntry>) {
             val details = buildList {
                 if (e.from.isNotBlank() || e.to.isNotBlank()) add(context.getString(R.string.log_from_to, e.from, e.to))
                 if (e.area.isNotBlank()) add(e.area)
-                e.sets?.let { add(context.getString(R.string.log_sets_n, it)) }
+                e.sets?.let { add(context.resources.getQuantityString(R.plurals.log_sets_n, it, it)) }
                 if (e.catch.isNotBlank()) add(e.catch)
                 e.system?.let { add(context.getString(systemLabel(it))) }
                 if (e.parts.isNotBlank()) add(e.parts)

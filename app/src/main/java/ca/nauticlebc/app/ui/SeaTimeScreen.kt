@@ -43,6 +43,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -272,7 +273,7 @@ private fun Calculator(ticketId: String, entries: List<SeaTimeEntry>) {
                     when {
                         target.remaining <= 0.0 -> stringResource(R.string.seatime_calc_done, name)
                         togo == null -> stringResource(R.string.seatime_calc_need_hours)
-                        else -> stringResource(R.string.seatime_calc_result, formatDays(h ?: 0.0), togo, name)
+                        else -> pluralStringResource(R.plurals.seatime_calc_result, togo, formatDays(h ?: 0.0), togo, name)
                     },
                     style = MaterialTheme.typography.bodyLarge,
                 )
@@ -307,8 +308,9 @@ private fun TripCard(entry: SeaTimeEntry, onClick: () -> Unit) {
             Text(entry.vesselName, style = MaterialTheme.typography.titleMedium)
             Text(stringResource(R.string.seatime_trip_dates, entry.signedOn, entry.signedOff), style = MaterialTheme.typography.bodyMedium)
             Text(
-                stringResource(
-                    R.string.seatime_trip_credit,
+                pluralStringResource(
+                    R.plurals.seatime_trip_credit,
+                    entry.daysUnderway,
                     stringResource(dutyLabel(entry.duty)),
                     entry.daysUnderway,
                     formatDays(entry.hoursPerDay),
@@ -645,7 +647,7 @@ private fun testimonialDraft(context: Context, e: SeaTimeEntry): String {
     lines += line(R.string.seatime_t_on, e.signedOn)
     lines += line(R.string.seatime_t_off, e.signedOff)
     lines += line(R.string.seatime_t_rank, v(e.rank))
-    lines += line(R.string.seatime_t_underway, context.getString(R.string.seatime_t_underway_value, e.daysUnderway, formatDays(e.hoursPerDay)))
+    lines += line(R.string.seatime_t_underway, context.resources.getQuantityString(R.plurals.seatime_t_underway_value, e.daysUnderway, e.daysUnderway, formatDays(e.hoursPerDay)))
     if (!engine) lines += line(R.string.seatime_t_worked, blank)
     lines += line(R.string.seatime_t_description, v(e.description))
     lines += line(R.string.seatime_t_refit, blank)
