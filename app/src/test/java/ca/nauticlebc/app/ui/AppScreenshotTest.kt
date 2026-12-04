@@ -4,6 +4,11 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import androidx.activity.ComponentActivity
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import ca.nauticlebc.app.R
+import ca.nauticlebc.app.drills.DrillKind
 import org.junit.Assume.assumeTrue
 import org.junit.Rule
 import org.junit.Test
@@ -25,7 +30,26 @@ import java.io.File
 class AppScreenshotTest {
     @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
 
-    private fun shot(name: String, route: String, look: Look = Look.DAY, fontScale: Float = 1f) {
+    private fun settle(steps: Int = 10) = repeat(steps) {
+        rule.mainClock.advanceTimeBy(200)
+        Thread.sleep(50)
+    }
+
+    /** Taps the first node showing [text], scrolling to it first. */
+    private fun tap(text: String) {
+        rule.onAllNodesWithText(text, substring = false)[0].performScrollTo().performClick()
+        settle()
+    }
+
+    private fun str(id: Int) = rule.activity.getString(id)
+
+    private fun shot(
+        name: String,
+        route: String,
+        look: Look = Look.DAY,
+        fontScale: Float = 1f,
+        then: (() -> Unit)? = null,
+    ) {
         assumeTrue(System.getenv("APP_SHOTS") == "1")
         if (fontScale != 1f) RuntimeEnvironment.setFontScale(fontScale)
         rule.mainClock.autoAdvance = false
@@ -35,6 +59,7 @@ class AppScreenshotTest {
             rule.mainClock.advanceTimeBy(200)
             Thread.sleep(100)
         }
+        then?.invoke()
         lateinit var bmp: Bitmap
         rule.runOnUiThread {
             val v = rule.activity.window.decorView
@@ -70,4 +95,35 @@ class AppScreenshotTest {
     @Test fun search() = shot("23-search", Routes.SEARCH)
     @Test fun due() = shot("24-due", Routes.DUE)
     @Test fun privacy() = shot("25-privacy", Routes.PRIVACY)
+
+    // Second pass: open every tool and drill, and step into the screens behind the buttons, to catch crashes.
+    @Test fun toolEncounters() = shot("t01-tool-encounters", Routes.SIGNALS) { tap(str(R.string.signals_tab_encounters)) }
+    @Test fun toolRisk() = shot("t02-tool-risk", Routes.SIGNALS) { tap(str(R.string.signals_tab_risk)) }
+    @Test fun toolPlot() = shot("t03-tool-plot", Routes.SIGNALS) { tap(str(R.string.signals_tab_plot)) }
+    @Test fun toolVessels() = shot("t04-tool-vessels", Routes.SIGNALS) { tap(str(R.string.signals_tab_vessels)) }
+    @Test fun toolSound() = shot("t05-tool-sound", Routes.SIGNALS) { tap(str(R.string.signals_tab_sound)) }
+    @Test fun toolFlags() = shot("t06-tool-flags", Routes.SIGNALS) { tap(str(R.string.signals_tab_flags)) }
+    @Test fun toolLights() = shot("t07-tool-lights", Routes.SIGNALS) { tap(str(R.string.signals_tab_lights)) }
+    @Test fun toolMayday() = shot("t08-tool-mayday", Routes.SIGNALS) { tap(str(R.string.signals_tab_mayday)) }
+    @Test fun toolPass() = shot("t09-tool-pass", Routes.SIGNALS) { tap(str(R.string.signals_tab_pass)) }
+    @Test fun toolForecast() = shot("t10-tool-forecast", Routes.SIGNALS) { tap(str(R.string.signals_tab_forecast)) }
+    @Test fun toolKnots() = shot("t11-tool-knots", Routes.SIGNALS) { tap(str(R.string.signals_tab_knots)) }
+    @Test fun toolLoading() = shot("t12-tool-loading", Routes.SIGNALS) { tap(str(R.string.signals_tab_loading)) }
+    @Test fun toolTrim() = shot("t13-tool-trim", Routes.SIGNALS) { tap(str(R.string.signals_tab_trim)) }
+    @Test fun toolGz() = shot("t14-tool-gz", Routes.SIGNALS) { tap(str(R.string.signals_tab_gz)) }
+    @Test fun drillKinds() {
+        // Every drill kind in turn on one screen; the picture is the last one.
+        shot("t20-drills-all-kinds", Routes.DRILLS) { DrillKind.entries.forEach { tap(str(it.label)) } }
+    }
+    @Test fun quizAnswered() = shot("t21-quiz-answered", Routes.quiz("stability.waves-and-towline")) {
+        rule.onAllNodesWithText("A.", substring = true)[0].performClick(); settle()
+    }
+    @Test fun mockAnswered() = shot("t22-mock-answered", Routes.mock("mock.bridge-watch-practice-2")) {
+        rule.onAllNodesWithText("A.", substring = true)[0].performClick(); settle()
+    }
+    @Test fun oralCards() = shot("t23-oral-cards", Routes.oral("master-limited-60gt")) { tap("Quick cards") }
+    @Test fun chartView() = shot("t24-chart", Routes.CHARTS) { tap("Training Harbour") }
+    @Test fun logbookNew() = shot("t25-logbook-new", Routes.LOGBOOK) { tap("New entry") }
+    @Test fun seaTimeAdd() = shot("t26-sea-time-add", Routes.SEA_TIME) { tap(str(R.string.seatime_add_trip)) }
+    @Test fun examDate() = shot("t27-exam-date", Routes.ticket("fishing-master-4")) { tap("Set my exam date") }
 }
