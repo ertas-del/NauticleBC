@@ -194,13 +194,13 @@
       "difficulty": "medium",
       "stem": "What is dynamic stability?",
       "options": [
-        "Area under the GZ curve: energy to heel her",
+        "Displacement times the area under GZ: the work to heel her",
         "The stability of a vessel while under way, compared with at rest",
         "The maximum value of GZ on the curve",
         "The value of GM when the vessel is rolling"
       ],
       "correct_index": 0,
-      "explanation": "Dynamic stability is the area under the GZ curve: the work done against the righting moment. A gust or wave delivers energy, so the area matters as well as the height of the curve.",
+      "explanation": "Dynamic stability is the displacement times the area under the GZ curve: the work done against the righting moment to heel her. A gust or wave delivers energy, so the area matters as well as the height of the curve. The criteria quote the area alone, in metre-radians.",
       "source_ids": [
         "stab-mt4241-stability-trim",
         "stab-fao-ftp517-ch6-example",
