@@ -118,6 +118,12 @@ android {
         unitTests.isIncludeAndroidResources = true
     }
 
+    lint {
+        // Reports for the bug check in .github/workflows/map-shots.yml; lint does not fail any build.
+        abortOnError = false
+        textReport = true
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
