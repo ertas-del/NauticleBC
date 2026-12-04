@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "id": "stabw-imo-msc1-circ1228",
+      "title": "MSC.1/Circ.1228, Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions (11 January 2007)",
+      "publisher": "International Maritime Organization",
+      "url": "https://personales.gestion.unican.es/martinji/Archivos/MSC.1-Circ.1228E.pdf",
+      "edition": "11 January 2007 (supersedes MSC/Circ.707); copy on a university site, accessed 2026-12-04",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: surf-riding on the steep front of a wave and broaching-to (sudden change of heading with large heel, can capsize); reduced intact stability with a wave crest amidships, critical for wave lengths 0.6 L to 2.3 L (L = ship length in metres), roughly proportional to wave height, worse in following seas because the ship stays on the crest longer; synchronous rolling when the encounter period is near the natural roll period, more likely with marginal stability; parametric rolling at encounter ratios about 1:1 and about 1:0.5 (encounter period about half the roll period); deep-water wave length = 1.56 x wave period squared; surf-riding possible in following and quartering seas (encounter angle 135 to 225 degrees) above a speed of about 1.8 x square root of L knots, adjusted for the angle (the formula was partly garbled in the extract and in the UK MIN 357 copy, so only the dead-astern value is used); remedies: change speed, course or both to get out of the dangerous zones, keep the encounter period away from the roll period and half of it, estimate the roll period in calm water, check watertight integrity and securing. Written for merchant ships; it says it may be too strict for some ships and too lenient for others."
+    },
+    {
+      "id": "stabw-uk-min357",
+      "title": "MIN 357 (M) Navigation safety: avoiding dangerous situations in adverse weather and sea conditions",
+      "publisher": "Maritime and Coastguard Agency (UK)",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7c77b040f0b626628ac45b/min357.pdf",
+      "edition": "Implements MSC.1/Circ.1228; expired 31 October 2010; accessed 2026-12-04",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Used only to confirm the circular's date, the 0.6 L to 2.3 L wave length range and the 1:1 and 1:0.5 parametric rolling ratios. Formulas were lost in the extract."
+    },
+    {
+      "id": "stabw-imo-msc415",
+      "title": "Resolution MSC.415(97), Amendments to Part B of the International Code on Intact Stability, 2008 (anchor handling, lifting, towing and escort)",
+      "publisher": "International Maritime Organization",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.415(97).pdf",
+      "edition": "Adopted 25 November 2016; applies to ships whose keel is laid on or after 1 January 2020; accessed 2026-12-04",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: section 2.8 on ships engaged in towing and escort; two towline cases, self-tripping (the tug's own thrust against a towline held athwartships, using bollard pull and the height of the towing point above the propulsion unit) and tow-tripping (the tow dragging the tug sideways); criteria compare the heeling lever curve with the GZ curve (areas and the first intersection before the downflooding angle). The formulas were garbled in the extract and are not reproduced."
+    },
+    {
+      "id": "stabw-amsa-ges-2015-03",
+      "title": "GES 2015/03, NSCV Part C Sub-section 6A Intact Stability: Alternative criteria for towing stability assessment (AMSA 647)",
+      "publisher": "Australian Maritime Safety Authority",
+      "url": "https://www.amsa.gov.au/sites/default/files/2023-11/amsa647.pdf",
+      "edition": "April 2015; accessed 2026-12-04",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: towing heeling arm worked from maximum bollard pull, the vertical distance between the towing hook and the centre of the propeller, and displacement; heeling curve from 70 per cent of maximum bollard pull acting at 90 degrees to the vessel; criteria: residual area between righting and heeling curves at least 0.09 m-rad, or area under the righting curve at least 1.4 times the area under the heeling curve, to the second intersection or downflooding angle. Australian guidance, not Canadian regulation; used as an example of how towing stability is checked."
+    }
+  ]
+}
