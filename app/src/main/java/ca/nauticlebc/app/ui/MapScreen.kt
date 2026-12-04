@@ -353,7 +353,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             if (bb < h) drawRect(outside, Offset(0f, bb), Size(w, h - bb))
 
             // Labels already drawn, so later ones (light characteristics, then place names) do not overlap them.
-            val placed = ArrayList<$Rect>()
+            val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
             if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
             if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed)
             if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed)
@@ -483,7 +483,7 @@ private const val MAX_LABELS = 160
 private fun DrawScope.placeNames(
     names: List<MapName>, zoom: Double, cx: Double, cy: Double, s: Double,
     measurer: TextMeasurer, styles: Map<String, TextStyle>, layouts: HashMap<Int, TextLayoutResult>,
-    halo: Color, ink: Color, placed: MutableList<$Rect>,
+    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
@@ -520,7 +520,7 @@ private fun DrawScope.placeNames(
  */
 private fun DrawScope.lightSymbols(
     lights: List<MapLight>, zoom: Double, cx: Double, cy: Double, s: Double, selected: String?, ink: Color,
-    measurer: TextMeasurer, style: TextStyle, halo: Color, placed: MutableList<$Rect>,
+    measurer: TextMeasurer, style: TextStyle, halo: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
@@ -545,7 +545,7 @@ private fun DrawScope.lightSymbols(
         if (showText) {
             val layout = measurer.measure(l.ch, style)
             val at = Offset(px + 8.dp.toPx(), py - flare * 0.9f)
-            val rect = $Rect(at.x, at.y, at.x + layout.size.width + 4f, at.y + layout.size.height)
+            val rect = androidx.compose.ui.geometry.Rect(at.x, at.y, at.x + layout.size.width + 4f, at.y + layout.size.height)
             // Skip a characteristic that would sit on another; tapping the light still shows it.
             if (placed.none { it.overlaps(rect) }) {
                 placed.add(rect)
@@ -562,7 +562,7 @@ private fun DrawScope.lightSymbols(
  */
 private fun DrawScope.sstMarkers(
     stations: List<SstStation>, cx: Double, cy: Double, s: Double, selected: String?, ink: Color, measurer: TextMeasurer,
-    placed: MutableList<$Rect>,
+    placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
@@ -579,7 +579,7 @@ private fun DrawScope.sstMarkers(
         val tip = 6.dp.toPx()
         val tl = Offset(px - pw / 2, py - tip - ph)
         val colour = seaTempColour(t)
-        val rect = $Rect(tl.x, tl.y, tl.x + pw, py)
+        val rect = androidx.compose.ui.geometry.Rect(tl.x, tl.y, tl.x + pw, py)
         if (placed.any { it.overlaps(rect) }) {
             drawCircle(colour, 4.dp.toPx(), Offset(px, py))
             drawCircle(ink, 2.dp.toPx(), Offset(px, py))
