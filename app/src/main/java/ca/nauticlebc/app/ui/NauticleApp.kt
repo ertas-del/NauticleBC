@@ -1,6 +1,7 @@
 package ca.nauticlebc.app.ui
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
@@ -67,8 +68,9 @@ object Routes {
     fun oral(ticketId: String) = "oral/$ticketId"
 }
 
+/** [startRoute] opens another screen on top of Home straight away (used by the screenshot test). */
 @Composable
-fun NauticleApp() {
+fun NauticleApp(startRoute: String = Routes.HOME) {
     val context = LocalContext.current
     val bundleResult by produceState<Result<ContentBundle>?>(initialValue = null) {
         value = ContentRepository.load(context)
@@ -447,6 +449,9 @@ fun NauticleApp() {
                 }
             }
         }
+    }
+    if (startRoute != Routes.HOME) {
+        LaunchedEffect(startRoute) { navController.navigate(startRoute) }
     }
 }
 
