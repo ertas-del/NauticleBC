@@ -1,0 +1,273 @@
+{
+ "module": "stability",
+ "questions": [
+  {
+   "id": "stability.waves-and-towline.q01",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "easy",
+   "stem": "Where does a wave have to be for a vessel's stability to be reduced?",
+   "options": [
+    "A trough amidships, with the bow and stern up on the crests",
+    "A crest amidships, with the bow and stern over troughs",
+    "A crest under the bow only",
+    "Any wave shorter than a quarter of her length"
+   ],
+   "correct_index": 1,
+   "explanation": "With a crest amidships the ends are out over the troughs, the waterplane narrows at the ends and GM and GZ fall. A trough amidships puts the full ends in the water and makes her stiffer. Very short waves have little effect.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q02",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "Why is the loss of stability on a wave crest more dangerous in a following sea than in a head sea?",
+   "options": [
+    "The vessel stays on the crest longer, so the loss lasts longer",
+    "The waves in a following sea are always higher",
+    "The propeller lifts out and the GM falls to zero",
+    "Head seas raise the centre of gravity and following seas lower it"
+   ],
+   "correct_index": 0,
+   "explanation": "In a following sea the waves pass slowly because they move the same way as the vessel, so she can sit with the crest amidships for many seconds. Wave height and G do not change with direction.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q03",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "IMO guidance says the loss of stability on a crest matters most for waves of what length?",
+   "options": [
+    "Less than a quarter of the vessel's length",
+    "About 0.6 to 2.3 times the vessel's length",
+    "Exactly the vessel's beam",
+    "More than ten times the vessel's length, as in an ocean swell"
+   ],
+   "correct_index": 1,
+   "explanation": "MSC.1/Circ.1228 gives about 0.6 L to 2.3 L, with L the vessel's length in metres. Much shorter waves cannot leave the ends hanging over troughs; much longer ones lift the whole vessel evenly.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q04",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "The swell has a period of 5 seconds in deep water. About how long are the waves?",
+   "options": [
+    "8 m",
+    "25 m",
+    "39 m",
+    "78 m"
+   ],
+   "correct_index": 2,
+   "explanation": "Wave length is about 1.56 x period squared: 1.56 x 5 x 5 = 39 m. 8 m is 1.56 x 5; 78 m doubles the answer; 25 m is the 4 second wave.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q05",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "hard",
+   "stem": "Using the IMO rule of thumb, above about what speed could a 16 m vessel start to surf-ride with the sea dead astern?",
+   "options": [
+    "4.0 knots",
+    "7.2 knots",
+    "12.8 knots",
+    "28.8 knots"
+   ],
+   "correct_index": 1,
+   "explanation": "1.8 x the square root of 16 = 1.8 x 4 = 7.2 knots. 4.0 knots forgets the 1.8; 28.8 knots uses 16 instead of its square root; 12.8 knots is not from the rule.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q06",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "A vessel running before a steep sea is surfing on the front of the waves and starting to yaw. What is the danger, and the first thing to do?",
+   "options": [
+    "Pitch damage forward; speed up so that she stays ahead of the following crests",
+    "Broaching-to; change speed or course, usually slowing so crests pass under",
+    "Synchronous rolling; turn her broadside to the sea so the rolls are damped",
+    "Loss of steerage only; hold on and do nothing until the wind drops"
+   ],
+   "correct_index": 1,
+   "explanation": "Surf-riding with poor steering leads to broaching-to, a sudden swing broadside with a large heel. The guidance is to change speed, course or both to get out of the zone, and running at wave speed is what to avoid. Turning broadside invites the capsize.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357",
+    "sea-c-fao-ftp517"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q07",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "What is synchronous rolling?",
+   "options": [
+    "Rolling and pitching that happen at exactly the same moment",
+    "Rolls building because waves arrive at about the roll period",
+    "Two vessels lying alongside each other and rolling together in step",
+    "Rolling that is caused only by a slack tank"
+   ],
+   "correct_index": 1,
+   "explanation": "When each wave arrives just as the vessel is already rolling that way, the rolls build up like a pushed swing. It is about the encounter period matching the roll period, not pitching, other vessels or free surface.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q08",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "hard",
+   "stem": "Parametric rolling can build up when the encounter period is about equal to the natural roll period, or about what else?",
+   "options": [
+    "Twice the natural roll period",
+    "Half the natural roll period",
+    "The wave period plus ten seconds",
+    "The time to turn through 90 degrees"
+   ],
+   "correct_index": 1,
+   "explanation": "The guidance names encounter ratios of about 1:1 and about 1:0.5, so an encounter period about half the roll period. In following seas it generally needs a very long roll period, a sign of marginal stability.",
+   "source_ids": [
+    "stabw-imo-msc1-circ1228",
+    "stabw-uk-min357"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q09",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "hard",
+   "stem": "A 60 t tug with GM 0.50 m has its towline on the beam with a pull of 2 t, from a hook 1.5 m above the propeller centre. About what is her steady heel?",
+   "options": [
+    "0.1 degrees",
+    "2.9 degrees",
+    "5.7 degrees",
+    "45 degrees"
+   ],
+   "correct_index": 2,
+   "explanation": "Heeling moment = 2 x 1.5 = 3 t.m. tan heel = 3 / (60 x 0.50) = 0.1, which is about 5.7 degrees. 0.1 is the tangent, not the angle; 2.9 degrees forgets the 2 t pull (1.5 / 30); 45 degrees would need a tangent of 1.",
+   "source_ids": [
+    "stabw-imo-msc415",
+    "stabw-amsa-ges-2015-03",
+    "sea-c-tc-tp15491"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q10",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "Which change makes a sideways towline pull heel a tug the most?",
+   "options": [
+    "Leading the line over a point higher above the propeller",
+    "Lengthening the towline so the tow drops further astern",
+    "Lowering the towing point",
+    "Easing the engine power back before every turn"
+   ],
+   "correct_index": 0,
+   "explanation": "The heeling moment is the pull times the height of the towing point above the propeller, so a higher towing point increases it. The towline's length is not in the moment, and lowering the point or easing power reduce it.",
+   "source_ids": [
+    "stabw-imo-msc415",
+    "stabw-amsa-ges-2015-03",
+    "sea-c-tc-tp15491"
+   ],
+   "review_status": "needs_expert_review"
+  },
+  {
+   "id": "stability.waves-and-towline.q11",
+   "lesson_id": "stability.waves-and-towline",
+   "tickets": [
+    "master-limited-60gt",
+    "fishing-master-4",
+    "master-150gt-domestic"
+   ],
+   "difficulty": "medium",
+   "stem": "How do formal towing stability checks, such as Australia's GES 2015/03, judge whether a tug is safe?",
+   "options": [
+    "They compare a towline heeling lever curve with the GZ curve",
+    "They only require the GM to be above 0.15 m in every condition",
+    "They limit the towline to 100 m in any sea state or weather",
+    "They time the roll period at the dock with the tow made fast"
+   ],
+   "correct_index": 0,
+   "explanation": "Both the IMO Intact Stability Code amendments and the Australian guidance draw the heeling lever from the towline (the Australian one uses 70 per cent of maximum bollard pull at 90 degrees) against the GZ curve and check the areas and intersections. A GM figure alone does not do that.",
+   "source_ids": [
+    "stabw-imo-msc415",
+    "stabw-amsa-ges-2015-03",
+    "sea-c-tc-tp15491"
+   ],
+   "review_status": "needs_expert_review"
+  }
+ ]
+}
