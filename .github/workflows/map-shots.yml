@@ -28,9 +28,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: tools/map/fetch_map_data.sh
       - uses: gradle/actions/setup-gradle@v4
+      - name: Robolectric Android jars
+        run: |
+          mkdir -p "$RUNNER_TEMP/robolectric"
+          for v in 14-robolectric-10818077-i7 15-robolectric-12650502-i7; do
+            curl -fsSL --retry 6 --retry-all-errors -o "$RUNNER_TEMP/robolectric/android-all-instrumented-$v.jar" \
+              "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/$v/android-all-instrumented-$v.jar"
+          done
+          ls -la "$RUNNER_TEMP/robolectric"
       - name: Draw the map
         env:
           MAP_SHOTS: "1"
+          ROBOLECTRIC_JARS: ${{ runner.temp }}/robolectric
         run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --stacktrace
       - name: Show failures
         if: failure()
