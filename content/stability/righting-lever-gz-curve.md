@@ -8,7 +8,7 @@ summary: GZ is the lever that turns a heeled vessel back upright. This lesson co
 objectives:
   - Define the righting lever GZ and calculate GZ and the righting moment at small angles of heel.
   - Read a GZ curve for maximum GZ, the angle of maximum GZ, the range of stability and the angle of vanishing stability.
-  - Explain dynamic stability as the area under the GZ curve and why freeboard and downflooding shorten the useful curve.
+  - Explain dynamic stability (displacement times the area under the GZ curve) and why freeboard and downflooding shorten the useful curve.
   - Find the angle at which a steady heeling force settles.
 prerequisites: [stability.metacentric-height]
 estimated_minutes: 24
@@ -18,7 +18,7 @@ key_facts:
   - At small angles of heel (up to roughly 10 to 15 degrees) GZ = GM x sin(angle of heel).
   - The GZ curve plots GZ against the angle of heel; its starting slope is set by GM, so a tender vessel's curve starts low and a stiff vessel's curve starts steeply.
   - The range of stability is the span of angles from upright to the angle of vanishing stability, where GZ falls back to zero; beyond it GZ is negative and the vessel capsizes.
-  - Dynamic stability is the area under the GZ curve; it measures the energy needed to heel the vessel to a given angle.
+  - Dynamic stability is the displacement times the area under the GZ curve; it measures the energy needed to heel the vessel to a given angle, and stability criteria are set as areas under the curve.
   - The downflooding angle is the heel at which an opening that cannot be closed weathertight goes under; a vessel should not be counted as stable beyond it.
   - Less freeboard brings the deck edge under sooner and shortens the useful part of the GZ curve.
   - A steady heeling force, such as wind, settles the vessel where the righting lever GZ equals the heeling lever.
@@ -89,7 +89,7 @@ For a vessel with a **negative GM** the curve starts below zero, and then rises 
 
 ### Dynamic stability: area under the curve
 
-Static stability asks how hard the vessel pushes back at an angle. ==Dynamic stability== asks how much energy it takes to get it there, and that is the ==area under the GZ curve==. A gust or a big wave delivers energy, not a steady push, so the area matters as much as the height. Areas are found with the trapezoidal rule: add up (average of two neighbouring GZ values) x (the step in radians) for each step. One degree is 0.01745 radians.
+Static stability asks how hard the vessel pushes back at an angle. ==Dynamic stability== asks how much energy it takes to get it there, and that is the ==displacement times the area under the GZ curve==. Because the displacement is fixed for a given condition, the stability criteria are written as the ==area under the GZ curve== itself, in metre-radians. A gust or a big wave delivers energy, not a steady push, so the area matters as much as the height. Areas are found with the trapezoidal rule: add up (average of two neighbouring GZ values) x (the step in radians) for each step. One degree is 0.01745 radians.
 
 ### Worked example 3: areas for the Tern's curve
 
