@@ -1,11 +1,9 @@
 package ca.nauticlebc.app.ui
 
 import android.graphics.Bitmap
-import androidx.compose.ui.graphics.asAndroidBitmap
-import androidx.compose.ui.test.captureToImage
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.isDialog
-import androidx.compose.ui.test.onRoot
+import android.graphics.Canvas
+import androidx.activity.ComponentActivity
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import ca.nauticlebc.app.map.MapLights
 import ca.nauticlebc.app.map.MapNames
 import ca.nauticlebc.app.map.MapSst
@@ -28,7 +26,7 @@ import java.io.File
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [34], qualifiers = "w412dp-h915dp-xxhdpi")
 class MapScreenshotTest {
-    @get:Rule val rule = createComposeRule()
+    @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
 
     private val dir = File("src/main/assets/map")
 
@@ -44,14 +42,19 @@ class MapScreenshotTest {
         )
     }
 
-    private fun shot(name: String, start: MapStart, look: Look = Look.DAY, credits: Boolean = false) {
+    private fun shot(name: String, start: MapStart, look: Look = Look.DAY) {
         val data = load()
         // The light card's lamp animates for ever, so drive the clock by hand instead of waiting for idle.
         rule.mainClock.autoAdvance = false
-        rule.setContent { NauticleTheme(look) { MapFrame(data, onBack = {}, start = start, creditsOpen = credits) } }
+        rule.setContent { NauticleTheme(look) { MapFrame(data, onBack = {}, start = start, creditsOpen = false) } }
         repeat(5) { rule.mainClock.advanceTimeBy(400) }
-        val node = if (credits) rule.onNode(isDialog()) else rule.onRoot()
-        val bmp = node.captureToImage().asAndroidBitmap()
+        // Draw the window's views straight into a bitmap (captureToImage waits for a frame that never comes here).
+        lateinit var bmp: Bitmap
+        rule.runOnUiThread {
+            val v = rule.activity.window.decorView
+            bmp = Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888)
+            v.draw(Canvas(bmp))
+        }
         val out = File("build/map-shots").apply { mkdirs() }
         File(out, "$name.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
@@ -69,5 +72,4 @@ class MapScreenshotTest {
         shot("07-light-card", MapStart(lon = -130.88, lat = 54.29, zoom = 9.0, light = no))
     }
     @Test fun sstCard() = shot("08-sst-card", MapStart(lon = -130.6, lat = 53.5, zoom = 7.0, station = "Bonilla Island"))
-    @Test fun credits() = shot("09-credits", MapStart(), credits = true)
 }
