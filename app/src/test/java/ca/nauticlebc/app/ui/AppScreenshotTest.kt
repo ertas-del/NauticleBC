@@ -37,7 +37,11 @@ class AppScreenshotTest {
 
     /** Taps the first node showing [text], scrolling to it first. */
     private fun tap(text: String) {
-        rule.onAllNodesWithText(text, substring = false)[0].performScrollTo().performClick()
+        // Scrolling animates and waits for the clock, so let the clock run for the scroll itself.
+        rule.mainClock.autoAdvance = true
+        rule.onAllNodesWithText(text, substring = false)[0].performScrollTo()
+        rule.mainClock.autoAdvance = false
+        rule.onAllNodesWithText(text, substring = false)[0].performClick()
         settle()
     }
 
