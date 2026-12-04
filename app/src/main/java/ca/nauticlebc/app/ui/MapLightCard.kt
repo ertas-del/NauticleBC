@@ -119,7 +119,7 @@ internal fun LightCard(light: MapLight, positionText: String, onClose: () -> Uni
     val meaning = describeLight(c)
     Card(modifier.fillMaxWidth()) {
         Column(
-            Modifier.padding(16.dp).heightIn(max = 320.dp).verticalScroll(rememberScrollState()),
+            Modifier.padding(16.dp).heightIn(max = 280.dp).verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
