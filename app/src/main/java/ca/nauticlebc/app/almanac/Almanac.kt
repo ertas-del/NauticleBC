@@ -105,7 +105,7 @@ object Almanac {
     }
 
     /** d in arcminutes, one decimal, always positive. The sign is [AlmanacPage.dTenths]. */
-    fun dText(dTenths: Int): String = "%0.1f".format(Locale.US, abs(dTenths) / 10.0)
+    fun dText(dTenths: Int): String = "%.1f".format(Locale.US, abs(dTenths) / 10.0)
 
     private fun correctionTenths(dTenths: Int, minutes: Int): Int {
         val product = dTenths * minutes
