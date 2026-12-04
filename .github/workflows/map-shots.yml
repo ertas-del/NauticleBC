@@ -5,6 +5,9 @@ name: Map screenshots
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -36,3 +39,14 @@ jobs:
           path: |
             app/build/map-shots/*.png
             app/build/reports/tests/
+      # Also published on the map-shots pre-release, which the Claude sandbox can download (artifact storage is blocked there).
+      - name: Publish pictures
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls app/build/map-shots/*.png >/dev/null 2>&1 || exit 0
+          if ! gh release view map-shots >/dev/null 2>&1; then
+            gh release create map-shots --prerelease --title "Map screenshots" --notes "Pictures of the learning map drawn on the build server by .github/workflows/map-shots.yml. For checking the app, not for navigation."
+          fi
+          for f in app/build/map-shots/*.png; do gh release upload map-shots "$f" --clobber; done

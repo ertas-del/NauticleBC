@@ -4,6 +4,7 @@ import android.graphics.Bitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.isDialog
 import androidx.compose.ui.test.onRoot
 import ca.nauticlebc.app.map.MapLights
 import ca.nauticlebc.app.map.MapNames
@@ -45,9 +46,12 @@ class MapScreenshotTest {
 
     private fun shot(name: String, start: MapStart, look: Look = Look.DAY, credits: Boolean = false) {
         val data = load()
+        // The light card's lamp animates for ever, so drive the clock by hand instead of waiting for idle.
+        rule.mainClock.autoAdvance = false
         rule.setContent { NauticleTheme(look) { MapFrame(data, onBack = {}, start = start, creditsOpen = credits) } }
-        rule.waitForIdle()
-        val bmp = rule.onRoot().captureToImage().asAndroidBitmap()
+        repeat(5) { rule.mainClock.advanceTimeBy(400) }
+        val node = if (credits) rule.onNode(isDialog()) else rule.onRoot()
+        val bmp = node.captureToImage().asAndroidBitmap()
         val out = File("build/map-shots").apply { mkdirs() }
         File(out, "$name.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
