@@ -252,6 +252,15 @@
         "In about 190 questions in First Aid, MED, Radio, Weather, Electronic Navigation and Master 150 GT, the right answer was often the longest choice, so you could guess it without knowing the subject. The wrong choices have been rewritten so length no longer gives the answer away.",
         "No right answers were changed."
       ]
+    },
+    {
+      "id": "2026-12-04i",
+      "title": "Nautical almanac fixed",
+      "items": [
+        "The nautical almanac practice crashed the app as soon as it opened. It works again.",
+        "The almanac page now lines its column titles up over the figures, and a GHA like 126° 52.3′ stays on one line.",
+        "Counts read properly now: 'due in 1 day', '1 set', '1 more day at sea', not '1 days'."
+      ]
     }
   ]
 }
