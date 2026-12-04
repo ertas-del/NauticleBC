@@ -1,0 +1,38 @@
+name: Map screenshots
+
+# Draws the learning map with the real map data on the build server (Robolectric) and uploads the pictures, so the
+# map can be checked without a phone. Run it from the Actions tab or with workflow_dispatch on any branch.
+on:
+  workflow_dispatch:
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - name: Fetch learning map data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: tools/map/fetch_map_data.sh
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Draw the map
+        env:
+          MAP_SHOTS: "1"
+        run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --stacktrace
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: map-shots
+          path: |
+            app/build/map-shots/*.png
+            app/build/reports/tests/

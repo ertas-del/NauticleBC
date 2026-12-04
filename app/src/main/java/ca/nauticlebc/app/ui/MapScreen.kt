@@ -5,7 +5,6 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -35,6 +34,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathFillType
 import androidx.compose.ui.graphics.drawscope.DrawScope
@@ -85,7 +85,7 @@ private const val START_LON = -127.6
 private const val START_LAT = 51.6
 private const val START_ZOOM = 5.6
 
-private sealed interface MapLoad {
+internal sealed interface MapLoad {
     data object Loading : MapLoad
     data object Missing : MapLoad
     class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?, val sst: SstFile?) : MapLoad
@@ -124,6 +124,15 @@ private fun dm(value: Double, pos: String, neg: String): String {
  * The BC learning map: OpenStreetMap coastline drawn from tiles bundled with the app, so it works with no signal.
  * Pinch or use the buttons to zoom, drag to move. Learning map only, not for navigation.
  */
+/** Where the map opens, and optionally a light or station card already open (used by the screenshot test). */
+internal data class MapStart(
+    val lon: Double = START_LON,
+    val lat: Double = START_LAT,
+    val zoom: Double = START_ZOOM,
+    val light: String? = null,
+    val station: String? = null,
+)
+
 @Composable
 fun MapScreen(onBack: () -> Unit) {
     val context = LocalContext.current
@@ -141,7 +150,12 @@ fun MapScreen(onBack: () -> Unit) {
             }.getOrElse { MapLoad.Missing }
         }
     }
-    var showCredits by rememberSaveable { mutableStateOf(false) }
+    MapFrame(load, onBack)
+}
+
+@Composable
+internal fun MapFrame(load: MapLoad, onBack: () -> Unit, start: MapStart = MapStart(), creditsOpen: Boolean = false) {
+    var showCredits by rememberSaveable { mutableStateOf(creditsOpen) }
     val lightsEdition = (load as? MapLoad.Ready)?.lights?.takeIf { it.lights.isNotEmpty() }?.edition
     val hasDepth = (load as? MapLoad.Ready)?.depth != null
     val hasSst = (load as? MapLoad.Ready)?.sst?.stations?.isNotEmpty() == true
@@ -160,7 +174,7 @@ fun MapScreen(onBack: () -> Unit) {
             when (val l = load) {
                 MapLoad.Loading -> Text(stringResource(R.string.map_loading), Modifier.padding(16.dp))
                 MapLoad.Missing -> Text(stringResource(R.string.map_missing), Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
-                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, l.sst?.stations.orEmpty(), onCredits = { showCredits = true })
+                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, l.sst?.stations.orEmpty(), start, onCredits = { showCredits = true })
             }
         }
     }
@@ -183,21 +197,22 @@ fun MapScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, onCredits: () -> Unit) {
-    var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(START_LON)) }
-    var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(START_LAT)) }
-    var zoom by rememberSaveable { mutableDoubleStateOf(START_ZOOM) }
+private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, start: MapStart, onCredits: () -> Unit) {
+    var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(start.lon)) }
+    var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(start.lat)) }
+    var zoom by rememberSaveable { mutableDoubleStateOf(start.zoom) }
     val cache = remember(tiles) { LruCache<Long, TileDraw>(600) }
     var showNames by rememberSaveable { mutableStateOf(true) }
     var showDepth by rememberSaveable { mutableStateOf(true) }
     val depthCache = remember(depth) { LruCache<Long, List<Pair<Int, Path>>>(400) }
     var showLights by rememberSaveable { mutableStateOf(true) }
-    var selectedNo by rememberSaveable { mutableStateOf<String?>(null) }
+    var selectedNo by rememberSaveable { mutableStateOf(start.light) }
     val selected = lights.firstOrNull { it.no == selectedNo }
     var showSst by rememberSaveable { mutableStateOf(true) }
-    var selectedSst by rememberSaveable { mutableStateOf<String?>(null) }
+    var selectedSst by rememberSaveable { mutableStateOf(start.station) }
     val selectedStation = stations.firstOrNull { it.name == selectedSst }
-    val dark = isSystemInDarkTheme()
+    // Follow the app's chosen look (Night, Red and so on), not just the phone setting.
+    val dark = MaterialTheme.colorScheme.background.luminance() < 0.4f
     val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
     val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
     val land = if (dark) Color(0xFF4A4436) else Color(0xFFF1E6C4)

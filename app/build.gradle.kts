@@ -113,6 +113,11 @@ android {
         jvmTarget = "17"
     }
 
+    testOptions {
+        // Lets Robolectric tests (the map screenshots) see the app's strings and assets.
+        unitTests.isIncludeAndroidResources = true
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
@@ -140,6 +145,10 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)
+    testImplementation(libs.robolectric)
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
 }
 
 // The app reads only the generated content bundle. Build it from /content before every build.
