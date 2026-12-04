@@ -19,6 +19,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The wrapper checks the downloaded Gradle against distributionSha256Sum; this makes sure that value is the one
+      # Gradle publishes, so a version bump cannot leave a stale or missing checksum.
+      - name: Check the Gradle distribution checksum
+        run: |
+          url=$(sed -n 's/^distributionUrl=//p' gradle/wrapper/gradle-wrapper.properties | sed 's/\\:/:/')
+          want=$(curl -fsSL --retry 5 "$url.sha256")
+          have=$(sed -n 's/^distributionSha256Sum=//p' gradle/wrapper/gradle-wrapper.properties)
+          echo "published $want"
+          [ "$want" = "$have" ] || { echo "distributionSha256Sum should be $want"; exit 1; }
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
