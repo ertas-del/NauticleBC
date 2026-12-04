@@ -111,7 +111,6 @@
     <!-- Lesson reader -->
     <string name="lesson_screen_title">Lesson</string>
     <string name="lesson_objectives">What you will learn</string>
-    <string name="lesson_sources">Sources</string>
     <string name="lesson_sources_show">Sources (%1$d)</string>
     <string name="lesson_sources_hide">Hide sources</string>
     <string name="figure_show">Show picture: %1$s</string>
@@ -389,7 +388,6 @@
     <string name="chart_unit_metres">%1$s metres</string>
     <string name="chart_unit_minutes">%1$s minutes</string>
     <string name="chart_clear_plot">Clear plot</string>
-    <string name="today_title">Today</string>
     <string name="update_title">A newer version is out</string>
     <string name="update_body">Version %1$s is ready. You have %2$s. Tap Update to download it, then open the download to install. Your progress stays.</string>
     <string name="update_button">Update</string>
@@ -426,8 +424,14 @@
     <string name="log_share">Share the whole log as text</string>
     <string name="log_engine_hours_now">Engine hours (latest written): %1$s</string>
     <string name="log_due_heading">Coming due</string>
-    <string name="log_due_days">due in %1$d days</string>
-    <string name="log_due_days_over">%1$d days overdue</string>
+    <plurals name="log_due_days">
+        <item quantity="one">due in %1$d day</item>
+        <item quantity="other">due in %1$d days</item>
+    </plurals>
+    <plurals name="log_due_days_over">
+        <item quantity="one">%1$d day overdue</item>
+        <item quantity="other">%1$d days overdue</item>
+    </plurals>
     <string name="log_due_today">due today</string>
     <string name="log_due_hours">due in %1$s engine hours</string>
     <string name="log_due_hours_over">%1$s engine hours overdue</string>
@@ -493,7 +497,10 @@
     <string name="log_delete_title">Delete this entry?</string>
     <string name="log_delete_body">It is removed from this phone and, if you are signed in, from your account.</string>
     <string name="log_from_to">%1$s to %2$s</string>
-    <string name="log_sets_n">%1$d sets</string>
+    <plurals name="log_sets_n">
+        <item quantity="one">%1$d set</item>
+        <item quantity="other">%1$d sets</item>
+    </plurals>
     <string name="log_litres_n">%1$s L</string>
     <string name="log_hours_n">%1$s engine hours</string>
     <string name="log_crew_n">%1$d crew</string>
@@ -626,7 +633,6 @@
     <string name="light_close">Close</string>
     <string name="light_lamp_description">A lamp flashing the rhythm %1$s</string>
     <string name="light_source_note">From the Coast Guard List of Lights, for learning only. Check the current list and Notices to Mariners before relying on any light.</string>
-    <string name="light_selected_description">%1$s, %2$s. Details below.</string>
     <string name="almanac_screen_title">Nautical almanac</string>
     <string name="almanac_banner">Invented figures. Not the real Nautical Almanac. Not for navigation.</string>
     <string name="almanac_sun">Sun</string>
@@ -687,7 +693,10 @@
     <string name="seatime_missing_length">Trips left out because the length is blank: %1$d. Add it to count them.</string>
     <string name="seatime_calc_heading">Sea time calculator</string>
     <string name="seatime_calc_hours">Hours you work a day</string>
-    <string name="seatime_calc_result">At %1$s hours a day, you need %2$d more days at sea for %3$s.</string>
+    <plurals name="seatime_calc_result">
+        <item quantity="one">At %1$s hours a day, you need %2$d more day at sea for %3$s.</item>
+        <item quantity="other">At %1$s hours a day, you need %2$d more days at sea for %3$s.</item>
+    </plurals>
     <string name="seatime_calc_done">You have the sea time for %1$s on this log.</string>
     <string name="seatime_calc_need_hours">Type the hours you work in a day.</string>
     <string name="seatime_calc_cap">Only 12 hours a day count. Longer days earn no extra credit.</string>
@@ -698,7 +707,10 @@
     <string name="seatime_trips_heading">Your trips</string>
     <string name="seatime_no_trips">No trips yet. Tap Add a trip to start your log.</string>
     <string name="seatime_trip_dates">%1$s to %2$s</string>
-    <string name="seatime_trip_credit">%1$s. %2$d days at %3$s hours = %4$s credited days</string>
+    <plurals name="seatime_trip_credit">
+        <item quantity="one">%1$s. %2$d day at %3$s hours = %4$s credited days</item>
+        <item quantity="other">%1$s. %2$d days at %3$s hours = %4$s credited days</item>
+    </plurals>
     <string name="seatime_trip_signed">Testimonial signed by %1$s</string>
     <string name="seatime_trip_signed_noname">Testimonial signed</string>
     <string name="seatime_trip_unsigned">Testimonial not signed yet</string>
@@ -774,7 +786,10 @@
     <string name="seatime_t_off">Date signed off</string>
     <string name="seatime_t_rank">Rank and seniority</string>
     <string name="seatime_t_underway">Days underway and type of watch</string>
-    <string name="seatime_t_underway_value">%1$d days, %2$s-hour watches</string>
+    <plurals name="seatime_t_underway_value">
+        <item quantity="one">%1$d day, %2$s-hour watches</item>
+        <item quantity="other">%1$d days, %2$s-hour watches</item>
+    </plurals>
     <string name="seatime_t_worked">Days worked during the service</string>
     <string name="seatime_t_description">Description of service</string>
     <string name="seatime_t_refit">Fitting out, laying up or refit dates, if any</string>
