@@ -1,0 +1,80 @@
+{
+  "id": "mock.bridge-watch-practice-2",
+  "title": "Bridge Watch Rating practice exam 2",
+  "ticket": "bridge-watch-rating",
+  "question_count": 50,
+  "time_limit_minutes": 60,
+  "pass_mark_percent": 60,
+  "blueprint": [
+    {
+      "module": "colregs",
+      "count": 15
+    },
+    {
+      "module": "bridge-watch",
+      "count": 15
+    },
+    {
+      "module": "seamanship",
+      "count": 20
+    }
+  ],
+  "notes": "Practice format, not the official exam. The question count (50) and pass mark (60 per cent) follow the written examination described for the TP 10936 Bridge Watch Rating training course, Edition 2, as reported through a summarising tool; the TP 10936 PDF was not opened. Uncertain points: (1) whether course graduates write a separate Transport Canada exam, and its count, time and pass mark, are unverified; providers also quote a 70 per cent overall course mark, and TP 2293 (2007) says most TC written exams pass at 70 per cent, some at 60; (2) the 60 minute time limit is our own assumption because no time limit was found. The module weighting is our own choice, not an official blueprint: 15 COLREGs, 15 bridge-watch (watchkeeping, helm orders, look-out, equipment) and 20 seamanship (ropes, knots, mooring, anchoring, deck equipment, flags, cargo, maintenance). It leans toward seamanship because the regulation names a written exam on general seamanship (MPR s. 171) and TP 10936 gives most of its 300 course hours to deck work (berthing, anchoring and mooring 25, cargo and stores 35, deck equipment and machinery 65, maintenance and repair 35). It should be rebalanced if a real blueprint is found. Questions are original practice items. Study aid, not a navigation aid. The exam uses a fixed draw (question_ids), chosen by spreading evenly across the lessons of each module in the blueprint and copied from docs/bridge-watch-mock-draw.json; practice 1 and practice 2 share no question. Each attempt shows them in a new order.",
+  "source_ids": [
+    "bw-tp10936-ed2-html",
+    "bw-tp2293-2007"
+  ],
+  "review_status": "needs_expert_review",
+  "question_ids": [
+    "colregs.rule-02.q03",
+    "colregs.rule-04.q04",
+    "colregs.rule-06.q07",
+    "colregs.rule-08.q06",
+    "colregs.rule-10.q08",
+    "colregs.rule-12.q07",
+    "colregs.rule-14.q06",
+    "colregs.rule-16.q03",
+    "colregs.rule-18.q08",
+    "colregs.steering-sailing.q04",
+    "colregs.rule-21.q04",
+    "colregs.rule-23.q06",
+    "colregs.rule-25.q02",
+    "colregs.rule-27.q02",
+    "colregs.rule-29.q04",
+    "bridge-watch.deck-watch-and-roles.q10",
+    "bridge-watch.lookout-duties.q04",
+    "bridge-watch.lookout-reports.q03",
+    "bridge-watch.bridge-equipment-tour.q09",
+    "bridge-watch.radar-for-lookouts.q03",
+    "bridge-watch.anchor-and-port-watch.q04",
+    "bridge-watch.bridge-communications.q01",
+    "bridge-watch.helm-orders.q06",
+    "bridge-watch.steering-in-confined-waters.q08",
+    "bridge-watch.autopilot-changeover.q09",
+    "bridge-watch.compass-error.q06",
+    "bridge-watch.man-overboard.q05",
+    "bridge-watch.survival-craft-and-rescue-boats.q05",
+    "bridge-watch.deck-watch-and-roles.q08",
+    "bridge-watch.lookout-duties.q03",
+    "seamanship.buoyage-cardinal-and-other-marks.q03",
+    "seamanship.light-characteristics.q07",
+    "seamanship.vessel-types-and-organisation.q04",
+    "seamanship.knots-bends-hitches.q09",
+    "seamanship.wire-chain-shackles.q06",
+    "seamanship.anchoring-operations.q02",
+    "seamanship.rigging-access-equipment.q05",
+    "seamanship.draft-marks-and-soundings.q05",
+    "seamanship.maintenance-and-repair.q03",
+    "seamanship.man-overboard-recovery.q03",
+    "seamanship.calling-for-help.q01",
+    "seamanship.buoyage-cardinal-and-other-marks.q08",
+    "seamanship.light-characteristics.q03",
+    "seamanship.vessel-types-and-organisation.q07",
+    "seamanship.knots-bends-hitches.q10",
+    "seamanship.wire-chain-shackles.q01",
+    "seamanship.anchoring-operations.q03",
+    "seamanship.rigging-access-equipment.q06",
+    "seamanship.draft-marks-and-soundings.q09",
+    "seamanship.maintenance-and-repair.q06"
+  ]
+}
