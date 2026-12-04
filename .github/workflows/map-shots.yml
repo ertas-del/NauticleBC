@@ -39,8 +39,14 @@ jobs:
       - name: Draw the map
         env:
           MAP_SHOTS: "1"
+          APP_SHOTS: "1"
           ROBOLECTRIC_JARS: ${{ runner.temp }}/robolectric
-        run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --stacktrace
+        run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --tests 'ca.nauticlebc.app.ui.AppScreenshotTest' --stacktrace
+      # Android Lint over the app, as a bug check alongside the pictures (report only, never fails the run).
+      - name: Android lint
+        if: always()
+        continue-on-error: true
+        run: ./gradlew :app:lintDebug -Pandroid.lintOptions.abortOnError=false --continue || true
       - name: Show failures
         if: failure()
         run: for f in app/build/test-results/testDebugUnitTest/*.xml; do grep -A25 "<failure" "$f" | head -60; done
@@ -57,8 +63,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ls app/build/map-shots/*.png >/dev/null 2>&1 || exit 0
+          for r in app/build/reports/lint-results-debug.txt; do [ -f "$r" ] && cp "$r" app/build/map-shots/lint.txt; done
+          ls app/build/map-shots/* >/dev/null 2>&1 || exit 0
           if ! gh release view map-shots >/dev/null 2>&1; then
             gh release create map-shots --prerelease --title "Map screenshots" --notes "Pictures of the learning map drawn on the build server by .github/workflows/map-shots.yml. For checking the app, not for navigation."
           fi
-          for f in app/build/map-shots/*.png; do gh release upload map-shots "$f" --clobber; done
+          for f in app/build/map-shots/*; do gh release upload map-shots "$f" --clobber; done

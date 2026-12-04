@@ -57,6 +57,14 @@ class AlmanacTest {
         assertEquals(a, b)
     }
 
+    @Test
+    fun dTextFormatsTenthsWithoutCrashing() {
+        // "%0.1f" threw MissingFormatWidthException and crashed the almanac screen.
+        assertEquals("0.3", Almanac.dText(3))
+        assertEquals("0.3", Almanac.dText(-3))
+        assertEquals("1.0", Almanac.dText(10))
+    }
+
     private fun arc(tenths: Int): String {
         val parts = Almanac.arcParts(tenths)
         return "${parts.degrees}° ${parts.minutes}′"

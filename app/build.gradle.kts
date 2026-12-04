@@ -1,4 +1,5 @@
 import groovy.json.JsonSlurper
+import java.time.Duration
 
 plugins {
     alias(libs.plugins.android.application)
@@ -118,6 +119,12 @@ android {
         unitTests.isIncludeAndroidResources = true
     }
 
+    lint {
+        // Reports for the bug check in .github/workflows/map-shots.yml; lint does not fail any build.
+        abortOnError = false
+        textReport = true
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
@@ -173,5 +180,8 @@ System.getenv("ROBOLECTRIC_JARS")?.takeIf { it.isNotBlank() }?.let { jars ->
     tasks.withType<Test>().configureEach {
         systemProperty("robolectric.offline", "true")
         systemProperty("robolectric.dependency.dir", jars)
+        // Name each screenshot test as it runs, and stop a hung run so the pictures taken so far still publish.
+        testLogging { events("started", "passed", "failed", "skipped") }
+        timeout.set(Duration.ofMinutes(25))
     }
 }

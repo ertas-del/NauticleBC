@@ -121,7 +121,13 @@ private fun PageCard(page: AlmanacPage, next: AlmanacPage) {
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(stringResource(R.string.almanac_sun), style = MaterialTheme.typography.titleMedium)
-            Text(stringResource(R.string.almanac_columns), style = MaterialTheme.typography.labelLarge)
+            AlmanacRow(
+                stringResource(R.string.almanac_col_ut),
+                stringResource(R.string.almanac_col_gha),
+                stringResource(R.string.almanac_col_dec),
+                stringResource(R.string.almanac_col_d),
+                MaterialTheme.typography.labelLarge,
+            )
             PageLine(page, showD = true)
             PageLine(next, showD = false)
         }
@@ -133,27 +139,27 @@ private fun PageLine(page: AlmanacPage, showD: Boolean) {
     val gha = Almanac.arcParts(page.ghaTenths)
     val dec = Almanac.arcParts(page.decTenths)
     val decName = stringResource(if (page.decTenths >= 0) R.string.almanac_north else R.string.almanac_south)
-    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("%02d".format(page.hour), fontFamily = FontFamily.Monospace, modifier = Modifier.weight(0.6f))
-        Text(
-            stringResource(R.string.almanac_arc, gha.degrees, gha.minutes),
-            fontFamily = FontFamily.Monospace,
-            modifier = Modifier.weight(1.4f),
-        )
-        Text(
-            stringResource(R.string.almanac_dec_arc, decName, dec.degrees, dec.minutes),
-            fontFamily = FontFamily.Monospace,
-            modifier = Modifier.weight(1.6f),
-        )
-        Text(
-            if (!showD) "" else stringResource(
-                R.string.almanac_d,
-                Almanac.dText(page.dTenths),
-                stringResource(if (page.dTenths >= 0) R.string.almanac_north else R.string.almanac_south),
-            ),
-            fontFamily = FontFamily.Monospace,
-            modifier = Modifier.weight(1f),
-        )
+    AlmanacRow(
+        "%02d".format(page.hour),
+        stringResource(R.string.almanac_arc, gha.degrees, gha.minutes),
+        stringResource(R.string.almanac_dec_arc, decName, dec.degrees, dec.minutes),
+        if (!showD) "" else stringResource(
+            R.string.almanac_d,
+            Almanac.dText(page.dTenths),
+            stringResource(if (page.dTenths >= 0) R.string.almanac_north else R.string.almanac_south),
+        ),
+        MaterialTheme.typography.bodyMedium.copy(fontFamily = FontFamily.Monospace),
+    )
+}
+
+/** One line of the almanac page; the header uses the same columns so the titles sit over the figures. */
+@Composable
+private fun AlmanacRow(ut: String, gha: String, dec: String, d: String, style: androidx.compose.ui.text.TextStyle) {
+    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(ut, style = style, modifier = Modifier.weight(0.5f))
+        Text(gha, style = style, modifier = Modifier.weight(1.5f))
+        Text(dec, style = style, modifier = Modifier.weight(1.7f))
+        Text(d, style = style, modifier = Modifier.weight(1f))
     }
 }
 
