@@ -32,6 +32,9 @@ jobs:
         env:
           MAP_SHOTS: "1"
         run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --stacktrace
+      - name: Show failures
+        if: failure()
+        run: for f in app/build/test-results/testDebugUnitTest/*.xml; do grep -A25 "<failure" "$f" | head -60; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
