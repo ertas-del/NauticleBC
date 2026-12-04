@@ -73,9 +73,9 @@
       "difficulty": "medium",
       "stem": "You cannot give rescue breaths to an adult. What does the Red Cross say?",
       "options": [
-        "Do nothing until help comes",
-        "Only give breaths",
-        "Wait for an AED before starting",
+        "Do nothing until trained help arrives",
+        "Give breaths only, with no compressions",
+        "Wait for an AED before starting anything",
         "Compression-only CPR is acceptable"
       ],
       "correct_index": 3,
@@ -116,9 +116,9 @@
       "stem": "A crew member pulled from the sea needs the AED. What must you do first?",
       "options": [
         "Get them out of the water and dry the chest",
-        "Nothing, AEDs work in water",
-        "Put the pads over their wet clothes",
-        "Wait until they warm up"
+        "Nothing, because AEDs work in water",
+        "Put the pads on over their wet clothes to save time",
+        "Wait until they have warmed up first"
       ],
       "correct_index": 0,
       "explanation": "Move the person out of the water and dry the chest before attaching the pads.",
@@ -136,10 +136,10 @@
       "difficulty": "medium",
       "stem": "The AED says a shock is advised. What must you check before pressing the button?",
       "options": [
-        "That the person is breathing",
+        "That the person has started breathing",
         "That no one is touching the person",
-        "That the pads are on the back",
-        "That the radio is off"
+        "That both pads are on the person's back",
+        "That the VHF radio is switched off"
       ],
       "correct_index": 1,
       "explanation": "Make sure nobody is touching the person, deliver the shock, then restart CPR with compressions.",
@@ -178,10 +178,10 @@
       "difficulty": "medium",
       "stem": "A conscious adult is choking and cannot speak or cough. What does the Red Cross teach?",
       "options": [
-        "Give sips of water to wash the object down",
+        "Give small sips of water to wash the object down into the stomach",
         "Alternate two of back blows, abdominal thrusts and chest thrusts, up to 5 of each",
-        "Lie them down and start chest compressions at once",
-        "Wait, and let them try to cough it out on their own"
+        "Lie them down on the deck and start chest compressions straight away",
+        "Wait, and let them keep trying to cough it out on their own for a while"
       ],
       "correct_index": 1,
       "explanation": "Alternate any two of the three techniques, up to 5 of each, until the object comes out or the person becomes unresponsive.",
@@ -199,10 +199,10 @@
       "difficulty": "medium",
       "stem": "A choking adult becomes unresponsive. What do you do?",
       "options": [
-        "Keep giving back blows with them propped up",
-        "Roll them over and give sips of water",
+        "Keep giving firm back blows with them propped up against the bulkhead",
+        "Roll them on their side and give small sips of water to clear it",
         "Make sure help is called and start CPR with chest compressions",
-        "Put them in the recovery position and wait for help"
+        "Put them in the recovery position and wait there for help to arrive"
       ],
       "correct_index": 2,
       "explanation": "Once a choking person is unresponsive, call for help and begin CPR, starting with compressions.",

@@ -42,8 +42,8 @@
       "difficulty": "medium",
       "stem": "What is the correct start of a distress call?",
       "options": [
-        "MAYDAY once, then the vessel name once and the position",
-        "PAN PAN three times, THIS IS, vessel name",
+        "MAYDAY once, then the vessel name once, then the position",
+        "PAN PAN three times, THIS IS, then the vessel name three times",
         "SECURITE three times, ALL STATIONS, vessel name",
         "MAYDAY three times, THIS IS, name three times, call sign"
       ],
@@ -316,7 +316,7 @@
       "options": [
         "in the engine room, near the switchboard",
         "at the main operating position of the radio installation",
-        "in the passenger saloon, by the exit",
+        "in the passenger saloon, by the main exit door",
         "in the master's cabin, with the certificates"
       ],
       "correct_index": 1,

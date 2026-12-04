@@ -127,7 +127,7 @@
       "options": [
         "Fishing vessels of 100 GT and over on voyages beyond 12 miles",
         "Passenger ships, cargo ships of 500 GT and over, and MODUs on international voyages",
-        "All commercial vessels over 24 m, on any voyage in any waters",
+        "All commercial vessels over 24 m in length, on any voyage, in any waters at all",
         "Only oil, chemical and gas tankers, whatever their size or voyage"
       ],
       "correct_index": 1,
@@ -151,7 +151,7 @@
         "Broadcasts a MAYDAY on VHF channel 16 and by DSC",
         "Locks all the external doors and hatches automatically",
         "Sends a covert alert to shore from the bridge without alerting the crew",
-        "Sounds the general alarm throughout the ship and on deck"
+        "Sounds the general alarm throughout the ship and on deck so every crew member musters"
       ],
       "correct_index": 2,
       "explanation": "The SSAS sends a silent satellite alert to shore authorities identifying the ship, her position and the threat, without alerting anyone on board.",

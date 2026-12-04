@@ -78,10 +78,10 @@
       "difficulty": "medium",
       "stem": "Under s. 5(1), when may a vessel engage on a voyage without the equipment required by the NSR?",
       "options": [
-        "Whenever the voyage is in daylight",
+        "Whenever the whole voyage is in daylight",
         "Under force majeure or to save life or property",
-        "Whenever the master signs a waiver",
-        "Whenever the voyage is under 12 hours"
+        "Whenever the master signs a written waiver",
+        "Whenever the voyage will take under 12 hours"
       ],
       "correct_index": 1,
       "explanation": "Section 5(1) forbids beginning a voyage unless the vessel is fitted with the required equipment, except under force majeure or to save life or property.",
@@ -101,9 +101,9 @@
       "stem": "Which statement best matches what the ECDIS chapter of a standard navigation text says about electronic chart monitoring?",
       "options": [
         "Monitoring aids awareness but does not replace it; use no single aid alone",
-        "Monitoring replaces the need for a look-out when alarms are set",
+        "Monitoring replaces the need for a look-out once the alarms are set",
         "Alarms make human monitoring unnecessary on modern ships",
-        "Monitoring is only useful on ships over 3 000 GT"
+        "Monitoring is only useful on ships of 3 000 GT or more"
       ],
       "correct_index": 0,
       "explanation": "The text says route monitoring does not replace situational awareness and that alarms can be missed or misread, so no single aid should be relied on completely.",
@@ -123,9 +123,9 @@
       "difficulty": "hard",
       "stem": "A GNSS receiver is being spoofed. The plotter shows no alarm. How might you notice?",
       "options": [
-        "The VHF starts to produce static",
-        "The compass heading jumps by 180°",
-        "The boat symbol on the plotter turns red",
+        "The VHF starts to hiss with static on every channel",
+        "The compass heading suddenly jumps by 180 degrees",
+        "The boat symbol on the plotter turns red and flashes",
         "The plotter disagrees with radar, bearings or depth"
       ],
       "correct_index": 3,
@@ -146,10 +146,10 @@
       "difficulty": "medium",
       "stem": "In a published bulk-carrier grounding, which of these was found?",
       "options": [
-        "A safety contour set to 100 m",
-        "A gyro-compass error of 30°",
+        "A safety contour set far too deep, at 100 m, so the alarms never stopped",
+        "A gyro-compass error of 30 degrees to port",
         "A shallow safety contour and a disconnected grounding alarm",
-        "A radar that had been tuned to 3 GHz"
+        "A radar that had been tuned to the wrong band"
       ],
       "correct_index": 2,
       "explanation": "The safety contour was 10 m on a ship drawing 10.63 m, and the anti-grounding audible alarm had been disconnected without anyone on board knowing.",
@@ -172,7 +172,7 @@
         "Less than 1 minute",
         "More than 15 minutes",
         "About 5 minutes",
-        "Several hours"
+        "Several hours, all watch"
       ],
       "correct_index": 1,
       "explanation": "The watchkeeper did not check the ship's position or projected track for over 15 minutes after the course changes and missed the visual grounding alarm.",

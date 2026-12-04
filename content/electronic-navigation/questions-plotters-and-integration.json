@@ -12,9 +12,9 @@
       "stem": "A navigation plotter shows the boat symbol on land but the radar and depth are normal. Which input should you suspect first?",
       "options": [
         "The GNSS position source or the chart datum",
-        "The echo sounder transducer",
-        "The VHF antenna cable",
-        "The autopilot heading input"
+        "The echo sounder's transducer in the hull",
+        "The cable to the VHF radio's antenna",
+        "The heading input to the autopilot"
       ],
       "correct_index": 0,
       "explanation": "The boat symbol comes from the position source plotted on a chart. If radar and depth agree with each other and not with the plotter, suspect GNSS or the chart datum.",
@@ -169,10 +169,10 @@
       "difficulty": "easy",
       "stem": "From what size does the NSR require an echo sounder, and on which smaller vessel is it also required?",
       "options": [
-        "150 GT or more, and any passenger vessel",
+        "150 GT or more, and every passenger vessel",
         "300 GT or more, and a towboat on a near coastal Class 1 voyage",
-        "500 GT or more, and any towboat",
-        "20 m or more, and any fishing vessel"
+        "500 GT or more, and every towboat of any size on any voyage",
+        "20 m or more, and every fishing vessel of any size or voyage class"
       ],
       "correct_index": 1,
       "explanation": "Section 110(a) requires echo-sounding equipment at 300 GT or more, and s. 125(1)(b)(i) requires it on a towboat engaged on a near coastal voyage, Class 1.",
@@ -214,7 +214,7 @@
       "stem": "How often must manual steering be tested while the heading or track control system is not in use?",
       "options": [
         "Only once, at the start of each voyage",
-        "Once a week, on a set day, logged by the master",
+        "Once a week, on a set day, with the result logged by the master",
         "Once a month, during the crew safety drills",
         "Before areas needing special caution, and at least daily"
       ],

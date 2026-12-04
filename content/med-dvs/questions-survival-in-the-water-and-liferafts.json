@@ -11,7 +11,7 @@
       "stem": "What does TP 10038 say you must never wear over a lifejacket?",
       "options": [
         "A hat",
-        "Clothing",
+        "Clothes",
         "Gloves",
         "Boots"
       ],
@@ -73,10 +73,10 @@
       "difficulty": "medium",
       "stem": "How should you enter the water from a vessel?",
       "options": [
-        "Head first with arms out",
-        "Backwards, holding your breath",
+        "Head first, with your arms out in front",
+        "Backwards, holding your breath as you go",
         "Feet first, arms crossed holding your shoulders",
-        "Sitting down, sliding off"
+        "Sitting down on the edge and sliding off"
       ],
       "correct_index": 2,
       "explanation": "Enter feet first with arms crossed, holding your shoulders.",
@@ -94,9 +94,9 @@
       "difficulty": "medium",
       "stem": "You are alone in cold water in a lifejacket. Which position slows heat loss?",
       "options": [
-        "Swimming hard toward shore to stay warm",
-        "Floating flat on your back with arms spread",
-        "Treading water to keep your head well up",
+        "Swimming hard toward shore so your muscles keep you warm",
+        "Floating flat on your back with your arms and legs spread",
+        "Treading water hard to keep your head and shoulders up",
         "The HELP position: arms crossed tight, knees drawn up"
       ],
       "correct_index": 3,
@@ -158,10 +158,10 @@
       "difficulty": "medium",
       "stem": "How do you right a capsized liferaft?",
       "options": [
-        "Push it up from below while treading water",
-        "Lift one end from the water with the painter",
+        "Push it up from underneath while treading water",
+        "Lift one end clear of the water using the painter",
         "Grab the righting strap, pull, and spring back as it flips",
-        "Cut the canopy to let the air out, then flip it"
+        "Cut the canopy to let the air out, then flip it over"
       ],
       "correct_index": 2,
       "explanation": "Grab the righting strap and pull, then spring backward so the raft does not land on you.",
@@ -179,9 +179,9 @@
       "difficulty": "easy",
       "stem": "How long are flares valid?",
       "options": [
-        "1 year",
-        "2 years",
-        "10 years",
+        "1 year from purchase",
+        "2 years from purchase",
+        "10 years from manufacture",
         "4 years from manufacture"
       ],
       "correct_index": 3,
@@ -201,9 +201,9 @@
       "stem": "How should you hold a lit hand flare?",
       "options": [
         "Downwind and well clear of the vessel, without looking at it",
-        "Upwind, close to your face",
-        "Straight up over your head inside the cabin",
-        "Pointed at the rescuers"
+        "Upwind, held close in front of your face",
+        "Straight up over your head, inside the cabin or wheelhouse",
+        "Pointed straight at the rescuers' boat or the aircraft overhead"
       ],
       "correct_index": 0,
       "explanation": "Hold a hand flare downwind and well clear of the vessel, and do not look at it.",

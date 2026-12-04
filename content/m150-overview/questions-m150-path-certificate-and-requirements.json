@@ -33,8 +33,8 @@
       "stem": "Without an approved training program, the sea time for Master 150 GT, Domestic is:",
       "options": [
         "24 months of deck duties on vessels of 5 GT or more",
-        "12 months on fishing vessels of 6 m or more",
-        "2 months on a vessel like the one you will run",
+        "12 months on fishing vessels of 6 m or more in length",
+        "2 months on a vessel like the one you will be in charge of",
         "18 months on any vessel"
       ],
       "correct_index": 0,
@@ -56,7 +56,7 @@
       "options": [
         "Chartwork and Pilotage, and Meteorology",
         "Navigation Safety, and Meteorology",
-        "Chartwork and Pilotage, and Navigation Safety",
+        "Chartwork and Pilotage, and Navigation Safety, both at level 3",
         "Ship Construction and Stability, and General Ship Knowledge"
       ],
       "correct_index": 3,
@@ -78,7 +78,7 @@
       "options": [
         "Domestic vessel safety, and small passenger vessel safety",
         "STCW basic safety, survival craft and rescue boats, and advanced fire fighting",
-        "STCW basic safety, fast rescue boats, and medical first aid",
+        "STCW basic safety, proficiency in fast rescue boats, and medical first aid at sea",
         "Domestic vessel safety, and survival craft and rescue boats"
       ],
       "correct_index": 1,
@@ -121,7 +121,7 @@
       "options": [
         "Yes: every pass expires after 5 years",
         "No: a pass used for a certificate stays valid for life",
-        "Yes: NS1 is a different exam for the 150 GT",
+        "Yes: NS1 is a different and harder exam for the 150 GT",
         "Only if your FM4 has expired"
       ],
       "correct_index": 1,
@@ -141,9 +141,9 @@
       "difficulty": "easy",
       "stem": "When do you take the oral exam on general seamanship for the 150 GT?",
       "options": [
-        "First, before any written exam",
+        "First, before you sit any of the written exams",
         "Any time, in any order",
-        "Only if you fail a written exam",
+        "Only if you fail one of the written exams",
         "Last, after every other requirement is met"
       ],
       "correct_index": 3,

@@ -114,8 +114,8 @@
       "stem": "Which case allows an ROC-M instead of the ROC-MC under MPR s. 266(2)?",
       "options": [
         "A Near Coastal Class 2 vessel whose only radio is VHF, ROC-M after 2005",
-        "Any passenger vessel over 20 m on any voyage",
-        "A tug on a sheltered waters voyage, with any certificate",
+        "Any passenger vessel over 20 m in length, on any voyage at all",
+        "A tug on a sheltered waters voyage, with any certificate at all held",
         "Any vessel that carries a DSC handheld as well"
       ],
       "correct_index": 0,
@@ -189,9 +189,9 @@
       "difficulty": "medium",
       "stem": "Which items does s. 214 require at the main operating position?",
       "options": [
-        "A spare VHF handheld and a SART",
+        "A spare VHF handheld, a SART and a printed list of channels",
         "An instruction card, operating instructions, and a visible clock",
-        "A copy of the Collision Regulations only",
+        "A copy of the Collision Regulations, and nothing else",
         "A logbook for fuel and engine hours"
       ],
       "correct_index": 1,

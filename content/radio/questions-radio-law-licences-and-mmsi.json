@@ -13,10 +13,10 @@
       "difficulty": "easy",
       "stem": "Under the Radiocommunication Act, what is it an offence to send knowingly?",
       "options": [
-        "A routine call on Channel 16",
+        "A routine call to another vessel on Channel 16",
         "A false or fraudulent distress signal or call",
         "A SECURITE call",
-        "A DSC test call"
+        "A DSC test call to a coast station"
       ],
       "correct_index": 1,
       "explanation": "Section 9(1)(a) forbids knowingly sending a false or fraudulent distress signal, message or call. An accidental alert must be cancelled at once.",
@@ -39,7 +39,7 @@
       "options": [
         "No interfering with or obstructing radiocommunication without lawful excuse",
         "No using Channel 70 for voice traffic of any kind",
-        "The rule that call signs must be spelled with the phonetic alphabet",
+        "The rule that call signs must always be spelled out with the phonetic alphabet",
         "None; it is bad manners but not against any law"
       ],
       "correct_index": 0,
@@ -64,7 +64,7 @@
         "You may pass it on to anyone, since it was on an open channel",
         "You may pass it on to your own crew, but no one else",
         "You may not use or pass it on unless the sender or receiver allows it",
-        "You must report it to the coast guard within 24 hours"
+        "You must report what you heard to the coast guard within 24 hours"
       ],
       "correct_index": 2,
       "explanation": "Section 9(2) forbids intercepting a radiocommunication and then using or divulging it without permission. Public broadcasts are not covered (s. 9(3)).",
@@ -133,10 +133,10 @@
       "difficulty": "medium",
       "stem": "A fishing vessel works only in BC waters and its radio uses only marine channels. Does it need a radio station licence?",
       "options": [
-        "Yes, every vessel with a radio does",
+        "Yes, every vessel with any kind of radio on board needs one",
         "Only if it is over 20 m",
         "No, it is exempt while it stays in Canadian waters",
-        "Only if it carries passengers"
+        "Only if it carries passengers for hire"
       ],
       "correct_index": 2,
       "explanation": "ISED says no licence is needed if the vessel is operated only in Canadian waters and the radio works only on maritime frequencies (Radiocommunication Regulations s. 15.2).",
@@ -158,10 +158,10 @@
       "difficulty": "medium",
       "stem": "The same vessel takes a trip into Alaskan waters. What changes?",
       "options": [
-        "Nothing",
+        "Nothing at all",
         "It needs a radio station licence",
-        "The crew need new certificates",
-        "It must change its MMSI"
+        "The whole crew need new certificates",
+        "It must change its MMSI number"
       ],
       "correct_index": 1,
       "explanation": "Leaving Canadian waters takes the vessel out of the licence exemption, so a station licence is needed.",
@@ -209,7 +209,7 @@
       "options": [
         "The ship's call sign, used by voice",
         "A coast station's nine-digit number",
-        "The licence number issued for the boat's radio",
+        "The licence number issued by ISED for the boat's fixed radio",
         "A nine-digit number for a person's portable radio"
       ],
       "correct_index": 3,
@@ -255,8 +255,8 @@
       "difficulty": "medium",
       "stem": "A boat is sold with its DSC radio. What should happen to the MMSI?",
       "options": [
-        "The radio must be wiped and left blank",
-        "The seller keeps the MMSI for their next boat",
+        "The radio must be wiped and left blank for the buyer to program",
+        "The seller keeps the MMSI and moves it to their next boat's radio",
         "It stays the same; the new owner updates the contact details with ISED",
         "The buyer must apply for a new MMSI"
       ],
@@ -280,7 +280,7 @@
       "stem": "You buy a used boat from the United States with a DSC radio holding a US MMSI. What must you do before using it in Canada?",
       "options": [
         "Have it reprogrammed with a Canadian MMSI",
-        "Nothing, MMSIs work anywhere",
+        "Nothing, because an MMSI works anywhere in the world",
         "Remove the radio",
         "Get a station licence only"
       ],

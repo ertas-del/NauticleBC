@@ -214,8 +214,8 @@
       "stem": "A mate sees no AIS target in the direction of a fog signal and decides nothing is there. What is wrong with this?",
       "options": [
         "Nothing, because AIS shows every vessel at sea",
-        "AIS cannot be used in fog, so it is blank",
-        "Only Class B vessels are invisible on AIS",
+        "AIS cannot work in fog, so the screen is always blank in poor visibility",
+        "Nothing, because only Class B vessels are hidden on AIS",
         "Not every vessel has AIS on; it never replaces radar and look-out"
       ],
       "correct_index": 3,
@@ -237,8 +237,8 @@
       "difficulty": "hard",
       "stem": "A 22 m pleasure craft, privately owned, no passengers for hire, on a near coastal voyage. What does NSR s. 118 require?",
       "options": [
-        "AIS Class A, because it is over 20 m",
-        "AIS Class B, because it is over 8 m",
+        "AIS Class A, because the vessel is over 20 m",
+        "AIS Class B, because the vessel is over 8 m long",
         "Nothing under s. 118(1)(a), which excludes pleasure craft",
         "AIS only if it carries more than 12 passengers at a time"
       ],

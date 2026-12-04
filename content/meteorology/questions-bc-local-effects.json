@@ -36,8 +36,8 @@
       "difficulty": "medium",
       "stem": "Which outflow is typically very strong?",
       "options": [
-        "Summer afternoon inflow",
-        "Spring land breeze at dawn",
+        "Summer afternoon inflow up the inlets",
+        "Spring land breeze in the early dawn",
         "Fog-driven drainage wind",
         "Winter outflow from cold interior air"
       ],
@@ -132,8 +132,8 @@
       "difficulty": "medium",
       "stem": "Which conditions make a sea breeze?",
       "options": [
-        "A deep low with a gale blowing over the coast",
-        "Cold land and warm water on a winter night",
+        "A deep low with a gale blowing over the coast all day and night",
+        "Cold land and warmer water on a clear, still winter night",
         "Thick fog lying over cool water all day",
         "Sunny land well warmer than the water, high pressure, light wind"
       ],
@@ -157,10 +157,10 @@
       "difficulty": "medium",
       "stem": "What forms advection (sea) fog?",
       "options": [
-        "Cold air moving over warmer water",
+        "Cold air moving out over warmer water in winter, like steam",
         "Rain evaporating on the land at night",
         "Warm moist air cooled below its dew point over cooler water",
-        "Smoke from forest fires mixing with damp air"
+        "Smoke from forest fires mixing with damp air near the coast"
       ],
       "correct_index": 2,
       "explanation": "Cold air over warm water makes sea smoke, which is short-lived and not a navigation hazard.",
@@ -279,7 +279,7 @@
       "difficulty": "hard",
       "stem": "A tide turns in a pass and the wind stays the same. What can happen?",
       "options": [
-        "Nothing changes until the wind itself changes",
+        "Nothing changes until the wind itself starts to change",
         "Waves can build quickly with no change in wind",
         "The seas always flatten at the turn",
         "The wind drops to calm at the turn"

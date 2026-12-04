@@ -165,7 +165,7 @@
       "stem": "How is a DSC distress alert started on VHF, and what follows?",
       "options": [
         "Tap the button once; the radio does the rest",
-        "Hold it down for 30 seconds; voice follows on Channel 70",
+        "Hold it down for 30 seconds; the voice call follows on Channel 70",
         "Hold the red button 5 seconds; voice follows on Channel 16",
         "Press it twice; voice follows on Channel 13"
       ],
@@ -239,7 +239,7 @@
       "difficulty": "medium",
       "stem": "What is maritime safety information (MSI)?",
       "options": [
-        "Port fees, berth lists and pilot times",
+        "Port fees, berth lists and the pilot boarding times for each port",
         "Tide tables and current predictions only",
         "Crew lists sent to the traffic centre",
         "Navigational and weather warnings and urgent safety messages"
@@ -289,10 +289,10 @@
       "difficulty": "hard",
       "stem": "Which vessels must be able to reach an MCTS centre at any time on a voyage with part outside A1 (s. 206)?",
       "options": [
-        "Any vessel over 5 m in length",
+        "Any vessel over 5 m in length, of any kind",
         "A vessel that carries more than six passengers",
         "Only vessels over 500 GT",
-        "Only fishing vessels over 15 GT"
+        "Only fishing vessels over 15 GT on that voyage"
       ],
       "correct_index": 1,
       "explanation": "Section 206 covers vessels carrying passengers more than 2 nm from shore, more than six passengers, or on a Near Coastal Class 1 or unlimited voyage.",

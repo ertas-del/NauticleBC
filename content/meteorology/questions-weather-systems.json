@@ -36,8 +36,8 @@
       "difficulty": "easy",
       "stem": "Which weather goes with a high-pressure centre?",
       "options": [
-        "Strong wind and heavy rain",
-        "Fronts and squall lines",
+        "Strong wind and heavy rain spreading over the area",
+        "Fronts and squall lines passing every few hours",
         "Gale warnings for the area",
         "Light wind, clear skies and fair weather"
       ],
@@ -133,8 +133,8 @@
       "difficulty": "hard",
       "stem": "Which statement about Buys Ballot's law is correct?",
       "options": [
-        "It gives an exact bearing to the low",
-        "It works best near the equator",
+        "It gives the exact true bearing of the low's centre",
+        "It works best close to the equator, where winds are steady",
         "It applies only to cold fronts",
         "Only approximate at the surface, as friction turns the wind"
       ],
@@ -230,9 +230,9 @@
       "difficulty": "hard",
       "stem": "As a cold front passes in the Northern Hemisphere, the wind typically:",
       "options": [
-        "backs, shifting counterclockwise",
+        "backs, shifting counterclockwise from northwest to south",
         "stays the same",
-        "drops to zero for a day",
+        "drops to calm for a day before it picks up",
         "veers, from southwest toward northwest"
       ],
       "correct_index": 3,
@@ -255,8 +255,8 @@
       "difficulty": "medium",
       "stem": "How often do winter lows arrive on the BC coast, and what state are they in?",
       "options": [
-        "Once a month, rapidly developing",
-        "Daily, always stationary over the coast",
+        "About once a month, and rapidly developing as they arrive",
+        "Daily, and always sitting stationary over the coast",
         "Every 1 to 4 days, mostly occluded and weakening",
         "Only in summer, as thunderstorms"
       ],
@@ -283,7 +283,7 @@
         "Wave heights only, by area",
         "Where the main lows, highs and fronts are and how they move",
         "Tide tables for the main ports",
-        "A list of weather buoys and readings"
+        "A list of all the weather buoys and their latest readings"
       ],
       "correct_index": 1,
       "explanation": "It opens with 'Systems position' and describes significant weather systems and their movement.",

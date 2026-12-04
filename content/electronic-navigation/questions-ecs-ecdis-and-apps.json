@@ -12,7 +12,7 @@
       "stem": "What is an ENC?",
       "options": [
         "A vector chart database issued by a hydrographic office for ECDIS",
-        "A scanned image of a paper chart, shown on a chart plotter",
+        "A scanned image of a paper chart, shown on a chart plotter or a tablet",
         "A phone app showing satellite photos of the coast",
         "A printed Notices to Mariners chart correction"
       ],
@@ -57,10 +57,10 @@
       "difficulty": "medium",
       "stem": "Under NSR s. 143, an electronic chart may take the place of a required chart only if it is displayed on what?",
       "options": [
-        "Any chart plotter with a GPS input",
+        "Any chart plotter that has a GPS input",
         "A tablet with an up-to-date chart app",
         "An ECDIS using the ENC where available, to S-52",
-        "A radar with a chart overlay function"
+        "A radar display that has a chart overlay function switched on"
       ],
       "correct_index": 2,
       "explanation": "Section 143(1) requires an ECDIS that uses the ENC where available, uses a raster chart only where there is no ENC, meets S-52, and has a backup arrangement or printed charts. A plotter or tablet is not described in s. 143.",
@@ -79,9 +79,9 @@
       "difficulty": "medium",
       "stem": "An ECDIS has to use a raster chart in an area with no ENC. What else does s. 143 require?",
       "options": [
-        "Nothing, because raster mode is exempt",
+        "Nothing more, because raster mode is exempt from it",
         "It is used with printed charts that meet s. 142(1)(a)",
-        "A second ECDIS on the bridge wing",
+        "A second ECDIS fitted out on the bridge wing",
         "A second chart window open on the same ECDIS screen"
       ],
       "correct_index": 1,
@@ -146,10 +146,10 @@
       "difficulty": "medium",
       "stem": "NSR s. 117 requires an ECDIS on which vessels?",
       "options": [
-        "Every vessel of 20 m or more",
+        "Every vessel of 20 m or more, new or existing, on any voyage at all",
         "Every vessel carrying more than 12 passengers",
         "New passenger vessels of 500 GT+ and other new vessels of 3 000 GT+",
-        "Every towboat of 5 GT or more"
+        "Every towboat of 5 GT or more on any voyage, new or existing"
       ],
       "correct_index": 2,
       "explanation": "Section 117 applies to vessels constructed after the section came into force: passenger vessels of 500 GT or more and others of 3 000 GT or more, except cable ferries and pleasure crafts.",
@@ -237,8 +237,8 @@
       "difficulty": "medium",
       "stem": "Under NSR s. 146, what must be done to required charts before they are used to plan and execute a voyage?",
       "options": [
-        "They must be renewed every year",
-        "They must be signed by the pilot",
+        "They must be renewed every year with new copies",
+        "They must be signed by the pilot or the master",
         "Corrected and up to date from notices and warnings",
         "They must be printed on waterproof paper"
       ],

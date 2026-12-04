@@ -31,7 +31,7 @@
       "difficulty": "easy",
       "stem": "What does the T in FAST stand for?",
       "options": [
-        "Temperature: check whether they feel hot or cold",
+        "Temperature: check whether they feel hot or cold to the touch",
         "Tongue: check whether it is swollen or sore",
         "Time: call for help now and note when the signs started",
         "Tablets: give their own medicine straight away"
@@ -94,9 +94,9 @@
       "difficulty": "medium",
       "stem": "When does a seizure need medical help?",
       "options": [
-        "Every time, after an hour",
+        "Every time, but only once an hour has passed since it started",
         "When it lasts more than a few minutes or seizures repeat",
-        "Never",
+        "Never, because seizures always stop on their own",
         "Only if the person bites their tongue"
       ],
       "correct_index": 1,
@@ -115,10 +115,10 @@
       "difficulty": "medium",
       "stem": "A diabetic crew member is confused but can swallow safely. What do you give?",
       "options": [
-        "Insulin",
-        "Nothing",
+        "A dose of their insulin",
+        "Nothing until they rest",
         "Sugar, such as glucose tablets",
-        "A salty snack"
+        "A salty snack, such as crackers or chips"
       ],
       "correct_index": 2,
       "explanation": "Give sugar if they can swallow safely. Never give insulin.",

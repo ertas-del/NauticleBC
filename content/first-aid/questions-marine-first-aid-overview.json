@@ -31,10 +31,10 @@
       "difficulty": "medium",
       "stem": "Which of these people does TP 13008 say needs Marine Basic First Aid?",
       "options": [
-        "Only passengers",
-        "Only engineers",
+        "Only the passengers on board a passenger vessel",
+        "Only the engineers on board",
         "A candidate for a Master Limited certificate",
-        "Only people on unlimited voyages"
+        "Only people who sail on unlimited voyages"
       ],
       "correct_index": 2,
       "explanation": "It is for candidates for rating certificates or endorsements and Master or Chief Mate Limited certificates, and the designated first aider on sheltered waters or near coastal Class 2 voyages.",
@@ -94,10 +94,10 @@
       "difficulty": "easy",
       "stem": "What are the first two things to do at any emergency on board?",
       "options": [
-        "Give a drink and a blanket",
+        "Give a warm drink and a blanket",
         "Raise the alarm and make sure you are safe",
-        "Move the casualty and start CPR",
-        "Call home and write a report"
+        "Move the casualty somewhere warm and start CPR",
+        "Call home and write up a report"
       ],
       "correct_index": 1,
       "explanation": "TP 13008's general principles start with raising the alarm and putting your own safety first. A second casualty helps no one.",
@@ -201,9 +201,9 @@
       "stem": "Which topic does TP 13008 leave mainly to the Marine Advanced First Aid course?",
       "options": [
         "Raising the alarm",
-        "Bleeding",
+        "Control of bleeding",
         "Radio medical advice",
-        "Resuscitation"
+        "Resuscitation and CPR"
       ],
       "correct_index": 2,
       "explanation": "Radio medical advice, fractures, cold exposure, toxic hazards and drowning are advanced course topics in TP 13008.",

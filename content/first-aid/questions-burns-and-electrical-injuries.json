@@ -13,7 +13,7 @@
         "At least 10 minutes",
         "About 30 seconds",
         "1 to 2 minutes",
-        "Until it blisters"
+        "Until a blister forms"
       ],
       "correct_index": 0,
       "explanation": "Cool the area for at least 10 minutes with water or a clean, cool compress.",
@@ -73,9 +73,9 @@
       "difficulty": "medium",
       "stem": "After cooling, how do you cover a burn?",
       "options": [
-        "With cling film wrapped tightly",
-        "With a wet towel",
-        "With cotton wool",
+        "With cling film wrapped tightly round",
+        "With a wet towel laid over the top",
+        "With a thick pad of cotton wool",
         "Loosely, with a dry, sterile dressing"
       ],
       "correct_index": 3,
@@ -95,9 +95,9 @@
       "stem": "Why must you be careful when cooling a large burn?",
       "options": [
         "The person may become hypothermic",
-        "The burn may spread",
-        "Water makes burns deeper",
-        "It causes infection"
+        "The burn may spread to nearby skin",
+        "Cold water makes burns go deeper",
+        "Running water causes infection"
       ],
       "correct_index": 0,
       "explanation": "Watch for hypothermia when cooling large burns, especially in children.",
@@ -180,9 +180,9 @@
       "stem": "Why do you look for two burns after an electrical injury?",
       "options": [
         "The current can leave an entry and an exit burn",
-        "Electricity always burns both hands",
-        "To compare their colour",
-        "It is a legal requirement"
+        "Electricity always burns both of the hands",
+        "To compare their colour and judge the depth",
+        "Because a report needs two burns listed"
       ],
       "correct_index": 0,
       "explanation": "Care for both the entry and exit burns, and monitor the ABCs closely.",
@@ -200,10 +200,10 @@
       "difficulty": "medium",
       "stem": "What does TP 13008 ask a first aider to recognize about burns?",
       "options": [
-        "Only sunburn",
+        "Only sunburn and wind burn",
         "Partial and full thickness burns",
-        "Only electrical burns",
-        "Only burns on the hands"
+        "Only burns caused by electricity",
+        "Only burns on the hands and arms"
       ],
       "correct_index": 1,
       "explanation": "TP 13008 asks you to recognize partial and full thickness burns and to treat heat, chemical and eye burns.",

@@ -34,7 +34,7 @@
       "stem": "What is the basic rule on depositing waste in arctic waters?",
       "options": [
         "No person or ship may deposit waste of any type, except as the regulations allow",
-        "Waste may be deposited once the vessel is 12 miles from land",
+        "Waste may be deposited once the vessel is at least 12 miles from the nearest land",
         "The MARPOL discharge rules apply there without any change",
         "Only plastics are banned; other garbage may go over the side"
       ],
@@ -150,7 +150,7 @@
       "options": [
         "Yes, but only during the summer navigation season",
         "No; oil may be deposited only in the few cases the regulations allow",
-        "Yes, if the oil content is below the MARPOL limit",
+        "Yes, as long as the oil content of the water is below the MARPOL limit of 15 ppm",
         "Yes, if she is more than 12 nautical miles from land"
       ],
       "correct_index": 1,

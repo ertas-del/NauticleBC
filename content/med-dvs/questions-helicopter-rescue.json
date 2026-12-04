@@ -31,10 +31,10 @@
       "difficulty": "medium",
       "stem": "What should the vessel do with its speed during a hoist?",
       "options": [
-        "Stop the engines completely",
-        "Go full ahead",
+        "Stop the engines completely and drift",
+        "Go full ahead to steady the vessel",
         "Reduce speed but keep steerageway",
-        "Circle at speed"
+        "Circle at speed so the pilot can see"
       ],
       "correct_index": 2,
       "explanation": "Reduce speed to ease the motion while keeping steerageway.",
@@ -53,9 +53,9 @@
       "stem": "Where is the preferred hoist area, and about how large?",
       "options": [
         "Aft, with about a 16 m radius clear",
-        "On the bow, 3 m across",
-        "On top of the wheelhouse",
-        "Anywhere, size does not matter"
+        "On the bow, with about 3 m clear",
+        "On top of the wheelhouse, by the mast",
+        "Anywhere on deck; size does not matter"
       ],
       "correct_index": 0,
       "explanation": "Choose a hoist area, preferably aft, with about a 16 m (50 ft) radius.",
@@ -115,10 +115,10 @@
       "difficulty": "medium",
       "stem": "When should a lifejacket be put on the patient?",
       "options": [
-        "Before the helicopter arrives",
-        "Never",
+        "Before the helicopter arrives overhead",
+        "Never, because it gets in the way",
         "Only after the SAR Tech has examined them",
-        "As soon as the patient is on deck"
+        "As soon as the patient is brought on deck"
       ],
       "correct_index": 2,
       "explanation": "Have a lifejacket ready but do not put it on the patient until the SAR Tech has examined them.",
@@ -179,9 +179,9 @@
       "stem": "What should go with the patient in an envelope?",
       "options": [
         "Their documents and medical record",
-        "Their fishing gear",
-        "The vessel's log book",
-        "Cash for the flight"
+        "Their fishing gear and bag",
+        "The vessel's official log book and its papers",
+        "Cash to pay for the flight"
       ],
       "correct_index": 0,
       "explanation": "Have documents such as ID, health insurance card and medical record ready in an envelope.",

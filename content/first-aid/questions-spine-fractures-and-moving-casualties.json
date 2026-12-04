@@ -73,9 +73,9 @@
       "difficulty": "medium",
       "stem": "How do you immobilize a suspected broken bone?",
       "options": [
-        "Straighten it first, then splint it in line",
-        "Leave it unsupported so it can settle",
-        "Strap it tightly to the other limb, no padding",
+        "Straighten it first, then splint it firmly in line",
+        "Leave it unsupported so the bone can settle",
+        "Strap it tightly to the other limb, with no padding in between",
         "In the position found, with a padded splint above and below"
       ],
       "correct_index": 3,
@@ -138,8 +138,8 @@
       "options": [
         "Up to 20 minutes in each hour",
         "2 hours without a break",
-        "1 minute",
-        "Until it goes numb"
+        "About 1 minute at most",
+        "Until it goes completely numb"
       ],
       "correct_index": 0,
       "explanation": "Cool the injury for up to 20 minutes in each hour. Longer can damage the skin.",
@@ -178,10 +178,10 @@
       "difficulty": "medium",
       "stem": "Which does TP 13008 include in rescue and transport of a casualty?",
       "options": [
-        "Only helicopter winching, by the SAR crew",
+        "Only helicopter winching, which is always done by the SAR crew, never the vessel's",
         "Only one-person carries, such as the fireman's lift",
         "Moving casualties alone or with help, with stretchers, chairs and improvised aids",
-        "Only driving and loading an ambulance ashore"
+        "Only driving an ambulance and loading the casualty into it once ashore"
       ],
       "correct_index": 2,
       "explanation": "TP 13008 covers moving a casualty alone or with help using stretchers, chairs and improvised aids, and the procedures for pelvic and spinal injuries.",
@@ -200,8 +200,8 @@
       "stem": "Which situation calls for medical help for a suspected fracture?",
       "options": [
         "A bone poking through the skin",
-        "A bruised toe",
-        "A small scrape",
+        "A bruised and swollen toe",
+        "A small scrape on the arm",
         "A stiff shoulder after work"
       ],
       "correct_index": 0,

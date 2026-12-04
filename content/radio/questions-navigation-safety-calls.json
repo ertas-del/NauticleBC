@@ -81,9 +81,9 @@
       "difficulty": "medium",
       "stem": "Which of these is a circumstance requiring a call?",
       "options": [
-        "Starting the main engine in harbour",
+        "Starting the main engine while still alongside in harbour",
         "Nearing a bend where an approaching vessel cannot be seen",
-        "Taking on fuel at a fuel dock",
+        "Taking on fuel at a fuel dock in the harbour",
         "Changing watch on the bridge"
       ],
       "correct_index": 1,
@@ -175,7 +175,7 @@
       "options": [
         "The radio agreement, as both have agreed",
         "The Collision Regulations still apply, with whistle signals",
-        "The faster vessel's choice of passing side",
+        "The faster vessel's choice of passing side, as she has to manoeuvre",
         "The Coast Guard centre, once it is told"
       ],
       "correct_index": 1,
@@ -198,7 +198,7 @@
       "options": [
         "Yes, near a charted route such as a ferry route in poor visibility",
         "No, a call is only needed in clear weather",
-        "Only for a vessel of 20 m or more in length",
+        "Only for a vessel of 20 m or more in length, whatever the visibility",
         "Only if a ferry is already seen on radar"
       ],
       "correct_index": 0,
@@ -220,7 +220,7 @@
       "stem": "Who makes the call if the person making it is not in charge of the deck watch?",
       "options": [
         "No one else needs to be told about it",
-        "Only the master is told, at handover",
+        "Only the master is told, and only at the next handover",
         "They must repeat the call twice more",
         "They must tell the person in charge without delay"
       ],
@@ -267,7 +267,7 @@
       "options": [
         "Nothing more; making the call is enough",
         "You tell the person in charge of the deck watch without delay",
-        "You repeat the same call on Channel 70 as well",
+        "You repeat the same call on Channel 70 as a DSC message as well",
         "You tell the master at the next watch handover"
       ],
       "correct_index": 1,

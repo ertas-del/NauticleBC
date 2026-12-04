@@ -57,7 +57,7 @@
         "12 nautical miles from shore; navigation safety rules only",
         "200 nautical miles from the baselines; seabed resources only",
         "24 nautical miles from the baselines; customs, fiscal, immigration and sanitary laws",
-        "24 nautical miles beyond the territorial sea; all fishing activity"
+        "24 nautical miles beyond the outer edge of the territorial sea; all fishing activity there"
       ],
       "correct_index": 2,
       "explanation": "The contiguous zone may not extend beyond 24 nautical miles from the baselines. The state may enforce customs, fiscal, immigration and sanitary laws there.",

@@ -37,7 +37,7 @@
       "stem": "A forecast says 'wind northwest 25, gusts to 40'. Is a gale warning needed for that wind?",
       "options": [
         "Yes, because the gust is over 34 knots",
-        "Yes, because 25 plus 40 is well over 34 knots",
+        "Yes, because 25 plus 40 knots is well over the 34 knot gale limit",
         "Only in the winter months",
         "No; warnings use the mean wind and exclude gusts"
       ],
@@ -183,7 +183,7 @@
       "options": [
         "There is no difference; the two words mean the same",
         "A watch means squalls are possible; a warning means expected or occurring",
-        "A watch is issued only when gusts will be over 60 knots",
+        "A watch is only ever issued when the gusts will be over 60 knots",
         "A warning is always issued a full day before the squalls"
       ],
       "correct_index": 1,
@@ -207,8 +207,8 @@
       "stem": "Where does a warning appear in a regular forecast?",
       "options": [
         "Right after the area name, before the forecast, as 'in effect'",
-        "At the very end of the forecast, after the outlook",
-        "Only in the technical marine synopsis",
+        "At the very end of the forecast, after the outlook for the next day",
+        "Only in the technical marine synopsis for the region",
         "Only in the wave height forecast bulletin"
       ],
       "correct_index": 0,
@@ -256,8 +256,8 @@
       "difficulty": "medium",
       "stem": "What extra information do BC wind warnings give about the wind?",
       "options": [
-        "The tide height at the time",
-        "The visibility in fog",
+        "The tide height expected at the time of the warning",
+        "The visibility to expect in any fog that forms",
         "Whether it comes with an outflow or an inflow",
         "The phase of the moon"
       ],

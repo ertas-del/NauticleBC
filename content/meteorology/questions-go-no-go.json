@@ -13,7 +13,7 @@
       "stem": "SVR s. 404 says no person shall operate a passenger-carrying vessel of the Part 4 class:",
       "options": [
         "in circumstances beyond its design limitations",
-        "in winter without a special operating permit",
+        "in winter without a special operating permit issued for it",
         "without a written forecast on board",
         "in fog without a radar reflector"
       ],
@@ -63,7 +63,7 @@
         "The master of the vessel",
         "The weather office for the area",
         "The builder, manufacturer, rebuilder or importer",
-        "The Coast Guard marine safety office"
+        "The Coast Guard's local marine safety office"
       ],
       "correct_index": 2,
       "explanation": "SVR s. 717(4); the limits include capacity, power and environmental limitations.",
@@ -86,7 +86,7 @@
       "options": [
         "Go anyway, since there is no warning in effect",
         "The afternoon exceeds the limit: finish early or do not go",
-        "Go, but stay close to shore so the limit does not apply",
+        "Go, but stay close in to shore so the design limit does not apply",
         "Wait for a gale warning before deciding"
       ],
       "correct_index": 1,
@@ -110,7 +110,7 @@
       "options": [
         "warn nearby vessels and the authorities ashore",
         "do nothing, as no warning was issued",
-        "only note it in the official log book later",
+        "only note it in the official log book later, at the end of the voyage",
         "only call the owner by phone"
       ],
       "correct_index": 0,
@@ -134,7 +134,7 @@
       "options": [
         "Slack water increases the current through the pass",
         "Wind and current never interact in a pass",
-        "It saves fuel, but it makes no difference to the sea state",
+        "It saves fuel on the way through, but it makes no difference to the sea state",
         "Wind against current steepens the sea; slack lowers the risk"
       ],
       "correct_index": 3,
@@ -158,10 +158,10 @@
       "difficulty": "medium",
       "stem": "At what local times should the latest forecast be checked for a day plan?",
       "options": [
-        "Only at midnight, the night before",
+        "Only once, at midnight the night before you sail",
         "Only at noon on the day",
         "At the issue times 04:00, 10:30, 16:00 and 21:30",
-        "Never; once a day is enough"
+        "Never again; one check the evening before is enough"
       ],
       "correct_index": 2,
       "explanation": "Check before departure and before any exposed leg.",
@@ -185,8 +185,8 @@
       "options": [
         "Fuel price, hull colour, crew wishes, then the warnings",
         "Warnings, winds, sea, tide, local effects, limits, shelter, light, comms, turn-back",
-        "Crew preference, then the forecast, then the tide, then luck",
-        "Vessel colour, wind, then the tide, then the warnings last"
+        "Crew preference first, then the forecast, then the tide, and after that hope for the best",
+        "Vessel colour, then the wind, then the tide, and the warnings checked last of all"
       ],
       "correct_index": 1,
       "explanation": "The checklist in the lesson is a teaching tool, not an official procedure.",
@@ -208,9 +208,9 @@
       "stem": "A forecast says 'wind light' for the area but the route passes an inlet mouth on a summer morning. What should you consider?",
       "options": [
         "An outflow could give strong wind at the mouth",
-        "Nothing, because light means light everywhere",
+        "Nothing, because 'light' means light everywhere in the area",
         "A tsunami warning for the inlet",
-        "That the tide will be higher than usual"
+        "That the tide will run higher than usual at the mouth"
       ],
       "correct_index": 0,
       "explanation": "Outflow and inflow winds in inlets can exceed the regional forecast.",
@@ -232,9 +232,9 @@
       "difficulty": "medium",
       "stem": "Which warning category and range is correct for gale and storm?",
       "options": [
-        "Gale 20 to 33; storm 34 to 47",
+        "Gale 20 to 33 knots; storm 34 to 47 knots",
         "Gale 48 to 63; storm 64 or more",
-        "Gale 28 to 33; storm 34 to 40",
+        "Gale 28 to 33 knots; storm 34 to 40 knots",
         "Gale 34 to 47 knots; storm 48 to 63 knots"
       ],
       "correct_index": 3,
