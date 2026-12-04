@@ -31,6 +31,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -214,7 +216,8 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
     // Follow the app's chosen look (Night, Red and so on), not just the phone setting.
     val dark = MaterialTheme.colorScheme.background.luminance() < 0.4f
     val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
-    val water = if (dark) Color(0xFF0E2A3A) else Color(0xFFCFE6F2)
+    // Water with no depth data takes the 100-200 m shade, so survey gaps offshore do not show as patches.
+    val water = bandColours[5]
     val land = if (dark) Color(0xFF4A4436) else Color(0xFFF1E6C4)
     val shore = if (dark) Color(0xFFC9B77E) else Color(0xFF6B5B2A)
     val grid = if (dark) Color(0x664F8FB0) else Color(0x663D7EA6)
@@ -257,7 +260,8 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
     val description = stringResource(R.string.map_description, centreText)
     val scaleFormat = stringResource(R.string.map_scale_nm)
 
-    Box(Modifier.fillMaxSize()) {
+    // Clip, so land drawn past the edge never paints over the banner or the title bar.
+    Box(Modifier.fillMaxSize().clipToBounds()) {
         Canvas(
             Modifier
                 .fillMaxSize()
@@ -348,9 +352,11 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             if (bt > 0) drawRect(outside, Offset.Zero, Size(w, bt))
             if (bb < h) drawRect(outside, Offset(0f, bb), Size(w, h - bb))
 
-            if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo)
-            if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer)
-            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink)
+            // Labels already drawn, so later ones (light characteristics, then place names) do not overlap them.
+            val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
+            if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
+            if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed)
+            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed)
             graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
             // Centre cross: the position read out below.
@@ -363,7 +369,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
         }
 
         Column(
-            Modifier.align(Alignment.TopEnd).padding(8.dp),
+            Modifier.align(Alignment.TopEnd).padding(start = 8.dp, end = 8.dp, top = 60.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             val zin = stringResource(R.string.map_zoom_in)
@@ -374,7 +380,10 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             FilledTonalButton(onClick = { cx = Mercator.x(START_LON); cy = Mercator.y(START_LAT); zoom = START_ZOOM }) { Text(home) }
             if (depth != null && showDepth) DepthLegend(bandColours, labelBack, ink)
         }
-        Row(Modifier.align(Alignment.TopStart).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        Row(
+            Modifier.align(Alignment.TopStart).fillMaxWidth().horizontalScroll(rememberScrollState()).padding(8.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
             if (names.isNotEmpty()) FilterChip(selected = showNames, onClick = { showNames = !showNames }, label = { Text(stringResource(R.string.map_layer_names)) })
             if (depth != null) FilterChip(selected = showDepth, onClick = { showDepth = !showDepth }, label = { Text(stringResource(R.string.map_layer_depth)) })
             if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
@@ -423,7 +432,7 @@ private fun DrawScope.graticule(
     while (lon <= lonR) {
         val x = ((Mercator.x(lon) - cx) * s + w / 2).toFloat()
         drawLine(color, Offset(x, 0f), Offset(x, h), strokeWidth = 1f)
-        label(measurer, dm(lon, "E", "W"), Offset(x + 3f, 2f), style, back)
+        label(measurer, dm(lon, "E", "W"), Offset(x + 3f, 60.dp.toPx()), style, back)
         lon += step
     }
     var lat = floor(latB / step) * step
@@ -455,7 +464,7 @@ private fun DrawScope.scaleBar(
     val nm = SCALE_NM.lastOrNull { it * 1852.0 / metresPerPx <= target } ?: SCALE_NM.first()
     val len = (nm * 1852.0 / metresPerPx).toFloat()
     val x0 = 12.dp.toPx()
-    val y0 = size.height - 48.dp.toPx()
+    val y0 = size.height - 64.dp.toPx()  // above the position bar along the bottom
     val number = if (nm < 1) "%.2f".format(nm).trimEnd('0') else "%.0f".format(nm)
     val layout = measurer.measure(unitFormat.format(number), style)
     drawRect(back, Offset(x0 - 4f, y0 - layout.size.height - 6f), Size(len + 8f, layout.size.height + 14f))
@@ -474,11 +483,10 @@ private const val MAX_LABELS = 160
 private fun DrawScope.placeNames(
     names: List<MapName>, zoom: Double, cx: Double, cy: Double, s: Double,
     measurer: TextMeasurer, styles: Map<String, TextStyle>, layouts: HashMap<Int, TextLayoutResult>,
-    halo: Color, ink: Color,
+    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
-    val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
     val pad = 3.dp.toPx()
     val dot = 2.5.dp.toPx()
     var drawn = 0
@@ -512,7 +520,7 @@ private fun DrawScope.placeNames(
  */
 private fun DrawScope.lightSymbols(
     lights: List<MapLight>, zoom: Double, cx: Double, cy: Double, s: Double, selected: String?, ink: Color,
-    measurer: TextMeasurer, style: TextStyle, halo: Color,
+    measurer: TextMeasurer, style: TextStyle, halo: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
@@ -537,8 +545,13 @@ private fun DrawScope.lightSymbols(
         if (showText) {
             val layout = measurer.measure(l.ch, style)
             val at = Offset(px + 8.dp.toPx(), py - flare * 0.9f)
-            drawRect(halo, at, Size(layout.size.width + 4f, layout.size.height.toFloat()))
-            drawText(layout, topLeft = at + Offset(2f, 0f))
+            val rect = androidx.compose.ui.geometry.Rect(at.x, at.y, at.x + layout.size.width + 4f, at.y + layout.size.height)
+            // Skip a characteristic that would sit on another; tapping the light still shows it.
+            if (placed.none { it.overlaps(rect) }) {
+                placed.add(rect)
+                drawRect(halo, at, Size(layout.size.width + 4f, layout.size.height.toFloat()))
+                drawText(layout, topLeft = at + Offset(2f, 0f))
+            }
         }
     }
 }
@@ -549,11 +562,13 @@ private fun DrawScope.lightSymbols(
  */
 private fun DrawScope.sstMarkers(
     stations: List<SstStation>, cx: Double, cy: Double, s: Double, selected: String?, ink: Color, measurer: TextMeasurer,
+    placed: MutableList<androidx.compose.ui.geometry.Rect>,
 ) {
     val w = size.width
     val h = size.height
     val style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Bold, color = Color.White)
-    for (st in stations) {
+    // The selected station first, so it always gets its tag; a tag that would cover another is left as a dot.
+    for (st in stations.sortedBy { if (it.name == selected) 0 else 1 }) {
         val t = st.latest?.t ?: continue
         val px = ((st.x - cx) * s + w / 2).toFloat()
         val py = ((st.y - cy) * s + h / 2).toFloat()
@@ -564,6 +579,13 @@ private fun DrawScope.sstMarkers(
         val tip = 6.dp.toPx()
         val tl = Offset(px - pw / 2, py - tip - ph)
         val colour = seaTempColour(t)
+        val rect = androidx.compose.ui.geometry.Rect(tl.x, tl.y, tl.x + pw, py)
+        if (placed.any { it.overlaps(rect) }) {
+            drawCircle(colour, 4.dp.toPx(), Offset(px, py))
+            drawCircle(ink, 2.dp.toPx(), Offset(px, py))
+            continue
+        }
+        placed.add(rect)
         drawPath(Path().apply { moveTo(px, py); lineTo(px - tip, py - tip - 1); lineTo(px + tip, py - tip - 1); close() }, colour)
         drawRoundRect(colour, tl, Size(pw, ph), CornerRadius(ph / 2))
         if (st.name == selected) drawRoundRect(ink, tl, Size(pw, ph), CornerRadius(ph / 2), style = Stroke(width = 2.dp.toPx()))

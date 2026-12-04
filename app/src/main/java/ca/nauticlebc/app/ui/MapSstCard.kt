@@ -15,6 +15,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -58,7 +61,7 @@ internal fun SstCard(station: SstStation, positionText: String, onClose: () -> U
     val diff = station.latestDifference()
     Card(modifier.fillMaxWidth()) {
         Column(
-            Modifier.padding(16.dp).heightIn(max = 360.dp).verticalScroll(rememberScrollState()),
+            Modifier.padding(16.dp).heightIn(max = 300.dp).verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -113,15 +116,23 @@ internal fun SstCard(station: SstStation, positionText: String, onClose: () -> U
 private fun SstChart(station: SstStation, modifier: Modifier) {
     val line = MaterialTheme.colorScheme.onSurfaceVariant
     val axis = MaterialTheme.colorScheme.outlineVariant
+    val measurer = rememberTextMeasurer()
+    val letterStyle = MaterialTheme.typography.labelSmall.copy(color = line)
+    val letters = remember { (1..12).map { monthName(it, short = true).take(1) } }
     Canvas(modifier) {
         val vals = station.normal.filterNotNull() + station.recent.map { it.t }
         if (vals.isEmpty()) return@Canvas
         val lo = kotlin.math.floor(vals.min()) - 0.5
         val hi = kotlin.math.ceil(vals.max()) + 0.5
-        val pad = 6.dp.toPx()
+        val pad = 8.dp.toPx()
+        val bottom = 18.dp.toPx()  // room for the month letters
         fun x(month: Int) = pad + (size.width - 2 * pad) * (month - 1) / 11f
-        fun y(t: Double) = (pad + (size.height - 2 * pad) * (1 - (t - lo) / (hi - lo))).toFloat()
-        drawLine(axis, Offset(pad, size.height - pad), Offset(size.width - pad, size.height - pad), strokeWidth = 1.dp.toPx())
+        fun y(t: Double) = (pad + (size.height - pad - bottom) * (1 - (t - lo) / (hi - lo))).toFloat()
+        drawLine(axis, Offset(pad, size.height - bottom), Offset(size.width - pad, size.height - bottom), strokeWidth = 1.dp.toPx())
+        letters.forEachIndexed { i, l ->
+            val layout = measurer.measure(l, letterStyle)
+            drawText(layout, topLeft = Offset(x(i + 1) - layout.size.width / 2f, size.height - bottom + 2.dp.toPx()))
+        }
         val path = Path()
         var started = false
         station.normal.forEachIndexed { i, v ->

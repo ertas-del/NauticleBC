@@ -217,6 +217,17 @@
         "Each tag shows the latest monthly sea temperature. Tap one to see how that month compared with a usual year, the salinity, and a small chart of the whole year.",
         "These are monthly averages from samples taken near high tide, updated about every three months. They are for learning, not live readings."
       ]
+    },
+    {
+      "id": "2026-12-04e",
+      "title": "Map fixes",
+      "items": [
+        "The map no longer draws over the title bar and the not-for-navigation banner.",
+        "The layer chips and the zoom buttons no longer sit on top of each other, and the scale bar sits clear of the position bar.",
+        "Light characteristics and sea temperature tags no longer pile on top of each other when zoomed out; tap a light or a dot to see it.",
+        "The map follows the Night and Red looks you pick in the app, not just the phone setting.",
+        "The Back button is white on the title bar on every screen, so it is easy to see."
+      ]
     }
   ]
 }

@@ -166,3 +166,12 @@ val buildContentBundle by tasks.registering(Exec::class) {
 tasks.named("preBuild") {
     dependsOn(buildContentBundle)
 }
+
+// Map screenshots (MAP_SHOTS=1, .github/workflows/map-shots.yml): the workflow downloads Robolectric's Android jars
+// with retries into ROBOLECTRIC_JARS, and Robolectric runs offline from there (its own downloader kept failing).
+System.getenv("ROBOLECTRIC_JARS")?.takeIf { it.isNotBlank() }?.let { jars ->
+    tasks.withType<Test>().configureEach {
+        systemProperty("robolectric.offline", "true")
+        systemProperty("robolectric.dependency.dir", jars)
+    }
+}

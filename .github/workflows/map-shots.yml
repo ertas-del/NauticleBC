@@ -5,6 +5,9 @@ name: Map screenshots
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -25,10 +28,22 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: tools/map/fetch_map_data.sh
       - uses: gradle/actions/setup-gradle@v4
+      - name: Robolectric Android jars
+        run: |
+          mkdir -p "$RUNNER_TEMP/robolectric"
+          for v in 14-robolectric-10818077-i7 15-robolectric-12650502-i7; do
+            curl -fsSL --retry 6 --retry-all-errors -o "$RUNNER_TEMP/robolectric/android-all-instrumented-$v.jar" \
+              "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/$v/android-all-instrumented-$v.jar"
+          done
+          ls -la "$RUNNER_TEMP/robolectric"
       - name: Draw the map
         env:
           MAP_SHOTS: "1"
+          ROBOLECTRIC_JARS: ${{ runner.temp }}/robolectric
         run: ./gradlew :app:testDebugUnitTest --tests 'ca.nauticlebc.app.ui.MapScreenshotTest' --stacktrace
+      - name: Show failures
+        if: failure()
+        run: for f in app/build/test-results/testDebugUnitTest/*.xml; do grep -A25 "<failure" "$f" | head -60; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -36,3 +51,14 @@ jobs:
           path: |
             app/build/map-shots/*.png
             app/build/reports/tests/
+      # Also published on the map-shots pre-release, which the Claude sandbox can download (artifact storage is blocked there).
+      - name: Publish pictures
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls app/build/map-shots/*.png >/dev/null 2>&1 || exit 0
+          if ! gh release view map-shots >/dev/null 2>&1; then
+            gh release create map-shots --prerelease --title "Map screenshots" --notes "Pictures of the learning map drawn on the build server by .github/workflows/map-shots.yml. For checking the app, not for navigation."
+          fi
+          for f in app/build/map-shots/*.png; do gh release upload map-shots "$f" --clobber; done
