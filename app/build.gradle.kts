@@ -173,5 +173,8 @@ System.getenv("ROBOLECTRIC_JARS")?.takeIf { it.isNotBlank() }?.let { jars ->
     tasks.withType<Test>().configureEach {
         systemProperty("robolectric.offline", "true")
         systemProperty("robolectric.dependency.dir", jars)
+        // Name each screenshot test as it runs, and stop a hung run so the pictures taken so far still publish.
+        testLogging { events("started", "passed", "failed", "skipped") }
+        timeout.set(java.time.Duration.ofMinutes(25))
     }
 }
