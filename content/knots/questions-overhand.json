@@ -1,0 +1,106 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.overhand.q01",
+      "lesson_id": "knots.overhand",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How is an overhand knot tied?",
+      "options": [
+        "Loop the end over the standing part, pass it up through the loop, draw taut",
+        "Two turns round the standing part, then tuck under both",
+        "Round behind the standing part, then down through a loop",
+        "Twist the end round its own part three times"
+      ],
+      "correct_index": 0,
+      "explanation": "Make a loop with the end over the standing part, pass the end through it and draw taut.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand.q02",
+      "lesson_id": "knots.overhand",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Roughly how much can an overhand knot cut the strength of a straight rope?",
+      "options": [
+        "About 10 per cent",
+        "About 25 per cent",
+        "About 55 per cent",
+        "About 90 per cent"
+      ],
+      "correct_index": 2,
+      "explanation": "The rigging manual gives about 55 per cent for an overhand knot.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand.q03",
+      "lesson_id": "knots.overhand",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a figure of eight usually preferred to an overhand as a stopper knot?",
+      "options": [
+        "It is smaller and lighter",
+        "It makes a bigger end knot and is easy to untie",
+        "It needs no end to tie",
+        "It doubles the strength of the rope"
+      ],
+      "correct_index": 1,
+      "explanation": "A figure of eight makes a larger end knot, stops the rope slipping through, and is easy to untie.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand.q04",
+      "lesson_id": "knots.overhand",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Knots, sharp bends and shock loads can cut a rope's strength by as much as:",
+      "options": [
+        "One tenth",
+        "One quarter",
+        "Half",
+        "Nothing, if the rope is new"
+      ],
+      "correct_index": 2,
+      "explanation": "Knots, sharp bends and shock loading can reduce rope strength by as much as 50 per cent.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.overhand-on-a-bight.q01",
+      "lesson_id": "knots.overhand-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is an overhand knot on a bight?",
+      "options": [
+        "An overhand knot tied with the rope doubled, leaving a fixed loop",
+        "An overhand knot tied round a post",
+        "Two overhand knots tied one after the other",
+        "An overhand knot with a slipped end"
+      ],
+      "correct_index": 0,
+      "explanation": "It is an overhand tied in the bight; the bight becomes a fixed loop.",
+      "source_ids": [
+        "knots-wikipedia-overhand-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand-on-a-bight.q02",
+      "lesson_id": "knots.overhand-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the main drawback of an overhand knot on a bight?",
+      "options": [
+        "It slips under load",
+        "Once loaded it can jam tight and may have to be cut off",
+        "It needs a free end to tie",
+        "It can only be tied in wire rope"
+      ],
+      "correct_index": 1,
+      "explanation": "It is likely to jam tight once loaded and may need to be cut off.",
+      "source_ids": [
+        "knots-wikipedia-overhand-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand-on-a-bight.q03",
+      "lesson_id": "knots.overhand-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why can an overhand knot on a bight be tied in the middle of a rope?",
+      "options": [
+        "Because it is tied with the bight, so no working end is needed",
+        "Because it is tied round a ring",
+        "Because it uses a toggle",
+        "Because it is spliced in"
+      ],
+      "correct_index": 0,
+      "explanation": "It is tied with the bight and can go anywhere along a rope.",
+      "source_ids": [
+        "knots-wikipedia-overhand-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.overhand-on-a-bight.q04",
+      "lesson_id": "knots.overhand-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Which is a typical use for an overhand knot on a bight?",
+      "options": [
+        "Clipping on a hook or clip",
+        "Joining two hawsers",
+        "Shortening a rope",
+        "Stopping a line in a block"
+      ],
+      "correct_index": 0,
+      "explanation": "It is used for attaching clips, hooks or another rope.",
+      "source_ids": [
+        "knots-wikipedia-overhand-loop"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

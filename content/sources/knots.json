@@ -65,6 +65,28 @@
       "reproduction": "unclear",
       "read_directly": false,
       "notes": "Read through an automated fetch-and-summarise tool. Supports the rolling hitch round a pole: a turn round the object, then a second wrap completing a round turn, the wraps progressing towards the direction of pull; the working end brought out over the standing part away from the pull; finished with a half hitch made the same way round as the first turns, as for a clove hitch; worked tight before load is applied. For a lengthwise pull along a rod, pole or another rope; can be used as a stopper to take the strain off a jammed winch or block."
+    },
+    {
+      "id": "knots-scoutwiki-f8-loop",
+      "title": "Figure-of-eight loop (ScoutWiki)",
+      "publisher": "ScoutWiki",
+      "url": "https://en.scoutwiki.org/Figure-of-eight_loop",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the figure of eight loop is made by doubling the rope and tying a figure of eight knot with it; also called the Flemish loop or figure eight on a bight; a follow-through method when only one end is free and the loop must go round a post or through a ring; used in sailing, climbing, camping and caving; relatively easy to tie and secure; can become difficult to untie after heavy loading and can jam badly in any rope."
+    },
+    {
+      "id": "knots-wikipedia-overhand-loop",
+      "title": "Overhand loop (Wikipedia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Overhand_loop",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the overhand loop is made by tying an overhand knot in the bight; it can be tied anywhere along a rope without a working end; used for attaching clips, hooks or another rope; likely to jam tight once loaded and may need to be cut off. Also called a loop knot."
     }
   ]
 }

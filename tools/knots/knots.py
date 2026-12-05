@@ -5,6 +5,8 @@ Build with: python3 tools/knots/build.py   (writes content/figures/knot-<id>.svg
 """
 from __future__ import annotations
 
+import math
+
 import numpy as np
 
 from rope import Panel, Rope, post
@@ -360,7 +362,7 @@ KNOTS["fishermans-bend"] = fishermans_bend
 
 
 # --- Bowline on a bight: the bowline tied with the rope doubled -------------------------------------------------------
-def doubled(center, d=7.0, cap=None, every=6):
+def doubled(center, d=7.0, cap=None, every=6, loop=0):
     """Two parallel strands either side of a centreline, joined at the far end by `cap` (a list of points from the end
     of the left strand to the start of the right one) or by a round U-turn. Returns one rope's points."""
     from rope import catmull
@@ -370,6 +372,18 @@ def doubled(center, d=7.0, cap=None, every=6):
     n = np.stack([-t[:, 1], t[:, 0]], axis=1)
     left = [(x + nx * d, y + ny * d, z) for (x, y, z), (nx, ny) in zip(s, n)][::every]
     right = [(x - nx * d, y - ny * d, z) for (x, y, z), (nx, ny) in zip(s, n)][::every]
+    if loop:
+        # Open the bight out into a round, teardrop loop of radius `loop` beyond the end of the centreline.
+        (x, y, z), (tx, ty) = s[-1], t[-1]
+        cx, cy = x + tx * loop * 1.25, y + ty * loop * 1.25
+        al = math.atan2(left[-1][1] - cy, left[-1][0] - cx)
+        ar = math.atan2(right[-1][1] - cy, right[-1][0] - cx)
+        at = math.atan2(ty, tx)
+        sweep = (ar - al) % (2 * math.pi)
+        mid = al + sweep / 2
+        if math.cos(mid - at) < 0:      # that way round goes back through the knot: go the other way
+            sweep -= 2 * math.pi
+        cap = [(cx + loop * math.cos(al + sweep * i / 14), cy + loop * math.sin(al + sweep * i / 14), z) for i in range(1, 14)]
     if cap is None:
         (x, y, z), (tx, ty), (nx, ny) = s[-1], t[-1], n[-1]
         cap = [(x + tx * d * 1.2 + nx * d * 0.6, y + ty * d * 1.2 + ny * d * 0.6, z),
@@ -411,3 +425,98 @@ def bowline_on_a_bight():
 
 
 KNOTS["bowline-on-a-bight"] = bowline_on_a_bight
+
+
+# --- Overhand knot, and the overhand and figure of eight tied with the rope doubled (on a bight) ---------------------
+OH_A = [(30, 170, 0), (200, 170, 0), (300, 165, 0), (360, 120, 0), (330, 60, 0), (260, 60, 0), (225, 110, 1),
+        (215, 170, 2), (210, 228, 1)]
+OH_THRU = [(222, 244, 0), (262, 222, 0), (282, 166, -2), (292, 118, 0), (300, 60, 2), (310, 22, 0)]
+
+
+def _tight(pts, cx=262, cy=140, k=0.62):
+    return [(cx + (x - cx) * k, cy + (y - cy) * k, z) for x, y, z in pts]
+
+
+def overhand():
+    H = 260
+    s1 = Panel(W, H); s1.add(rope(OH_A)); s1.label(40, 150, "standing part"); s1.label(160, 236, "end")
+    s1.arrow([(228, 238), (262, 222), (276, 180)])
+    s2 = Panel(W, H); s2.add(rope(OH_A + OH_THRU))
+    s3 = Panel(W, H); s3.add(rope([(30, 166, 0)] + _tight(OH_A[1:] + OH_THRU[:-1]) + [(420, 120, 0), (600, 118, 0)]))
+    return "Overhand knot", [
+        ("Make a loop: end over the standing part", s1),
+        ("End up through the loop from behind", s2),
+        ("Pull both parts tight", s3),
+    ]
+
+
+def overhand_on_a_bight():
+    H = 280
+
+    def R(pts):
+        return Rope(pts, width=11, end_start="none", end_finish="none")
+    s1 = Panel(W, H); s1.add(R(doubled(OH_A))); s1.label(40, 146, "rope doubled"); s1.label(140, 244, "the bight")
+    s1.arrow([(228, 246), (262, 226), (276, 184)])
+    s2 = Panel(W, H); s2.add(R(doubled(OH_A + OH_THRU)))
+    s3 = Panel(W, H); s3.add(R(doubled([(30, 166, 0)] + _tight(OH_A[1:] + OH_THRU[:-1]) + [(400, 110, 0), (460, 104, 0)], loop=60)))
+    s3.label(500, 200, "the loop", size=18)
+    return "Overhand knot on a bight", [
+        ("Double the rope and make a loop with both parts", s1),
+        ("Pass the bight up through the loop from behind", s2),
+        ("Pull tight: the bight is now a fixed loop", s3),
+    ]
+
+
+F8_A = [(30, 170, 0), (200, 170, 0), (300, 165, 0), (360, 120, 0), (330, 60, 0), (260, 60, 0), (225, 110, 1),
+        (215, 170, 2), (205, 225, 1)]
+F8_B = [(160, 240, 0), (120, 200, -1), (115, 170, -2), (120, 130, -1), (150, 110, 0)]
+F8_C = [(160, 105, 1), (250, 100, 2), (290, 130, 0), (320, 190, -2), (330, 240, -1)]
+
+
+def figure_of_eight_on_a_bight():
+    H = 280
+
+    def R(pts):
+        return Rope(pts, width=11, end_start="none", end_finish="none")
+    s1 = Panel(W, H); s1.add(R(doubled(F8_A))); s1.label(40, 146, "rope doubled"); s1.label(226, 262, "the bight")
+    s1.arrow([(200, 244), (156, 254), (114, 214)])
+    s2 = Panel(W, H); s2.add(R(doubled(F8_A + F8_B))); s2.arrow([(170, 96), (232, 90), (288, 122), (314, 178)])
+    s3 = Panel(W, H); s3.add(R(doubled(F8_A + F8_B + F8_C)))
+    cx, cy = 230, 165
+    tight = [(cx + (x - cx) * 0.72, cy + (y - cy) * 0.72, z) for x, y, z in F8_A[1:] + F8_B + F8_C[:-1]]
+    s4 = Panel(W, H + 40); s4.add(R(doubled([(30, 170, 0)] + tight + [(316, 222, -1), (322, 236, 0)], loop=34)))
+    s4.label(412, 290, "the loop", size=18)
+    return "Figure of eight on a bight", [
+        ("Double the rope and make a loop with both parts", s1),
+        ("Take the bight round behind the standing parts", s2),
+        ("Then down through the loop from the front", s3),
+        ("Pull snug: the bight is now a fixed loop", s4),
+    ]
+
+
+KNOTS["overhand"] = overhand
+KNOTS["overhand-on-a-bight"] = overhand_on_a_bight
+KNOTS["figure-of-eight-on-a-bight"] = figure_of_eight_on_a_bight
+
+
+# --- Two half hitches: one turn round the post, then two half hitches round the standing part ----------------------
+TH_TURN = [(630, 120, 0), (300, 120, 0), (262, 122, 1), (200, 126, 1), (138, 130, 1), (118, 142, 0), (140, 152, -1),
+           (200, 156, -1), (258, 160, -1), (282, 172, 0), (326, 200, 0)]
+
+
+def two_half_hitches():
+    H = 260
+
+    def P():
+        p = Panel(W, H); p.add(post(200, 20, 250, w=120)); return p
+    s1 = P(); s1.add(rope(TH_TURN, width=14)); s1.label(470, 106, "standing part"); s1.arrow([(334, 214), (372, 214), (396, 160)])
+    s2 = P(); s2.add(rope(TH_TURN + RT_HH1, width=14)); s2.arrow([(430, 208), (472, 208), (498, 160)])
+    s3 = P(); s3.add(rope(TH_TURN + RT_HH1 + RT_HH2, width=14)); s3.label(560, 230, "end")
+    return "Two half hitches", [
+        ("Take the end round the post", s1),
+        ("Over and round the standing part, and under itself", s2),
+        ("A second half hitch beside the first, the same way", s3),
+    ]
+
+
+KNOTS["two-half-hitches"] = two_half_hitches

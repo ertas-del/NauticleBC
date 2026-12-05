@@ -29,7 +29,7 @@ figures:
   - id: svop-knots
     caption: "Basic knots and their jobs"
     alt: "Seven knot drawings in tan rope, each with its job. Bowline: a fixed loop that does not slip. Clove hitch: a quick hold on a post or rail. Round turn and two half hitches: secures a line to a ring or post under strain. Reef knot: joins two lines of the same size. Sheet bend: joins lines of different sizes. Figure-eight: a stopper knot. Cleat hitch: makes a line fast to a cleat."
-source_ids: [bw-tp10936-ed2-html, sea-a-jutsum-knots-bends-splices, sea-a-usace-marlinspike-seamanship]
+source_ids: [bw-tp10936-ed2-html, sea-a-jutsum-knots-bends-splices, sea-a-usace-marlinspike-seamanship, knots-scoutwiki-f8-loop]
 review_status: needs_expert_review
 ---
 
@@ -66,7 +66,7 @@ straight. (General seamanship; check with your instructor.)
 |---|---|---|
 | ==Overhand knot== | Knot | The simplest knot, a basic stopper; ==difficult to untie== after tightening |
 | ==Figure of eight== | Stopper | Stops a rope ==running out through a block== or fairlead; easier to untie than an overhand |
-| ==Figure of eight on a bight== | Loop | A loop in the middle or end of a rope that is easy to untie (general) |
+| ==Figure of eight on a bight== | Loop | A fixed loop in the middle or end of a rope; secure, but can jam after a heavy load |
 | ==Reef knot== (square knot) | Bend | The ==common tie== for ==lines of the same size==; not a reliable bend for heavy loads |
 | ==Bowline== | Loop | A ==fixed loop that does not slip==. The "king of knots" (USACE) |
 | ==Bowline on a bight== | Loop | A ==fixed loop made with both parts== of a doubled rope; tied in the middle of a rope, no end needed |
