@@ -130,4 +130,10 @@ class AppScreenshotTest {
     @Test fun logbookNew() = shot("t25-logbook-new", Routes.LOGBOOK) { tap("New entry") }
     @Test fun seaTimeAdd() = shot("t26-sea-time-add", Routes.SEA_TIME) { tap(str(R.string.seatime_add_trip)) }
     @Test fun examDate() = shot("t27-exam-date", Routes.ticket("fishing-master-4")) { tap("Set my exam date") }
+    @Test fun accountContact() = shot("t28-account-contact", Routes.ACCOUNT) {
+        rule.mainClock.autoAdvance = true
+        rule.onAllNodesWithText(str(R.string.contact_feedback))[0].performScrollTo()
+        rule.mainClock.autoAdvance = false
+        settle()
+    }
 }

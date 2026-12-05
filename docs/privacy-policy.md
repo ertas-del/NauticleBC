@@ -47,7 +47,10 @@ the beta testers list straight away. Signing out keeps
 the cloud copy so you can sign back in later. To remove what is on the phone, uninstall the app or clear its storage in
 the phone settings.
 
-## Questions and changes
+## Contact, questions and changes
 
-If what the app keeps ever changes, this page changes with it in the same update. Questions can be raised on the
-project page: https://github.com/ertas-del/NauticleBC/issues
+If what the app keeps ever changes, this page changes with it in the same update. For questions, bugs and feedback,
+email nauticlebc@gmail.com, or use **Contact us** on the app's Account screen. A bug report from the app starts with the
+app version and phone model, which you can delete before sending. We use your email only to answer you and fix the app,
+and we do not add you to any list. Issues can also be raised on the project page:
+https://github.com/ertas-del/NauticleBC/issues
