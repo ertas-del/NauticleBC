@@ -17,7 +17,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilledTonalButton
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -32,7 +31,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -139,6 +137,7 @@ internal data class MapStart(
     val light: String? = null,
     val station: String? = null,
     val pilot: String? = null,
+    val layersOpen: Boolean = false,
 )
 
 @Composable
@@ -213,20 +212,36 @@ private fun MapView(
     tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, start: MapStart,
     onCredits: () -> Unit, pilots: List<PilotStation> = emptyList(),
 ) {
+    val context = LocalContext.current
     var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(start.lon)) }
     var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(start.lat)) }
     var zoom by rememberSaveable { mutableDoubleStateOf(start.zoom) }
     val cache = remember(tiles) { LruCache<Long, TileDraw>(600) }
-    var showNames by rememberSaveable { mutableStateOf(true) }
-    var showDepth by rememberSaveable { mutableStateOf(true) }
+    val layerStore = remember { MapLayerStore(context) }
+    var layers by remember { mutableStateOf(layerStore.load()) }
+    var showLayers by rememberSaveable { mutableStateOf(start.layersOpen) }
+    val available = remember(names, lights, depth, stations, pilots) {
+        buildSet {
+            add(MapLayer.GRID)
+            if (depth != null) add(MapLayer.DEPTH)
+            if (lights.isNotEmpty()) addAll(listOf(MapLayer.MAJOR_LIGHTS, MapLayer.LIGHTS, MapLayer.BUOYS, MapLayer.SECTORS, MapLayer.RANGES, MapLayer.LIGHT_LABELS, MapLayer.FOG, MapLayer.PRIVATE))
+            if (names.isNotEmpty()) addAll(MapLayer.NAME_KINDS.keys)
+            if (stations.isNotEmpty()) add(MapLayer.SST)
+            if (pilots.isNotEmpty()) add(MapLayer.PILOTS)
+        }
+    }
+    val showNames = MapLayer.NAME_KINDS.keys.any { it in layers }
+    val nameKinds = MapLayer.NAME_KINDS.filterKeys { it in layers }.values.toSet()
+    val showDepth = MapLayer.DEPTH in layers
     val depthCache = remember(depth) { LruCache<Long, List<Pair<Int, Path>>>(400) }
-    var showLights by rememberSaveable { mutableStateOf(true) }
+    val shownLights = remember(lights, layers) { lights.filter { lightShown(it, layers) } }
+    val showLights = shownLights.isNotEmpty()
     var selectedNo by rememberSaveable { mutableStateOf(start.light) }
     val selected = lights.firstOrNull { it.no == selectedNo }
-    var showSst by rememberSaveable { mutableStateOf(true) }
+    val showSst = MapLayer.SST in layers
     var selectedSst by rememberSaveable { mutableStateOf(start.station) }
     val selectedStation = stations.firstOrNull { it.name == selectedSst }
-    var showPilots by rememberSaveable { mutableStateOf(true) }
+    val showPilots = MapLayer.PILOTS in layers
     var selectedPilot by rememberSaveable { mutableStateOf(start.pilot) }
     val pilotWord = stringResource(R.string.pilot_marker)
     // Follow the app's chosen look (Night, Red and so on), not just the phone setting.
@@ -295,7 +310,7 @@ private fun MapView(
                         clampView()
                     }
                 }
-                .pointerInput(lights, stations, pilots) {
+                .pointerInput(shownLights, stations, pilots, layers) {
                     detectTapGestures(onTap = { p ->
                         val s = 256.dp.toPx() * 2.0.pow(zoom)
                         val reach = 28.dp.toPx()
@@ -304,7 +319,7 @@ private fun MapView(
                             val dy = (y - cy) * s + size.height / 2 - p.y
                             return dx * dx + dy * dy
                         }
-                        val light = if (showLights) lights.filter { it.minZoom <= zoom + 0.25 }.minByOrNull { dist2(it.x, it.y) } else null
+                        val light = if (showLights) shownLights.filter { it.minZoom <= zoom + 0.25 }.minByOrNull { dist2(it.x, it.y) } else null
                         val station = if (showSst) stations.minByOrNull { dist2(it.x, it.y) } else null
                         val dl = light?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
                         val ds = station?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
@@ -376,10 +391,16 @@ private fun MapView(
             val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
             if (showPilots) pilotMarkers(pilots, cx, cy, s, selectedPilot, ink, pilotWord, measurer, placed)
             if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
-            if (showLights) lightPilotage(lights, zoom, cx, cy, s, ink, measurer, labelStyle, halo, placed)
-            if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed)
-            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed)
-            graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
+            if (showLights) lightPilotage(
+                shownLights, zoom, cx, cy, s, ink, measurer, labelStyle, halo, placed,
+                sectors = MapLayer.SECTORS in layers, ranges = MapLayer.RANGES in layers,
+            )
+            if (showLights) lightSymbols(
+                shownLights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed,
+                labels = MapLayer.LIGHT_LABELS in layers, fog = MapLayer.FOG in layers,
+            )
+            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed, nameKinds)
+            if (MapLayer.GRID in layers) graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
             // Centre cross: the position read out below.
             val c = Offset(w / 2, h / 2)
@@ -402,15 +423,17 @@ private fun MapView(
             FilledTonalButton(onClick = { cx = Mercator.x(START_LON); cy = Mercator.y(START_LAT); zoom = START_ZOOM }) { Text(home) }
             if (depth != null && showDepth) DepthLegend(bandColours, labelBack, ink)
         }
-        Row(
-            Modifier.align(Alignment.TopStart).fillMaxWidth().horizontalScroll(rememberScrollState()).padding(8.dp),
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
-        ) {
-            if (names.isNotEmpty()) FilterChip(selected = showNames, onClick = { showNames = !showNames }, label = { Text(stringResource(R.string.map_layer_names)) })
-            if (depth != null) FilterChip(selected = showDepth, onClick = { showDepth = !showDepth }, label = { Text(stringResource(R.string.map_layer_depth)) })
-            if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
-            if (stations.isNotEmpty()) FilterChip(selected = showSst, onClick = { showSst = !showSst; if (!showSst) selectedSst = null }, label = { Text(stringResource(R.string.map_layer_sst)) })
-            if (pilots.isNotEmpty()) FilterChip(selected = showPilots, onClick = { showPilots = !showPilots; if (!showPilots) selectedPilot = null }, label = { Text(stringResource(R.string.map_layer_pilotage)) })
+        FilledTonalButton(onClick = { showLayers = true }, modifier = Modifier.align(Alignment.TopStart).padding(8.dp)) {
+            Text(stringResource(R.string.layers_button))
+        }
+        if (showLayers) {
+            MapLayersDialog(layers, available, onChange = { new ->
+                layers = new
+                layerStore.save(new)
+                if (selected != null && !lightShown(selected, new)) selectedNo = null
+                if (MapLayer.SST !in new) selectedSst = null
+                if (MapLayer.PILOTS !in new) selectedPilot = null
+            }, onDismiss = { showLayers = false })
         }
         selected?.let { light ->
             val pos = stringResource(R.string.map_position, dm(light.lat, "N", "S"), dm(light.lon, "E", "W"))
@@ -510,7 +533,7 @@ private const val MAX_LABELS = 160
 private fun DrawScope.placeNames(
     names: List<MapName>, zoom: Double, cx: Double, cy: Double, s: Double,
     measurer: TextMeasurer, styles: Map<String, TextStyle>, layouts: HashMap<Int, TextLayoutResult>,
-    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
+    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>, kinds: Set<String>,
 ) {
     val w = size.width
     val h = size.height
@@ -518,7 +541,7 @@ private fun DrawScope.placeNames(
     val dot = 2.5.dp.toPx()
     var drawn = 0
     for ((i, name) in names.withIndex()) {
-        if (name.z > zoom + 0.25) continue
+        if (name.z > zoom + 0.25 || name.k !in kinds) continue
         val px = ((name.x - cx) * s + w / 2).toFloat()
         val py = ((name.y - cy) * s + h / 2).toFloat()
         if (px < -200 || px > w + 200 || py < -50 || py > h + 50) continue
@@ -548,12 +571,13 @@ private fun DrawScope.placeNames(
 private fun DrawScope.lightSymbols(
     lights: List<MapLight>, zoom: Double, cx: Double, cy: Double, s: Double, selected: String?, ink: Color,
     measurer: TextMeasurer, style: TextStyle, halo: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
+    labels: Boolean = true, fog: Boolean = true,
 ) {
     val w = size.width
     val h = size.height
     val r = 3.dp.toPx()
     val flare = 13.dp.toPx()
-    val showText = zoom >= 11.0
+    val showText = labels && zoom >= 11.0
     for (l in lights) {
         if (l.minZoom > zoom + 0.25) continue
         val px = ((l.x - cx) * s + w / 2).toFloat()
@@ -568,6 +592,7 @@ private fun DrawScope.lightSymbols(
         }
         drawPath(tear, colour.copy(alpha = 0.85f))
         drawCircle(ink, r, Offset(px, py))
+        if (fog && zoom >= 9.0 && hasFogSignal(l)) fogSignal(Offset(px, py), PILOT_COLOUR)
         if (l.no == selected) drawCircle(ink, r * 4, Offset(px, py), style = Stroke(width = 2.dp.toPx()))
         if (showText) {
             val layout = measurer.measure(l.ch, style)

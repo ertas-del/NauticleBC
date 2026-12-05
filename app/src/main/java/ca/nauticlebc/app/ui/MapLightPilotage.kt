@@ -48,6 +48,7 @@ internal fun bearingText(b: Double): String {
 internal fun DrawScope.lightPilotage(
     lights: List<MapLight>, zoom: Double, cx: Double, cy: Double, s: Double, ink: Color,
     measurer: TextMeasurer, style: TextStyle, halo: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>,
+    sectors: Boolean = true, ranges: Boolean = true,
 ) {
     if (zoom < SECTOR_ZOOM) return
     val w = size.width
@@ -60,8 +61,8 @@ internal fun DrawScope.lightPilotage(
         val pxPerMetre = s / Mercator.metresPerWorld(l.lat)
 
         // Sectors and arcs: a wedge about a nautical mile long, kept readable at any zoom.
-        if ((l.sectors.isNotEmpty() || l.arcs.isNotEmpty()) && px > -margin && px < w + margin && py > -margin && py < h + margin) {
-            val radius = (NM * pxPerMetre).toFloat().coerceIn(40.dp.toPx(), 150.dp.toPx())
+        if (sectors && (l.sectors.isNotEmpty() || l.arcs.isNotEmpty()) && px > -margin && px < w + margin && py > -margin && py < h + margin) {
+            val radius = (NM * pxPerMetre).toFloat().coerceIn(36.dp.toPx(), 110.dp.toPx())
             val topLeft = Offset(px - radius, py - radius)
             val box = Size(radius * 2, radius * 2)
             for (a in l.arcs) {
@@ -88,7 +89,7 @@ internal fun DrawScope.lightPilotage(
 
         // Leading line: from the rear light, through the front light, a nautical mile on to seaward.
         val range = l.range
-        if (range != null && zoom >= RANGE_ZOOM) {
+        if (ranges && range != null && zoom >= RANGE_ZOOM) {
             val (dx, dy) = dir(range.bearing + 180.0)
             val toFront = (range.metres * pxPerMetre).toFloat()
             val beyond = (NM * pxPerMetre).toFloat()
@@ -108,5 +109,14 @@ internal fun DrawScope.lightPilotage(
                 drawText(layout, topLeft = at + Offset(2f, 0f))
             }
         }
+    }
+}
+
+/** A fog signal, drawn the way charts do: short arcs spreading out from the light. */
+internal fun DrawScope.fogSignal(at: Offset, colour: Color) {
+    val stroke = Stroke(width = 1.6.dp.toPx())
+    for (i in 1..3) {
+        val r = (5 + i * 4).dp.toPx()
+        drawArc(colour, 200f, 50f, false, Offset(at.x - r, at.y - r), Size(r * 2, r * 2), style = stroke)
     }
 }
