@@ -195,3 +195,99 @@ KNOTS = {
     "reef-knot": reef_knot,
     "round-turn-two-half-hitches": round_turn_two_half_hitches,
 }
+
+
+# --- Timber hitch on a log ----------------------------------------------------------------------------------------
+def log_shape(x0, x1, y0, y1):
+    from rope import Shape
+    g = (f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" rx="14" fill="#b98b5e" stroke="#5c3d22" stroke-width="3"/>'
+         f'<rect x="{x0 + 10}" y="{y0 + 10}" width="{x1 - x0 - 20}" height="{(y1 - y0) * 0.16:.0f}" rx="5" fill="#d8b48c" opacity="0.7"/>'
+         f'<line x1="{x0 + 20}" y1="{(y0 + y1) / 2 + 12:.0f}" x2="{x1 - 40}" y2="{(y0 + y1) / 2 + 12:.0f}" stroke="#8a6440" stroke-width="2" opacity="0.6"/>')
+    return Shape(g, (x0 - 2, y0 - 2, x1 + 2, y1 + 2))
+
+
+TB_SP = [(630, 112, 1), (420, 112, 1), (340, 114, 1), (322, 130, 1), (320, 170, 1), (320, 236, 1), (316, 262, 0),
+         (300, 270, 0), (286, 250, -1), (280, 170, -1), (272, 96, -1), (262, 74, 0), (248, 80, 0), (244, 110, 1),
+         (252, 128, 1)]
+TB_ROUND = [(300, 132, 2), (336, 138, 1), (346, 146, 0.5)]
+TB_TWIST = [(320, 156, 0.5), (296, 164, 1), (320, 172, 2), (346, 180, 1), (320, 188, 0.5), (296, 196, 1), (320, 204, 2),
+            (346, 212, 1), (320, 220, 0.5), (300, 228, 1)]
+
+
+def timber_hitch():
+    H = 300
+
+    def P():
+        p = Panel(W, H); p.add(log_shape(40, 600, 90, 250)); return p
+    s1 = P(); s1.add(rope(TB_SP, width=12)); s1.label(470, 100, "standing part", size=18); s1.arrow([(256, 136), (290, 128), (330, 134)])
+    s2 = P(); s2.add(rope(TB_SP + TB_ROUND, width=12)); s2.arrow([(350, 150), (330, 164), (300, 166)])
+    s3 = P(); s3.add(rope(TB_SP + TB_ROUND + TB_TWIST, width=12)); s3.label(360, 290, "end twisted round its own part", size=16, weight="400")
+    return "Timber hitch", [
+        ("Pass the end round the log", s1),
+        ("Take it round the standing part", s2),
+        ("Twist it round its own part three or more times", s3),
+    ]
+
+
+# --- Sheepshank ---------------------------------------------------------------------------------------------------
+SS_FOLD = [(10, 112, 0), (200, 112, 0), (470, 112, 0), (512, 136, 0), (470, 160, 0), (300, 160, 0), (170, 160, 0),
+           (128, 184, 0), (170, 208, 0), (420, 208, 0), (630, 208, 0)]
+
+
+def sheepshank():
+    H = 280
+    # Right half hitch: the right standing part comes from the right, loops round both parts of the right bight.
+    right = [(630, 236, 0), (520, 236, 0), (452, 236, 0), (440, 210, -1), (436, 160, -1), (436, 112, -1), (444, 84, 0),
+             (466, 78, 0), (476, 100, 1), (474, 136, 1), (470, 172, 1), (462, 196, 0.5), (430, 208, 0)]
+    left = [(10, 84, 0), (120, 84, 0), (188, 84, 0), (200, 110, -1), (204, 160, -1), (204, 208, -1), (196, 236, 0),
+            (174, 242, 0), (164, 220, 1), (166, 184, 1), (170, 148, 1), (178, 124, 0.5), (210, 112, 0)]
+    mid = [(210, 112, 0), (470, 112, 0), (512, 136, 0), (470, 160, 0), (300, 160, 0), (170, 160, 0), (128, 184, 0),
+           (170, 208, 0), (430, 208, 0)]
+    s1 = Panel(W, H); s1.add(rope(SS_FOLD, width=13)); s1.label(20, 100, "standing part", size=16, weight="400")
+    s1.label(500, 250, "standing part", size=16, weight="400"); s1.label(528, 142, "bight", size=16, weight="400"); s1.label(66, 190, "bight", size=16, weight="400")
+    s2 = Panel(W, H); s2.add(rope([(10, 112, 0), (120, 112, 0)] + mid + right[::-1], width=13)); s2.label(240, 262, "half hitch over the bight", size=16, weight="400")
+    s3 = Panel(W, H); s3.add(rope(left + mid + right[::-1], width=13))
+    return "Sheepshank", [
+        ("Fold the rope into three parts, a bight at each end", s1),
+        ("A half hitch in one standing part, dropped over its bight", s2),
+        ("The same at the other end; pull both standing parts", s3),
+    ]
+
+
+# --- Cleat hitch, seen from above ----------------------------------------------------------------------------------
+def cleat_shape():
+    from rope import Shape
+    g = ('<rect x="250" y="138" width="140" height="44" rx="10" fill="#7e8a99" stroke="#3b4552" stroke-width="3"/>'
+         '<rect x="190" y="146" width="260" height="28" rx="14" fill="#a9b4c2" stroke="#3b4552" stroke-width="3"/>'
+         '<rect x="205" y="152" width="230" height="6" rx="3" fill="#d5dce5" opacity="0.8"/>')
+    return Shape(g, (188, 136, 452, 184))
+
+
+CT_IN = [(20, 268, 0), (200, 240, 0), (400, 212, 0), (452, 190, 0), (440, 160, -1), (452, 128, 0), (400, 110, 0),
+         (320, 104, 0), (240, 110, 0), (186, 130, 0), (200, 160, -1), (188, 192, 0), (220, 206, 0)]
+CT_FIG1 = [(270, 190, 1), (320, 160, 1), (372, 130, 1), (420, 118, 0), (446, 140, -1), (440, 178, 0), (418, 196, 0)]
+CT_FIG2 = [(372, 184, 2), (320, 160, 2), (268, 134, 2), (222, 120, 0), (196, 140, -1), (200, 178, 0), (226, 192, 0),
+           (250, 186, 1)]
+
+
+def cleat_hitch():
+    H = 300
+
+    def P():
+        p = Panel(W, H); p.add(cleat_shape()); return p
+    s1 = P(); s1.add(rope(CT_IN, width=13)); s1.label(24, 254, "from the boat", size=16, weight="400")
+    s1.arrow([(226, 210), (300, 176), (380, 126)])
+    s2 = P(); s2.add(rope(CT_IN + CT_FIG1, width=13)); s2.arrow([(414, 204), (360, 182), (276, 136)])
+    s3 = P(); s3.add(rope(CT_IN + CT_FIG1 + CT_FIG2, width=13)); s3.label(220, 260, "a figure of eight over the top", size=16, weight="400")
+    return "Cleat hitch", [
+        ("Lead to the far horn and take a turn round the base", s1),
+        ("Over the top and under the other horn", s2),
+        ("Back over the top and under the first horn", s3),
+    ]
+
+
+KNOTS.update({
+    "timber-hitch": timber_hitch,
+    "sheepshank": sheepshank,
+    "cleat-hitch": cleat_hitch,
+})
