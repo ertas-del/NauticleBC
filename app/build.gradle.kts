@@ -174,6 +174,12 @@ tasks.named("preBuild") {
     dependsOn(buildContentBundle)
 }
 
+// The screenshot tests start Robolectric, which downloads a large Android jar; normal test runs leave them out
+// entirely so a slow or failed download cannot break the build.
+if (System.getenv("MAP_SHOTS") != "1" && System.getenv("APP_SHOTS") != "1") {
+    tasks.withType<Test>().configureEach { exclude("**/*ScreenshotTest*") }
+}
+
 // Map screenshots (MAP_SHOTS=1, .github/workflows/map-shots.yml): the workflow downloads Robolectric's Android jars
 // with retries into ROBOLECTRIC_JARS, and Robolectric runs offline from there (its own downloader kept failing).
 System.getenv("ROBOLECTRIC_JARS")?.takeIf { it.isNotBlank() }?.let { jars ->
