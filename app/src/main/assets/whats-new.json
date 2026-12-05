@@ -261,6 +261,14 @@
         "The almanac page now lines its column titles up over the figures, and a GHA like 126° 52.3′ stays on one line.",
         "Counts read properly now: 'due in 1 day', '1 set', '1 more day at sea', not '1 days'."
       ]
+    },
+    {
+      "id": "2026-12-05",
+      "title": "Contact us",
+      "items": [
+        "The Account screen has a new Contact us card. Report a bug or send feedback to nauticlebc@gmail.com straight from the app.",
+        "Report a bug opens your email app with the app version and phone model already filled in, so the problem is easier to find. You can delete them before you send."
+      ]
     }
   ]
 }

@@ -71,6 +71,7 @@ fun AccountScreen(onBack: () -> Unit, onOpenPrivacy: () -> Unit) {
         ) {
             if (!Cloud.init(context)) {
                 InfoCard(stringResource(R.string.account_not_set_up_title), stringResource(R.string.account_not_set_up_body))
+                ContactCard()
                 PrivacyLink(onOpenPrivacy)
                 return@Column
             }
@@ -88,6 +89,7 @@ fun AccountScreen(onBack: () -> Unit, onOpenPrivacy: () -> Unit) {
                 InfoCard(stringResource(R.string.account_deleted_title), stringResource(R.string.account_deleted_body))
             }
             if (signedIn == null) SignedOut(repo) else SignedIn(repo, signedIn, screenScope, onDeleted = { deleted = true })
+            ContactCard()
             PrivacyLink(onOpenPrivacy)
         }
     }

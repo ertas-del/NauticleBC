@@ -892,8 +892,18 @@
     <string name="privacy_b_never">It does not sell or share your data, show ads, track you across other apps, or read your location, contacts, photos or camera.</string>
     <string name="privacy_h_delete">Removing your data</string>
     <string name="privacy_b_delete">On the account screen, Delete my account removes the account, its cloud copy and any place on the beta testers list straight away. Signing out keeps the cloud copy so you can sign back in later. To remove what is on the phone, uninstall the app or clear its storage in the phone settings.</string>
-    <string name="privacy_h_contact">Questions and changes</string>
-    <string name="privacy_b_contact">If what the app keeps ever changes, this page changes with it in the same update. Questions can be raised on the project page: github.com/ertas-del/NauticleBC.</string>
+    <string name="contact_email" translatable="false">nauticlebc@gmail.com</string>
+    <string name="contact_title">Contact us</string>
+    <string name="contact_body">Found a bug, a mistake in a lesson or question, or have an idea for the app? Email us. Say which screen or lesson you were on and what happened; a screenshot helps a lot.</string>
+    <string name="contact_bug">Report a bug</string>
+    <string name="contact_feedback">Send feedback</string>
+    <string name="contact_bug_subject">NauticleBC bug report</string>
+    <string name="contact_feedback_subject">NauticleBC feedback</string>
+    <string name="contact_bug_body">What happened:\n\n\nWhat I was doing (screen, lesson or question):\n\n\n---\nApp version %1$s, %2$s, Android %3$s</string>
+    <string name="contact_note">The bug report starts with the app version and phone model so we can find the problem; you can delete them before you send. We cannot give navigation, legal or certification advice.</string>
+    <string name="contact_no_mail_app">No email app was found on this phone. You can write to %1$s from any email account.</string>
+    <string name="privacy_h_contact">Contact, questions and changes</string>
+    <string name="privacy_b_contact">If what the app keeps ever changes, this page changes with it in the same update. For questions, bugs and feedback, email nauticlebc@gmail.com, or use Contact us on the Account screen. We use your email only to answer you and fix the app, and we do not add you to any list.</string>
     <string name="dedication">Dedicated to the late Captain Helen-Anne 🌹❤️</string>
     <string name="thanks_title">Thanks for beta testing!</string>
     <string name="thanks_title_named">Thanks for beta testing, %1$s!</string>
