@@ -206,6 +206,16 @@ def main(src, out_path):
     json.dump({"source": "Canadian Coast Guard, List of Lights, Buoys and Fog Signals, Pacific Coast",
                "edition": edition, "lights": unique}, open(out_path, "w"), ensure_ascii=False, separators=(",", ":"))
     print(f"{len(unique)} lights, edition '{edition}', {len(failures)} entries not read")
+    # Coverage by list number, so a missing section shows up as a gap.
+    by_ten = {}
+    for l in unique:
+        m = re.match(r"\d+", l["no"])
+        if m:
+            k = int(m.group(0)) // 10 * 10
+            by_ten[k] = by_ten.get(k, 0) + 1
+    gaps = [k for k in range(min(by_ten), max(by_ten), 10) if k not in by_ten] if by_ten else []
+    print("lights per ten list numbers:", " ".join(f"{k}:{v}" for k, v in sorted(by_ten.items())))
+    print("list-number decades with no lights:", gaps or "none")
     for f in failures[:80]:
         print("  not read:", f[:200])
 

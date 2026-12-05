@@ -1,20 +1,25 @@
-# Canadian Coast Guard, List of Lights, Buoys and Fog Signals, Pacific Coast: the coastal sections.
+# Canadian Coast Guard, List of Lights, Buoys and Fog Signals, Pacific Coast.
 # https://www.notmar.gc.ca/publications/list-lights/pac/  (CCG Open Information Licence)
-pac66e.pdf
-pac180e.pdf
-pac217e.pdf
-pac2228e.pdf
-pac2652e.pdf
-pac310e.pdf
-pac3855e.pdf
-pac433e.pdf
-pac4475e.pdf
-pac511e.pdf
-pac518e.pdf
-pac545e.pdf
-pac554e.pdf
-pac5692e.pdf
-pac587e.pdf
-pac719e.pdf
-pac7686e.pdf
-pacfronte.pdf
+# The whole volume first: one file, so no section can go missing. The section files follow as a fallback in case the
+# volume cannot be fetched; build_lights.py keeps the first copy of each light number, so overlaps do no harm.
+# (In the 2026-12-03 build, pac217e.pdf and pac3855e.pdf did not download and lights 217 to 222 and 385.5 to 432
+# were missing from the map.)
+pacvolumee.pdf
+PAC66e.pdf
+PAC180e.pdf
+PAC217e.pdf
+PAC2228e.pdf
+PAC2652e.pdf
+PAC310e.pdf
+PAC3855e.pdf
+PAC417e.pdf
+PAC433e.pdf
+PAC4475e.pdf
+PAC511e.pdf
+PAC518e.pdf
+PAC545e.pdf
+PAC554e.pdf
+PAC5692e.pdf
+PAC587e.pdf
+PAC719e.pdf
+PAC7686e.pdf
