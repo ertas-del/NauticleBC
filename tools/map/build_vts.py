@@ -31,7 +31,8 @@ ZONES = [("Prince Rupert", "North"), ("Prince Rupert", "South"), ("Victoria", ""
 DMS = re.compile(r"""(\d{2,3})\s*°\s*(\d{1,2})\s*['′’]\s*(?:(\d{1,2}(?:\.\d+)?)\s*["″”])?\s*([NSEW])""")
 PAIR = re.compile(r"(\d{3})\s*°?\s*[–-]\s*(\d{3})\s*°?\s*\(?T\)?")
 ONE = re.compile(r"(\d{3})\s*°\s*\(T\)")
-RADIUS = re.compile(r"(\d+(?:\.\d+)?)\s*(?:NM|nm|n\.?\s*miles?|nautical miles?)\s*(?:radius\s*)?(arc|circle|radius)", re.I)
+RADIUS = re.compile(r"(?:radius\s*(\d+(?:\.\d+)?)\s*(?:NM|nautical miles?))|(?:(\d+(?:\.\d+)?)\s*(?:NM|nautical miles?)\s*(?:arc|circle|radius))", re.I)
+SEAWARD = re.compile(r"from seaward\s*(\d{3})\s*°?\s*[–-]\s*(\d{3})", re.I)
 CHANNEL = re.compile(r"\b(?:Ch(?:annel)?\.?\s*)?(\d{1,2}A?)\b")
 
 
@@ -109,7 +110,11 @@ def shape(desc):
         return None
     r = RADIUS.search(desc)
     if r and len(pts) == 1:
-        return {"kind": "circle", "points": pts, "radius_nm": float(r.group(1))}
+        radius = float(r.group(1) or r.group(2))
+        arc = SEAWARD.search(desc)
+        if arc:
+            return {"kind": "arc", "points": pts, "radius_nm": radius, "bearings": [int(arc.group(1)), int(arc.group(2))]}
+        return {"kind": "circle", "points": pts, "radius_nm": radius}
     pair = PAIR.search(desc)
     if len(pts) == 1 and pair:
         return {"kind": "through", "points": pts, "bearings": [int(pair.group(1)), int(pair.group(2))]}
@@ -151,12 +156,19 @@ def main(src, out, debug):
             continue
         if "calling" not in head and "calling" not in ctx.lower():
             continue
+        cols = [c.lower() for c in t["rows"][0]]
+
+        def col(word, default):
+            return next((i for i, c in enumerate(cols) if word in c), default)
+        i_sec, i_name, i_gen, i_geo = col("sector", 1), col("name", 2), col("general", 3), col("geographic", 4)
         for row in t["rows"][1:]:
-            if len(row) < 3 or not re.match(r"^\d{1,2}[A-Z]?$", row[0].strip()):
+            if len(row) <= max(i_name, i_sec) or not re.match(r"^\d{1,2}[A-Z]?$", row[0].strip()):
                 continue
-            no, name, desc = row[0].strip(), row[1], " ".join(row[2:-1]) if len(row) > 3 else row[2]
-            sector = row[-1].strip() if len(row) > 3 else ""
-            sh = shape(desc)
+            no, name, sector = row[0].strip(), row[i_name].strip(), row[i_sec].strip()
+            geo = row[i_geo] if i_geo < len(row) else ""
+            gen = row[i_gen] if i_gen < len(row) else ""
+            sh = shape(geo) or shape(gen)
+            desc = geo or gen
             dbg.append(f"  -> {zone} {no} {name}: {json.dumps(sh)}")
             if sh:
                 points.append({"zone": zone, "no": no, "name": name, "sector": sector, "desc": desc, **sh})
