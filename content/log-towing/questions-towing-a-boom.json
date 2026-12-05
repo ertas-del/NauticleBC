@@ -1,0 +1,149 @@
+{
+  "module": "log-towing",
+  "questions": [
+    {
+      "id": "log-towing.towing-a-boom.q01",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "About how fast does a big log boom tow make through the water against the tide?",
+      "options": [
+        "About 2 knots",
+        "About 8 knots",
+        "About 12 knots",
+        "About 20 knots"
+      ],
+      "correct_index": 0,
+      "explanation": "A big tow makes about 2 knots through the water when bucking the tide.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.towing-a-boom.q02",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "What can even a 3-foot chop do to a flat log boom?",
+      "options": [
+        "Break it up",
+        "Nothing",
+        "Speed it up",
+        "Sink the tug at once"
+      ],
+      "correct_index": 0,
+      "explanation": "Even a 3-foot chop can break up a boom, so weather decides when it moves.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.towing-a-boom.q03",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Why are boom tows through the rapids timed to the tide?",
+      "options": [
+        "Slack water is short and back eddies can set the tow",
+        "The tide has no effect on a boom",
+        "Only to save fuel",
+        "Because the rapids close at night"
+      ],
+      "correct_index": 0,
+      "explanation": "Slack is scarce and eddies can come in on the tail; tows run at the right stage of tide.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.towing-a-boom.q04",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "hard",
+      "stem": "In Canadian inland waters, what lights does a log tow 30 m wide and 80 m long show if it cannot meet the international rule?",
+      "options": [
+        "An all-round white light at each corner",
+        "Red and green sidelights",
+        "One white light at each end",
+        "A yellow flashing light"
+      ],
+      "correct_index": 0,
+      "explanation": "25 m wide or more: an all-round white light at each corner (extra lights only if over 100 m long).",
+      "source_ids": [
+        "lights-crc1416-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.towing-a-boom.q05",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "What should you never do near a tug and tow?",
+      "options": [
+        "Pass between the tug and her tow",
+        "Pass well astern of the tow",
+        "Call the tug on VHF",
+        "Slow down"
+      ],
+      "correct_index": 0,
+      "explanation": "Never pass between a tug and her tow; the towline is hard to see.",
+      "source_ids": [
+        "lights-crc1416-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.towing-a-boom.q06",
+      "lesson_id": "log-towing.towing-a-boom",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "What are 'pulled sticks'?",
+      "options": [
+        "Chains pulling out of worn or rotten boomsticks",
+        "Logs stolen from a boom",
+        "Boomsticks towed alone",
+        "Swifters cut by a propeller"
+      ],
+      "correct_index": 0,
+      "explanation": "Chains can pull out of worn or rotted boomsticks and the boom can come apart.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

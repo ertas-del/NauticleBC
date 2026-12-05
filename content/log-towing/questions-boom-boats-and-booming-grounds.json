@@ -1,0 +1,150 @@
+{
+  "module": "log-towing",
+  "questions": [
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q01",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "Who must wear buoyancy equipment under WorkSafeBC's forestry rules for water operations?",
+      "options": [
+        "Every worker on a boom boat or open boat",
+        "Only the operator",
+        "Only at night",
+        "Only non-swimmers"
+      ],
+      "correct_index": 0,
+      "explanation": "Each worker on a boom boat or open boat must wear buoyancy equipment meeting Part 8.",
+      "source_ids": [
+        "logtow-wsbc-part26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q02",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the first defence against falling in when working on wet logs?",
+      "options": [
+        "Caulked boots",
+        "Rubber gloves",
+        "A hard hat",
+        "Working fast"
+      ],
+      "correct_index": 0,
+      "explanation": "Wet, barkless logs are slippery; caulked boots are the front line, and decks need matting that grips caulked footwear.",
+      "source_ids": [
+        "logtow-profmariner-sidewinder",
+        "logtow-wsbc-part26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q03",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "When must a boom boat be inspected?",
+      "options": [
+        "Daily before first use",
+        "Once a season",
+        "Only after an accident",
+        "Only when it changes owner"
+      ],
+      "correct_index": 0,
+      "explanation": "Boats are inspected daily before first use; safety defects are fixed before use.",
+      "source_ids": [
+        "logtow-wsbc-part26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q04",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "When may the operator leave a boat that is pushing or holding log bundles?",
+      "options": [
+        "Only if the boat is firmly secured to the bundles so it is safe to get on and off",
+        "Any time",
+        "Never, even when tied up",
+        "Only to dog a swifter"
+      ],
+      "correct_index": 0,
+      "explanation": "The operator stays aboard unless the boat is firmly secured to the bundles in a way that allows safe boarding.",
+      "source_ids": [
+        "logtow-wsbc-part26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q05",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "What do boom boats do well, and what do they do poorly?",
+      "options": [
+        "Shepherd logs and build bundles well; tow poorly",
+        "Tow well; sort poorly",
+        "Both well",
+        "Neither; they are only for crew transport"
+      ],
+      "correct_index": 0,
+      "explanation": "They are very manoeuvrable for herding logs and building bundles, but poor at towing.",
+      "source_ids": [
+        "logtow-profmariner-sidewinder"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.boom-boats-and-booming-grounds.q06",
+      "lesson_id": "log-towing.boom-boats-and-booming-grounds",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "hard",
+      "stem": "A TSB report on a capsized log salvage boat found both crew wore PFDs but still died. What did the board favour?",
+      "options": [
+        "Full-length PFDs with a flotation collar, worn",
+        "No PFDs at all",
+        "Inflatable belts only",
+        "Lifejackets kept in a locker"
+      ],
+      "correct_index": 0,
+      "explanation": "The report favoured full-length PFDs with flotation collars and noted a PFD only helps if worn.",
+      "source_ids": [
+        "logtow-tsb-m02w0089"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

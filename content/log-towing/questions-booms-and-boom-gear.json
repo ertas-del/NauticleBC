@@ -1,0 +1,176 @@
+{
+  "module": "log-towing",
+  "questions": [
+    {
+      "id": "log-towing.booms-and-boom-gear.q01",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a boomstick?",
+      "options": [
+        "A long log bored near each end for the boom chain",
+        "A steel bar used to pry logs apart",
+        "The towline to a log boom",
+        "A pole for pushing logs by hand"
+      ],
+      "correct_index": 0,
+      "explanation": "Boomsticks are long logs, each bored at the ends for the chain, chained together to make the boom's frame.",
+      "source_ids": [
+        "logtow-fpinnovations-boomsticks",
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q02",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "How is a boom chain held in the boomsticks?",
+      "options": [
+        "With a ring on one end and a toggle on the other",
+        "With a shackle and pin",
+        "It is spliced in",
+        "With a half hitch"
+      ],
+      "correct_index": 0,
+      "explanation": "Boom chains about 6 feet long have a ring on one end and a toggle on the other.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q03",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "What holds a section of a boom together across its width?",
+      "options": [
+        "Swifter wires",
+        "Fenders",
+        "Anchors",
+        "Bilge keels"
+      ],
+      "correct_index": 0,
+      "explanation": "Swifter wires run across a section; bundles are bound with swifter cables.",
+      "source_ids": [
+        "logtow-profmariner-rapids",
+        "logtow-profmariner-sidewinder"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q04",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Roughly how big is one boom section in the rapids tows described in the trade press?",
+      "options": [
+        "About 66 feet square",
+        "About 6 feet square",
+        "About 660 feet square",
+        "About 20 feet square"
+      ],
+      "correct_index": 0,
+      "explanation": "Sections are about 66 feet square, framed by 66-foot boomsticks.",
+      "source_ids": [
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q05",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Why do boomsticks fail?",
+      "options": [
+        "Marine borers and worn end holes",
+        "Too much sunlight only",
+        "They are made of steel and rust",
+        "They are never replaced, so they cannot fail"
+      ],
+      "correct_index": 0,
+      "explanation": "Boomsticks fail mainly from marine borers and worn end holes; chains can then pull out.",
+      "source_ids": [
+        "logtow-fpinnovations-boomsticks",
+        "logtow-profmariner-rapids"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q06",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "What do WorkSafeBC's booming rules say about damaged booming chains and swifters?",
+      "options": [
+        "Damaged rigging that could endanger workers must come out of service",
+        "Use it until it breaks",
+        "Paint it so it is visible",
+        "Double it up"
+      ],
+      "correct_index": 0,
+      "explanation": "Booming chains, swifters and rigging must be kept safe and damaged rigging removed from service.",
+      "source_ids": [
+        "logtow-wsbc-part26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.booms-and-boom-gear.q07",
+      "lesson_id": "log-towing.booms-and-boom-gear",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Why were Davis rafts used to tow logs across Hecate Strait?",
+      "options": [
+        "Flat booms broke up in heavy seas; the bound raft stood up to them",
+        "They were faster to build",
+        "They needed no tug",
+        "They were cheaper than flat booms in every way"
+      ],
+      "correct_index": 0,
+      "explanation": "Flat booms were unsuitable in violent weather; the wire-bound Davis raft held together in open water.",
+      "source_ids": [
+        "logtow-nauticapedia-davis-raft"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
