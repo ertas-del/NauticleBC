@@ -1,0 +1,106 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.fishermans-knot.q01",
+      "lesson_id": "knots.fishermans-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How is a fisherman's knot made?",
+      "options": [
+        "Each end tied in an overhand knot round the other line",
+        "Two round turns on a ring and a half hitch",
+        "A bight in one line and the other end tucked through it",
+        "Both ends tied together in a reef knot"
+      ],
+      "correct_index": 0,
+      "explanation": "Two simple knots, each end slipped round the other line, drawn taut.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-knot.q02",
+      "lesson_id": "knots.fishermans-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you undo a fisherman's knot?",
+      "options": [
+        "Cut it; it cannot be undone",
+        "Pull the two ends apart to separate the knots",
+        "Push the standing parts together",
+        "Wet it so it swells"
+      ],
+      "correct_index": 1,
+      "explanation": "It is separated by taking the ends apart.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-knot.q03",
+      "lesson_id": "knots.fishermans-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the difference between the fisherman's knot and the fisherman's bend?",
+      "options": [
+        "They are the same knot",
+        "The knot joins two lines; the bend makes a line fast to an anchor ring",
+        "The knot is for wire, the bend for fibre rope",
+        "The bend joins two lines; the knot is a stopper"
+      ],
+      "correct_index": 1,
+      "explanation": "The fisherman's knot joins two lines; the fisherman's bend secures a line to a ring.",
+      "source_ids": [
+        "knots-aldridge-pg",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-knot.q04",
+      "lesson_id": "knots.fishermans-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "When the standing parts of a fisherman's knot are pulled, what happens to the two overhand knots?",
+      "options": [
+        "They slide together and butt up against each other",
+        "They untie",
+        "They slide apart to the ends",
+        "They turn into a granny"
+      ],
+      "correct_index": 0,
+      "explanation": "Pulling the standing parts draws the two knots together.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

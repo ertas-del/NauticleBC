@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.cats-paw.q01",
+      "lesson_id": "knots.cats-paw",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a cat's paw used for?",
+      "options": [
+        "A temporary loop in the bight of a rope for a hook",
+        "Stopping a rope running out of a block",
+        "Joining two ropes of different sizes",
+        "Making a rope fast to a cleat"
+      ],
+      "correct_index": 0,
+      "explanation": "It makes a temporary loop for a tackle hook, or a sling to a hook.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cats-paw.q02",
+      "lesson_id": "knots.cats-paw",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is a cat's paw made?",
+      "options": [
+        "Throw back a bight, twist up the two parts, put both eyes on the hook",
+        "Tie a bowline and put it on the hook",
+        "Take two round turns on the hook and a half hitch",
+        "Tie an overhand knot on a bight"
+      ],
+      "correct_index": 0,
+      "explanation": "Throw back a bight, twist the two parts up, bring the eyes together and hook them.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cats-paw.q03",
+      "lesson_id": "knots.cats-paw",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why can a cat's paw be made in the middle of a rope?",
+      "options": [
+        "It is made in the bight, so no end is needed",
+        "It is spliced in",
+        "It needs a toggle",
+        "It is tied with the end round a post"
+      ],
+      "correct_index": 0,
+      "explanation": "It is made in the bight of the rope.",
+      "source_ids": [
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cats-paw.q04",
+      "lesson_id": "knots.cats-paw",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How many eyes of a cat's paw go on the hook?",
+      "options": [
+        "One",
+        "Both",
+        "Three",
+        "None; the hook goes through the twist"
+      ],
+      "correct_index": 1,
+      "explanation": "Bring the two eyes together and hook them both.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

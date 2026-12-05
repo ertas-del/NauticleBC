@@ -520,3 +520,217 @@ def two_half_hitches():
 
 
 KNOTS["two-half-hitches"] = two_half_hitches
+
+
+# --- Fisherman's knot: each end tied in an overhand knot round the other rope ----------------------------------------
+FK_DX = 150
+
+
+def _fk_parts():
+    dx = FK_DX
+    knot = [(x + dx, y, z) for x, y, z in OH_A[2:] + OH_THRU]
+    through = [(dx + 420, 95, 0), (dx + 352, 95, 1), (dx + 297, 95, 0), (dx + 232, 95, -1), (dx + 180, 95, 0)]  # other rope, through the loop
+    rot = lambda pts: [(640 - x, 260 - y, z) for x, y, z in pts]
+    tan_full = [(10, 165, 0)] + rot(through) + [(dx + 200, 168, 0)] + knot
+    blue_full = [(630, 95, 0)] + through + [(440 - dx, 92, 0)] + rot(knot)
+    tan_one = [(10, 165, 0), (200, 165, 0), (dx + 200, 168, 0)] + knot
+    return tan_full, blue_full, tan_one
+
+
+def fishermans_knot():
+    H = 260
+    tan_full, blue_full, tan_one = _fk_parts()
+    straight_tan = [(10, 165, 0), (300, 165, 0), (470, 165, 0)]
+    straight_blue = [(630, 95, 0), (340, 95, 0), (170, 95, 0)]
+    s1 = Panel(W, H)
+    s1.add(Rope(straight_tan, width=14, end_start="none")); s1.add(Rope(straight_blue, colour="blue", width=14, end_start="none"))
+    s1.label(20, 200, "rope A"); s1.label(540, 70, "rope B"); s1.label(470, 200, "end of A", size=16, weight="400")
+    s1.label(110, 70, "end of B", size=16, weight="400")
+    s2 = Panel(W, H)
+    s2.add(Rope(tan_one, width=14, end_start="none")); s2.add(Rope(straight_blue, colour="blue", width=14, end_start="none"))
+    s2.label(470, 244, "overhand round B", size=16, weight="400")
+    s3 = Panel(W, H)
+    s3.add(Rope(tan_full, width=14, end_start="none")); s3.add(Rope(blue_full, colour="blue", width=14, end_start="none"))
+    s3.arrow([(80, 196), (20, 196)]); s3.arrow([(560, 128), (620, 128)])
+    return "Fisherman's knot", [
+        ("Lay the two ends alongside, facing opposite ways", s1),
+        ("Tie an overhand knot with one end round the other rope", s2),
+        ("Same with the other end; pull and they slide together", s3),
+    ]
+
+
+KNOTS["fishermans-knot"] = fishermans_knot
+
+
+# --- Common whipping on a rope's end -------------------------------------------------------------------------------
+def rope_end_shape(x0=20, x1=560, cy=150, h=56):
+    from rope import Shape
+    y0, y1 = cy - h / 2, cy + h / 2
+    stripes = "".join(f'<line x1="{x}" y1="{y1}" x2="{x + 22}" y2="{y0}" stroke="#a87a45" stroke-width="2.5" opacity="0.7"/>'
+                      for x in range(x0 + 6, x1 - 24, 18))
+    g = (f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{h}" rx="6" fill="#e2bd8a" stroke="#6e4724" stroke-width="3"/>'
+         + stripes +
+         f'<rect x="{x1 - 3}" y="{y0}" width="6" height="{h}" fill="#c9965c" stroke="#6e4724" stroke-width="2"/>')
+    return Shape(g, (x0 - 2, y0 - 2, x1 + 4, y1 + 2))
+
+
+WH_TOP, WH_BOT = 116, 184
+
+
+def coils(xa, xb, n):
+    """n turns of twine round the rope, from x=xa to x=xb: up the front, down the back (hidden)."""
+    pts = []
+    step = (xb - xa) / n
+    for i in range(n):
+        x = xa + i * step
+        pts += [(x, WH_BOT + 6, 0), (x + step * 0.25, 150, 1), (x + step * 0.5, WH_TOP - 6, 0), (x + step * 0.75, 150, -1)]
+    return pts
+
+
+def common_whipping():
+    H = 280
+
+    def P():
+        p = Panel(W, H); p.add(rope_end_shape()); return p
+    lay = [(470, 140, 1), (420, 140, 1), (384, 140, 1), (370, 132, 0.5)]
+    first = coils(372, 432, 7)
+    s1 = P(); s1.add(Rope(lay + [(360, 100, 0), (350, 60, 0)], colour="blue", width=5, end_finish="none"))
+    s1.label(470, 104, "twine end", size=16, weight="400"); s1.label(500, 226, "rope's end", size=16, weight="400"); s1.arrow([(560, 212), (566, 186)])
+    s1.arrow([(330, 86), (362, 200), (390, 214)])
+    # Panel 2: the twine end lies under the first turns.
+    s2 = P()
+    s2.add(Rope([(470, 140, 0.5), (430, 140, 0.5), (380, 140, 0.5), (372, 150, 0)] + first + [(436, 196, 0), (450, 240, 0)],
+                colour="blue", width=5, end_finish="none"))
+    s2.label(456, 260, "half a dozen or more turns", size=16, weight="400")
+    loop = [(436, 196, 0), (470, 200, 0), (520, 164, 2), (512, 140, 2), (470, 136, 2), (400, 136, 2), (330, 136, 2), (300, 150, 0), (290, 190, 0)]
+    s3 = P()
+    s3.add(Rope([(470, 140, 0.5), (430, 140, 0.5), (380, 140, 0.5), (372, 150, 0)] + first + loop,
+                colour="blue", width=5, end_finish="cut"))
+    s3.label(250, 220, "end", size=16, weight="400"); s3.label(500, 104, "loop", size=16, weight="400")
+    # Panel 4: turns taken with the loop's bight over the end of the rope, binding the loop's other leg.
+    s4 = P()
+    second = coils(436, 500, 7)
+    s4.add(Rope([(470, 140, 0.5), (430, 140, 0.5), (380, 140, 0.5), (372, 150, 0)] + first + second + [(504, 140, 0.4),
+               (470, 134, 0.4), (400, 134, 0.4), (330, 134, 0.4), (300, 150, 0), (290, 200, 0)],
+                colour="blue", width=5, end_finish="cut"))
+    s4.arrow([(286, 214), (260, 250)]); s4.label(160, 250, "pull the end", size=16, weight="400")
+    s5 = P()
+    s5.add(Rope(first + second[:-1], colour="blue", width=5, end_start="none", end_finish="none"))
+    s5.label(200, 240, "both ends drawn under the turns and cut short", size=16, weight="400")
+    return "Common whipping", [
+        ("Lay the twine's end along the rope", s1),
+        ("Turns round rope and twine, working towards the end", s2),
+        ("Lay the twine back along the rope in a loop", s3),
+        ("More turns over the loop, then pull the end", s4),
+        ("Pull snug and cut short: no ends showing", s5),
+    ]
+
+
+KNOTS["common-whipping"] = common_whipping
+
+
+# --- Cat's paw: a bight thrown back into two eyes, each twisted up, both put on a hook -------------------------------
+def hook_shape(pts, t=16):
+    """A cargo hook drawn along the centreline `pts` (x, y)."""
+    from rope import Shape, catmull
+    pts = [(float(x), float(y)) for x, y, _ in catmull([(x, y, 0) for x, y in pts], step=4)]
+    d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    g = (f'<path d="{d}" fill="none" stroke="#4a5568" stroke-width="{t + 6}" stroke-linecap="round" stroke-linejoin="round"/>'
+         f'<path d="{d}" fill="none" stroke="#a9b4c2" stroke-width="{t}" stroke-linecap="round" stroke-linejoin="round"/>'
+         f'<circle cx="{pts[0][0]}" cy="{pts[0][1]}" r="{t * 0.9}" fill="#a9b4c2" stroke="#4a5568" stroke-width="3"/>')
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+
+    class Hook(Shape):
+        def contains(self, x, y):
+            for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+                dx, dy = x1 - x0, y1 - y0
+                u = max(0, min(1, ((x - x0) * dx + (y - y0) * dy) / (dx * dx + dy * dy)))
+                if math.hypot(x - x0 - u * dx, y - y0 - u * dy) <= t / 2 + 4:
+                    return True
+            return False
+    return Hook(g, (min(xs) - t, min(ys) - t, max(xs) + t, max(ys) + t))
+
+
+def twisted_eye(cx, eye_cy, r, neck, half_twists, sign, w=11):
+    """Points up one leg of a twisted neck, round an eye of radius r centred at (cx, eye_cy), and down the other leg.
+    half_twists is the number of times the legs cross; sign sets the hand of the twist."""
+    y0 = eye_cy + r * 0.8
+    y1 = y0 + neck
+    n = max(8, half_twists * 6)
+    up = []
+    for i in range(n + 1):
+        f = i / n
+        ph = math.pi * half_twists * f
+        up.append((cx - w * math.cos(ph), y1 - f * neck, sign * math.sin(ph) * 1.5))
+    down = [(2 * cx - x, y, -z) for x, y, z in up][::-1]
+    xs, xe = up[-1][0], down[0][0]
+    a0 = math.atan2(y0 - eye_cy, xs - cx)
+    a1 = math.atan2(y0 - eye_cy, xe - cx)
+    if xs < xe:        # round by the top: angles increase through 3*pi/2
+        a1 += 2 * math.pi
+    else:
+        a0 += 2 * math.pi
+        a1 = a1
+        a0, a1 = a0, a1 - 0
+    eye = []
+    for i in range(1, 16):
+        a = a0 + (a1 - a0) * i / 16
+        eye.append((cx + r * math.cos(a), eye_cy + r * math.sin(a), 0))
+    return up + eye + down
+
+
+def _cats_paw(c1, c2, eye_cy, r, neck, ht, on_hook=False):
+    left = twisted_eye(c1, eye_cy, r, neck, ht, 1)
+    right = twisted_eye(c2, eye_cy, r, neck, ht, -1)
+    if on_hook:
+        # The top of each eye passes behind the hook.
+        left = [(x, y, -1 if y < eye_cy - r * 0.5 else z) for x, y, z in left]
+        right = [(x, y, -1 if y < eye_cy - r * 0.5 else z) for x, y, z in right]
+    yb = left[0][1]
+    pts = [(c1 - 120, 300, 0), (c1 - 40, yb + 30, 0)] + left + [((c1 + c2) / 2, yb + 34, 0)] + right + \
+          [(c2 + 40, yb + 30, 0), (c2 + 120, 300, 0)]
+    return Rope(pts, width=12, end_start="none", end_finish="none")
+
+
+def cats_paw():
+    H = 310
+    s1 = Panel(W, H); s1.add(_cats_paw(220, 420, 110, 46, 50, 1))
+    s1.label(30, 250, "to the load", size=16, weight="400"); s1.label(520, 250, "to the load", size=16, weight="400")
+    s2 = Panel(W, H); s2.add(_cats_paw(220, 420, 92, 40, 110, 4))
+    s2.arrow([(170, 74), (200, 40), (240, 40)]); s2.arrow([(470, 74), (440, 40), (400, 40)])
+    hook = hook_shape([(320, 14), (320, 60), (322, 100), (334, 124), (360, 134), (388, 126), (402, 102), (404, 74)], t=18)
+    s3 = Panel(W, H); s3.add(hook); s3.add(_cats_paw(346, 378, 154, 26, 80, 4, on_hook=True))
+    return "Cat's paw", [
+        ("Throw back a bight to make two eyes", s1),
+        ("Hold one eye in each hand and twist them up", s2),
+        ("Bring the eyes together and put them on the hook", s3),
+    ]
+
+
+KNOTS["cats-paw"] = cats_paw
+
+
+# --- Blackwall hitch on a hook --------------------------------------------------------------------------------------
+BH_HOOK = [(300, 20), (300, 80), (302, 130), (318, 170), (352, 190), (392, 180), (414, 152), (420, 118)]
+BH_SP = [(404, 340, 0), (394, 262, 0), (384, 204, 1), (372, 166, 1), (350, 132, 1), (322, 116, 0.5), (300, 110, -1),
+         (278, 112, 0), (266, 128, 0)]
+BH_END = [(278, 148, 1), (302, 156, 1.5), (332, 162, 1), (362, 166, 0.4), (386, 164, 0.4), (402, 158, 0.4)]
+
+
+def blackwall_hitch():
+    H = 350
+
+    def P():
+        p = Panel(W, H); p.add(hook_shape(BH_HOOK, t=20)); return p
+    s1 = P(); s1.add(rope(BH_SP, width=14)); s1.label(420, 320, "standing part"); s1.arrow([(256, 140), (270, 168), (300, 176)])
+    s2 = P(); s2.add(rope(BH_SP + BH_END, width=14)); s2.label(452, 210, "end, nipped", size=16, weight="400")
+    s2.arrow([(448, 204), (410, 170)])
+    s3 = P(); s3.add(rope(BH_SP + BH_END, width=14)); s3.arrow([(430, 250), (436, 330)]); s3.label(450, 300, "strain")
+    return "Blackwall hitch", [
+        ("Up in front of the hook and round its back", s1),
+        ("Across the throat, under the standing part", s2),
+        ("Keep a steady strain: the standing part jams the end", s3),
+    ]
+
+
+KNOTS["blackwall-hitch"] = blackwall_hitch
