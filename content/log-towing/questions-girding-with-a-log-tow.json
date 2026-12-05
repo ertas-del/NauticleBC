@@ -1,0 +1,176 @@
+{
+  "module": "log-towing",
+  "questions": [
+    {
+      "id": "log-towing.girding-with-a-log-tow.q01",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "easy",
+      "stem": "What is girding?",
+      "options": [
+        "The towline pulls the tug broadside and she cannot get out of it",
+        "The tow breaks free",
+        "The tug runs aground",
+        "The towline wraps the propeller"
+      ],
+      "correct_index": 0,
+      "explanation": "Girding is the tug pulled broadside by the towline, unable to recover; it can quickly capsize her.",
+      "source_ids": [
+        "sea-c-tc-ssb-16-2020",
+        "logtow-tsb-m18p0230"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q02",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Where should the towline lead to cut the risk of girding?",
+      "options": [
+        "Near the centreline at the stern",
+        "Off one side forward",
+        "From the mast",
+        "It makes no difference"
+      ],
+      "correct_index": 0,
+      "explanation": "Hold-down gear keeps the line near the centreline at the stern; an off-centre tow point hurts stability.",
+      "source_ids": [
+        "logtow-tsb-m18p0230",
+        "logtow-tsb-m19p0246"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q03",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does a short towline add to the risk?",
+      "options": [
+        "It leaves less time to react if the tow runs on",
+        "It is weaker",
+        "It makes the tow faster",
+        "It cannot be released"
+      ],
+      "correct_index": 0,
+      "explanation": "A short line helps manoeuvring but leaves less time to react if the tow overtakes.",
+      "source_ids": [
+        "logtow-tsb-m18p0230",
+        "sea-c-tc-ssb-16-2020"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q04",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "In the Sheena M capsizing, how did water get in as she heeled?",
+      "options": [
+        "Through a wheelhouse door hooked open",
+        "Through a cracked hull",
+        "Over the bow",
+        "Through the exhaust"
+      ],
+      "correct_index": 0,
+      "explanation": "The starboard wheelhouse door was hooked open and water came in as she heeled.",
+      "source_ids": [
+        "logtow-tsb-m19p0246"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q05",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "hard",
+      "stem": "What did the TSB say emergency release controls should be like?",
+      "options": [
+        "Easy to find, the same at every station, lit and tested under load",
+        "Hidden so they are not knocked",
+        "Only in the wheelhouse",
+        "Locked when under way"
+      ],
+      "correct_index": 0,
+      "explanation": "Abort controls should be easy to find, consistent across stations, lit, tested under load and maintained.",
+      "source_ids": [
+        "logtow-tsb-m18p0230"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q06",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "What does the Small Vessel Regulations require of a small workboat that tows?",
+      "options": [
+        "A means of immediately releasing or cutting the towline",
+        "A crane",
+        "A second towline",
+        "Radar"
+      ],
+      "correct_index": 0,
+      "explanation": "SVR s. 521: a means of immediately releasing or cutting the tow line, among other things.",
+      "source_ids": [
+        "sea-c-svr-xml"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "log-towing.girding-with-a-log-tow.q07",
+      "lesson_id": "log-towing.girding-with-a-log-tow",
+      "tickets": [
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "svop",
+        "bridge-watch-rating"
+      ],
+      "difficulty": "medium",
+      "stem": "When may the winch clutch be engaged while towing?",
+      "options": [
+        "Only while adjusting the towline length",
+        "Always",
+        "Only in a seaway",
+        "Never, even to adjust"
+      ],
+      "correct_index": 0,
+      "explanation": "Never tow with the winch clutch engaged except when adjusting the tow length.",
+      "source_ids": [
+        "sea-c-tc-ssb-16-2020"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
