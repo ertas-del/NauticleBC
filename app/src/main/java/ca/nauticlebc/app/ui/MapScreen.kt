@@ -68,6 +68,8 @@ import ca.nauticlebc.app.map.MapNames
 import ca.nauticlebc.app.map.MapTiles
 import ca.nauticlebc.app.map.Mercator
 import ca.nauticlebc.app.map.MapSst
+import ca.nauticlebc.app.map.MapPilotage
+import ca.nauticlebc.app.map.PilotStation
 import ca.nauticlebc.app.map.SstFile
 import ca.nauticlebc.app.map.SstStation
 import kotlinx.coroutines.Dispatchers
@@ -90,7 +92,10 @@ private const val START_ZOOM = 5.6
 internal sealed interface MapLoad {
     data object Loading : MapLoad
     data object Missing : MapLoad
-    class Ready(val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?, val sst: SstFile?) : MapLoad
+    class Ready(
+        val tiles: MapTiles, val names: List<MapName>, val lights: MapLightsFile?, val depth: MapTiles?, val sst: SstFile?,
+        val pilots: List<PilotStation> = emptyList(),
+    ) : MapLoad
 }
 
 private class TileDraw(val full: Boolean, val fill: Path?, val shore: Path?)
@@ -133,6 +138,7 @@ internal data class MapStart(
     val zoom: Double = START_ZOOM,
     val light: String? = null,
     val station: String? = null,
+    val pilot: String? = null,
 )
 
 @Composable
@@ -148,7 +154,9 @@ fun MapScreen(onBack: () -> Unit) {
                     .getOrNull()
                 val depth = runCatching { context.assets.open("map/depth.bin").use { MapTiles(it.readBytes()) } }.getOrNull()
                 val sst = runCatching { context.assets.open("map/sst.json").bufferedReader().use { MapSst.parse(it.readText()) } }.getOrNull()
-                MapLoad.Ready(tiles, names, lights, depth, sst)
+                val pilots = runCatching { context.assets.open("pilotage/stations.json").bufferedReader().use { MapPilotage.parse(it.readText()) } }
+                    .getOrDefault(emptyList())
+                MapLoad.Ready(tiles, names, lights, depth, sst, pilots)
             }.getOrElse { MapLoad.Missing }
         }
     }
@@ -161,6 +169,7 @@ internal fun MapFrame(load: MapLoad, onBack: () -> Unit, start: MapStart = MapSt
     val lightsEdition = (load as? MapLoad.Ready)?.lights?.takeIf { it.lights.isNotEmpty() }?.edition
     val hasDepth = (load as? MapLoad.Ready)?.depth != null
     val hasSst = (load as? MapLoad.Ready)?.sst?.stations?.isNotEmpty() == true
+    val hasPilots = (load as? MapLoad.Ready)?.pilots?.isNotEmpty() == true
 
     NauticleScaffold(title = stringResource(R.string.map_title), onBack = onBack) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
@@ -176,7 +185,7 @@ internal fun MapFrame(load: MapLoad, onBack: () -> Unit, start: MapStart = MapSt
             when (val l = load) {
                 MapLoad.Loading -> Text(stringResource(R.string.map_loading), Modifier.padding(16.dp))
                 MapLoad.Missing -> Text(stringResource(R.string.map_missing), Modifier.padding(16.dp), style = MaterialTheme.typography.bodyLarge)
-                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, l.sst?.stations.orEmpty(), start, onCredits = { showCredits = true })
+                is MapLoad.Ready -> MapView(l.tiles, l.names, l.lights?.lights.orEmpty(), l.depth, l.sst?.stations.orEmpty(), start, onCredits = { showCredits = true }, pilots = l.pilots)
             }
         }
     }
@@ -191,6 +200,7 @@ internal fun MapFrame(load: MapLoad, onBack: () -> Unit, start: MapStart = MapSt
                     lightsEdition?.let { Text(stringResource(R.string.map_credits_lights, it), style = MaterialTheme.typography.bodyMedium) }
                     if (hasDepth) Text(stringResource(R.string.map_credits_chs), style = MaterialTheme.typography.bodyMedium)
                     if (hasSst) Text(stringResource(R.string.map_credits_sst), style = MaterialTheme.typography.bodyMedium)
+                    if (hasPilots) Text(stringResource(R.string.map_credits_pilotage), style = MaterialTheme.typography.bodyMedium)
                     Text(stringResource(R.string.map_credits_not_nav), style = MaterialTheme.typography.bodyMedium)
                 }
             },
@@ -199,7 +209,10 @@ internal fun MapFrame(load: MapLoad, onBack: () -> Unit, start: MapStart = MapSt
 }
 
 @Composable
-private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, start: MapStart, onCredits: () -> Unit) {
+private fun MapView(
+    tiles: MapTiles, names: List<MapName>, lights: List<MapLight>, depth: MapTiles?, stations: List<SstStation>, start: MapStart,
+    onCredits: () -> Unit, pilots: List<PilotStation> = emptyList(),
+) {
     var cx by rememberSaveable { mutableDoubleStateOf(Mercator.x(start.lon)) }
     var cy by rememberSaveable { mutableDoubleStateOf(Mercator.y(start.lat)) }
     var zoom by rememberSaveable { mutableDoubleStateOf(start.zoom) }
@@ -213,6 +226,9 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
     var showSst by rememberSaveable { mutableStateOf(true) }
     var selectedSst by rememberSaveable { mutableStateOf(start.station) }
     val selectedStation = stations.firstOrNull { it.name == selectedSst }
+    var showPilots by rememberSaveable { mutableStateOf(true) }
+    var selectedPilot by rememberSaveable { mutableStateOf(start.pilot) }
+    val pilotWord = stringResource(R.string.pilot_marker)
     // Follow the app's chosen look (Night, Red and so on), not just the phone setting.
     val dark = MaterialTheme.colorScheme.background.luminance() < 0.4f
     val bandColours = remember(dark) { if (dark) DEPTH_DARK else DEPTH_LIGHT }
@@ -279,7 +295,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
                         clampView()
                     }
                 }
-                .pointerInput(lights, stations) {
+                .pointerInput(lights, stations, pilots) {
                     detectTapGestures(onTap = { p ->
                         val s = 256.dp.toPx() * 2.0.pow(zoom)
                         val reach = 28.dp.toPx()
@@ -292,10 +308,14 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
                         val station = if (showSst) stations.minByOrNull { dist2(it.x, it.y) } else null
                         val dl = light?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
                         val ds = station?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
+                        val pilot = if (showPilots) pilots.minByOrNull { dist2(it.x, it.y) } else null
+                        val dp = pilot?.let { dist2(it.x, it.y) } ?: Double.MAX_VALUE
                         val r2 = (reach * reach).toDouble()
                         selectedNo = null
                         selectedSst = null
-                        if (ds <= r2 && ds <= dl) selectedSst = station?.name
+                        selectedPilot = null
+                        if (dp <= r2 && dp <= ds && dp <= dl) selectedPilot = pilot?.name
+                        else if (ds <= r2 && ds <= dl) selectedSst = station?.name
                         else if (dl <= r2) selectedNo = light?.no
                     }, onDoubleTap = { p ->
                         val tile = 256.dp.toPx()
@@ -354,6 +374,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
 
             // Labels already drawn, so later ones (light characteristics, then place names) do not overlap them.
             val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
+            if (showPilots) pilotMarkers(pilots, cx, cy, s, selectedPilot, ink, pilotWord, measurer, placed)
             if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
             if (showLights) lightPilotage(lights, zoom, cx, cy, s, ink, measurer, labelStyle, halo, placed)
             if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed)
@@ -389,10 +410,15 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             if (depth != null) FilterChip(selected = showDepth, onClick = { showDepth = !showDepth }, label = { Text(stringResource(R.string.map_layer_depth)) })
             if (lights.isNotEmpty()) FilterChip(selected = showLights, onClick = { showLights = !showLights; if (!showLights) selectedNo = null }, label = { Text(stringResource(R.string.map_layer_lights)) })
             if (stations.isNotEmpty()) FilterChip(selected = showSst, onClick = { showSst = !showSst; if (!showSst) selectedSst = null }, label = { Text(stringResource(R.string.map_layer_sst)) })
+            if (pilots.isNotEmpty()) FilterChip(selected = showPilots, onClick = { showPilots = !showPilots; if (!showPilots) selectedPilot = null }, label = { Text(stringResource(R.string.map_layer_pilotage)) })
         }
         selected?.let { light ->
             val pos = stringResource(R.string.map_position, dm(light.lat, "N", "S"), dm(light.lon, "E", "W"))
             LightCard(light, pos, onClose = { selectedNo = null }, modifier = Modifier.align(Alignment.BottomCenter).padding(start = 8.dp, end = 8.dp, bottom = 52.dp))
+        }
+        pilots.firstOrNull { it.name == selectedPilot }?.let { st ->
+            val pos = stringResource(R.string.map_position, dm(st.lat, "N", "S"), dm(st.lon, "E", "W"))
+            PilotCard(st, pos, onClose = { selectedPilot = null }, modifier = Modifier.align(Alignment.BottomCenter).padding(start = 8.dp, end = 8.dp, bottom = 52.dp))
         }
         selectedStation?.let { st ->
             val pos = stringResource(R.string.map_position, dm(st.lat, "N", "S"), dm(st.lon, "E", "W"))

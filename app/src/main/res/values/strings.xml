@@ -599,6 +599,12 @@
     <string name="map_position">%1$s %2$s</string>
     <string name="map_layer_lights">Lights</string>
     <string name="map_layer_sst">Sea temp</string>
+    <string name="map_layer_pilotage">Pilotage</string>
+    <string name="pilot_marker">Pilot</string>
+    <string name="pilot_kind">Pilot boarding station</string>
+    <string name="pilot_who">Compulsory pilotage applies on the BC coast to ships of more than 350 gross tonnage that are not pleasure craft, and to pleasure craft of more than 500 gross tonnage. A tug and tow count their combined tonnage.</string>
+    <string name="pilot_check">Learning map only. Boarding positions and procedures change: check the Pacific Pilotage Authority, Notices to Mariners and the Sailing Directions.</string>
+    <string name="map_credits_pilotage">Pilot boarding stations: Pacific Pilotage Regulations (C.R.C., c. 1270), and positions from the Pacific Pilotage Authority\'s General Information for Agents (September 2018). Not kept up to date.</string>
     <string name="map_credits_sst">Sea temperature: Fisheries and Oceans Canada, British Columbia Lightstation Sea-Surface Temperature and Salinity Data. Contains information licensed under the Open Government Licence – Canada. Monthly averages worked out by NauticleBC from the daily samples.</string>
     <string name="sst_kind">Lightstation sea temperature</string>
     <string name="sst_latest">Latest month in the data, %1$s %2$d: the sea surface averaged %3$s °C.</string>
