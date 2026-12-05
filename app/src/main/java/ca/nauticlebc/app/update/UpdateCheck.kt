@@ -21,7 +21,7 @@ object UpdateCheck {
     private const val INFO_URL = "https://github.com/ertas-del/NauticleBC/releases/download/alpha/alpha.json"
     const val APK_URL = "https://github.com/ertas-del/NauticleBC/releases/download/alpha/NauticleBC-alpha.apk"
     private const val PREFS = "app_updates"
-    private const val SIX_HOURS = 6 * 60 * 60 * 1000L
+    private const val RECHECK_MS = 15 * 60 * 1000L
     private val json = Json { ignoreUnknownKeys = true }
 
     val installedCode: Int get() = BuildConfig.VERSION_CODE
@@ -48,11 +48,11 @@ object UpdateCheck {
         }.getOrNull()
     }
 
-    /** Checks at most every six hours on its own; [force] (the button) always checks. Remembers the last answer. */
+    /** Checks at most every 15 minutes on its own (alpha builds can land several times a day); [force] (the button) always checks. Remembers the last answer. */
     suspend fun check(context: Context, force: Boolean = false): ReleaseInfo? {
         val prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         val now = System.currentTimeMillis()
-        if (!force && now - prefs.getLong("checked_at", 0L) < SIX_HOURS) {
+        if (!force && now - prefs.getLong("checked_at", 0L) < RECHECK_MS) {
             return prefs.getString("last", null)?.let(::parse)
         }
         val info = fetch() ?: return prefs.getString("last", null)?.let(::parse)
