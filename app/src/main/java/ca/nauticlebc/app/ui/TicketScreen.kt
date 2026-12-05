@@ -22,7 +22,7 @@ import ca.nauticlebc.app.oral.OralCards
 
 private val MODULE_ORDER = listOf(
     "bridge-watch", "sixty-ton", "colregs", "seamanship", "knots", "chartwork", "tides", "stability", "meteorology",
-    "radio", "radar", "electronic-navigation", "canadian-regulations", "machinery", "fishing",
+    "radio", "radar", "electronic-navigation", "canadian-regulations", "machinery", "fishing", "net-mending", "log-towing",
     "svop", "pcoc", "m150-overview", "m150-stability-construction", "m150-chartwork", "m150-ship-knowledge",
     "m150-meteorology", "m150-oral", "fm4-overview", "fm4-chartwork", "fm4-navigation-safety", "fm4-stability-construction", "fm4-oral",
     "first-aid", "med-dvs",

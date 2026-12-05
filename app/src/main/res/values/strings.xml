@@ -13,6 +13,10 @@
     <string name="module_seamanship_desc">Ropes, mooring, anchoring and deck work</string>
     <string name="module_knots">Knots</string>
     <string name="module_knots_desc">Every knot, bend and hitch step by step, with drawings</string>
+    <string name="module_net_mending">Net mending</string>
+    <string name="module_net_mending_desc">Netting terms, cutting out a hole and mending it, step by step</string>
+    <string name="module_log_towing">Log towing and boom work</string>
+    <string name="module_log_towing_desc">Booms and boom gear, boom boats, towing a boom and avoiding girding</string>
     <string name="module_chartwork">Chartwork</string>
     <string name="module_chartwork_desc">Charts, compass, position fixing and passage planning</string>
     <string name="module_stability">Stability</string>
