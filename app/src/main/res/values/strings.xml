@@ -40,7 +40,7 @@
     <string name="ticket_bridge_watch_desc">Everything for the Bridge Watch Rating ticket</string>
     <string name="ticket_master_limited">Master Limited &lt; 60 GT</string>
     <string name="ticket_master_limited_desc">Everything for the 60 ton ticket</string>
-    <string name="ticket_svmo">Small Vessel Machinery Operator</string>
+    <string name="ticket_svmo">Small Vessel Machinery (SVMO)</string>
     <string name="ticket_svmo_desc">Everything for the SVMO ticket</string>
     <string name="ticket_fishing_master">Fishing Master 4</string>
     <string name="ticket_fishing_master_desc">Everything for the Fishing Master, Fourth Class ticket</string>
@@ -51,7 +51,7 @@
     <string name="ticket_empty">No lessons for this ticket yet.</string>
     <string name="module_fishing">Fishing Vessel Operations</string>
     <string name="module_fishing_desc">Fishing master subjects</string>
-    <string name="ticket_svop">SVOP</string>
+    <string name="ticket_svop">Small Vessel Operator (SVOP)</string>
     <string name="ticket_svop_desc">Everything for the Small Vessel Operator Proficiency ticket</string>
     <string name="module_svop">SVOP Course</string>
     <string name="module_svop_desc">All SVOP subjects in one course</string>
@@ -530,6 +530,10 @@
     <string name="home_hero_title">NauticleBC</string>
     <string name="home_hero_sub">Study for your BC marine tickets</string>
     <string name="home_tickets_heading">Your tickets</string>
+    <string name="ticket_group_deck">Deck and master</string>
+    <string name="ticket_group_small">Small vessels</string>
+    <string name="ticket_group_radio">Radio</string>
+    <string name="ticket_group_safety">Safety and first aid</string>
     <string name="home_ticket_current">Studying now</string>
     <string name="home_study_heading">Today\'s study</string>
     <string name="ticket_cover_title">What this ticket covers</string>
