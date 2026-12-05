@@ -111,7 +111,7 @@ private enum class SignalsTab(val label: Int, val blurb: Int, val group: Int) {
 
 /** A menu of practice tools; each opens on its own, and Back returns to the menu. */
 @Composable
-fun SignalsScreen(onBack: () -> Unit, onOpenLesson: (String) -> Unit = {}) {
+fun SignalsScreen(onBack: () -> Unit, onOpenLesson: (String) -> Unit = {}, lessonIds: Set<String> = emptySet()) {
     var tab by rememberSaveable { mutableIntStateOf(-1) }
     val open = SignalsTab.entries.getOrNull(tab)
     BackHandler(enabled = open != null) { tab = -1 }
@@ -137,7 +137,7 @@ fun SignalsScreen(onBack: () -> Unit, onOpenLesson: (String) -> Unit = {}) {
                 SignalsTab.PLOT -> PlotDrill()
                 SignalsTab.FORECAST -> ForecastDrill()
                 SignalsTab.PASS -> PassPlanDrill()
-                SignalsTab.KNOTS -> KnotPractice(onOpenLesson)
+                SignalsTab.KNOTS -> KnotPractice(onOpenLesson, lessonIds)
                 SignalsTab.LOADING -> LoadingCalculator()
                 SignalsTab.TRIM -> TrimCalculator()
                 SignalsTab.GZ -> GzCalculator()

@@ -33,7 +33,7 @@ import ca.nauticlebc.app.drills.KnotStore
  * animation on Animated Knots.
  */
 @Composable
-internal fun KnotPractice(onOpenLesson: (String) -> Unit) {
+internal fun KnotPractice(onOpenLesson: (String) -> Unit, lessonIds: Set<String> = emptySet()) {
     val context = LocalContext.current
     val store = remember { KnotStore(context) }
     val skills = remember { mutableStateMapOf<Knot, KnotSkill>().apply { Knot.entries.forEach { put(it, store.get(it)) } } }
@@ -58,7 +58,10 @@ internal fun KnotPractice(onOpenLesson: (String) -> Unit) {
                     }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    TextButton(onClick = { onOpenLesson(knot.lesson) }) { Text(stringResource(R.string.knot_steps)) }
+                    // Only for knots whose page is in the content bundle yet.
+                    if (knot.lesson in lessonIds) {
+                        TextButton(onClick = { onOpenLesson(knot.lesson) }) { Text(stringResource(R.string.knot_steps)) }
+                    }
                     TextButton(onClick = { runCatching { uri.openUri(knot.animation) } }) { Text(stringResource(R.string.knot_watch)) }
                 }
             }
