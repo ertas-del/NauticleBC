@@ -41,6 +41,7 @@ enum class MapLayer(val key: String, @StringRes val label: Int, val main: Boolea
     SECTORS("sectors", R.string.layer_sectors, true),
     RANGES("ranges", R.string.layer_ranges, true),
     PILOTS("pilots", R.string.layer_pilots, true),
+    VTS("vts", R.string.layer_vts, true),
     TOWNS("towns", R.string.layer_towns, true),
     PASSES("passes", R.string.layer_passes, true),
     POINTS("points", R.string.layer_points, true),

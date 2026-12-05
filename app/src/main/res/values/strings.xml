@@ -611,6 +611,15 @@
     <string name="layer_sectors">Light sectors and arcs</string>
     <string name="layer_ranges">Leading lines (range lights)</string>
     <string name="layer_pilots">Pilot boarding stations</string>
+    <string name="layer_vts">VTS calling-in points</string>
+    <string name="vts_title">Calling-in point %1$s: %2$s</string>
+    <string name="vts_zone">%1$s VTS zone</string>
+    <string name="vts_channel">VHF channel %1$s (sector %2$s)</string>
+    <string name="vts_channel_short">Ch</string>
+    <string name="vts_line">Reporting line: %1$s</string>
+    <string name="vts_who">Ships that must take part in VTS, such as vessels of 300 gross tonnage or more and tugs whose tow brings the combined tonnage to 500 or more, report their position to Marine Communications and Traffic Services at each calling-in point.</string>
+    <string name="vts_check">Learning map only, not kept up to date. Use the current Radio Aids to Marine Navigation and your charts for the calling-in points and channels.</string>
+    <string name="map_credits_vts">VTS calling-in points: reproduced for non-commercial use from Radio Aids to Marine Navigation 2026, Part 3: Vessel Traffic Services, Canadian Coast Guard, at canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html. This is not the official version and is not kept up to date.</string>
     <string name="layer_towns">Towns</string>
     <string name="layer_passes">Passes, narrows, channels, sounds and straits</string>
     <string name="layer_bays">Bays, coves, inlets and harbours</string>
