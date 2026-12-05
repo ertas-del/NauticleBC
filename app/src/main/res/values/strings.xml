@@ -11,6 +11,8 @@
     <string name="module_sixty_ton_desc">Pathway, requirements and exam guide</string>
     <string name="module_seamanship">Seamanship</string>
     <string name="module_seamanship_desc">Ropes, mooring, anchoring and deck work</string>
+    <string name="module_knots">Knots</string>
+    <string name="module_knots_desc">Every knot, bend and hitch step by step, with drawings</string>
     <string name="module_chartwork">Chartwork</string>
     <string name="module_chartwork_desc">Charts, compass, position fixing and passage planning</string>
     <string name="module_stability">Stability</string>
@@ -1106,6 +1108,7 @@
     <string name="knot_heading">Knot practice</string>
     <string name="knot_help">Get a piece of rope and tie each one. Rate yourself honestly: an examiner may hand you a line and name a knot.</string>
     <string name="knot_count">%1$d of %2$d tied without looking</string>
+    <string name="knot_steps">Step by step</string>
     <string name="knot_watch">Watch how (opens Animated Knots)</string>
     <string name="knot_credit">Animations are on animatedknots.com, an outside site. Jobs follow the knots lesson and TP 10936.</string>
     <string name="knot_skill_not_yet">Not yet</string>

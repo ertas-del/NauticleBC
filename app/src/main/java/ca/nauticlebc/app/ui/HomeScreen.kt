@@ -144,6 +144,7 @@ fun moduleDescRes(moduleId: String): Int? = when (moduleId) {
     "bridge-watch" -> R.string.module_bridge_watch_desc
     "sixty-ton" -> R.string.module_sixty_ton_desc
     "seamanship" -> R.string.module_seamanship_desc
+    "knots" -> R.string.module_knots_desc
     "chartwork" -> R.string.module_chartwork_desc
     "stability" -> R.string.module_stability_desc
     "radio" -> R.string.module_radio_desc
@@ -182,6 +183,7 @@ fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "bridge-watch" -> R.string.module_bridge_watch
     "sixty-ton" -> R.string.module_sixty_ton
     "seamanship" -> R.string.module_seamanship
+    "knots" -> R.string.module_knots
     "chartwork" -> R.string.module_chartwork
     "stability" -> R.string.module_stability
     "radio" -> R.string.module_radio
