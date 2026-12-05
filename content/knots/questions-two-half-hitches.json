@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.two-half-hitches.q01",
+      "lesson_id": "knots.two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What are two half hitches used for?",
+      "options": [
+        "Securing a rope's end to a post, ring or bollard",
+        "Joining two ropes of different sizes",
+        "Making a loop in the middle of a rope",
+        "Shortening a rope"
+      ],
+      "correct_index": 0,
+      "explanation": "They secure a rope end to a post or bollard, for example for mooring.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "sea-a-usace-marlinspike-seamanship",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.two-half-hitches.q02",
+      "lesson_id": "knots.two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a single half hitch not enough on its own?",
+      "options": [
+        "It jams so hard it cannot be untied",
+        "It holds a steady pull but is not secure",
+        "It weakens the rope by 90 per cent",
+        "It only works on wire"
+      ],
+      "correct_index": 1,
+      "explanation": "A half hitch holds a steady pull but is not secure alone; two half hitches secure the end.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.two-half-hitches.q03",
+      "lesson_id": "knots.two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Two half hitches made correctly and pushed together look like what, round the standing part?",
+      "options": [
+        "A reef knot",
+        "A clove hitch",
+        "A bowline",
+        "A sheet bend"
+      ],
+      "correct_index": 1,
+      "explanation": "Two half hitches the same way form a clove hitch round the standing part.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.two-half-hitches.q04",
+      "lesson_id": "knots.two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What does taking a round turn before the two half hitches do?",
+      "options": [
+        "The round turn takes the load, so the hitches only hold the end",
+        "It makes the hitch easier to slip",
+        "It turns it into a timber hitch",
+        "Nothing; it only uses more rope"
+      ],
+      "correct_index": 0,
+      "explanation": "With a round turn first, the turn takes the load and the hitches only hold the end.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

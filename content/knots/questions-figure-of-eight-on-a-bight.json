@@ -1,0 +1,105 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.figure-of-eight-on-a-bight.q01",
+      "lesson_id": "knots.figure-of-eight-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How is a figure of eight on a bight made?",
+      "options": [
+        "By tying a figure of eight with the rope doubled",
+        "By tying two figures of eight back to back",
+        "By putting a figure of eight round a post",
+        "By tucking the end back through an overhand"
+      ],
+      "correct_index": 0,
+      "explanation": "Double the rope and tie a figure of eight with it; the bight becomes the loop.",
+      "source_ids": [
+        "knots-scoutwiki-f8-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight-on-a-bight.q02",
+      "lesson_id": "knots.figure-of-eight-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is another name for the figure of eight on a bight?",
+      "options": [
+        "Flemish loop",
+        "Cat's paw",
+        "Bowline",
+        "Sheepshank"
+      ],
+      "correct_index": 0,
+      "explanation": "It is also called the figure of eight loop or the Flemish loop.",
+      "source_ids": [
+        "knots-scoutwiki-f8-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight-on-a-bight.q03",
+      "lesson_id": "knots.figure-of-eight-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What can happen to a figure of eight on a bight after a heavy load?",
+      "options": [
+        "It loosens and falls off",
+        "It can jam and be hard to untie",
+        "It turns into a granny",
+        "It shortens the rope by half"
+      ],
+      "correct_index": 1,
+      "explanation": "It can become difficult to untie after heavy loading because it can jam.",
+      "source_ids": [
+        "knots-scoutwiki-f8-loop"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight-on-a-bight.q04",
+      "lesson_id": "knots.figure-of-eight-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "You need the same loop round a post that you cannot drop a loop over. What do you do?",
+      "options": [
+        "Tie an overhand instead",
+        "Tie a figure of eight in the single rope, pass the end round, and follow the knot back through",
+        "Tie the loop and cut it open",
+        "Use two half hitches on the loop"
+      ],
+      "correct_index": 1,
+      "explanation": "The follow-through method: a figure of eight in the single rope, end round the post, then retrace the knot with the end.",
+      "source_ids": [
+        "knots-scoutwiki-f8-loop"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
