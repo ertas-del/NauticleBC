@@ -196,7 +196,11 @@ fun NauticleApp(startRoute: String = Routes.HOME) {
         }
 
         composable(Routes.SIGNALS) {
-            SignalsScreen(onBack = { navController.popBackStack() })
+            SignalsScreen(
+                onBack = { navController.popBackStack() },
+                onOpenLesson = { navController.navigate(Routes.lesson(it)) },
+                lessonIds = bundleResult?.getOrNull()?.lessons?.mapTo(HashSet()) { it.id } ?: emptySet(),
+            )
         }
 
         composable(Routes.DRILLS) {

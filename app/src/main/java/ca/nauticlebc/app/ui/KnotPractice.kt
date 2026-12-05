@@ -29,10 +29,11 @@ import ca.nauticlebc.app.drills.KnotStore
 
 /**
  * A practice checklist for the knots an examiner may ask for. The learner rates each one after tying it with a
- * real piece of rope; the "watch how" link opens the animation on Animated Knots.
+ * real piece of rope. "Step by step" opens the knot's page in the Knots module; "watch how" opens the
+ * animation on Animated Knots.
  */
 @Composable
-internal fun KnotPractice() {
+internal fun KnotPractice(onOpenLesson: (String) -> Unit, lessonIds: Set<String> = emptySet()) {
     val context = LocalContext.current
     val store = remember { KnotStore(context) }
     val skills = remember { mutableStateMapOf<Knot, KnotSkill>().apply { Knot.entries.forEach { put(it, store.get(it)) } } }
@@ -56,8 +57,12 @@ internal fun KnotPractice() {
                         )
                     }
                 }
-                TextButton(onClick = { runCatching { uri.openUri(knot.animation) } }) {
-                    Text(stringResource(R.string.knot_watch))
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    // Only for knots whose page is in the content bundle yet.
+                    if (knot.lesson in lessonIds) {
+                        TextButton(onClick = { onOpenLesson(knot.lesson) }) { Text(stringResource(R.string.knot_steps)) }
+                    }
+                    TextButton(onClick = { runCatching { uri.openUri(knot.animation) } }) { Text(stringResource(R.string.knot_watch)) }
                 }
             }
         }
