@@ -1,0 +1,173 @@
+{
+  "module": "pilotage",
+  "questions": [
+    {
+      "id": "pilotage.pilotage-in-bc.q01",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "Who may have the conduct of a ship in a compulsory pilotage area, apart from the listed exceptions?",
+      "options": [
+        "Any certificated master",
+        "Only a licensed pilot",
+        "Any officer of the watch",
+        "Anyone with local knowledge"
+      ],
+      "correct_index": 1,
+      "explanation": "Pilotage Act s. 38.01: only a licensed pilot, apart from exceptions such as the master taking over.",
+      "source_ids": [
+        "pilot-pilotage-act"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q02",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "Which ships are subject to compulsory pilotage on the BC coast?",
+      "options": [
+        "Every ship over 350 GT that is not a pleasure craft, and pleasure craft over 500 GT",
+        "Every ship over 15 GT",
+        "Only foreign ships",
+        "Only tankers"
+      ],
+      "correct_index": 0,
+      "explanation": "Pacific Pilotage Regulations s. 9.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q03",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "A 200 GT tug is towing a 400 GT barge. How is the tonnage assessed for compulsory pilotage?",
+      "options": [
+        "On the tug alone",
+        "On the barge alone",
+        "On the combined tonnage of the arrangement",
+        "Tugs are never subject to pilotage"
+      ],
+      "correct_index": 2,
+      "explanation": "Ships in an arrangement of ships are assessed on their combined tonnage (s. 9(2)).",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q04",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is not subject to compulsory pilotage under the Pacific Pilotage Regulations?",
+      "options": [
+        "A ferry",
+        "A 2,000 GT cargo ship",
+        "A 600 GT pleasure craft",
+        "A 400 GT fishing vessel"
+      ],
+      "correct_index": 0,
+      "explanation": "Government vessels, ferries and US government ships under 10,000 GT are excluded.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q05",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Which area covers the Fraser River?",
+      "options": [
+        "Area 1",
+        "Area 3",
+        "Area 4",
+        "Area 5"
+      ],
+      "correct_index": 0,
+      "explanation": "Area 1 is the Fraser River and the rivers that flow into it, including the North Arm.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q06",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "hard",
+      "stem": "A waiver has been granted. When does compulsory pilotage apply anyway?",
+      "options": [
+        "In extreme weather, tides, currents or freshet, or exceptional circumstances",
+        "Never; a waiver is permanent",
+        "Only at night",
+        "Only in Area 5"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 10(8): pilotage applies regardless in those conditions or under a ship safety order.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilotage-in-bc.q07",
+      "lesson_id": "pilotage.pilotage-in-bc",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is a ground for an emergency waiver?",
+      "options": [
+        "Medical evacuation of a person",
+        "Saving fuel",
+        "Arriving early",
+        "A late pilot boat"
+      ],
+      "correct_index": 0,
+      "explanation": "Distress, medical evacuation, rescue or salvage, or seeking refuge.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
