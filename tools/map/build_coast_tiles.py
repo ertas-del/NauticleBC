@@ -8,7 +8,8 @@ land-polygons-split-4326 shapefile from osmdata.openstreetmap.de (ODbL, (c) Open
 
 OSM land polygons count rivers and lakes as land, so the Fraser River and every lake would be drawn as dry ground.
 With --water (inland water areas exported from an OSM extract with `osmium export -f geojsonseq`: natural=water and
-waterway=riverbank), every water area of at least MIN_WATER_KM2 inside the box is cut out of the land first, so
+waterway=riverbank), every river area of at least MIN_RIVER_KM2 and every other water area (lakes) of at least MIN_LAKE_KM2 inside the
+box is cut out of the land first, so
 river banks and lake shores are drawn as shore.
 
 Steps: read the land pieces inside the BC coast box, union them (which removes the artificial split edges), project
@@ -37,8 +38,11 @@ from tilecodec import BUFFER, EXTENT, clean, encode_tile, write_file
 WEST, SOUTH, EAST, NORTH = -136.53, 47.47, -121.83, 56.17
 MIN_ZOOM = 5
 TILE_PX = 256
-# Inland water smaller than this is left as land: ponds would only add points.
-MIN_WATER_KM2 = 0.05
+# Inland water smaller than this is left as land. Rivers (the Fraser, Skeena, Nass and their channels) are kept
+# from a small size; lakes only from a larger one, since thousands of small interior lakes add size, not learning.
+MIN_RIVER_KM2 = 0.05
+MIN_LAKE_KM2 = 1.0
+RIVER_TAGS = {"river", "canal", "oxbow", "stream_pool", "lagoon"}
 
 
 def mx(lon):
@@ -162,7 +166,7 @@ def cut(land, coast, z_target, tiles, stats, bbox_world):
 
 
 def read_water(paths):
-    """Inland water polygons from geojsonseq files, inside the box and at least MIN_WATER_KM2, unioned."""
+    """Inland water polygons from geojsonseq files, inside the box and big enough (rivers and lakes differ), unioned."""
     import json
 
     keep, seen, small = [], 0, 0
@@ -184,7 +188,9 @@ def read_water(paths):
                 x0, y0, x1, y1 = g.bounds
                 if x1 < WEST or x0 > EAST or y1 < SOUTH or y0 > NORTH:
                     continue
-                if g.area * km2_per_deg2 < MIN_WATER_KM2:
+                props = feat.get("properties") or {}
+                river = props.get("waterway") == "riverbank" or props.get("water") in RIVER_TAGS
+                if g.area * km2_per_deg2 < (MIN_RIVER_KM2 if river else MIN_LAKE_KM2):
                     small += 1
                     continue
                 keep.append(shapely.make_valid(g))
