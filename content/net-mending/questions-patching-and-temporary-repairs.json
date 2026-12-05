@@ -1,0 +1,99 @@
+{
+  "module": "net-mending",
+  "questions": [
+    {
+      "id": "net-mending.patching-and-temporary-repairs.q01",
+      "lesson_id": "net-mending.patching-and-temporary-repairs",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How big should a patch be compared with a square-cut hole?",
+      "options": [
+        "The same size",
+        "One mesh smaller in depth and in width",
+        "One mesh larger all round",
+        "Half the size"
+      ],
+      "correct_index": 1,
+      "explanation": "Cut the patch one mesh smaller in depth and width, leaving a half mesh each side to join.",
+      "source_ids": [
+        "netmend-fao-netcage",
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.patching-and-temporary-repairs.q02",
+      "lesson_id": "net-mending.patching-and-temporary-repairs",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What must be true of every corner when patching an irregular hole in sections?",
+      "options": [
+        "It must be a right angle",
+        "It must be rounded",
+        "It must be on a sider",
+        "It must have a three-legger"
+      ],
+      "correct_index": 0,
+      "explanation": "An irregular hole can be patched in sections as long as every corner is a right angle.",
+      "source_ids": [
+        "netmend-fao-netcage",
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.patching-and-temporary-repairs.q03",
+      "lesson_id": "net-mending.patching-and-temporary-repairs",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is lacing?",
+      "options": [
+        "A temporary repair with double hitches about 15 to 30 cm apart",
+        "A permanent patch",
+        "A kind of netting needle",
+        "The edge of the net"
+      ],
+      "correct_index": 0,
+      "explanation": "Lacing uses double hitches about 15 to 30 cm apart, with slack left in the twine, as a temporary repair.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.patching-and-temporary-repairs.q04",
+      "lesson_id": "net-mending.patching-and-temporary-repairs",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is a soft patch?",
+      "options": [
+        "A patch of a different mesh size, as a temporary fix",
+        "A patch made of rope",
+        "A patch that is glued in",
+        "A patch with no knots"
+      ],
+      "correct_index": 0,
+      "explanation": "A soft patch of a different mesh size is temporary; it is knotted only on the larger-mesh side.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

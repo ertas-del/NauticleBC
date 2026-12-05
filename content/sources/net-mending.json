@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "id": "netmend-dealteris-twinework",
+      "title": "Practical Twinework for Fishermen and Gear Technologists (J. T. DeAlteris and K. M. Castro)",
+      "publisher": "International Center for Marine Resource Development, University of Rhode Island (NOAA Institutional Repository)",
+      "url": "https://repository.library.noaa.gov/view/noaa/42456/noaa_42456_DS1.pdf",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the netting needle holds the twine and the mesh gauge keeps meshes equal in size; the double sheet bend is used to start or finish a mend or patch and with slippery twine; in undamaged webbing every knot has four bars (fewer only at an edge); a knot left with three bars is a three-legger, where a mend starts and finishes; mesh knots are pickups and edge knots are siders; trimming: start at the top and work down one side leaving one three-legger to start from, cut out the other three-leggers, where two three-leggers meet cut between them to remove both, work up the other side leaving a finishing three-legger at the bottom; pickup knots are removed entirely, sider knots stay with at least 1 cm of end so they do not untie; start with a double sheet bend on the starting three-legger, single sheet bends for pickups, finish with a double sheet bend on the finishing three-legger; go to a sider only when a square mesh can be formed, take the pickup opposite a sider if it is there, never sider to sider on the same side, never pick up on a sider; patch: remove whole meshes, cut the patch one mesh smaller each way, sew and sider round it starting and finishing at the same corner, any shape if every corner is a right angle; patch netting matches the mesh size except a temporary soft patch, knotted only on the larger-mesh side; temporary lacing with double hitches about 15 to 30 cm apart, twine left slack."
+    },
+    {
+      "id": "netmend-seagrant-guide",
+      "title": "Net mending guide (National Sea Grant Depository, University of Rhode Island)",
+      "publisher": "National Sea Grant Depository (NOAA Institutional Repository)",
+      "url": "https://repository.library.noaa.gov/view/noaa/42962/noaa_42962_DS1.pdf",
+      "edition": "Accessed 2026-12-05 (undated, probably late 1960s)",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool (scanned text). Supports: lay the net out so the rows of knots line up and it pulls the right way; the bars are the four sides of a mesh; starting, half-mesh, side, pick-up and finishing knots; trimming by cutting from the highest point down one side, then the other; the half-mesh knot is a sheet bend with the loop sized against the previous half mesh; start at the highest point of the hole by twisting the tail round two bars and forming a sheet bend; finish with a sheet bend and a half hitch round the bar opposite the last bar formed; each knot completes a mesh with four equal sides; learners should make bars slightly large rather than small; dry mending twine on wet natural-fibre netting shrinks when wet; with a different mesh size, measure the stretched mesh instead of counting meshes."
+    },
+    {
+      "id": "netmend-fao-netcage",
+      "title": "Training Manual on Marine Finfish Netcage Culture in Singapore, Chapter IV: The netcage, operation and maintenance",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/ab705e/AB705E04.htm",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: mending follows cleaning and drying and covers enlarged or torn meshes and weak netting or ropes; inspect systematically and mark each repair with twine to come back to; decide between simple mending and patching; mend with twine of the same specification as the netting; starting knot: needle up through the mesh, tail twisted round the two bars, a sheet bend pulled tight; work left to right with right-hand and left-hand knots, measuring each bar against the knots above; finish with a sheet bend and a half hitch round the bar opposite the last bar formed; patch where netting is missing; square or rectangular hole: trim so the patch is one mesh smaller in depth and width, start at the top right corner and finish at the bottom left; irregular hole: trim and patch in sections, every corner a right angle."
+    },
+    {
+      "id": "netmend-fao-workbook",
+      "title": "Fisherman's Workbook, section 3.7 Net webbing (J. Prado)",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/ah827e/AH827E03.htm",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: a bar is one side of a mesh; stretched mesh is the distance between the centres of two opposite knots of a fully stretched mesh; mesh opening is the largest inside measure between those knots, and regulations often use mesh opening; to measure, stretch the netting fully, measure between knot centres 10 meshes apart and divide by 10; cutting codes N (sideknot), B (bar) and T (mesh)."
+    }
+  ]
+}
