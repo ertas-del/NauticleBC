@@ -601,7 +601,7 @@
     <string name="layers_all">Show all</string>
     <string name="layers_main_only">Main only</string>
     <string name="layers_travel">Run the coast</string>
-    <string name="layers_travel_note">Run the coast keeps just what you steer by going north and south: the major and coastal lights with their characteristics, the passes and channels, the points, the towns and the pilot stations.</string>
+    <string name="layers_travel_note">Run the coast keeps just what you steer by going north and south: the major and coastal lights with their characteristics, the passes and channels, the points, the towns, the VTS calling-in points and the pilot stations.</string>
     <string name="layers_main">Main layers</string>
     <string name="layers_detail">Detail layers</string>
     <string name="layer_major_lights">Major lights (range 15 nm or more)</string>

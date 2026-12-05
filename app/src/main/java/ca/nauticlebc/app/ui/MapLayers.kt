@@ -64,9 +64,10 @@ enum class MapLayer(val key: String, @StringRes val label: Int, val main: Boolea
 
         /**
          * "Run the coast": a minimal set for travelling up and down the coast. The major and coastal lights with
-         * their characteristics, the passes, narrows and channels, the points, the towns, and the grid.
+         * their characteristics, the passes, narrows and channels, the points, the towns, the VTS calling-in points
+         * and pilot stations, and the grid.
          */
-        val TRAVEL = setOf(MAJOR_LIGHTS, COASTAL_LIGHTS, LIGHT_LABELS, PASSES, POINTS, TOWNS, PILOTS, GRID)
+        val TRAVEL = setOf(MAJOR_LIGHTS, COASTAL_LIGHTS, LIGHT_LABELS, PASSES, POINTS, TOWNS, PILOTS, VTS, GRID)
     }
 }
 
