@@ -87,6 +87,61 @@
       "reproduction": "permitted-with-acknowledgement",
       "read_directly": false,
       "notes": "Read through an automated fetch-and-summarise tool. Supports: the overhand loop is made by tying an overhand knot in the bight; it can be tied anywhere along a rope without a working end; used for attaching clips, hooks or another rope; likely to jam tight once loaded and may need to be cut off. Also called a loop knot."
+    },
+    {
+      "id": "knots-wikipedia-cow-hitch",
+      "title": "Cow hitch (Wikipedia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cow_hitch",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the cow hitch is a pair of single hitches tied in opposing directions, unlike the clove hitch whose hitches go the same way; tied with the end or with a bight; other names include lark's head, girth hitch and ring hitch; used to tie a rope to a ring, pole or post, and to attach slings; can fail unless equal tension is on both standing parts; the single-ended form is less stable than forms with both ends loaded; non-jamming."
+    },
+    {
+      "id": "knots-scoutwiki-za-cow",
+      "title": "Cow hitch (ScoutWiki, Scouts South Africa)",
+      "publisher": "ScoutWiki (Scouts South Africa)",
+      "url": "https://scoutwiki.scouts.org.za/wiki/Cow_hitch",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the cow hitch attaches a rope to an object; made of two half hitches tied in opposing directions, unlike the clove hitch; also called lark's head, strap hitch and girth hitch; can be tied without access to the ends of the rope."
+    },
+    {
+      "id": "knots-wikipedia-heaving-line-knot",
+      "title": "Heaving line knot (Wikipedia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heaving_line_knot",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: make a bight in the tail end of the rope, wrap the working end round the tail towards the bight end with several turns, pass the end through the bight, and pull the standing part to close the bight; it adds weight to the end of a rope so it is easier to throw; in nautical use often tied in the end of a messenger line used to pull a larger rope such as a hawser; the monkey's fist is a well-known heaving line knot."
+    },
+    {
+      "id": "knots-wikipedia-monkeys-fist",
+      "title": "Monkey's fist (Wikipedia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Monkey%27s_fist",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the monkey's fist is most often used as the weight in a heaving line thrown between ship and dock, the other end of the light line attached to a heavier line; it is a ball-shaped knot of turns in three directions; it is often tied round a small weight, but this may be considered unsafe and poor seamanship; quotes the UK Maritime and Coastguard Agency that to prevent personal injury the fist should be made only with rope and should not contain added weighting materials."
+    },
+    {
+      "id": "knots-scoutwiki-monkeys-fist",
+      "title": "Monkey's fist (ScoutWiki)",
+      "publisher": "ScoutWiki",
+      "url": "https://en.scoutwiki.org/Monkey%27s_fist",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports the tying method: three wraps round the fingers; then three turns round those wraps; then three more turns passed inside the first set and outside the second; then tighten. Used as the weight in a heaving line, to make the line easier to throw."
     }
   ]
 }
