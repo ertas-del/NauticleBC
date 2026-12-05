@@ -4,7 +4,7 @@
 set -u
 dest="app/src/main/assets/map"
 mkdir -p "$dest"
-for f in coast.bin names.json lights.json depth.bin sst.json; do
+for f in coast.bin names.json lights.json depth.bin sst.json vts.json; do
   if gh release download map-data -p "$f" -D "$dest" --clobber 2>/dev/null; then
     echo "map data: $f $(stat -c %s "$dest/$f") bytes"
   else

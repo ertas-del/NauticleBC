@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       layers:
-        description: "Layers to build: all, or a comma list of coast, names, lights, depth, sst"
+        description: "Layers to build: all, or a comma list of coast, names, lights, depth, sst, vts"
         default: all
 
 permissions:
@@ -116,6 +116,15 @@ jobs:
         with:
           path: lights-pdf
           key: ccg-list-of-lights-${{ github.run_id }}
+
+      - name: VTS calling-in points from Radio Aids to Marine Navigation, Part 3 (non-commercial reproduction)
+        if: contains(env.LAYERS, 'vts') || env.LAYERS == 'all'
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors -o ramn-part3.html \
+            "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html"
+          ls -la ramn-part3.html
+          python3 tools/map/build_vts.py ramn-part3.html out/vts.json out/vts-debug.txt
 
       - name: Licence texts to read (CHS NONNA, for the depth layer)
         if: contains(env.LAYERS, 'licences')
