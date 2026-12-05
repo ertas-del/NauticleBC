@@ -1,0 +1,189 @@
+{
+  "module": "net-mending",
+  "questions": [
+    {
+      "id": "net-mending.netting-terms-and-tools.q01",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How many bars meet at a knot in undamaged netting, away from the edges?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "correct_index": 2,
+      "explanation": "Every knot in good netting has four bars; fewer only at an edge.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q02",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a three-legger?",
+      "options": [
+        "A knot left with only three bars",
+        "A mesh with one bar missing at the edge",
+        "A three-strand twine",
+        "A needle with three prongs"
+      ],
+      "correct_index": 0,
+      "explanation": "A knot with three bars is a three-legger; mends start and finish on them.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q03",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is stretched mesh measured?",
+      "options": [
+        "Inside the open diamond, bar to bar",
+        "Knot centre to opposite knot centre, with the mesh pulled closed",
+        "Along one bar",
+        "Across the widest point of the open mesh"
+      ],
+      "correct_index": 1,
+      "explanation": "Stretched mesh is centre to centre of opposite knots in a fully stretched mesh.",
+      "source_ids": [
+        "netmend-fao-workbook"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q04",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the best way to measure the stretched mesh of a piece of netting?",
+      "options": [
+        "Measure one mesh carefully",
+        "Stretch it, measure across 10 meshes knot centre to knot centre, divide by 10",
+        "Measure the inside of 2 meshes and add them",
+        "Count the meshes in a metre"
+      ],
+      "correct_index": 1,
+      "explanation": "Measure across 10 meshes and divide by 10.",
+      "source_ids": [
+        "netmend-fao-workbook"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q05",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does it matter whether a rule gives stretched mesh or mesh opening?",
+      "options": [
+        "They are the same thing",
+        "Mesh opening is the inside measure and is smaller; regulations often use it",
+        "Stretched mesh is only for wire",
+        "Mesh opening is always twice stretched mesh"
+      ],
+      "correct_index": 1,
+      "explanation": "Mesh opening is the inside measure between the knots; regulations often use mesh opening.",
+      "source_ids": [
+        "netmend-fao-workbook"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q06",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the mesh gauge for?",
+      "options": [
+        "Cutting the twine",
+        "Keeping every mesh the same size",
+        "Holding the twine",
+        "Measuring twine strength"
+      ],
+      "correct_index": 1,
+      "explanation": "The gauge keeps meshes equal in size; the needle holds the twine.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q07",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What twine should a mend be made with?",
+      "options": [
+        "Any twine that is handy",
+        "Twine of the same specification as the netting",
+        "Twine twice as thick",
+        "Wire"
+      ],
+      "correct_index": 1,
+      "explanation": "Use twine of the same specification as the netting.",
+      "source_ids": [
+        "netmend-fao-netcage"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.netting-terms-and-tools.q08",
+      "lesson_id": "net-mending.netting-terms-and-tools",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Which knot is used to start and finish a mend, and with slippery twine?",
+      "options": [
+        "Granny knot",
+        "Double sheet bend",
+        "Clove hitch",
+        "Overhand knot"
+      ],
+      "correct_index": 1,
+      "explanation": "The double sheet bend is used to start or finish a mend or patch, and with slippery twine.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

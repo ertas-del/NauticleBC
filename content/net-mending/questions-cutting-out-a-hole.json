@@ -1,0 +1,121 @@
+{
+  "module": "net-mending",
+  "questions": [
+    {
+      "id": "net-mending.cutting-out-a-hole.q01",
+      "lesson_id": "net-mending.cutting-out-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What should you do with each damaged spot you find when checking a net?",
+      "options": [
+        "Mend it at once and stop checking",
+        "Mark it with a piece of twine and come back to it",
+        "Cut the net there",
+        "Note it only if it is large"
+      ],
+      "correct_index": 1,
+      "explanation": "Check systematically and mark each spot with twine to return to.",
+      "source_ids": [
+        "netmend-fao-netcage"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.cutting-out-a-hole.q02",
+      "lesson_id": "net-mending.cutting-out-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Where netting is missing rather than torn, what is usually easier?",
+      "options": [
+        "A patch",
+        "Lacing",
+        "Leaving it",
+        "Knotting the edges together"
+      ],
+      "correct_index": 0,
+      "explanation": "Where netting is missing a patch is easier than mending the hole.",
+      "source_ids": [
+        "netmend-fao-netcage",
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.cutting-out-a-hole.q03",
+      "lesson_id": "net-mending.cutting-out-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When the hole is trimmed, how many three-leggers should be left?",
+      "options": [
+        "None",
+        "One",
+        "Two: one to start and one to finish",
+        "As many as there were"
+      ],
+      "correct_index": 2,
+      "explanation": "Leave one three-legger to start from and one to finish on; cut out the rest.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.cutting-out-a-hole.q04",
+      "lesson_id": "net-mending.cutting-out-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What happens to pickup knots and sider knots when a hole is trimmed?",
+      "options": [
+        "Both are left",
+        "Pickups are cut out completely; siders stay with at least 1 cm of end",
+        "Siders are cut out; pickups stay",
+        "Both are cut out"
+      ],
+      "correct_index": 1,
+      "explanation": "Pickup knots are removed entirely; sider knots stay, with at least 1 cm of end.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.cutting-out-a-hole.q05",
+      "lesson_id": "net-mending.cutting-out-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "Two three-leggers meet next to each other on the edge of a hole. What do you do?",
+      "options": [
+        "Leave both",
+        "Cut between them to remove both",
+        "Tie them together",
+        "Start the mend there"
+      ],
+      "correct_index": 1,
+      "explanation": "Where two three-leggers meet, cut between them to remove both.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

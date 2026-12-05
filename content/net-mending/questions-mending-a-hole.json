@@ -1,0 +1,146 @@
+{
+  "module": "net-mending",
+  "questions": [
+    {
+      "id": "net-mending.mending-a-hole.q01",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Where does a mend start?",
+      "options": [
+        "Anywhere on the edge",
+        "On the starting three-legger",
+        "On a sider",
+        "In the middle of the hole"
+      ],
+      "correct_index": 1,
+      "explanation": "Start with a double sheet bend on the starting three-legger.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.mending-a-hole.q02",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When may you go to a sider?",
+      "options": [
+        "Whenever you like",
+        "Only when a square mesh can be formed",
+        "Only at the start",
+        "Never"
+      ],
+      "correct_index": 1,
+      "explanation": "Go to a sider only when a square mesh can be formed.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.mending-a-hole.q03",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is not allowed when mending?",
+      "options": [
+        "Picking up a point with a sheet bend",
+        "Going sider to sider on the same side",
+        "Finishing on a three-legger",
+        "Sizing each bar against the last"
+      ],
+      "correct_index": 1,
+      "explanation": "You cannot go sider to sider on the same side, and you cannot pick up on a sider.",
+      "source_ids": [
+        "netmend-dealteris-twinework"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.mending-a-hole.q04",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is each point picked up?",
+      "options": [
+        "With a sheet bend, the bar sized against the bars already made",
+        "With a clove hitch",
+        "With an overhand knot",
+        "By tying the twine round the knot twice"
+      ],
+      "correct_index": 0,
+      "explanation": "Points are picked up with a sheet bend, each bar measured against the knots already made.",
+      "source_ids": [
+        "netmend-dealteris-twinework",
+        "netmend-seagrant-guide",
+        "netmend-fao-netcage"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.mending-a-hole.q05",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "While learning, which is better?",
+      "options": [
+        "Bars a little small",
+        "Bars a little large",
+        "Bars of any size",
+        "Skipping the gauge"
+      ],
+      "correct_index": 1,
+      "explanation": "Learners should make bars slightly larger rather than smaller.",
+      "source_ids": [
+        "netmend-seagrant-guide"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "net-mending.mending-a-hole.q06",
+      "lesson_id": "net-mending.mending-a-hole",
+      "tickets": [
+        "fishing-master-4",
+        "master-limited-60gt",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "How do the older manuals finish a mend?",
+      "options": [
+        "A reef knot on the last point",
+        "A sheet bend and a half hitch round the bar opposite the last bar",
+        "Two overhand knots",
+        "Melting the end"
+      ],
+      "correct_index": 1,
+      "explanation": "Finish with a sheet bend and a half hitch round the bar opposite the last bar formed.",
+      "source_ids": [
+        "netmend-fao-netcage",
+        "netmend-seagrant-guide"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
