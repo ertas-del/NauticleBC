@@ -224,14 +224,15 @@ private fun MapView(
         buildSet {
             add(MapLayer.GRID)
             if (depth != null) add(MapLayer.DEPTH)
-            if (lights.isNotEmpty()) addAll(listOf(MapLayer.MAJOR_LIGHTS, MapLayer.LIGHTS, MapLayer.BUOYS, MapLayer.SECTORS, MapLayer.RANGES, MapLayer.LIGHT_LABELS, MapLayer.FOG, MapLayer.PRIVATE))
-            if (names.isNotEmpty()) addAll(MapLayer.NAME_KINDS.keys)
+            if (lights.isNotEmpty()) addAll(listOf(MapLayer.MAJOR_LIGHTS, MapLayer.COASTAL_LIGHTS, MapLayer.HARBOUR_LIGHTS, MapLayer.BUOYS, MapLayer.SECTORS, MapLayer.RANGES, MapLayer.LIGHT_LABELS, MapLayer.FOG, MapLayer.PRIVATE))
+            if (names.isNotEmpty()) addAll(MapLayer.NAME_LAYERS)
             if (stations.isNotEmpty()) add(MapLayer.SST)
             if (pilots.isNotEmpty()) add(MapLayer.PILOTS)
         }
     }
-    val showNames = MapLayer.NAME_KINDS.keys.any { it in layers }
-    val nameKinds = MapLayer.NAME_KINDS.filterKeys { it in layers }.values.toSet()
+    val showNames = MapLayer.NAME_LAYERS.any { it in layers }
+    // Which layer each name is in, worked out once (names are split by kind and by the words in them).
+    val nameLayers = remember(names) { names.map { nameLayer(it) } }
     val showDepth = MapLayer.DEPTH in layers
     val depthCache = remember(depth) { LruCache<Long, List<Pair<Int, Path>>>(400) }
     val shownLights = remember(lights, layers) { lights.filter { lightShown(it, layers) } }
@@ -399,7 +400,7 @@ private fun MapView(
                 shownLights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed,
                 labels = MapLayer.LIGHT_LABELS in layers, fog = MapLayer.FOG in layers,
             )
-            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed, nameKinds)
+            if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed) { i -> nameLayers[i] in layers }
             if (MapLayer.GRID in layers) graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
             // Centre cross: the position read out below.
@@ -533,7 +534,7 @@ private const val MAX_LABELS = 160
 private fun DrawScope.placeNames(
     names: List<MapName>, zoom: Double, cx: Double, cy: Double, s: Double,
     measurer: TextMeasurer, styles: Map<String, TextStyle>, layouts: HashMap<Int, TextLayoutResult>,
-    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>, kinds: Set<String>,
+    halo: Color, ink: Color, placed: MutableList<androidx.compose.ui.geometry.Rect>, shown: (Int) -> Boolean,
 ) {
     val w = size.width
     val h = size.height
@@ -541,7 +542,7 @@ private fun DrawScope.placeNames(
     val dot = 2.5.dp.toPx()
     var drawn = 0
     for ((i, name) in names.withIndex()) {
-        if (name.z > zoom + 0.25 || name.k !in kinds) continue
+        if (name.z > zoom + 0.25 || !shown(i)) continue
         val px = ((name.x - cx) * s + w / 2).toFloat()
         val py = ((name.y - cy) * s + h / 2).toFloat()
         if (px < -200 || px > w + 200 || py < -50 || py > h + 50) continue
