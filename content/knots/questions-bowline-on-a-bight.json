@@ -1,0 +1,108 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.bowline-on-a-bight.q01",
+      "lesson_id": "knots.bowline-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What does a bowline on a bight make?",
+      "options": [
+        "Two fixed loops that do not slip",
+        "One running loop that closes under load",
+        "A stopper knot at the end of a rope",
+        "A bend joining two ropes"
+      ],
+      "correct_index": 0,
+      "explanation": "It makes two non-slipping loops using both parts of a doubled rope.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline-on-a-bight.q02",
+      "lesson_id": "knots.bowline-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a bowline on a bight handy when no end of the rope is free?",
+      "options": [
+        "It is tied with a single strand near the end",
+        "It is made with the bight, so it can be tied in the middle of a rope",
+        "It needs the rope cut first",
+        "It is tied round a post, not in the rope"
+      ],
+      "correct_index": 1,
+      "explanation": "It is worked with the bight of a doubled rope, so no end is needed.",
+      "source_ids": [
+        "knots-fm5-125",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline-on-a-bight.q03",
+      "lesson_id": "knots.bowline-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "After pushing the bight up through the small loop, what is the next step?",
+      "options": [
+        "Tuck the bight back down beside the standing part",
+        "Tie a half hitch round the eyes",
+        "Open the bight out and pass the whole knot through it",
+        "Cut the bight to make two ends"
+      ],
+      "correct_index": 2,
+      "explanation": "Open out the bight and pass the whole knot through it, then haul taut.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline-on-a-bight.q04",
+      "lesson_id": "knots.bowline-on-a-bight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "How do you start a bowline on a bight?",
+      "options": [
+        "With both parts of the rope together, as for an ordinary bowline",
+        "With a clove hitch round the standing part",
+        "With an overhand knot in the single end",
+        "With two turns round a post"
+      ],
+      "correct_index": 0,
+      "explanation": "Using both parts together, start as for an ordinary bowline.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

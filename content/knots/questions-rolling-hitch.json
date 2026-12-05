@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.rolling-hitch.q01",
+      "lesson_id": "knots.rolling-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a rolling hitch mainly used for?",
+      "options": [
+        "Gripping a spar or a larger rope for a pull along it",
+        "Joining two ropes of the same size end to end",
+        "Making a fixed loop to drop over a bollard",
+        "Shortening a rope without cutting it"
+      ],
+      "correct_index": 0,
+      "explanation": "It grips a spar or a larger rope for a lengthwise pull, and is used to bend a small rope to a larger one, as in a rope stopper.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125",
+        "knots-scoutwiki-za-rolling"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.rolling-hitch.q02",
+      "lesson_id": "knots.rolling-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "A rolling hitch is made like which other hitch, with one extra turn?",
+      "options": [
+        "Timber hitch",
+        "Clove hitch",
+        "Cleat hitch",
+        "Sheet bend"
+      ],
+      "correct_index": 1,
+      "explanation": "It is started and finished like a clove hitch, with an extra round turn between the first and last hitches.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.rolling-hitch.q03",
+      "lesson_id": "knots.rolling-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Which way should the turns of a rolling hitch work?",
+      "options": [
+        "Away from the pull, so the end finishes on the pull side",
+        "It makes no difference which way they go",
+        "Towards the pull, with the end then brought out over the standing part away from it",
+        "Round the standing part only, not the spar"
+      ],
+      "correct_index": 2,
+      "explanation": "The turns work towards the direction of pull; the end comes out over the standing part away from the pull and is finished like a clove hitch.",
+      "source_ids": [
+        "knots-scoutwiki-za-rolling"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.rolling-hitch.q04",
+      "lesson_id": "knots.rolling-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "A rolling hitch on a stopper is creeping under a very heavy strain. What do the old books suggest?",
+      "options": [
+        "Back the end round the larger rope the opposite way in long turns and stop it",
+        "Add a granny knot on top of the hitch",
+        "Take the turns off and use a single half hitch",
+        "Wet the hitch so it swells and grips"
+      ],
+      "correct_index": 0,
+      "explanation": "Under severe strain, back the end round the larger rope the opposite way and stop it.",
+      "source_ids": [
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
