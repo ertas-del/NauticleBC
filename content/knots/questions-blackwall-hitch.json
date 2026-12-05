@@ -1,0 +1,108 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.blackwall-hitch.q01",
+      "lesson_id": "knots.blackwall-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a Blackwall hitch for?",
+      "options": [
+        "A quick, temporary way to secure a rope to a hook",
+        "A permanent eye in a mooring line",
+        "Joining two hawsers",
+        "Shortening a rope"
+      ],
+      "correct_index": 0,
+      "explanation": "It is a quick, temporary way to put a rope on a hook.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.blackwall-hitch.q02",
+      "lesson_id": "knots.blackwall-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What holds a Blackwall hitch?",
+      "options": [
+        "A stopper knot in the end",
+        "The standing part lying over the end and jamming it under strain",
+        "Two round turns on the shank",
+        "A seizing round the hook"
+      ],
+      "correct_index": 1,
+      "explanation": "Under strain the standing part jams the end against the hook.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.blackwall-hitch.q03",
+      "lesson_id": "knots.blackwall-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When should you use a Blackwall hitch?",
+      "options": [
+        "Only under a constant strain, and never for a person",
+        "Whenever a load will come and go",
+        "For lowering a person",
+        "For towing in a seaway"
+      ],
+      "correct_index": 0,
+      "explanation": "It is only for constant strain; never trust a life to it.",
+      "source_ids": [
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.blackwall-hitch.q04",
+      "lesson_id": "knots.blackwall-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "How can a Blackwall hitch be made more secure?",
+      "options": [
+        "Take another round turn before passing the end under the standing part",
+        "Leave the end longer",
+        "Grease the hook",
+        "Make it with the end over the standing part"
+      ],
+      "correct_index": 0,
+      "explanation": "Another round turn before passing the end under makes it more secure; the double Blackwall holds better still.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

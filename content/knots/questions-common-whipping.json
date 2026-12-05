@@ -1,0 +1,108 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.common-whipping.q01",
+      "lesson_id": "knots.common-whipping",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Why is a rope's end whipped?",
+      "options": [
+        "To stop it unravelling",
+        "To make it heavier for throwing",
+        "To mark its length",
+        "To make a loop"
+      ],
+      "correct_index": 0,
+      "explanation": "Whipping stops a rope's end fraying.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.common-whipping.q02",
+      "lesson_id": "knots.common-whipping",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Where do the first turns of a common whipping start?",
+      "options": [
+        "At the very end of the rope",
+        "Furthest from the rope's end, working towards it",
+        "In the middle of the rope",
+        "Anywhere, as long as they are loose"
+      ],
+      "correct_index": 1,
+      "explanation": "Start furthest from the rope's end and take the turns over rope and twine.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.common-whipping.q03",
+      "lesson_id": "knots.common-whipping",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is a common whipping finished?",
+      "options": [
+        "With a reef knot on top",
+        "The twine laid back in a loop, turns taken over it, then the end pulled snug and cut short",
+        "With a half hitch round the rope",
+        "By melting the twine"
+      ],
+      "correct_index": 1,
+      "explanation": "Lay a loop back along the rope, take turns over it until nearly used up, pull the end through and cut short.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.common-whipping.q04",
+      "lesson_id": "knots.common-whipping",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Which whipping is described as more permanent than the common whipping?",
+      "options": [
+        "Palm and needle whipping",
+        "Granny whipping",
+        "Slipped whipping",
+        "Clove whipping"
+      ],
+      "correct_index": 0,
+      "explanation": "The palm and needle whipping, sewn through the strands, is more permanent.",
+      "source_ids": [
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
