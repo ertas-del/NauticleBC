@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.figure-of-eight.q01",
+      "lesson_id": "knots.figure-of-eight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a figure of eight knot mainly used for?",
+      "options": [
+        "To join two ropes of different sizes",
+        "To stop a rope running out through a block",
+        "To make a fixed loop in the end of a mooring line",
+        "To make a rope fast to a post or rail"
+      ],
+      "correct_index": 1,
+      "explanation": "It is a stopper knot tied in the end of a rope so the end cannot run out through a block, fairlead or sheave.",
+      "source_ids": [
+        "knots-fm5-125",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight.q02",
+      "lesson_id": "knots.figure-of-eight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why use a figure of eight rather than an overhand knot as a stopper?",
+      "options": [
+        "It is bigger and easy to untie, even after a load",
+        "It is the only stopper knot allowed through a block",
+        "It doubles the strength of the rope where it is tied",
+        "It can be tied in the middle of a rope"
+      ],
+      "correct_index": 0,
+      "explanation": "The figure of eight is larger than an overhand, so it is less likely to pull through, and it unties easily. The overhand is small and jams.",
+      "source_ids": [
+        "knots-fm5-125",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight.q03",
+      "lesson_id": "knots.figure-of-eight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "You made a loop with the end over the standing part. What comes next for a figure of eight?",
+      "options": [
+        "Push the end straight down through the loop",
+        "Take the end round behind the standing part",
+        "Tuck the end under the loop from the back",
+        "Make a second loop and lay it on the first"
+      ],
+      "correct_index": 1,
+      "explanation": "Round behind the standing part first, then over and down through the loop from the front. Going straight through the loop makes an overhand knot.",
+      "source_ids": [
+        "knots-fm5-125",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.figure-of-eight.q04",
+      "lesson_id": "knots.figure-of-eight",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "About how much does an overhand knot reduce the strength of a straight rope, according to a US Army rigging manual?",
+      "options": [
+        "About 10 per cent",
+        "About 25 per cent",
+        "About 55 per cent",
+        "About 90 per cent"
+      ],
+      "correct_index": 2,
+      "explanation": "FM 5-125 says an overhand knot reduces the strength of a straight rope by 55 per cent, and that knots, sharp bends and shock loads can cut strength by as much as half.",
+      "source_ids": [
+        "knots-fm5-125",
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

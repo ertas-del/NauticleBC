@@ -1,0 +1,113 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.bowline.q01",
+      "lesson_id": "knots.bowline",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What does a bowline make?",
+      "options": [
+        "A loop that slides tight round the post it is on",
+        "A fixed loop that does not slip or tighten",
+        "A stopper in the end of a rope",
+        "A join between two ropes of different sizes"
+      ],
+      "correct_index": 1,
+      "explanation": "A bowline makes a fixed loop in the end of a rope that keeps its size under strain and can be untied afterwards.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline.q02",
+      "lesson_id": "knots.bowline",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When you make the small loop for a bowline, which part lies on top?",
+      "options": [
+        "The standing part",
+        "The part leading to the end",
+        "Either; it does not matter",
+        "Neither, the parts lie side by side"
+      ],
+      "correct_index": 1,
+      "explanation": "The part going towards the end lies on top. Made the other way, the end pulls straight out.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline.q03",
+      "lesson_id": "knots.bowline",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "After the end comes up through the small loop, where does it go?",
+      "options": [
+        "Round behind the standing part",
+        "Straight back down the same way",
+        "Round the outside of the eye",
+        "Under the small loop from the front"
+      ],
+      "correct_index": 0,
+      "explanation": "Up out of the hole, round the tree (behind the standing part), and back down the hole.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.bowline.q04",
+      "lesson_id": "knots.bowline",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "There is no free end, but you need a fixed loop in the middle of the rope. Which knot do you tie?",
+      "options": [
+        "A clove hitch",
+        "A bowline on a bight",
+        "A sheet bend",
+        "A figure of eight"
+      ],
+      "correct_index": 1,
+      "explanation": "A bowline on a bight makes a fixed loop in the middle of a rope using both parts together.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

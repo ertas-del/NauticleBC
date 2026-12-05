@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "knots-jutsum-pg-images",
+      "title": "Knots, Bends, Splices (J. Netherclift Jutsum), Project Gutenberg illustrated edition",
+      "publisher": "Project Gutenberg (eBook 30983)",
+      "url": "https://gutenberg.org/cache/epub/30983/pg30983-images.html",
+      "edition": "Public domain; accessed 2026-12-05",
+      "kind": "textbook",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool asked for the tying methods. Supports: overhand (pass the end up through the bight and draw taut); figure of eight (back the end round behind the standing part, bring it over, dip it down through the bight, haul taut); reef knot as the simplest of knots, one part kept in front of the other; sheet bend (form an eye in one rope, pass the other rope's end under the eye, up through it, and a half hitch round the eye's parts; passing the end round again for security); bowline (throw a loop over the end, lead the end round behind the standing part, pass it down through the loop, haul taut); bowline on the bight (both parts together, open out the bight, pass the whole knot through it); round turn and two half hitches as the commonest way to make a rope fast to a bollard, the end stopped back for security; clove hitch as a jamming form of two half hitches; rolling hitch (like a clove hitch with an extra round turn round the standing part and the larger rope); timber hitch (a half hitch with a long end twisted back round its own part; add a half hitch for sustained strain); fisherman's bend (two round turns, end back under the standing part and second turn, secured with a half hitch); cat's paw; Blackwall hitch; sheepshank (half hitch round both parts of each bight, seize or toggle the bights); common whipping. No knot strength figures."
+    },
+    {
+      "id": "knots-verrill-pg",
+      "title": "Knots, Splices and Rope Work (A. Hyatt Verrill)",
+      "publisher": "Project Gutenberg (eBook 13510)",
+      "url": "https://www.gutenberg.org/cache/epub/13510/pg13510.txt",
+      "edition": "Public domain; accessed 2026-12-05",
+      "kind": "textbook",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: overhand knot; square or reef knot (left end over and under the right, then right over and under the left) and the granny as the wrong-handed version that is not reliable; bowline (bight with the end over the standing part, end back through, under, over and under, then down through the bight); clove hitch (end round the spar, over itself, round again, and under itself between rope and spar); two half hitches (round the post, then over and round the standing part, a second half hitch beside the first); timber hitch (end round the spar and the standing part, twisted three or more times, optional half hitch further along); cat's paw; Blackwall hitch; sheepshank, with its ends seized; common whipping."
+    },
+    {
+      "id": "knots-aldridge-pg",
+      "title": "Knots: a study of marlinespike seamanship (A. F. Aldridge, 1918)",
+      "publisher": "Project Gutenberg (eBook 78376); first published by The Rudder Publishing Company",
+      "url": "https://gutenberg.org/cache/epub/78376/pg78376-images.html",
+      "edition": "1918, public domain; accessed 2026-12-05",
+      "kind": "textbook",
+      "reproduction": "permitted",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool (first 100 000 of about 155 000 characters). Supports: bowline; bowline on the bight; clove hitch (two half hitches jammed together); rolling hitch (like a clove hitch with an extra round turn); sheet bend and the double sheet bend (end passed round again); reef knot; figure of eight; timber hitch; fisherman's bend (two round turns, end back under the standing part and second turn as a half hitch, optionally a half hitch round its own part); cat's paw; Blackwall hitch; sheepshank; fisherman's knot (two simple knots, one slipped over each cord); cleat hitch (a round turn on the cleat, then figures of eight round the horns, twice; not finished with a half hitch over the horn); common whipping; a splice weakens a rope by about one eighth."
+    },
+    {
+      "id": "knots-fm5-125",
+      "title": "FM 5-125 / MCRP 3-17.7J, Rigging Techniques, Procedures, and Applications (Change 1)",
+      "publisher": "Headquarters, Department of the Army (United States)",
+      "url": "https://www.marines.mil/Portals/1/MCRP%203-17.7J%20With%20Ch.%201%20z.pdf",
+      "edition": "3 October 1995 with Change 1, 23 February 2001; accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "US government manual, read through an automated fetch-and-summarise tool. Supports: knots, sharp bends and shock loading can reduce rope strength by as much as 50 per cent; an overhand knot reduces the strength of a straight rope by 55 per cent; figure of eight makes a larger end knot than an overhand, stops a rope slipping through a fastening and is easy to untie; square knot ties two ropes of equal size, fails when wet or of different sizes, the second crossing tied opposite to the first, untied by pulling the bights apart; single sheet bend joins ropes of unequal size or a rope to an eye, loosens when the lines slacken; double sheet bend for equal or unequal or wet ropes, does not slip or draw tight under heavy load; bowline makes a loop that does not tighten or slip under strain; bowline on a bight makes two non-slipping loops, used where no end is free; half hitch holds a steady pull but is not secure alone; two half hitches secure an end to the standing part; round turn and two half hitches fastens a rope to a pole or spar, does not jam, seize the end for more security; clove hitch fastens a rope to a timber, pipe or post and can be tied anywhere in a rope; rolling hitch grips a rope or pole, moves when strain is relieved; timber hitch tightens under tension and loosens when strain is relieved; Blackwall hitch only for constant strain, never trust a life to it; cat's paw for a sling to a hook; butterfly; scaffold hitch; girth hitch; sheepshank is temporary unless the eyes are fastened; fisherman's bend for a light anchor or ring; whipping: wrap the end tightly with small cord, put two whippings 1 or 2 inches apart and cut between them."
+    },
+    {
+      "id": "knots-scoutwiki-clove",
+      "title": "Clove hitch (ScoutWiki)",
+      "publisher": "ScoutWiki",
+      "url": "https://en.scoutwiki.org/Clove_hitch",
+      "edition": "Accessed 2026-12-05",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports the clove hitch tied round a post: a loop round the pole with the working end on top, round once more to where the two parts cross, and the end passed under that crossing; two identical half hitches; liable to slip when loaded from one end only; not to be relied on in thin or slippery rope or with a swinging or turning load; can jam; can spill if the standing part is pulled hard the wrong way."
+    }
+  ]
+}

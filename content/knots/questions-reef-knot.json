@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.reef-knot.q01",
+      "lesson_id": "knots.reef-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is the reef (square) knot used for?",
+      "options": [
+        "Tying two ends of the same size together",
+        "Joining two ropes of very different sizes",
+        "Making a rope fast to a bollard",
+        "Stopping a line running out of a block"
+      ],
+      "correct_index": 0,
+      "explanation": "It is the common tie for two ends of the same size. To join different sizes, use a sheet bend.",
+      "source_ids": [
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.reef-knot.q02",
+      "lesson_id": "knots.reef-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Which order ties a reef knot?",
+      "options": [
+        "Left over right and under, then left over right and under",
+        "Left over right and under, then right over left and under",
+        "Right over left twice, then a half hitch on each end",
+        "Left under right, then both ends through a loop"
+      ],
+      "correct_index": 1,
+      "explanation": "The second half is made the opposite way to the first. Making both halves the same way gives a granny knot.",
+      "source_ids": [
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.reef-knot.q03",
+      "lesson_id": "knots.reef-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How can you tell a granny knot from a reef knot?",
+      "options": [
+        "The granny has a small loop left in each of its ends",
+        "The granny is flat and each rope's parts lie side by side",
+        "In the granny each rope's two parts leave on opposite sides",
+        "The granny can only be tied in wire"
+      ],
+      "correct_index": 2,
+      "explanation": "In a reef knot each rope's standing part and end lie side by side and the knot is flat. In a granny they come out on opposite sides and it sits crooked; it slips.",
+      "source_ids": [
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.reef-knot.q04",
+      "lesson_id": "knots.reef-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When does a reef knot fail, according to the rigging manual?",
+      "options": [
+        "When the ropes are wet or of different sizes",
+        "When the ropes are new, dry and exactly the same size",
+        "When it is tied in natural fibre rope",
+        "When it is tied round a bundle or a stowed sail"
+      ],
+      "correct_index": 0,
+      "explanation": "FM 5-125 says the square knot fails when the ropes are wet or of different sizes. Use a sheet bend or double sheet bend to join ropes.",
+      "source_ids": [
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

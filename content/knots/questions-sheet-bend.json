@@ -1,0 +1,113 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.sheet-bend.q01",
+      "lesson_id": "knots.sheet-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Which knot joins two ropes of different sizes?",
+      "options": [
+        "Reef knot",
+        "Sheet bend",
+        "Clove hitch",
+        "Figure of eight"
+      ],
+      "correct_index": 1,
+      "explanation": "The sheet bend joins ropes of different sizes as well as the same size. The reef knot fails with different sizes.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheet-bend.q02",
+      "lesson_id": "knots.sheet-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "In a sheet bend, which rope makes the bight?",
+      "options": [
+        "The thinner rope",
+        "The thicker rope",
+        "Whichever rope is wet",
+        "Either, it makes no difference"
+      ],
+      "correct_index": 1,
+      "explanation": "The thicker rope makes the bight; the thinner rope goes up through it, round behind both parts, and is tucked under its own standing part.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheet-bend.q03",
+      "lesson_id": "knots.sheet-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Where is the thin end tucked to finish a sheet bend?",
+      "options": [
+        "Under the bight of the thick rope",
+        "Through the eye a second time",
+        "Under its own standing part",
+        "Into the lay of the thick rope"
+      ],
+      "correct_index": 2,
+      "explanation": "The end goes under its own standing part, not under the bight. Tucking under the bight lets it fall apart.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheet-bend.q04",
+      "lesson_id": "knots.sheet-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why use a double sheet bend?",
+      "options": [
+        "It holds better and jams less, and suits wet or slippery rope",
+        "It is quicker to untie in a hurry when the line is loaded",
+        "It needs no bight in either rope",
+        "It can be tied in the middle of a rope with no free end"
+      ],
+      "correct_index": 0,
+      "explanation": "Taking the end round the bight a second time holds better and jams less; the rigging manual says the double sheet bend works with wet ropes and will not slip or draw tight under heavy load.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
