@@ -269,6 +269,14 @@
         "The Account screen has a new Contact us card. Report a bug or send feedback to nauticlebc@gmail.com straight from the app.",
         "Report a bug opens your email app with the app version and phone model already filled in, so the problem is easier to find. You can delete them before you send."
       ]
+    },
+    {
+      "id": "2026-12-05a",
+      "title": "Tickets grouped on the home screen",
+      "items": [
+        "The tickets on the home screen and the ticket list are grouped: Deck and master, Small vessels, Radio, and Safety and first aid.",
+        "SVOP is now called Small Vessel Operator (SVOP) and sits with the PCOC and SVMO under Small vessels. A ticket on its own in a row takes the whole row, so the grid no longer ends lopsided."
+      ]
     }
   ]
 }

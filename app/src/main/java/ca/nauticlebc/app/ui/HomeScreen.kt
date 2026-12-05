@@ -68,7 +68,16 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.sp
 
+/** How the tickets are grouped on the home screen and the ticket list. */
+private enum class TicketGroup(@StringRes val title: Int) {
+    DECK(R.string.ticket_group_deck),
+    SMALL(R.string.ticket_group_small),
+    RADIO(R.string.ticket_group_radio),
+    SAFETY(R.string.ticket_group_safety),
+}
+
 private data class TicketCard(
+    val group: TicketGroup,
     val id: String,
     @StringRes val titleRes: Int,
     @StringRes val descRes: Int,
@@ -78,28 +87,28 @@ private data class TicketCard(
 )
 
 private val tickets = listOf(
-    TicketCard("bridge-watch-rating", R.string.ticket_bridge_watch, R.string.ticket_bridge_watch_desc,
+    TicketCard(TicketGroup.DECK, "bridge-watch-rating", R.string.ticket_bridge_watch, R.string.ticket_bridge_watch_desc,
         R.string.ticket_cover_bridge_watch, R.drawable.ticket_art_bridge_watch),
-    TicketCard("master-limited-60gt", R.string.ticket_master_limited, R.string.ticket_master_limited_desc,
+    TicketCard(TicketGroup.DECK, "master-limited-60gt", R.string.ticket_master_limited, R.string.ticket_master_limited_desc,
         R.string.ticket_cover_master_limited, R.drawable.ticket_art_master_limited),
-    TicketCard("master-150gt-domestic", R.string.ticket_master_150, R.string.ticket_master_150_desc,
+    TicketCard(TicketGroup.DECK, "master-150gt-domestic", R.string.ticket_master_150, R.string.ticket_master_150_desc,
         R.string.ticket_cover_master_150, R.drawable.ticket_art_master_150),
-    TicketCard("svmo", R.string.ticket_svmo, R.string.ticket_svmo_desc,
-        R.string.ticket_cover_svmo, R.drawable.ticket_art_svmo),
-    TicketCard("fishing-master-4", R.string.ticket_fishing_master, R.string.ticket_fishing_master_desc,
+    TicketCard(TicketGroup.DECK, "fishing-master-4", R.string.ticket_fishing_master, R.string.ticket_fishing_master_desc,
         R.string.ticket_cover_fishing_master, R.drawable.ticket_art_fishing_master),
-    TicketCard("svop", R.string.ticket_svop, R.string.ticket_svop_desc,
+    TicketCard(TicketGroup.SMALL, "svop", R.string.ticket_svop, R.string.ticket_svop_desc,
         R.string.ticket_cover_svop, R.drawable.ticket_art_svop),
-    TicketCard("pcoc", R.string.ticket_pcoc, R.string.ticket_pcoc_desc,
+    TicketCard(TicketGroup.SMALL, "pcoc", R.string.ticket_pcoc, R.string.ticket_pcoc_desc,
         R.string.ticket_cover_pcoc, R.drawable.ticket_art_pcoc),
-    TicketCard("roc-m", R.string.ticket_roc_m, R.string.ticket_roc_m_desc,
+    TicketCard(TicketGroup.SMALL, "svmo", R.string.ticket_svmo, R.string.ticket_svmo_desc,
+        R.string.ticket_cover_svmo, R.drawable.ticket_art_svmo),
+    TicketCard(TicketGroup.RADIO, "roc-m", R.string.ticket_roc_m, R.string.ticket_roc_m_desc,
         R.string.ticket_cover_roc_m, R.drawable.ticket_art_roc_m),
-    TicketCard("roc-mc", R.string.ticket_roc_mc, R.string.ticket_roc_mc_desc,
+    TicketCard(TicketGroup.RADIO, "roc-mc", R.string.ticket_roc_mc, R.string.ticket_roc_mc_desc,
         R.string.ticket_cover_roc_mc, R.drawable.ticket_art_roc_mc),
-    TicketCard("marine-basic-first-aid", R.string.ticket_first_aid, R.string.ticket_first_aid_desc,
-        R.string.ticket_cover_first_aid, R.drawable.ticket_art_first_aid),
-    TicketCard("med-dvs", R.string.ticket_med_dvs, R.string.ticket_med_dvs_desc,
+    TicketCard(TicketGroup.SAFETY, "med-dvs", R.string.ticket_med_dvs, R.string.ticket_med_dvs_desc,
         R.string.ticket_cover_med_dvs, R.drawable.ticket_art_med_dvs),
+    TicketCard(TicketGroup.SAFETY, "marine-basic-first-aid", R.string.ticket_first_aid, R.string.ticket_first_aid_desc,
+        R.string.ticket_cover_first_aid, R.drawable.ticket_art_first_aid),
 )
 
 /** Title string for a ticket id, or null when unknown. */
@@ -278,20 +287,30 @@ fun HomeScreen(
                 style = MaterialTheme.typography.titleLarge,
                 modifier = Modifier.semantics { heading() },
             )
-            tickets.chunked(2).forEach { row ->
-                Row(
-                    modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                ) {
-                    row.forEach { ticket ->
-                        HomeTicketCard(
-                            ticket = ticket,
-                            current = ticket.id == ticketId,
-                            onClick = { onOpenTicket(ticket.id) },
-                            modifier = Modifier.weight(1f).fillMaxHeight(),
-                        )
+            // Grouped by kind of ticket, two to a row; a ticket left on its own takes the full row.
+            TicketGroup.entries.forEach { group ->
+                val inGroup = tickets.filter { it.group == group }
+                Text(
+                    stringResource(group.title),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.padding(top = 4.dp).semantics { heading() },
+                )
+                inGroup.chunked(2).forEach { row ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        row.forEach { ticket ->
+                            HomeTicketCard(
+                                ticket = ticket,
+                                current = ticket.id == ticketId,
+                                onClick = { onOpenTicket(ticket.id) },
+                                wide = row.size == 1,
+                                modifier = Modifier.weight(1f).fillMaxHeight(),
+                            )
+                        }
                     }
-                    if (row.size == 1) Spacer(Modifier.weight(1f))
                 }
             }
             if (upgrades.isNotEmpty()) {
@@ -460,7 +479,13 @@ private fun HeroBanner() {
 }
 
 @Composable
-private fun HomeTicketCard(ticket: TicketCard, current: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+private fun HomeTicketCard(
+    ticket: TicketCard,
+    current: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    wide: Boolean = false,
+) {
     Card(
         modifier = modifier.clickable(
             onClickLabel = stringResource(R.string.module_open_action),
@@ -468,6 +493,23 @@ private fun HomeTicketCard(ticket: TicketCard, current: Boolean, onClick: () -> 
         ),
         border = if (current) BorderStroke(2.dp, ticketAccent()) else null,
     ) {
+        if (wide) {
+            // On its own row: picture beside the title, so the card is no taller than its neighbours' rows.
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TicketArt(ticket.id, Modifier.width(150.dp).aspectRatio(16f / 10f))
+                Column(modifier = Modifier.padding(12.dp).weight(1f)) {
+                    Text(stringResource(ticket.titleRes), style = MaterialTheme.typography.titleMedium)
+                    if (current) {
+                        Text(
+                            stringResource(R.string.home_ticket_current),
+                            style = MaterialTheme.typography.labelLarge,
+                            color = ticketAccent(),
+                        )
+                    }
+                }
+            }
+            return@Card
+        }
         Column {
             TicketArt(ticket.id, Modifier.fillMaxWidth().aspectRatio(16f / 10f))
             Column(modifier = Modifier.padding(12.dp)) {
@@ -573,7 +615,16 @@ fun TicketListScreen(
                 .padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            items(tickets) { ticket ->
+            TicketGroup.entries.forEach { group ->
+              item(key = group.name) {
+                Text(
+                    stringResource(group.title),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.padding(top = 8.dp).semantics { heading() },
+                )
+              }
+              items(tickets.filter { it.group == group }, key = { it.id }) { ticket ->
                 val count = bundle?.getOrNull()?.lessons?.count { ticket.id in it.tickets }
                 Card(
                     modifier = Modifier
@@ -599,6 +650,7 @@ fun TicketListScreen(
                         }
                     }
                 }
+            }
             }
             item {
                 Text(
