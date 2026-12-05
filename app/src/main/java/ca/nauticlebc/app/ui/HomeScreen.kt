@@ -147,6 +147,7 @@ fun moduleDescRes(moduleId: String): Int? = when (moduleId) {
     "knots" -> R.string.module_knots_desc
     "net-mending" -> R.string.module_net_mending_desc
     "log-towing" -> R.string.module_log_towing_desc
+    "pilotage" -> R.string.module_pilotage_desc
     "chartwork" -> R.string.module_chartwork_desc
     "stability" -> R.string.module_stability_desc
     "radio" -> R.string.module_radio_desc
@@ -188,6 +189,7 @@ fun moduleTitleRes(moduleId: String): Int? = when (moduleId) {
     "knots" -> R.string.module_knots
     "net-mending" -> R.string.module_net_mending
     "log-towing" -> R.string.module_log_towing
+    "pilotage" -> R.string.module_pilotage
     "chartwork" -> R.string.module_chartwork
     "stability" -> R.string.module_stability
     "radio" -> R.string.module_radio
