@@ -71,5 +71,8 @@ class MapScreenshotTest {
             ?: data.lights?.lights?.firstOrNull()?.no
         shot("07-light-card", MapStart(lon = -130.88, lat = 54.29, zoom = 9.0, light = no))
     }
+    @Test fun sectorLights() = shot("09-victoria-sectors-z12", MapStart(lon = -123.40, lat = 48.42, zoom = 12.0))
+    @Test fun fraserRanges() = shot("10-fraser-ranges-z12", MapStart(lon = -123.07, lat = 49.115, zoom = 12.0))
+    @Test fun activePassSectorsDark() = shot("11-active-pass-sectors-dark-z12", MapStart(lon = -123.32, lat = 48.86, zoom = 12.0), Look.NIGHT)
     @Test fun sstCard() = shot("08-sst-card", MapStart(lon = -130.6, lat = 53.5, zoom = 7.0, station = "Bonilla Island"))
 }
