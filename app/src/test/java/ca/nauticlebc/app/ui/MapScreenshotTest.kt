@@ -77,5 +77,6 @@ class MapScreenshotTest {
     @Test fun fraserRanges() = shot("10-fraser-ranges-z12", MapStart(lon = -123.07, lat = 49.115, zoom = 12.0))
     @Test fun activePassSectorsDark() = shot("11-active-pass-sectors-dark-z12", MapStart(lon = -123.32, lat = 48.86, zoom = 12.0), Look.NIGHT)
     @Test fun pilotCard() = shot("12-pilot-card-triple-island", MapStart(lon = -130.75, lat = 54.25, zoom = 9.0, pilot = "Triple Island (Prince Rupert)"))
+    @Test fun layersPanel() = shot("13-layers-panel", MapStart(lon = -130.33, lat = 54.30, zoom = 11.0, layersOpen = true))
     @Test fun sstCard() = shot("08-sst-card", MapStart(lon = -130.6, lat = 53.5, zoom = 7.0, station = "Bonilla Island"))
 }
