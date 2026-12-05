@@ -1,0 +1,108 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.cow-hitch.q01",
+      "lesson_id": "knots.cow-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the difference between a cow hitch and a clove hitch?",
+      "options": [
+        "The cow hitch's two half hitches go opposite ways; the clove hitch's go the same way",
+        "The cow hitch has a round turn first",
+        "The clove hitch is made with the bight only",
+        "There is no difference"
+      ],
+      "correct_index": 0,
+      "explanation": "A cow hitch is two half hitches in opposing directions; a clove hitch's go the same way.",
+      "source_ids": [
+        "knots-wikipedia-cow-hitch",
+        "knots-scoutwiki-za-cow"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cow-hitch.q02",
+      "lesson_id": "knots.cow-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "When can a cow hitch fail?",
+      "options": [
+        "When both parts are loaded equally",
+        "When only one standing part takes the strain",
+        "When it is wet",
+        "When it is tied with the bight"
+      ],
+      "correct_index": 1,
+      "explanation": "It can fail unless equal tension is on both standing parts.",
+      "source_ids": [
+        "knots-wikipedia-cow-hitch"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cow-hitch.q03",
+      "lesson_id": "knots.cow-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Which is another name for the cow hitch?",
+      "options": [
+        "Lark's head",
+        "Sheepshank",
+        "Bowline",
+        "Fisherman's bend"
+      ],
+      "correct_index": 0,
+      "explanation": "It is also called a lark's head or girth hitch.",
+      "source_ids": [
+        "knots-wikipedia-cow-hitch",
+        "knots-scoutwiki-za-cow"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cow-hitch.q04",
+      "lesson_id": "knots.cow-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Why is a cow hitch handy in the middle of a rope?",
+      "options": [
+        "It can be tied with the bight, without reaching either end",
+        "It needs both ends",
+        "It must be spliced",
+        "It is only tied round a cleat"
+      ],
+      "correct_index": 0,
+      "explanation": "It can be tied with a bight, without access to the ends.",
+      "source_ids": [
+        "knots-wikipedia-cow-hitch",
+        "knots-scoutwiki-za-cow"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

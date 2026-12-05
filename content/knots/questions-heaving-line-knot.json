@@ -1,0 +1,107 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.heaving-line-knot.q01",
+      "lesson_id": "knots.heaving-line-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "Why is a knot such as a monkey's fist put in the end of a heaving line?",
+      "options": [
+        "To add weight so the line is easier to throw",
+        "To stop the line being caught",
+        "To join it to the hawser",
+        "To mark the line's length"
+      ],
+      "correct_index": 0,
+      "explanation": "The knot adds weight to the end so the line carries when thrown.",
+      "source_ids": [
+        "knots-wikipedia-heaving-line-knot",
+        "knots-wikipedia-monkeys-fist"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.heaving-line-knot.q02",
+      "lesson_id": "knots.heaving-line-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is bent to the other end of a heaving line once it is caught?",
+      "options": [
+        "A heavier line such as a hawser",
+        "A fender",
+        "Nothing; it is only a signal",
+        "A lifebuoy"
+      ],
+      "correct_index": 0,
+      "explanation": "The light line is used to pull across a heavier line such as a hawser.",
+      "source_ids": [
+        "knots-wikipedia-heaving-line-knot",
+        "knots-wikipedia-monkeys-fist"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.heaving-line-knot.q03",
+      "lesson_id": "knots.heaving-line-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What should go inside a monkey's fist?",
+      "options": [
+        "Rope only, with no added weight",
+        "A lead weight",
+        "A steel nut",
+        "A stone"
+      ],
+      "correct_index": 0,
+      "explanation": "To prevent injury the fist should be made only with rope, with no added weighting material.",
+      "source_ids": [
+        "knots-wikipedia-monkeys-fist"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.heaving-line-knot.q04",
+      "lesson_id": "knots.heaving-line-knot",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is a heaving line knot finished?",
+      "options": [
+        "The end goes through the bight and the standing part is pulled to close it",
+        "With a half hitch round the standing part",
+        "With a reef knot",
+        "By seizing the end to the bight"
+      ],
+      "correct_index": 0,
+      "explanation": "Pass the end through the bight, then pull the standing part to close the bight on it.",
+      "source_ids": [
+        "knots-wikipedia-heaving-line-knot"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

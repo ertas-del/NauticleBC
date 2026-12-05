@@ -734,3 +734,70 @@ def blackwall_hitch():
 
 
 KNOTS["blackwall-hitch"] = blackwall_hitch
+
+
+# --- Cow hitch (lark's head) made with the bight on a rail --------------------------------------------------------
+CH_A = [(290, 330, 0), (290, 200, 0.5), (292, 150, 1), (296, 118, 1), (302, 104, 0)]
+CH_B = [(340, 104, 0), (346, 118, 1), (350, 150, 1), (350, 200, 0.5), (350, 330, 0)]
+
+
+def cow_hitch():
+    from rope import rail
+    H = 340
+
+    def P():
+        p = Panel(W, H); p.add(rail(80, 560, 150, h=60)); return p
+    behind = [(306, 112, -1), (306, 180, -1), (306, 240, -1), (320, 262, -1), (334, 240, -1), (334, 180, -1), (336, 112, -1)]
+    s1 = P(); s1.add(rope(CH_A + behind + CH_B, width=14, end_finish="none"))
+    s1.label(150, 322, "to the load", size=16, weight="400"); s1.label(384, 322, "to the load", size=16, weight="400")
+    s1.label(352, 270, "bight, behind", size=16, weight="400")
+    fwd = [(300, 112, -1), (272, 160, -1), (266, 192, 0), (262, 230, 1), (288, 262, 2), (320, 268, 2), (352, 262, 2),
+           (378, 230, 1), (374, 192, 0), (368, 160, -1), (342, 112, -1)]
+    s2 = P(); s2.add(rope(CH_A + fwd + CH_B, width=14, end_finish="none")); s2.arrow([(410, 250), (420, 200), (404, 168)])
+    done = [(300, 112, -1), (272, 160, -1), (266, 192, 0), (268, 178, 1.5), (296, 162, 2), (320, 160, 2), (344, 162, 2),
+            (372, 178, 1.5), (374, 192, 0), (368, 160, -1), (342, 112, -1)]
+    s3 = P(); s3.add(rope(CH_A + done + CH_B, width=14, end_finish="none"))
+    return "Cow hitch", [
+        ("Hang the bight over the rail, behind it", s1),
+        ("Bring the bight forward under the rail", s2),
+        ("Lift it up over both parts and pull snug", s3),
+    ]
+
+
+KNOTS["cow-hitch"] = cow_hitch
+
+
+# --- Heaving line knot: a bight in the end, the end wrapped round both parts, then through the bight ---------------
+HL_TOP, HL_BOT = 150, 174
+HL_SP = [(10, 150, 0), (300, 150, 0), (500, 150, 0), (536, 152, 0), (552, 162, 0), (536, 172, 0), (500, 174, 0),
+         (400, 174, 0), (300, 174, 0), (236, 174, 0)]
+
+
+def wraps(xa, xb, n, top=HL_TOP, bot=HL_BOT):
+    pts, s = [], (xb - xa) / n
+    for i in range(n):
+        x = xa + i * s
+        pts += [(x, bot + 14, 0), (x + s * 0.25, (top + bot) / 2, 2), (x + s * 0.5, top - 14, 0),
+                (x + s * 0.75, (top + bot) / 2, -2)]
+    return pts
+
+
+def heaving_line_knot():
+    H = 250
+    s1 = Panel(W, H); s1.add(rope(HL_SP, width=13)); s1.label(20, 130, "standing part"); s1.label(560, 140, "bight")
+    s1.label(170, 214, "end"); s1.arrow([(236, 196), (262, 214), (284, 198)])
+    turn = [(214, 172, 0), (210, 186, 0), (226, 196, 0), (246, 188, 0)]
+    coil = wraps(256, 456, 8)
+    s2 = Panel(W, H); s2.add(rope(HL_SP + turn + coil + [(462, 192, 0), (472, 196, 0)], width=13))
+    s2.arrow([(480, 206), (520, 200), (532, 168)])
+    thru = [(462, 192, 0), (488, 186, 0), (512, 162, -1), (528, 140, 0), (560, 120, 0), (600, 112, 0)]
+    s3 = Panel(W, H); s3.add(rope(HL_SP + turn + coil + thru, width=13))
+    s3.arrow([(130, 120), (40, 120)]); s3.label(90, 104, "pull", size=18)
+    return "Heaving line knot", [
+        ("Make a long bight in the end of the line", s1),
+        ("Wrap the end round both parts, towards the bight", s2),
+        ("End through the bight, then pull the standing part", s3),
+    ]
+
+
+KNOTS["heaving-line-knot"] = heaving_line_knot
