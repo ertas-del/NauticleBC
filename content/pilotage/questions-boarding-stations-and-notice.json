@@ -1,0 +1,149 @@
+{
+  "module": "pilotage",
+  "questions": [
+    {
+      "id": "pilotage.boarding-stations-and-notice.q01",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "Which pilot boarding station serves Prince Rupert and the North Coast?",
+      "options": [
+        "Triple Island",
+        "Brotchie Ledge",
+        "Cape Beale",
+        "Sand Heads"
+      ],
+      "correct_index": 0,
+      "explanation": "Off Triple Island, near Prince Rupert.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.boarding-stations-and-notice.q02",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "How much notice of arrival does the Authority need for the Fairway Buoy off Victoria?",
+      "options": [
+        "At least 12 hours, confirmed or corrected 4 hours before",
+        "At least 48 hours, confirmed 12 hours before",
+        "At least 2 hours",
+        "No notice is needed"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 12(a).",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.boarding-stations-and-notice.q03",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "How much notice is needed for Triple Island, Pine Island or Cape Beale?",
+      "options": [
+        "At least 48 hours, confirmed or corrected at least 12 hours before",
+        "At least 12 hours",
+        "At least 4 hours",
+        "At least 7 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 12(b): 48 hours, confirmed or corrected at least 12 hours before.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.boarding-stations-and-notice.q04",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "hard",
+      "stem": "When are two pilots required?",
+      "options": [
+        "When the pilotage runs over 8 hours in a row or over 105 nautical miles in a row, among other cases",
+        "Always at night",
+        "Only for tankers",
+        "Only in Area 1"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 16(1): over 8 consecutive hours or 105 consecutive nautical miles, if one cannot navigate safely, or if the ship asks.",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.boarding-stations-and-notice.q05",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Where may a pilot in charge of a towed ship ride?",
+      "options": [
+        "On the towing tug",
+        "Only on the tow",
+        "On a pilot boat alongside",
+        "Ashore"
+      ],
+      "correct_index": 0,
+      "explanation": "Section 16(2).",
+      "source_ids": [
+        "pilot-ppr-crc1270"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.boarding-stations-and-notice.q06",
+      "lesson_id": "pilotage.boarding-stations-and-notice",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "What can stop a pilot boarding at a station even with notice given?",
+      "options": [
+        "The station closing for weather",
+        "Daylight",
+        "A calm sea",
+        "Low tide"
+      ],
+      "correct_index": 0,
+      "explanation": "Stations close for weather; the Authority posts station status.",
+      "source_ids": [
+        "pilot-ppa-station-status"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

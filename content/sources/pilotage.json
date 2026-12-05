@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "pilot-ppr-crc1270",
+      "title": "Pacific Pilotage Regulations, C.R.C., c. 1270 (ss. 2, 3, 9 to 16)",
+      "publisher": "Justice Laws Website (Government of Canada)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1270/page-2.html",
+      "edition": "Accessed 2026-12-05; s. 3 read from the 2020-10-14 version",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: s. 2 pilot boarding station is a place used for embarking or disembarking pilots; s. 3 compulsory pilotage Areas 1 to 5 (Area 1 the Fraser River and its rivers including the North Arm; Area 2 from the Washington boundary in the south, and Cape Caution to Cape Sutil, east of Point Grey excluded from it; Area 3 the outer coast of Vancouver Island from Christopher Point; Area 4 Cape Caution north to the Alaska boundary; Area 5 round the Queen Charlotte Islands); s. 9 ships subject: every ship over 350 gross tonnage that is not a pleasure craft, every pleasure craft over 500 gross tonnage, ships in an arrangement of ships on combined tonnage; excluded government vessels, ferries, United States government ships under 10,000 gross tonnage; s. 10 waivers for distress, medical evacuation, rescue or salvage, seeking refuge, no pilot available, warping without engines or tug, proceeding directly to or from a boarding station, ships under 10,000 GT whose deck watch hold the certificates and meet sea-service tests (150 days in 18 months, or 365 days in 60 months with 60 in 24) with service in the area in 24 months, Area 1 return-voyage tests (5 west, 10 east of the New Westminster railway bridge), Second Narrows dangerous goods (6 return voyages); overrides for ship safety orders, exceptional circumstances, extreme weather, tides, currents or freshet; no retroactive waiver; s. 11 boarding stations: Fairway Buoy off Brotchie Ledge (Victoria), off Cape Beale (Trevor Channel, Barkley Sound), off Triple Island (Prince Rupert), off Pine Island (Port Hardy), off Sand Heads (Fraser River, Area 1 transfers), any other point; s. 12 ETA notice: Fairway Buoy at least 12 h before, confirmed or corrected 4 h before; other stations at least 48 h before, confirmed or corrected at least 12 h before; s. 13 notice contents (service, ship name, nationality, length, breadth, deepest draft, gross tonnage, anything affecting speed, manoeuvrability or safety); s. 15 pilotage certificate holders and waived ships notify 48 h before entering; s. 16 at least one pilot, two if pilotage over 8 consecutive hours or 105 consecutive nautical miles, the ship cannot be safely navigated by one, or the ship asks; a pilot in charge of a towed ship may ride on the towing tug."
+    },
+    {
+      "id": "pilot-pilotage-act",
+      "title": "Pilotage Act, R.S.C. 1985, c. P-14 (ss. 38.01, 38.02, 38.1)",
+      "publisher": "Justice Laws Website (Government of Canada)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/P-14/page-3.html",
+      "edition": "Accessed 2026-12-05",
+      "kind": "regulation",
+      "reproduction": "permitted-with-acknowledgement",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: s. 38.01(1) no individual shall have the conduct of a ship in a compulsory pilotage area unless they are a licensed pilot (exceptions in s. 38.01(2), including the master taking conduct under s. 38.02); s. 38.01(3) a pilot who has the conduct of a ship is responsible to the master for its safe navigation; s. 38.02(1) the master may take the conduct of the ship in place of the pilot if the master reasonably believes the pilot's actions endanger the ship; s. 38.02(2) the master reports in writing to the Minister within three days; s. 38.1 the Minister issues pilotage certificates to applicants who meet the regulations and have the required local knowledge, Canadian citizens or qualifying permanent residents."
+    },
+    {
+      "id": "pilot-ppa-agents-booklet",
+      "title": "General Information for Agents (September 2018)",
+      "publisher": "Pacific Pilotage Authority",
+      "url": "https://ppa.gc.ca/standard/pilotage/2019-01/General%20Information%20For%20Agents%20Booklet%20Sep%202018_0.pdf",
+      "edition": "September 2018 (accessed 2026-12-05)",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: boarding station positions as printed: Brotchie Ledge 48°22'30\"N 123°23'30\"W; Cape Beale 48°47'12\"N 125°12'48\"W (no pilot boat, helicopter by arrangement); Triple Island 54°17'36\"N 130°52'40\"W; Pine Island 50°58'00\"N 127°46'00\"W (1.5 miles due west of Pine Island light); only pilots and PPA staff use the pilot boat; vessels asked to comply with the SOLAS pilot ladder regulation as listed in the Annual Notices to Mariners; ETA asked at 24, 12 and 4 hours before Brotchie Ledge and 48, 24, 12 and 4 hours before Triple Island, Pine Island and Cape Beale; ships other than pleasure craft over 350 GRT and pleasure craft over 500 GRT need pilotage in the compulsory pilotage areas."
+    },
+    {
+      "id": "pilot-ppa-station-status",
+      "title": "Pilot Station Status",
+      "publisher": "Pacific Pilotage Authority",
+      "url": "https://www.ppa.gc.ca/pilot-station-status",
+      "edition": "Accessed 2026-12-05",
+      "kind": "provider-page",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the Authority posts the status of its stations (Brotchie Ledge, Steveston, Triple Island, Cape Beale, Pine Island); on 2026-12-04 Triple Island was shown closed due to weather conditions."
+    },
+    {
+      "id": "pilot-ppa-notice-2020-02",
+      "title": "Notice to Industry 02/2020: Standards for Pilot Transfer Arrangements",
+      "publisher": "Pacific Pilotage Authority",
+      "url": "https://app-ppa.gc.ca/standard/pilotage/2020-03/Notice%20to%20Industry_2020-02_Standards%20for%20Pilot%20Transfer%20Arrangements.pdf",
+      "edition": "4 March 2020",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: pilot transfer arrangements in BC compulsory pilotage waters must fully comply with SOLAS Chapter V regulation 23 and IMO resolution A.1045(27); trapdoors at least 750 by 750 mm, opening upwards, secured flat or against the rails, not part of the handholds, the after part of the lower platform fenced; where a trapdoor is used the pilot ladder extends above the lower platform to handrail height, against the ship's side, fastened to a strong point on deck; vessels built before 2012 are not exempt; a non-compliant arrangement risks the pilot refusing to board until it is corrected; written after a New York pilot was killed in December 2019 transferring through a trapdoor."
+    },
+    {
+      "id": "pilot-notmar-b26",
+      "title": "Annual Notices to Mariners, Section B, Notice 26: Additional guidance on pilot transfer arrangements",
+      "publisher": "Transport Canada / Canadian Coast Guard",
+      "url": "https://www.notmar.gc.ca/publications/annual/section-b/b26-en",
+      "edition": "Page modified 2024-02-20 (accessed 2026-12-05)",
+      "kind": "tc-publication",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: the regulations do not allow a pilot ladder where the climb would be more than 9 m above the water; the climb is measured from the transfer point on the pilot boat, whose height the pilot station can give; in Great Lakes and St. Lawrence waters the climb on the pilot ladder must not exceed 5 m."
+    },
+    {
+      "id": "pilot-amsa-bulletin-23",
+      "title": "Maritime Safety Awareness Bulletin 23: Pilot transfer arrangements",
+      "publisher": "Australian Maritime Safety Authority",
+      "url": "https://www.amsa.gov.au/sites/default/files/2026-03/Maritime-Safety-Bulletin-23-Pilot-transfer-arrangements_0.pdf",
+      "edition": "March 2026",
+      "kind": "other",
+      "reproduction": "unclear",
+      "read_directly": false,
+      "notes": "Read through an automated fetch-and-summarise tool. Supports: ladders rigged clear of obstructions that could hazard the pilot boat; steps, spreaders or chocks not used to carry the ladder's weight; no shackles, bars or tongues to secure the ladder to the deck; side ropes degrade, so ladders are stored away from chemicals and sunlight; rigging only by trained crew, with a responsible officer verifying the arrangement before use; regular inspection recorded in the maintenance system; adequate lighting at transfer areas; SOLAS V/23 amendments (MSC.572(110)) take effect 1 January 2028 and ban mechanical pilot hoists."
+    }
+  ]
+}

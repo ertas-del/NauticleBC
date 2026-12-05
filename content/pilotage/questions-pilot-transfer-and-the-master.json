@@ -1,0 +1,149 @@
+{
+  "module": "pilotage",
+  "questions": [
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q01",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "What standards must pilot transfer arrangements meet in BC compulsory pilotage waters?",
+      "options": [
+        "SOLAS Chapter V regulation 23 and IMO resolution A.1045(27)",
+        "Only the ship's own company rules",
+        "None, if the ship was built before 2012",
+        "The Small Vessel Regulations"
+      ],
+      "correct_index": 0,
+      "explanation": "The Authority requires full compliance with SOLAS V/23 and A.1045(27); pre-2012 ships are not exempt.",
+      "source_ids": [
+        "pilot-ppa-notice-2020-02"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q02",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "What is the most a pilot may climb on a pilot ladder?",
+      "options": [
+        "9 m above the water",
+        "15 m",
+        "3 m",
+        "No limit"
+      ],
+      "correct_index": 0,
+      "explanation": "The regulations do not allow a pilot ladder where the climb would be more than 9 m.",
+      "source_ids": [
+        "pilot-notmar-b26"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q03",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "easy",
+      "stem": "What may a pilot do if the transfer arrangement does not comply?",
+      "options": [
+        "Refuse to board until it is put right",
+        "Board anyway and report later",
+        "Use a rope",
+        "Nothing"
+      ],
+      "correct_index": 0,
+      "explanation": "Non-compliant arrangements risk the pilot refusing to board until corrected.",
+      "source_ids": [
+        "pilot-ppa-notice-2020-02"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q04",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of these is wrong when rigging a pilot ladder?",
+      "options": [
+        "Shackling it to the deck",
+        "Having a responsible officer check it",
+        "Keeping it clear of obstructions on the side",
+        "Lighting the transfer area"
+      ],
+      "correct_index": 0,
+      "explanation": "Shackles, bars and tongues must not be used to secure the ladder; they damage it.",
+      "source_ids": [
+        "pilot-amsa-bulletin-23"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q05",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "medium",
+      "stem": "Once a pilot has the conduct of a ship, to whom is the pilot responsible for safe navigation?",
+      "options": [
+        "The master",
+        "The Pilotage Authority only",
+        "The owner only",
+        "Nobody"
+      ],
+      "correct_index": 0,
+      "explanation": "Pilotage Act s. 38.01(3).",
+      "source_ids": [
+        "pilot-pilotage-act"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "pilotage.pilot-transfer-and-the-master.q06",
+      "lesson_id": "pilotage.pilot-transfer-and-the-master",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4"
+      ],
+      "difficulty": "hard",
+      "stem": "The master believes the pilot's actions are endangering the ship. What may the master do?",
+      "options": [
+        "Take over the conduct and report in writing to the Minister within three days",
+        "Nothing until the pilot leaves",
+        "Only call the Authority",
+        "Anchor and wait for a new pilot"
+      ],
+      "correct_index": 0,
+      "explanation": "Pilotage Act s. 38.02.",
+      "source_ids": [
+        "pilot-pilotage-act"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
