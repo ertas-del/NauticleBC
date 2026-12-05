@@ -355,6 +355,7 @@ private fun MapView(tiles: MapTiles, names: List<MapName>, lights: List<MapLight
             // Labels already drawn, so later ones (light characteristics, then place names) do not overlap them.
             val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
             if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
+            if (showLights) lightPilotage(lights, zoom, cx, cy, s, ink, measurer, labelStyle, halo, placed)
             if (showLights) lightSymbols(lights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed)
             if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed)
             graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)

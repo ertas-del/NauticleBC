@@ -24,6 +24,9 @@ data class MapLight(
     val x: Double by lazy { Mercator.x(lon) }
     val y: Double by lazy { Mercator.y(lat) }
     val character: LightCharacter by lazy { LightCharacter.parse(ch) }
+    val sectors: List<LightSector> by lazy { LightPilotage.sectors(rem) }
+    val range: RangeLine? by lazy { LightPilotage.range(loc) }
+    val arcs: List<LightArc> by lazy { LightPilotage.arcs(rem) }
 
     /** Lights with a long range are shown from further out. */
     val minZoom: Double

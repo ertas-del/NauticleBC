@@ -216,7 +216,7 @@ def main(src, out_path):
     gaps = [k for k in range(min(by_ten), max(by_ten), 10) if k not in by_ten] if by_ten else []
     print("lights per ten list numbers:", " ".join(f"{k}:{v}" for k, v in sorted(by_ten.items())))
     print("list-number decades with no lights:", gaps or "none")
-    for f in failures[:80]:
+    for f in failures:
         print("  not read:", f[:200])
 
 
