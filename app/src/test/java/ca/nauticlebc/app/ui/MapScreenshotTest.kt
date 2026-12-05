@@ -7,6 +7,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import ca.nauticlebc.app.map.MapLights
 import ca.nauticlebc.app.map.MapNames
 import ca.nauticlebc.app.map.MapSst
+import ca.nauticlebc.app.map.MapPilotage
 import ca.nauticlebc.app.map.MapTiles
 import org.junit.Assume.assumeTrue
 import org.junit.Rule
@@ -39,6 +40,7 @@ class MapScreenshotTest {
             f("lights.json")?.let { MapLights.parse(it.readText()) },
             f("depth.bin")?.let { MapTiles(it.readBytes()) },
             f("sst.json")?.let { MapSst.parse(it.readText()) },
+            File("src/main/assets/pilotage/stations.json").takeIf { it.exists() }?.let { MapPilotage.parse(it.readText()) }.orEmpty(),
         )
     }
 
@@ -74,5 +76,6 @@ class MapScreenshotTest {
     @Test fun sectorLights() = shot("09-victoria-sectors-z12", MapStart(lon = -123.40, lat = 48.42, zoom = 12.0))
     @Test fun fraserRanges() = shot("10-fraser-ranges-z12", MapStart(lon = -123.07, lat = 49.115, zoom = 12.0))
     @Test fun activePassSectorsDark() = shot("11-active-pass-sectors-dark-z12", MapStart(lon = -123.32, lat = 48.86, zoom = 12.0), Look.NIGHT)
+    @Test fun pilotCard() = shot("12-pilot-card-triple-island", MapStart(lon = -130.75, lat = 54.25, zoom = 9.0, pilot = "Triple Island (Prince Rupert)"))
     @Test fun sstCard() = shot("08-sst-card", MapStart(lon = -130.6, lat = 53.5, zoom = 7.0, station = "Bonilla Island"))
 }

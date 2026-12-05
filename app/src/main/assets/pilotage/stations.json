@@ -1,0 +1,25 @@
+{
+  "source": "Pacific Pilotage Regulations, C.R.C., c. 1270, s. 11 and s. 12; positions from the Pacific Pilotage Authority, General Information for Agents (September 2018)",
+  "stations": [
+    {"name": "Brotchie Ledge (Victoria)", "lat": 48.375, "lon": -123.391667,
+     "where": "Off Brotchie Ledge, at the Fairway Buoy near Victoria.",
+     "notice": "Notice of arrival at least 12 hours before, confirmed or corrected 4 hours before.",
+     "note": "Position as printed in the Authority's 2018 agents' booklet."},
+    {"name": "Cape Beale", "lat": 48.786667, "lon": -125.213333,
+     "where": "Off Cape Beale, at the entrance to Trevor Channel, Barkley Sound.",
+     "notice": "Notice of arrival at least 48 hours before, confirmed or corrected at least 12 hours before.",
+     "note": "Position as printed in the Authority's 2018 agents' booklet, which says there is no pilot boat here; pilots come by helicopter by arrangement."},
+    {"name": "Pine Island", "lat": 50.966667, "lon": -127.766667,
+     "where": "Off Pine Island, near Port Hardy; the booklet puts it 1.5 miles due west of Pine Island light.",
+     "notice": "Notice of arrival at least 48 hours before, confirmed or corrected at least 12 hours before.",
+     "note": "Position as printed in the Authority's 2018 agents' booklet."},
+    {"name": "Triple Island (Prince Rupert)", "lat": 54.293333, "lon": -130.877778,
+     "where": "Off Triple Island, near Prince Rupert.",
+     "notice": "Notice of arrival at least 48 hours before, confirmed or corrected at least 12 hours before.",
+     "note": "Position as printed in the Authority's 2018 agents' booklet."},
+    {"name": "Sand Heads (Fraser River)", "lat": 49.105889, "lon": -123.303361,
+     "where": "Off Sand Heads, at the mouth of the Fraser River, for Area 1 pilot transfers.",
+     "notice": "Notice of arrival at least 48 hours before, confirmed or corrected at least 12 hours before.",
+     "note": "The Regulations give no position, only 'off Sand Heads'. This marker is placed at Sand Heads light."}
+  ]
+}
