@@ -5,6 +5,8 @@ Build with: python3 tools/knots/build.py   (writes content/figures/knot-<id>.svg
 """
 from __future__ import annotations
 
+import numpy as np
+
 from rope import Panel, Rope, post
 
 W = 640
@@ -291,3 +293,121 @@ KNOTS.update({
     "sheepshank": sheepshank,
     "cleat-hitch": cleat_hitch,
 })
+
+
+# --- Rolling hitch on a spar, pull to the left --------------------------------------------------------------------
+def spar_shape():
+    from rope import Shape
+    g = ('<rect x="40" y="118" width="560" height="64" rx="32" fill="#a9b4c2" stroke="#4a5568" stroke-width="3"/>'
+         '<rect x="60" y="128" width="520" height="10" rx="5" fill="#d5dce5" opacity="0.8"/>')
+    return Shape(g, (38, 116, 602, 184))
+
+
+RH_SP = [(20, 150, 0), (200, 150, 1), (330, 150, 1), (380, 150, 1), (396, 138, 1), (400, 118, 0.5), (396, 102, 0),
+         (386, 97, 0), (378, 110, -1), (372, 170, -1), (366, 192, 0), (356, 199, 0), (348, 184, 1.5), (336, 150, 2),
+         (324, 118, 1.5), (316, 102, 0), (306, 97, 0)]
+RH_TURN2 = [(298, 110, -1), (292, 170, -1), (286, 192, 0), (276, 199, 0), (268, 184, 1.5), (256, 150, 2), (244, 118, 1.5),
+            (238, 104, 1)]
+# Out over the standing part, away from the pull, then round the spar and tucked under itself, as for a clove hitch.
+RH_HITCH = [(248, 96, 1), (266, 108, 2), (300, 124, 3), (340, 130, 3), (398, 130, 3), (436, 126, 2), (456, 110, 1),
+            (462, 98, 0), (472, 110, -1), (482, 170, -1), (486, 194, 0), (498, 199, 0), (504, 184, 1), (492, 164, 1),
+            (472, 144, 0.4), (450, 126, 0.4), (432, 106, 0.3), (422, 88, 0), (418, 62, 0)]
+
+
+def rolling_hitch():
+    H = 260
+
+    def P():
+        p = Panel(W, H); p.add(spar_shape()); return p
+    s1 = P(); s1.add(rope(RH_SP, width=13)); s1.label(150, 228, "pull", size=18); s1.arrow([(140, 222), (40, 222)])
+    s1.label(60, 136, "standing part", size=16)
+    s1.arrow([(298, 92), (290, 160), (280, 206)])
+    s2 = P(); s2.add(rope(RH_SP + RH_TURN2, width=13)); s2.arrow([(230, 86), (330, 110), (430, 112)])
+    s3 = P(); s3.add(rope(RH_SP + RH_TURN2 + RH_HITCH, width=13)); s3.label(430, 50, "end", size=18)
+    return "Rolling hitch", [
+        ("A turn round the spar, over the standing part", s1),
+        ("A second turn over it, working towards the pull", s2),
+        ("Out over the standing part, round, and under itself", s3),
+    ]
+
+
+KNOTS["rolling-hitch"] = rolling_hitch
+
+
+# --- Fisherman's (anchor) bend on a post: round turn, end under the standing part and the turns, half hitch --------
+FB_TUCK = [(372, 214, 0), (394, 172, 0), (392, 136, 1), (382, 100, 0), (356, 82, 0), (300, 84, 0), (256, 92, 0.5),
+           (236, 110, 0.5), (232, 150, 0.5), (232, 190, 0.5), (236, 226, 0.5), (252, 248, 0), (300, 256, 0),
+           (400, 246, 0), (450, 222, 0)]
+FB_HH = [(x + 30, y, z) for x, y, z in RT_HH2]
+
+
+def fishermans_bend():
+    H = 290
+
+    def P():
+        p = Panel(W, H); p.add(post(200, 20, 280, w=120)); return p
+    s1 = P(); s1.add(rope(RT_TURNS, width=14)); s1.label(470, 106, "standing part"); s1.arrow([(334, 236), (380, 210), (398, 150)])
+    s2 = P(); s2.add(rope(RT_TURNS + FB_TUCK, width=14)); s2.arrow([(460, 230), (500, 200), (520, 150)])
+    s3 = P(); s3.add(rope(RT_TURNS + FB_TUCK + FB_HH, width=14)); s3.label(580, 236, "end")
+    return "Fisherman's bend", [
+        ("Take two turns round the post", s1),
+        ("Back over the standing part, under it and the second turn", s2),
+        ("Secure the end with a half hitch round the standing part", s3),
+    ]
+
+
+KNOTS["fishermans-bend"] = fishermans_bend
+
+
+# --- Bowline on a bight: the bowline tied with the rope doubled -------------------------------------------------------
+def doubled(center, d=7.0, cap=None, every=6):
+    """Two parallel strands either side of a centreline, joined at the far end by `cap` (a list of points from the end
+    of the left strand to the start of the right one) or by a round U-turn. Returns one rope's points."""
+    from rope import catmull
+    s = catmull(center, step=2)
+    t = np.gradient(s[:, :2], axis=0)
+    t /= np.linalg.norm(t, axis=1, keepdims=True) + 1e-9
+    n = np.stack([-t[:, 1], t[:, 0]], axis=1)
+    left = [(x + nx * d, y + ny * d, z) for (x, y, z), (nx, ny) in zip(s, n)][::every]
+    right = [(x - nx * d, y - ny * d, z) for (x, y, z), (nx, ny) in zip(s, n)][::every]
+    if cap is None:
+        (x, y, z), (tx, ty), (nx, ny) = s[-1], t[-1], n[-1]
+        cap = [(x + tx * d * 1.2 + nx * d * 0.6, y + ty * d * 1.2 + ny * d * 0.6, z),
+               (x + tx * d * 1.6, y + ty * d * 1.6, z),
+               (x + tx * d * 1.2 - nx * d * 0.6, y + ty * d * 1.2 - ny * d * 0.6, z)]
+    return left + list(cap) + right[::-1]
+
+
+BB_UP = BOW_UP[:4] + [(364, 100, 1)]
+# The bight opened out above the knot, ready to go down over the eyes.
+BB_OPEN = [(372, 70, 0), (420, 30, 0), (500, 30, 0), (530, 80, 0), (500, 124, 0), (440, 120, 0), (380, 104, 0)]
+# Finished: the bight lies round the two standing parts like a collar, in front low down and behind higher up.
+BB_COLLAR = [(352, 96, 1), (320, 92, 2), (290, 90, 2), (252, 86, 1), (224, 70, 0), (240, 46, 0), (270, 40, -1),
+             (290, 38, -1), (330, 40, -1), (370, 48, 0), (390, 72, 0), (384, 96, 0.5)]
+
+
+def bowline_on_a_bight():
+    H = 440
+
+    def R(pts):
+        return Rope(pts, width=11, end_start="none", end_finish="none")
+    base = BOW_SP + BOW_LOOP + BOW_EYE
+    s1 = Panel(W, H); s1.add(R(doubled(base)))
+    s1.label(306, 30, "rope doubled"); s1.label(456, 345, "the bight"); s1.label(428, 170, "small loop")
+    s1.arrow([(452, 318), (424, 280), (396, 220)])
+    s2 = Panel(W, H); s2.add(R(doubled(base + BOW_UP)))
+    s2.label(100, 250, "two big loops", size=18)
+    s3 = Panel(W, H); s3.add(R(doubled(base + BB_UP, cap=BB_OPEN)))
+    s3.arrow([(536, 120), (560, 260), (500, 420), (330, 438), (220, 420)])
+    s3.label(470, 160, "open the bight", size=18)
+    s4 = Panel(W, H); s4.add(R(doubled(base + BB_UP, cap=BB_COLLAR)))
+    s4.label(420, 120, "bight round the standing parts", size=16)
+    return "Bowline on a bight", [
+        ("Double the rope and make a small loop, as for a bowline", s1),
+        ("Push the bight up through the small loop", s2),
+        ("Open the bight and pass it down over the two big loops", s3),
+        ("Draw it up so it sits round the standing parts", s4),
+    ]
+
+
+KNOTS["bowline-on-a-bight"] = bowline_on_a_bight

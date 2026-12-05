@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.fishermans-bend.q01",
+      "lesson_id": "knots.fishermans-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a fisherman's bend used for?",
+      "options": [
+        "Making a line fast to the ring of a light anchor or kedge",
+        "Joining two lines of different sizes",
+        "Shortening a line that is too long",
+        "Making a loop in the middle of a rope"
+      ],
+      "correct_index": 0,
+      "explanation": "It makes a line fast to an anchor or kedge ring, or a rope to a bucket.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-bend.q02",
+      "lesson_id": "knots.fishermans-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "After two turns round the ring, where does the end go in a fisherman's bend?",
+      "options": [
+        "Straight through the ring a third time",
+        "Back in a half hitch under both the standing part and the second turn",
+        "Round the standing part only, twice",
+        "Twisted round its own part three times"
+      ],
+      "correct_index": 1,
+      "explanation": "The end is backed round in a half hitch under both the standing part and the second turn.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-bend.q03",
+      "lesson_id": "knots.fishermans-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What other name do the old books give the fisherman's bend?",
+      "options": [
+        "Bucket hitch",
+        "Cat's paw",
+        "Granny",
+        "Sheepshank"
+      ],
+      "correct_index": 0,
+      "explanation": "It is often called a bucket hitch, from bending a rope to a bucket.",
+      "source_ids": [
+        "knots-jutsum-pg-images"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.fishermans-bend.q04",
+      "lesson_id": "knots.fishermans-bend",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is the end of a fisherman's bend secured further?",
+      "options": [
+        "With a reef knot to the ring",
+        "By leaving a very long end",
+        "With a half hitch round the standing part, or by stopping it to the standing part",
+        "By melting it to the turns"
+      ],
+      "correct_index": 2,
+      "explanation": "Finish with a half hitch round its own part, or stop the end to it.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
