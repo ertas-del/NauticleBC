@@ -4,7 +4,12 @@
 Runs in GitHub Actions (tools/map/README.md, .github/workflows/map-data.yml); it needs shapely and pyogrio, and the
 land-polygons-split-4326 shapefile from osmdata.openstreetmap.de (ODbL, (c) OpenStreetMap contributors).
 
-  python3 build_coast_tiles.py LAND_POLYGONS.shp OUT.bin [--max-zoom 12]
+  python3 build_coast_tiles.py LAND_POLYGONS.shp OUT.bin [--max-zoom 12] [--water WATER.geojsonseq ...]
+
+OSM land polygons count rivers and lakes as land, so the Fraser River and every lake would be drawn as dry ground.
+With --water (inland water areas exported from an OSM extract with `osmium export -f geojsonseq`: natural=water and
+waterway=riverbank), every water area of at least MIN_WATER_KM2 inside the box is cut out of the land first, so
+river banks and lake shores are drawn as shore.
 
 Steps: read the land pieces inside the BC coast box, union them (which removes the artificial split edges), project
 to Web Mercator world units (0..1), then for each zoom simplify to half a display pixel and cut the result into XYZ
@@ -32,6 +37,8 @@ from tilecodec import BUFFER, EXTENT, clean, encode_tile, write_file
 WEST, SOUTH, EAST, NORTH = -136.53, 47.47, -121.83, 56.17
 MIN_ZOOM = 5
 TILE_PX = 256
+# Inland water smaller than this is left as land: ponds would only add points.
+MIN_WATER_KM2 = 0.05
 
 
 def mx(lon):
@@ -154,11 +161,47 @@ def cut(land, coast, z_target, tiles, stats, bbox_world):
     rec(land, coast, 0, 0, 0)
 
 
+def read_water(paths):
+    """Inland water polygons from geojsonseq files, inside the box and at least MIN_WATER_KM2, unioned."""
+    import json
+
+    keep, seen, small = [], 0, 0
+    km2_per_deg2 = 111.32 * 111.32 * math.cos(math.radians((SOUTH + NORTH) / 2))
+    for path in paths:
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip().lstrip("\x1e")
+                if not line:
+                    continue
+                seen += 1
+                try:
+                    feat = json.loads(line)
+                    g = shapely.from_geojson(json.dumps(feat["geometry"]))
+                except Exception:  # noqa: BLE001 - a broken feature is skipped, not fatal
+                    continue
+                if g is None or g.is_empty:
+                    continue
+                x0, y0, x1, y1 = g.bounds
+                if x1 < WEST or x0 > EAST or y1 < SOUTH or y0 > NORTH:
+                    continue
+                if g.area * km2_per_deg2 < MIN_WATER_KM2:
+                    small += 1
+                    continue
+                keep.append(shapely.make_valid(g))
+    log(f"inland water: {seen} features read, {len(keep)} kept, {small} too small")
+    if not keep:
+        return None
+    water = shapely.union_all(keep)
+    log("water union done:", int(shapely.get_num_coordinates(water)), "points")
+    return water
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("land_shp")
     ap.add_argument("out")
     ap.add_argument("--max-zoom", type=int, default=13)
+    ap.add_argument("--water", action="append", default=[], help="inland water geojsonseq (repeatable)")
     a = ap.parse_args()
 
     log("reading land polygons in", (WEST, SOUTH, EAST, NORTH))
@@ -168,6 +211,11 @@ def main():
     land = shapely.union_all(pieces)
     land = shapely.make_valid(land)
     log("union done:", int(shapely.get_num_coordinates(land)), "points")
+    if a.water:
+        water = read_water(a.water)
+        if water is not None:
+            land = shapely.make_valid(shapely.difference(land, water))
+            log("rivers and lakes cut out:", int(shapely.get_num_coordinates(land)), "points")
     land = to_world(land)
     bbox_world = box(float(mx(WEST)), float(my(NORTH)), float(mx(EAST)), float(my(SOUTH)))
     inner_world = bbox_world.buffer(-1e-9)

@@ -33,25 +33,15 @@ jobs:
           path: osm
           key: osm-land-polygons-${{ github.run_id }}
           restore-keys: osm-land-polygons-
-      - name: Coast tiles from OSM land polygons (ODbL)
-        if: contains(env.LAYERS, 'coast') || env.LAYERS == 'all'
-        run: |
-          if [ ! -f osm/land-polygons-split-4326/land_polygons.shp ]; then
-            curl -fsSL --retry 6 --retry-delay 30 --retry-all-errors -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
-            (cd osm && unzip -q land.zip && rm land.zip)
-          fi
-          cd tools/map && python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin
-
       - name: Restore OSM extracts
-        if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
+        if: contains(env.LAYERS, 'coast') || contains(env.LAYERS, 'names') || env.LAYERS == 'all'
         uses: actions/cache/restore@v4
         with:
           path: pbf
           key: osm-extracts-${{ github.run_id }}
           restore-keys: osm-extracts-
-      - name: Place names from OSM extracts (ODbL)
-        if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
-        continue-on-error: true
+      - name: OSM extracts for BC, Washington and Alaska (ODbL)
+        if: contains(env.LAYERS, 'coast') || contains(env.LAYERS, 'names') || env.LAYERS == 'all'
         run: |
           sudo apt-get install -y -q osmium-tool
           pip install osmium
@@ -59,13 +49,41 @@ jobs:
           for r in north-america/canada/british-columbia north-america/us/washington north-america/us/alaska; do
             f="pbf/$(basename $r).osm.pbf"
             [ -f "$f" ] || curl -fsSL --retry 6 --retry-delay 30 --retry-all-errors -o "$f" "https://download.geofabrik.de/$r-latest.osm.pbf"
+          done
+          ls -la pbf
+      - name: Coast tiles from OSM land polygons, with rivers and lakes cut out (ODbL)
+        if: contains(env.LAYERS, 'coast') || env.LAYERS == 'all'
+        run: |
+          if [ ! -f osm/land-polygons-split-4326/land_polygons.shp ]; then
+            curl -fsSL --retry 6 --retry-delay 30 --retry-all-errors -o osm/land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
+            (cd osm && unzip -q land.zip && rm land.zip)
+          fi
+          # Rivers, lakes and other inland water drawn as areas in OSM; the land polygons count them as land.
+          for f in pbf/british-columbia.osm.pbf pbf/washington.osm.pbf pbf/alaska.osm.pbf; do
+            [ -f "$f" ] || continue
+            b=$(basename "$f" .osm.pbf)
+            osmium tags-filter "$f" a/natural=water a/waterway=riverbank -o "pbf/water-$b.osm.pbf" --overwrite
+            osmium export "pbf/water-$b.osm.pbf" --geometry-types=polygon -f geojsonseq -o "pbf/water-$b.geojsonseq" --overwrite
+          done
+          ls -la pbf
+          water=""
+          for f in pbf/water-*.geojsonseq; do [ -f "$f" ] && water="$water --water ../../$f"; done
+          cd tools/map && python3 build_coast_tiles.py ../../osm/land-polygons-split-4326/land_polygons.shp ../../out/coast.bin $water
+
+      - name: Place names from OSM extracts (ODbL)
+        if: contains(env.LAYERS, 'names') || env.LAYERS == 'all'
+        continue-on-error: true
+        run: |
+          for r in british-columbia washington alaska; do
+            f="pbf/$r.osm.pbf"
+            [ -f "$f" ] || continue
             osmium tags-filter "$f" nwr/place=city,town,village,hamlet,island,islet,archipelago,locality \
               nwr/natural=bay,cape,strait,peninsula,beach,reef,shoal,spit,bare_rock nwr/water=lagoon,bay \
-              -o "pbf/names-$(basename $r).osm.pbf" --overwrite
+              -o "pbf/names-$r.osm.pbf" --overwrite
           done
           cd tools/map && python3 names_from_pbf.py ../../out/names.json ../../pbf/names-*.osm.pbf
       - name: Save OSM extracts
-        if: always() && (contains(env.LAYERS, 'names') || env.LAYERS == 'all')
+        if: always() && (contains(env.LAYERS, 'coast') || contains(env.LAYERS, 'names') || env.LAYERS == 'all')
         uses: actions/cache/save@v4
         with:
           path: pbf
