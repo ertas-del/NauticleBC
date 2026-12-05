@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.clove-hitch.q01",
+      "lesson_id": "knots.clove-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a clove hitch best used for?",
+      "options": [
+        "A quick, temporary hold on a post or rail",
+        "A permanent mooring line made fast to a bollard",
+        "Joining two ropes of very different sizes together",
+        "Stopping a rope running out of a block"
+      ],
+      "correct_index": 0,
+      "explanation": "It is quick and easy to adjust, but it can slip or spill, so it is for short, steady holds.",
+      "source_ids": [
+        "knots-scoutwiki-clove",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.clove-hitch.q02",
+      "lesson_id": "knots.clove-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "A clove hitch is made of what?",
+      "options": [
+        "Two half hitches made in the same direction",
+        "A round turn and a figure of eight",
+        "Two half hitches made in opposite directions",
+        "A bight and a tuck under the bight"
+      ],
+      "correct_index": 0,
+      "explanation": "Two half hitches the same way round. Opposite ways makes a different hitch.",
+      "source_ids": [
+        "knots-scoutwiki-clove",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.clove-hitch.q03",
+      "lesson_id": "knots.clove-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you finish a clove hitch round a post?",
+      "options": [
+        "Take a third turn and pull tight",
+        "Tuck the end under the crossing",
+        "Tie a stopper in the end",
+        "Pass the end through the first turn only"
+      ],
+      "correct_index": 1,
+      "explanation": "Round once with the end crossing over the standing part, round again back to the crossing, then tuck the end under the crossing.",
+      "source_ids": [
+        "knots-scoutwiki-clove",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.clove-hitch.q04",
+      "lesson_id": "knots.clove-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "hard",
+      "stem": "A fender line is clove-hitched to a rail and the fender swings in the wash all night. What is the risk and the fix?",
+      "options": [
+        "None; a clove hitch never slips",
+        "It can work loose; add a half hitch or use a round turn and two half hitches",
+        "It will chafe and weaken the rail; use a bowline round the rail instead",
+        "It will jam solid overnight; use a reef knot round the rail instead"
+      ],
+      "correct_index": 1,
+      "explanation": "A clove hitch can slip or work loose with a swinging load or a load from one end. Add a half hitch or use a more secure hitch.",
+      "source_ids": [
+        "knots-scoutwiki-clove",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

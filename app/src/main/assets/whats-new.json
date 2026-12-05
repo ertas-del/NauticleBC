@@ -277,6 +277,14 @@
         "The tickets on the home screen and the ticket list are grouped: Deck and master, Small vessels, Radio, and Safety and first aid.",
         "SVOP is now called Small Vessel Operator (SVOP) and sits with the PCOC and SVMO under Small vessels. A ticket on its own in a row takes the whole row, so the grid no longer ends lopsided."
       ]
+    },
+    {
+      "id": "2026-12-05b",
+      "title": "New: the Knots module",
+      "items": [
+        "A new Knots module with a page for each knot and step-by-step drawings of every stage: figure of eight, reef knot (with the granny to avoid), sheet bend and double sheet bend, bowline, clove hitch, and round turn and two half hitches.",
+        "Each page says what the knot is for, how to check you tied it right, and the common mistakes, with practice questions. In the Skills trainer, Knot practice has a Step by step button for each knot that has a page. More knots are on the way. Like everything else, it is waiting for a ticketed master to check it."
+      ]
     }
   ]
 }

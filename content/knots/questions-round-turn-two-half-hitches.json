@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.round-turn-two-half-hitches.q01",
+      "lesson_id": "knots.round-turn-two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "In a round turn and two half hitches, what takes most of the load?",
+      "options": [
+        "The second half hitch",
+        "The round turn",
+        "The end of the rope",
+        "The first half hitch"
+      ],
+      "correct_index": 1,
+      "explanation": "The two full turns grip the post and take the load, so the half hitches only hold the end.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.round-turn-two-half-hitches.q02",
+      "lesson_id": "knots.round-turn-two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How are the two half hitches made?",
+      "options": [
+        "Round the standing part, both the same way",
+        "Round the post itself, one each way round",
+        "Round the end, then the standing part",
+        "Through the round turn, one on each side of it"
+      ],
+      "correct_index": 0,
+      "explanation": "Both round the standing part, the same way round. Pushed together they look like a clove hitch on the standing part.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.round-turn-two-half-hitches.q03",
+      "lesson_id": "knots.round-turn-two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a round turn and two half hitches better than a clove hitch for a lasting hold on a post?",
+      "options": [
+        "It uses less rope and is quicker to tie in the dark",
+        "The turn takes the load and it does not jam",
+        "It can be tied with the end only",
+        "It can be tied with gloves on"
+      ],
+      "correct_index": 1,
+      "explanation": "The round turn takes the strain, and the rigging manual notes it does not jam, so it can always be taken off.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.round-turn-two-half-hitches.q04",
+      "lesson_id": "knots.round-turn-two-half-hitches",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you make a round turn and two half hitches more secure for a long hold?",
+      "options": [
+        "Add a third round turn and leave the end loose",
+        "Seize or stop the end to the standing part",
+        "Wet the rope so it shrinks tight",
+        "Make the half hitches opposite ways"
+      ],
+      "correct_index": 1,
+      "explanation": "Seizing or stopping the end to the standing part stops it working out.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
