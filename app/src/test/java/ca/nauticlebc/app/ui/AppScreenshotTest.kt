@@ -136,4 +136,11 @@ class AppScreenshotTest {
         rule.mainClock.autoAdvance = false
         settle()
     }
+    @Test fun knotsModule() = shot("t29-knots-module", Routes.module("knots", "bridge-watch-rating"))
+    @Test fun knotLesson() = shot("t30-knot-bowline", Routes.lesson("knots.bowline")) {
+        rule.mainClock.autoAdvance = true
+        rule.onAllNodesWithText("Bowline, step by step")[0].performScrollTo()
+        rule.mainClock.autoAdvance = false
+        settle()
+    }
 }
