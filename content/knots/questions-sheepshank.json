@@ -1,0 +1,109 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.sheepshank.q01",
+      "lesson_id": "knots.sheepshank",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What does a sheepshank do?",
+      "options": [
+        "Shortens a rope without cutting it",
+        "Joins two ropes of the same size",
+        "Makes a rope fast to a cleat or bollard",
+        "Stops the end of a rope from fraying out"
+      ],
+      "correct_index": 0,
+      "explanation": "It shortens a rope without cutting it, and can take the load off a weak spot in the middle part.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheepshank.q02",
+      "lesson_id": "knots.sheepshank",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How is a sheepshank finished at each end?",
+      "options": [
+        "A half hitch in the standing part dropped over the bight",
+        "A round turn round each bight and a reef knot between them",
+        "The bight tucked under the standing part twice",
+        "A figure of eight tied in each bight"
+      ],
+      "correct_index": 0,
+      "explanation": "Fold the rope into three parts, then a half hitch in each standing part is dropped over the bight at that end.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheepshank.q03",
+      "lesson_id": "knots.sheepshank",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a sheepshank called temporary?",
+      "options": [
+        "It needs strain to hold and can fall apart when slack",
+        "It weakens the rope by about half as soon as it is tied in",
+        "It can only be tied in natural fibre rope",
+        "It must be untied and retied every watch under the regulations"
+      ],
+      "correct_index": 0,
+      "explanation": "It holds only under strain; when slack it can fall apart unless the bights are seized or toggled.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.sheepshank.q04",
+      "lesson_id": "knots.sheepshank",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How do you make a sheepshank dependable?",
+      "options": [
+        "Seize or toggle the bights to the standing parts",
+        "Wet it thoroughly so the turns shrink up tight",
+        "Pull one standing part much harder",
+        "Add a third bight in the middle part of the rope"
+      ],
+      "correct_index": 0,
+      "explanation": "Seizing or toggling the bights to the standing parts stops it coming apart.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

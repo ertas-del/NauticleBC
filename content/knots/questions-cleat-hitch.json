@@ -1,0 +1,105 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.cleat-hitch.q01",
+      "lesson_id": "knots.cleat-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What comes first when making a line fast to a cleat?",
+      "options": [
+        "A full turn round the base of the cleat",
+        "A half hitch over the nearest horn",
+        "A figure of eight round one horn",
+        "A bowline dropped over both of the horns at once"
+      ],
+      "correct_index": 0,
+      "explanation": "A full turn round the base takes the load first; then the figures of eight over the top.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cleat-hitch.q02",
+      "lesson_id": "knots.cleat-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "What is made over the top of the cleat after the turn?",
+      "options": [
+        "Figures of eight round the horns",
+        "A clove hitch round the base",
+        "Three round turns round one horn",
+        "A reef knot between the horns"
+      ],
+      "correct_index": 0,
+      "explanation": "The line crosses over the top and round the horns in figures of eight, which hold the turn.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cleat-hitch.q03",
+      "lesson_id": "knots.cleat-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why does an old seamanship book warn against finishing a cleat hitch with a half hitch over the horn?",
+      "options": [
+        "It can jam under load",
+        "It weakens the cleat",
+        "It is not allowed in harbour",
+        "It uses too much line"
+      ],
+      "correct_index": 0,
+      "explanation": "A half hitch over the horn can jam under load and be hard to cast off. Follow your vessel's practice.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.cleat-hitch.q04",
+      "lesson_id": "knots.cleat-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "A mooring line may have to be let go quickly. How should it be made fast to the cleat?",
+      "options": [
+        "Turn and figures of eight, with no locking hitch",
+        "A locking hitch over each horn, then figures of eight",
+        "Several round turns and a reef knot on top",
+        "A clove hitch dropped over both horns"
+      ],
+      "correct_index": 0,
+      "explanation": "Never lock a line you may need to let go in a hurry; a turn and figures of eight can be cast off quickly.",
+      "source_ids": [
+        "knots-aldridge-pg"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "module": "knots",
+  "questions": [
+    {
+      "id": "knots.timber-hitch.q01",
+      "lesson_id": "knots.timber-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "easy",
+      "stem": "What is a timber hitch used for?",
+      "options": [
+        "Dragging or lifting a spar, log or plank",
+        "Joining two ropes of quite different sizes together",
+        "Making a fixed loop over a bollard",
+        "Stopping a line running out of a block"
+      ],
+      "correct_index": 0,
+      "explanation": "It is a quick hold on a spar, log or plank for dragging or lifting.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.timber-hitch.q02",
+      "lesson_id": "knots.timber-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "How many times is the end twisted round its own part in a timber hitch?",
+      "options": [
+        "Once, then a stopper knot",
+        "Three or more times",
+        "Never; it is tucked under the turn",
+        "Exactly twice, then a half hitch"
+      ],
+      "correct_index": 1,
+      "explanation": "The end is twisted round its own part three or more times; the twists grip as the strain comes on.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.timber-hitch.q03",
+      "lesson_id": "knots.timber-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "Why is a timber hitch easy to cast off?",
+      "options": [
+        "It is made with a slipped end",
+        "It loosens when the strain comes off",
+        "It is tied round a bollard",
+        "It has no turns round the spar at all"
+      ],
+      "correct_index": 1,
+      "explanation": "It tightens under strain and loosens when the strain is relieved, so it falls free when slack.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    },
+    {
+      "id": "knots.timber-hitch.q04",
+      "lesson_id": "knots.timber-hitch",
+      "tickets": [
+        "bridge-watch-rating",
+        "master-limited-60gt",
+        "master-150gt-domestic",
+        "fishing-master-4",
+        "svop"
+      ],
+      "difficulty": "medium",
+      "stem": "You are towing a long spar and want it to come end-on. What do you add to the timber hitch?",
+      "options": [
+        "A second timber hitch on the other end only",
+        "A half hitch round the spar further along",
+        "A sheet bend in the standing part",
+        "A figure of eight in the end"
+      ],
+      "correct_index": 1,
+      "explanation": "A half hitch round the spar further along steers the load and helps on a continuous pull.",
+      "source_ids": [
+        "knots-jutsum-pg-images",
+        "knots-verrill-pg",
+        "knots-fm5-125"
+      ],
+      "review_status": "needs_expert_review"
+    }
+  ]
+}
