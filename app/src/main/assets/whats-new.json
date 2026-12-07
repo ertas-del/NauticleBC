@@ -341,6 +341,14 @@
       "items": [
         "A new Marine pilotage area: who must take a pilot on the BC coast (and how a tug and tow is counted), the five compulsory pilotage areas, the pilot boarding stations and the notice they need, pilot ladders, and the pilot's duty to the master. Practice questions included. It is waiting for a ticketed master to check it."
       ]
+        },
+    {
+      "id": "2026-12-07",
+      "title": "Learn section on Home, and map polish",
+      "items": [
+        "Home has a new Learn section near the top. The BC lights map comes first, then Knots, Log towing and boom work, Net mending and Marine pilotage, so you can open them straight from Home without choosing a ticket.",
+        "On the map, VTS calling-in point numbers now sit on top of the light symbols, and the latitude and longitude labels keep clear of the Layers and zoom buttons. The map also has the Run the coast preset, finer layers, the VTS calling-in points, rivers and lakes as water, and every light in the Coast Guard list."
+      ]
     }
   ]
 }

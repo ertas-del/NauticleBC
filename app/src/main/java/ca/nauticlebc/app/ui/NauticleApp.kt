@@ -117,6 +117,7 @@ fun NauticleApp(startRoute: String = Routes.HOME) {
                 upgrades = bundle?.pathwaysFrom(ticketId).orEmpty(),
                 onOpenAccount = { navController.navigate(Routes.ACCOUNT) },
                 onOpenSearch = { navController.navigate(Routes.SEARCH) },
+                onOpenModule = { navController.navigate(Routes.module(it)) },
             )
         }
 
