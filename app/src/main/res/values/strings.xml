@@ -516,6 +516,7 @@
     <string name="log_next_due_at">next due at %1$s hours</string>
     <string name="log_share_subject">My logbook</string>
     <string name="log_share_header">Logbook (personal record, from NauticleBC)</string>
+    <string name="home_section_learn">Learn</string>
     <string name="home_section_practise">Practise</string>
     <string name="home_section_records">Your records</string>
     <string name="home_section_reference">Reference</string>
@@ -574,8 +575,8 @@
     <string name="ticket_cover_check">Always check your own certificate and the issuing authority (Transport Canada, or ISED for radio) for the exact limits.</string>
     <string name="today_almanac">Nautical almanac</string>
     <string name="today_almanac_note">A practice Sun page with made-up figures. Not for navigation.</string>
-    <string name="today_map">BC learning map</string>
-    <string name="today_map_note">The whole BC coast in detail, on your phone with no signal. Learning map, not for navigation.</string>
+    <string name="today_map">BC lights map</string>
+    <string name="today_map_note">Every light on the coast with its flash, sectors and leading lines, plus VTS calling-in points and pilot stations. Works with no signal. Learning map, not for navigation.</string>
     <string name="map_title">BC learning map</string>
     <string name="map_banner">Learning map, not for navigation. Use official charts and publications on the water.</string>
     <string name="map_loading">Loading the map…</string>
