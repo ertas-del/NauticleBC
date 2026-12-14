@@ -85,6 +85,8 @@ class AppScreenshotTest {
     @Test fun homeNight() = shot("02-home-night", Routes.HOME, Look.NIGHT)
     @Test fun homeLearn() = shot("01b-home-learn", Routes.HOME) { scrollTo(str(R.string.module_pilotage)) }
     @Test fun learnKnots() = shot("01c-learn-knots", Routes.HOME) { tap(str(R.string.module_knots)) }
+    @Test fun guide() = shot("01d-guide", Routes.GUIDE)
+    @Test fun guideMap() = shot("01e-guide-map", Routes.GUIDE) { scrollTo(str(R.string.guide_a_map)) }
     @Test fun homeBigText() = shot("03-home-big-text", Routes.HOME, fontScale = 1.6f)
     @Test fun tickets() = shot("04-tickets", Routes.TICKETS)
     @Test fun ticket60() = shot("05-ticket-60", Routes.ticket("master-limited-60gt"))
