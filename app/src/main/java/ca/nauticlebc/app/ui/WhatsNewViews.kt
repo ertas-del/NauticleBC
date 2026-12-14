@@ -11,6 +11,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -76,6 +77,7 @@ fun WhatsNewDialog(
     latest: ReleaseInfo?,
     onCheck: () -> Unit,
     onDismiss: () -> Unit,
+    onOpenGuide: (() -> Unit)? = null,
 ) {
     val uri = LocalUriHandler.current
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
@@ -118,6 +120,9 @@ fun WhatsNewDialog(
                             }
                         }
                         welcome?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
+                        onOpenGuide?.let { open ->
+                            OutlinedButton(onClick = open, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.news_guide)) }
+                        }
                         Text(
                             stringResource(R.string.dedication),
                             style = MaterialTheme.typography.titleSmall,

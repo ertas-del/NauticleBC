@@ -349,6 +349,13 @@
         "Home has a new Learn section near the top. The BC lights map comes first, then Knots, Log towing and boom work, Net mending and Marine pilotage, so you can open them straight from Home without choosing a ticket.",
         "On the map, VTS calling-in point numbers now sit on top of the light symbols, and the latitude and longitude labels keep clear of the Layers and zoom buttons. The map also has the Run the coast preset, finer layers, the VTS calling-in points, rivers and lakes as water, and every light in the Coast Guard list."
       ]
+        },
+    {
+      "id": "2026-12-14",
+      "title": "How to use NauticleBC",
+      "items": [
+        "A short guide to the app, in full sentences. It covers picking your ticket, Today's study, lessons and Exam focus, the Learn section, the lights map and its layers, practising, your records, colours and text size, and getting help. Open it from Home under The app. New users also get a button for it on the welcome sheet."
+      ]
     }
   ]
 }

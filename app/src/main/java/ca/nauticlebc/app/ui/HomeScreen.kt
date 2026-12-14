@@ -247,6 +247,7 @@ fun HomeScreen(
     onOpenAccount: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
     onOpenModule: (String) -> Unit = {},
+    onOpenGuide: () -> Unit = {},
 ) {
     var showLook by rememberSaveable { mutableStateOf(false) }
     if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
@@ -280,7 +281,7 @@ fun HomeScreen(
             )
         },
     ) { padding ->
-        NewsAndUpdates { latest, openNews ->
+        NewsAndUpdates(onOpenGuide) { latest, openNews ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -382,6 +383,7 @@ fun HomeScreen(
                 SectionRow(stringResource(R.string.today_almanac), stringResource(R.string.today_almanac_note), true, onOpenAlmanac, last = true)
             }
             HomeSection(stringResource(R.string.home_section_app)) {
+                SectionRow(stringResource(R.string.today_guide), stringResource(R.string.today_guide_note), true, onOpenGuide)
                 SectionRow(stringResource(R.string.today_news), stringResource(R.string.today_news_note), true, openNews, last = true)
             }
             Text(
@@ -405,7 +407,7 @@ fun HomeScreen(
  * newer release (or null) and a way to open the dialog again to [content].
  */
 @Composable
-private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews: () -> Unit) -> Unit) {
+private fun NewsAndUpdates(onOpenGuide: () -> Unit, content: @Composable (latest: ReleaseInfo?, openNews: () -> Unit) -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val news = remember { WhatsNew.load(context) }
@@ -459,6 +461,16 @@ private fun NewsAndUpdates(content: @Composable (latest: ReleaseInfo?, openNews:
                 showNews = false
                 firstRun = false
             },
+            onOpenGuide = if (firstRun) {
+                {
+                    WhatsNew.markSeen(context, news)
+                    WhatsNew.clearThanks(context)
+                    thanks = false
+                    showNews = false
+                    firstRun = false
+                    onOpenGuide()
+                }
+            } else null,
         )
     }
 }

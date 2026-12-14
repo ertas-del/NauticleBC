@@ -53,6 +53,7 @@ object Routes {
     const val ACCOUNT = "account"
     const val SEARCH = "search"
     const val PRIVACY = "privacy"
+    const val GUIDE = "guide"
     const val SIGNALS = "signals"
     const val DUE = "due"
     const val ORAL_PATTERN = "oral/{$ARG_TICKET}"
@@ -118,6 +119,15 @@ fun NauticleApp(startRoute: String = Routes.HOME) {
                 onOpenAccount = { navController.navigate(Routes.ACCOUNT) },
                 onOpenSearch = { navController.navigate(Routes.SEARCH) },
                 onOpenModule = { navController.navigate(Routes.module(it)) },
+                onOpenGuide = { navController.navigate(Routes.GUIDE) },
+            )
+        }
+
+        composable(Routes.GUIDE) {
+            GuideScreen(
+                onBack = { navController.popBackStack() },
+                onOpenMap = { navController.navigate(Routes.MAP) },
+                onOpenTickets = { navController.navigate(Routes.TICKETS) },
             )
         }
 
