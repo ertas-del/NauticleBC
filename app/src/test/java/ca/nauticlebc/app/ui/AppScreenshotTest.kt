@@ -45,6 +45,13 @@ class AppScreenshotTest {
         settle()
     }
 
+    private fun scrollTo(text: String) {
+        rule.mainClock.autoAdvance = true
+        rule.onAllNodesWithText(text, substring = false)[0].performScrollTo()
+        rule.mainClock.autoAdvance = false
+        settle()
+    }
+
     private fun str(id: Int) = rule.activity.getString(id)
 
     private fun shot(
@@ -76,6 +83,8 @@ class AppScreenshotTest {
 
     @Test fun home() = shot("01-home", Routes.HOME)
     @Test fun homeNight() = shot("02-home-night", Routes.HOME, Look.NIGHT)
+    @Test fun homeLearn() = shot("01b-home-learn", Routes.HOME) { scrollTo(str(R.string.module_pilotage)) }
+    @Test fun learnKnots() = shot("01c-learn-knots", Routes.HOME) { tap(str(R.string.module_knots)) }
     @Test fun homeBigText() = shot("03-home-big-text", Routes.HOME, fontScale = 1.6f)
     @Test fun tickets() = shot("04-tickets", Routes.TICKETS)
     @Test fun ticket60() = shot("05-ticket-60", Routes.ticket("master-limited-60gt"))

@@ -246,6 +246,7 @@ fun HomeScreen(
     upgrades: List<Pathway> = emptyList(),
     onOpenAccount: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
+    onOpenModule: (String) -> Unit = {},
 ) {
     var showLook by rememberSaveable { mutableStateOf(false) }
     if (showLook) LookDialog(LocalContext.current, onDismiss = { showLook = false })
@@ -354,6 +355,13 @@ fun HomeScreen(
                     }
                 }
             }
+            HomeSection(stringResource(R.string.home_section_learn)) {
+                SectionRow(stringResource(R.string.today_map), stringResource(R.string.today_map_note), true, onOpenMap)
+                SectionRow(stringResource(R.string.module_knots), stringResource(R.string.module_knots_desc), true, { onOpenModule("knots") })
+                SectionRow(stringResource(R.string.module_log_towing), stringResource(R.string.module_log_towing_desc), true, { onOpenModule("log-towing") })
+                SectionRow(stringResource(R.string.module_net_mending), stringResource(R.string.module_net_mending_desc), true, { onOpenModule("net-mending") })
+                SectionRow(stringResource(R.string.module_pilotage), stringResource(R.string.module_pilotage_desc), true, { onOpenModule("pilotage") }, last = true)
+            }
             HomeSection(stringResource(R.string.home_section_practise)) {
                 SectionRow(stringResource(R.string.today_mock), stringResource(R.string.today_mock_note), mockEnabled, onOpenMock)
                 SectionRow(stringResource(R.string.today_signals), stringResource(R.string.today_signals_note), true, onOpenSignals)
@@ -371,7 +379,6 @@ fun HomeScreen(
                 SectionRow(stringResource(R.string.today_seatime), stringResource(R.string.today_seatime_note), true, onOpenSeaTime, last = true)
             }
             HomeSection(stringResource(R.string.home_section_reference)) {
-                SectionRow(stringResource(R.string.today_map), stringResource(R.string.today_map_note), true, onOpenMap)
                 SectionRow(stringResource(R.string.today_almanac), stringResource(R.string.today_almanac_note), true, onOpenAlmanac, last = true)
             }
             HomeSection(stringResource(R.string.home_section_app)) {

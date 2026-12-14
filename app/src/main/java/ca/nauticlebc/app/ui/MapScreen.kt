@@ -406,7 +406,6 @@ private fun MapView(
 
             // Labels already drawn, so later ones (light characteristics, then place names) do not overlap them.
             val placed = ArrayList<androidx.compose.ui.geometry.Rect>()
-            if (showVts) vtsPoints(vts, zoom, cx, cy, s, selectedVts, ink, measurer, halo, channelWord, placed)
             if (showPilots) pilotMarkers(pilots, cx, cy, s, selectedPilot, ink, pilotWord, measurer, placed)
             if (showSst) sstMarkers(stations, cx, cy, s, selectedSst, ink, measurer, placed)
             if (showLights) lightPilotage(
@@ -417,6 +416,8 @@ private fun MapView(
                 shownLights, zoom, cx, cy, s, selectedNo, ink, measurer, labelStyle, halo, placed,
                 labels = MapLayer.LIGHT_LABELS in layers, fog = MapLayer.FOG in layers,
             )
+            // Calling-in points over the light symbols, so a number on a lighthouse stays readable.
+            if (showVts) vtsPoints(vts, zoom, cx, cy, s, selectedVts, ink, measurer, halo, channelWord, placed)
             if (showNames) placeNames(names, zoom, cx, cy, s, measurer, nameStyles, layouts, halo, ink, placed) { i -> nameLayers[i] in layers }
             if (MapLayer.GRID in layers) graticule(cx, cy, s, grid, measurer, labelStyle, labelBack)
 
@@ -505,14 +506,16 @@ private fun DrawScope.graticule(
     while (lon <= lonR) {
         val x = ((Mercator.x(lon) - cx) * s + w / 2).toFloat()
         drawLine(color, Offset(x, 0f), Offset(x, h), strokeWidth = 1f)
-        label(measurer, dm(lon, "E", "W"), Offset(x + 3f, 60.dp.toPx()), style, back)
+        // Keep clear of the zoom buttons down the right-hand side.
+        if (x < w - 120.dp.toPx()) label(measurer, dm(lon, "E", "W"), Offset(x + 3f, 60.dp.toPx()), style, back)
         lon += step
     }
     var lat = floor(latB / step) * step
     while (lat <= latT) {
         val y = ((Mercator.y(lat) - cy) * s + h / 2).toFloat()
         drawLine(color, Offset(0f, y), Offset(w, y), strokeWidth = 1f)
-        label(measurer, dm(lat, "N", "S"), Offset(2f, y + 2f), style, back)
+        // Keep clear of the Layers button and the longitude labels at the top.
+        if (y > 84.dp.toPx()) label(measurer, dm(lat, "N", "S"), Offset(2f, y + 2f), style, back)
         lat += step
     }
 }
