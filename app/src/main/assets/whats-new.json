@@ -356,6 +356,13 @@
       "items": [
         "A short guide to the app, in full sentences. It covers picking your ticket, Today's study, lessons and Exam focus, the Learn section, the lights map and its layers, practising, your records, colours and text size, and getting help. Open it from Home under The app. New users also get a button for it on the welcome sheet."
       ]
+        },
+    {
+      "id": "2026-12-17",
+      "title": "A real bridge for Bridge Watch",
+      "items": [
+        "The Bridge Watch Rating card now shows a real wheelhouse at night: the helmsman with radios overhead, the chart on the laptop, and a ship close ahead through the windows."
+      ]
     }
   ]
 }
