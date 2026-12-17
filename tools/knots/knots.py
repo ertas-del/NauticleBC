@@ -48,23 +48,28 @@ def figure_of_eight():
 
 
 # --- Bowline -----------------------------------------------------------------------------------------------------
-BOW_SP = [(290, 0, 0), (290, 60, 0), (289, 120, 0), (283, 190, 0)]
-BOW_LOOP = [(312, 258, 0), (372, 270, 0), (416, 222, 0), (408, 152, 0), (352, 114, 0), (288, 120, 1), (238, 142, 0)]
-BOW_EYE = [(208, 222, 0), (204, 330, 0), (240, 405, 0), (330, 430, 0), (420, 385, 0), (440, 330, 0)]
-BOW_UP = [(418, 290, 0), (398, 250, -1), (380, 190, 0), (366, 123, 1), (362, 62, 0)]
-BOW_ROUND = [(330, 32, 0), (290, 38, -1), (252, 52, 0)]
-BOW_DOWN = [(252, 95, 0), (264, 130, 2), (287, 160, 2), (312, 205, 0), (326, 262, -1), (328, 335, 0)]
+# The small loop sits to the right of the standing part, crossing at X (300, 130) with the eye side on top. The eye leg
+# leaves X to the left, the end comes up through the loop, round behind the standing part, and back down over the
+# eye leg and the loop's left side, then under its bottom. The crossings are spread out so each one reads on its own.
+BOW_SP = [(300, 0, 0), (300, 60, 0), (300, 128, 0)]
+BOW_LOOP = [(292, 178, 0), (300, 228, 0), (340, 264, 0), (402, 252, 0), (426, 204, 0), (412, 152, 0), (372, 128, 0),
+            (330, 126, 0), (300, 130, 1), (265, 133, 0)]
+BOW_EYE = [(225, 142, 0), (202, 185, 0), (196, 262, 0), (215, 348, 0), (268, 408, 0), (340, 424, 0), (410, 400, 0),
+           (448, 345, 0), (456, 302, 0)]
+BOW_UP = [(440, 266, 0), (415, 236, -1), (392, 200, 0), (380, 160, 0), (376, 127, 1), (373, 84, 0), (366, 48, 0)]
+BOW_ROUND = [(346, 24, 0), (300, 20, -1), (258, 30, 0), (242, 62, 0)]
+BOW_DOWN = [(246, 96, 0), (256, 131, 2), (264, 168, 1), (284, 202, 2), (316, 232, 0), (350, 262, -1), (352, 326, 0)]
 
 
 def bowline():
     H = 440
     s1 = Panel(W, H); s1.add(rope(BOW_SP + BOW_LOOP + BOW_EYE))
-    s1.arrow([(444, 318), (420, 280), (392, 220)])
-    s1.label(302, 30, "standing part"); s1.label(428, 170, "small loop"); s1.label(456, 345, "end")
-    s1.label(100, 250, "the eye", size=18); s1.label(70, 272, "(the loop you keep)", size=16, weight="400")
-    s2 = Panel(W, H); s2.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP)); s2.arrow([(366, 54), (350, 22), (300, 18), (256, 38)])
-    s3 = Panel(W, H); s3.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP + BOW_ROUND)); s3.arrow([(246, 62), (254, 106), (290, 160), (314, 214)])
-    s4 = Panel(W, H); s4.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP + BOW_ROUND + BOW_DOWN)); s4.label(340, 350, "end inside the eye", size=18)
+    s1.arrow([(470, 306), (452, 262), (412, 222)])
+    s1.label(312, 34, "standing part"); s1.label(440, 150, "small loop"); s1.label(474, 330, "end")
+    s1.label(60, 250, "the eye", size=18); s1.label(30, 272, "(the loop you keep)", size=16, weight="400")
+    s2 = Panel(W, H); s2.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP)); s2.arrow([(374, 36), (352, 10), (300, 8), (258, 18)])
+    s3 = Panel(W, H); s3.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP + BOW_ROUND)); s3.arrow([(236, 76), (250, 130), (300, 186), (330, 226)])
+    s4 = Panel(W, H); s4.add(rope(BOW_SP + BOW_LOOP + BOW_EYE + BOW_UP + BOW_ROUND + BOW_DOWN)); s4.label(340, 372, "end inside the eye", anchor="middle", size=18)
     return "Bowline", [
         ("Make a small loop, end side on top", s1),
         ("End up through the loop from underneath", s2),
@@ -73,35 +78,46 @@ def bowline():
     ]
 
 
-# --- Sheet bend: the bowline with the eye cut, seen from the other side -------------------------------------------
-def sheet_bend(double=False):
+# --- Sheet bend: a bight in the thick (blue) rope, crown at the top; the thin (tan) rope comes up through it ---------
+SB_BLUE = [(392, 340, 0), (388, 262, 0), (380, 170, 0), (374, 112, 0), (350, 74, 0), (316, 64, 0), (282, 72, 0),
+           (262, 100, 0), (256, 160, 0), (258, 236, 0), (262, 300, 0)]
+# Up between the legs and out over the crown, as if from behind the bight.
+SB_UP = [(322, 345, 0), (322, 260, 0), (321, 170, 0), (321, 110, 0), (321, 66, 2), (320, 36, 0)]
+# Over to the right, down outside the right leg, then back left behind both legs and out to the left.
+SB_ROUND = [(338, 16, 0), (384, 18, 0), (420, 52, 0), (428, 110, 0), (414, 172, 0), (384, 196, -2), (322, 204, 0),
+            (258, 206, -2), (226, 198, 0), (204, 172, 0)]
+# Up and in over the left leg, then under its own standing part: the end lies inside the bight.
+SB_TUCK = [(200, 142, 0), (214, 118, 0), (240, 124, 0), (258, 128, 2), (290, 132, 0), (321, 136, -2), (352, 138, 0)]
+
+
+def sheet_bend():
     H = 340
-    # Thin rope (tan): its standing part runs up through the bight, then the loop round both legs, tucked under itself.
-    thin_sp = flip(BOW_SP + BOW_LOOP)[:]
-    thin = thin_sp + [(222, 175, 0), (215, 215, 0)]
-    # Thick rope (blue): the bight. Its standing part leaves to the lower right, its end lower down inside.
-    thick = flip([(470, 335, 0), (440, 300, 0)] + BOW_UP + BOW_ROUND + BOW_DOWN[:-1]) + [(330, 330, 0)]
-    blue = lambda pts: Rope(pts, colour="blue", width=19, end_start="none")
-    s1 = Panel(W, H); s1.add(blue(thick)); s1.label(470, 300, "thicker rope", size=18); s1.label(340, 54, "the bight", size=18)
-    s1.arrow([(290, 330), (292, 250), (290, 170), (300, 60)])
-    s2 = Panel(W, H); s2.add(blue(thick)); s2.add(rope(flip(BOW_SP))); s2.label(150, 30, "thinner rope", size=18)
-    s2.arrow([(282, 196), (300, 250), (370, 272), (418, 222)])
-    s3 = Panel(W, H); s3.add(blue(thick)); s3.add(rope(flip(BOW_SP + BOW_LOOP[:-2]) + [(330, 112, 0)]))
-    s3.arrow([(320, 110), (288, 118), (240, 142)])
-    s4 = Panel(W, H); s4.add(blue(thick)); s4.add(rope(thin)); s4.label(150, 230, "end", size=18)
-    steps = [
+
+    def blue():
+        return Rope(SB_BLUE, colour="blue", width=19, end_start="none")
+    s1 = Panel(W, H); s1.add(blue()); s1.label(408, 300, "thicker rope", size=18); s1.label(272, 30, "the bight", anchor="end", size=18)
+    s1.label(238, 318, "end", anchor="end", size=18)
+    s1.arrow([(322, 336), (322, 240), (322, 150), (322, 40)])
+    s2 = Panel(W, H); s2.add(blue()); s2.add(rope(SB_UP)); s2.label(306, 330, "thinner rope", anchor="end", size=18)
+    s2.arrow([(340, 22), (392, 26), (424, 80)])
+    s3 = Panel(W, H); s3.add(blue()); s3.add(rope(SB_UP + SB_ROUND))
+    s3.arrow([(196, 160), (198, 126), (228, 112)])
+    s4 = Panel(W, H); s4.add(blue()); s4.add(rope(SB_UP + SB_ROUND + SB_TUCK)); s4.label(372, 146, "end", size=18)
+    return "Sheet bend", [
         ("Make a bight in the thicker rope", s1),
-        ("Pass the thin end through the bight from underneath", s2),
+        ("Pass the thin end up through the bight from underneath", s2),
         ("Round behind both parts of the bight", s3),
         ("Tuck it under its own standing part", s4),
     ]
-    return "Sheet bend", steps
 
 
 # --- Clove hitch on a post --------------------------------------------------------------------------------------
-CL_SP = [(30, 200, 0), (200, 200, 0), (258, 202, 1), (320, 205, 1), (382, 208, 1), (410, 196, 0), (392, 170, -1), (320, 160, -1), (250, 152, -1), (232, 146, 0)]
-CL_DIAG = [(246, 156, 1), (285, 175, 2), (320, 202, 2), (356, 230, 2), (392, 250, 1), (412, 240, 0), (392, 228, -1), (320, 226, -1), (250, 232, -1), (230, 240, 0)]
-CL_TUCK = [(250, 226, 0.4), (290, 214, 0.4), (320, 206, 0.4), (360, 208, 0.4), (430, 214, 0), (560, 214, 0)]
+# Three clear levels on the post: the first turn high, the riding turn crossing it diagonally, the tuck low down.
+CL_SP = [(30, 168, 0), (200, 166, 0), (262, 166, 1), (320, 166, 1), (378, 168, 1), (404, 158, 0), (392, 140, -1),
+         (320, 134, -1), (252, 130, -1), (236, 122, 0)]
+CL_DIAG = [(248, 128, 1), (290, 156, 2), (320, 180, 2), (352, 206, 2), (384, 246, 1), (408, 252, 0), (394, 240, -1),
+           (320, 236, -1), (256, 234, -1), (236, 232, 0)]
+CL_TUCK = [(246, 220, 0.5), (290, 214, 0.5), (330, 213, 0), (360, 212, 0), (400, 210, 0), (470, 208, 0), (560, 208, 0)]
 
 
 def clove_hitch():
@@ -109,10 +125,10 @@ def clove_hitch():
 
     def P():
         p = Panel(W, H); p.add(post(320, 20, 290, w=120)); return p
-    s1 = P(); s1.add(rope(CL_SP, width=14)); s1.label(36, 186, "standing part"); s1.arrow([(226, 150), (262, 168), (300, 190)])
-    s2 = P(); s2.add(rope(CL_SP + CL_DIAG[:5], width=14)); s2.arrow([(398, 252), (414, 236), (404, 222)])
-    s3 = P(); s3.add(rope(CL_SP + CL_DIAG, width=14)); s3.arrow([(226, 244), (262, 226), (300, 210)])
-    s4 = P(); s4.add(rope(CL_SP + CL_DIAG + CL_TUCK, width=14)); s4.label(470, 176, "end")
+    s1 = P(); s1.add(rope(CL_SP, width=14)); s1.label(36, 152, "standing part"); s1.arrow([(226, 132), (262, 160), (300, 190)])
+    s2 = P(); s2.add(rope(CL_SP + CL_DIAG[:5], width=14)); s2.arrow([(398, 268), (434, 262), (428, 234)])
+    s3 = P(); s3.add(rope(CL_SP + CL_DIAG, width=14)); s3.arrow([(226, 238), (262, 220), (320, 214)])
+    s4 = P(); s4.add(rope(CL_SP + CL_DIAG + CL_TUCK, width=14)); s4.label(470, 194, "end")
     return "Clove hitch", [
         ("Take a turn round the post", s1),
         ("Cross the end over the standing part", s2),
@@ -123,22 +139,19 @@ def clove_hitch():
 
 # --- Reef knot and granny -----------------------------------------------------------------------------------------
 def _flat(blue_up, blue_low):
-    """Two interlocked bights, flat: blue opens to the left, tan to the right. blue_up / blue_low say whether each
-    part of the blue rope goes over (+1) or under (-1) the nose of the tan bight. Every strand passes through the
-    other's bight, so the rest follows: where the legs cross, and how the tan parts lie on the blue nose.
-    Reef: both blue parts on the same side. Granny: one over, one under."""
+    """Two interlocked bights, flat: blue opens to the left with its nose on the right, tan opens to the right with its
+    nose wrapped round both blue parts on the left. blue_up / blue_low: +1 if that blue part goes over the outer side
+    of the tan nose, -1 if under. Reef: both the same. Granny: one each way. Laid out wide so every crossing shows."""
     bu, bl = blue_up, blue_low
     tu, tl = -bu, -bl
-    blue = [(20, 120, 0), (200, 120, 0), (238, 120, bu), (265, 120, 0), (291, 120, -bu), (330, 120, 0), (352, 126, 0),
-            (364, 140, -tu), (368, 155, 0), (364, 170, -tl), (352, 184, 0), (330, 190, 0), (291, 190, -bl), (265, 190, 0),
-            (238, 190, bl), (200, 190, 0), (120, 192, 0)]
-    tan = [(620, 142, 0), (420, 142, 0), (380, 141, tu), (360, 140, tu), (330, 140, 0), (310, 136, bu), (294, 122, bu),
-           (278, 104, 0), (250, 104, -bu), (234, 135, -bu), (234, 175, -bl), (250, 206, -bl), (278, 206, 0),
-           (294, 188, bl), (310, 174, bl), (330, 170, 0), (360, 170, tl), (380, 169, tl), (420, 168, 0), (520, 168, 0)]
-    # Drawn small above, then spread out so the gaps at the crossings do not swallow the noses.
-    def big(pts):
-        return [(min(630, max(10, 300 + (x - 300) * 1.9)), 150 + (y - 155) * 1.9, z) for x, y, z in pts]
-    return (Rope(big(blue), colour="blue", width=16, end_start="none"), Rope(big(tan), width=16, end_start="none"))
+    blue = [(14, 80, 0), (120, 80, 0), (165, 80, bu), (230, 80, 0), (290, 80, -bu), (380, 80, 0), (430, 92, 0),
+            (452, 122, -tu), (460, 165, 0), (452, 208, -tl), (430, 238, 0), (380, 250, 0), (290, 250, -bl), (230, 250, 0),
+            (165, 250, bl), (110, 250, 0), (30, 250, 0)]
+    tan = [(630, 122, 0), (520, 122, 0), (454, 122, tu), (390, 120, 0), (330, 114, 0), (300, 98, 0), (290, 80, bu),
+           (276, 50, 0), (240, 30, 0), (196, 34, 0), (170, 62, 0), (164, 80, -bu), (158, 165, 0), (164, 250, -bl),
+           (170, 268, 0), (196, 296, 0), (240, 300, 0), (276, 280, 0), (290, 250, bl), (300, 232, 0), (330, 216, 0),
+           (390, 210, 0), (454, 208, tl), (520, 208, 0), (590, 208, 0)]
+    return (Rope(blue, colour="blue", width=16, end_start="none"), Rope(tan, width=16, end_start="none"))
 
 
 def reef_knot():
@@ -151,13 +164,13 @@ def reef_knot():
     # Second half knot the other way: now the end on the right goes over the left and under.
     s2 = Panel(W, H); s2.add(Rope(b1[:-1] + [(300, 60, 0), (270, 40, 0)], colour="blue", width=16, end_start="none"))
     s2.add(rope(t1[:-1] + [(420, 60, 0), (440, 40, 0)], width=16))
-    s2.arrow([(440, 36), (360, 16), (290, 30), (300, 50)]); s2.label(456, 40, "now this end goes over, then under", size=16, weight="400")
+    s2.arrow([(440, 36), (360, 16), (290, 30), (300, 50)]); s2.label(320, 244, "now this end goes over, then under", anchor="middle", size=16, weight="400")
     blue, tan = _flat(-1, -1)
     s3 = Panel(W, 330); s3.add(blue); s3.add(tan)
-    s3.label(14, 70, "standing part", size=16, weight="400"); s3.label(14, 250, "end", size=16, weight="400")
-    s3.label(500, 110, "standing part", size=16, weight="400"); s3.label(560, 200, "end", size=16, weight="400")
+    s3.label(14, 66, "standing part", size=16, weight="400"); s3.label(14, 280, "end", size=16, weight="400")
+    s3.label(626, 108, "standing part", anchor="end", size=16, weight="400"); s3.label(590, 238, "end", anchor="end", size=16, weight="400")
     gb, gt = _flat(-1, 1)
-    s4 = Panel(W, 330); s4.add(gb); s4.add(gt); s4.label(110, 322, "Granny: ends on opposite sides. It slips. Retie it.", size=18, colour="#b3261e")
+    s4 = Panel(W, 330); s4.add(gb); s4.add(gt); s4.label(320, 326, "Granny: ends on opposite sides. It slips. Retie it.", anchor="middle", size=18, colour="#b3261e")
     return "Reef knot", [
         ("Left end over the right end and under", s1),
         ("Then the right end over the left and under", s2),
@@ -210,22 +223,25 @@ def log_shape(x0, x1, y0, y1):
     return Shape(g, (x0 - 2, y0 - 2, x1 + 2, y1 + 2))
 
 
-TB_SP = [(630, 112, 1), (420, 112, 1), (340, 114, 1), (322, 130, 1), (320, 170, 1), (320, 236, 1), (316, 262, 0),
-         (300, 270, 0), (286, 250, -1), (280, 170, -1), (272, 96, -1), (262, 74, 0), (248, 80, 0), (244, 110, 1),
-         (252, 128, 1)]
-TB_ROUND = [(300, 132, 2), (336, 138, 1), (346, 146, 0.5)]
-TB_TWIST = [(320, 156, 0.5), (296, 164, 1), (320, 172, 2), (346, 180, 1), (320, 188, 0.5), (296, 196, 1), (320, 204, 2),
-            (346, 212, 1), (320, 220, 0.5), (300, 228, 1)]
+# Seen from the front. The standing part comes in from above right and drops down the front of the log; the end goes
+# under the log, up the back, over the top on the left, round the standing part, then twists back round the part
+# that goes round the log. z: behind the log < 0 < front parts; the twists go over (3) and under (1) the front part (2).
+TB_SP = [(630, 40, 2), (470, 40, 2), (400, 42, 2), (370, 58, 2), (360, 100, 2), (360, 180, 2), (360, 250, 2),
+         (354, 274, 0), (336, 282, 0), (318, 262, -1), (290, 170, -1), (262, 96, -1), (252, 72, 0), (236, 66, 0),
+         (226, 82, 0.5), (232, 100, 1)]
+TB_ROUND = [(262, 104, 1), (320, 100, 1.5), (360, 104, 3), (388, 112, 1.5), (394, 128, 1.5), (360, 128, 1), (332, 130, 1.5)]
+TB_TWIST = [(332, 138, 1.5), (360, 150, 3), (388, 162, 1.5), (360, 178, 1), (332, 190, 1.5), (360, 204, 3), (388, 216, 1.5),
+            (360, 230, 1), (334, 240, 1.5), (360, 252, 3), (384, 260, 1.5)]
 
 
 def timber_hitch():
     H = 300
 
     def P():
-        p = Panel(W, H); p.add(log_shape(40, 600, 90, 250)); return p
-    s1 = P(); s1.add(rope(TB_SP, width=12)); s1.label(470, 100, "standing part", size=18); s1.arrow([(256, 136), (290, 128), (330, 134)])
-    s2 = P(); s2.add(rope(TB_SP + TB_ROUND, width=12)); s2.arrow([(350, 150), (330, 164), (300, 166)])
-    s3 = P(); s3.add(rope(TB_SP + TB_ROUND + TB_TWIST, width=12)); s3.label(360, 290, "end twisted round its own part", size=16, weight="400")
+        p = Panel(W, H); p.add(log_shape(40, 600, 80, 266)); return p
+    s1 = P(); s1.add(rope(TB_SP, width=12)); s1.label(470, 28, "standing part", size=18); s1.arrow([(240, 112), (290, 118), (336, 112)])
+    s2 = P(); s2.add(rope(TB_SP + TB_ROUND, width=12)); s2.arrow([(326, 140), (352, 156), (382, 160)])
+    s3 = P(); s3.add(rope(TB_SP + TB_ROUND + TB_TWIST, width=12)); s3.label(420, 294, "twisted round its own part", size=16, weight="400")
     return "Timber hitch", [
         ("Pass the end round the log", s1),
         ("Take it round the standing part", s2),
@@ -234,23 +250,32 @@ def timber_hitch():
 
 
 # --- Sheepshank ---------------------------------------------------------------------------------------------------
-SS_FOLD = [(10, 112, 0), (200, 112, 0), (470, 112, 0), (512, 136, 0), (470, 160, 0), (300, 160, 0), (170, 160, 0),
-           (128, 184, 0), (170, 208, 0), (420, 208, 0), (630, 208, 0)]
+SS_TOP, SS_MID, SS_BOT = 90, 160, 230
+# The rope folded in three: top part from the left standing part to the right bight, middle part between the bights,
+# bottom part from the left bight to the right standing part.
+SS_FOLD_MID = [(520, SS_TOP, 0), (552, 125, 0), (520, SS_MID, 0), (320, SS_MID, 0), (120, SS_MID, 0), (88, 195, 0),
+               (120, SS_BOT, 0), (300, SS_BOT, 0), (430, SS_BOT, 0)]
+# The right half hitch, made in the bottom part: up in front of the top two parts, over, down behind them, under the
+# bottom part, and away to the right as the standing part.
+SS_RIGHT = [(478, SS_BOT, 0), (494, SS_BOT - 16, 0.5), (490, SS_MID + 20, 1), (488, SS_MID, 1), (486, SS_TOP, 1),
+            (478, SS_TOP - 28, 0), (456, SS_TOP - 34, 0), (440, SS_TOP - 14, -1), (436, SS_TOP, -1), (436, SS_MID, -1),
+            (438, SS_BOT, -1), (448, SS_BOT + 22, 0), (490, SS_BOT + 30, 0), (630, SS_BOT + 30, 0)]
+
+
+def _ss_mirror(pts):
+    """The left hitch is the right one turned end for end: round the bottom two parts, made in the top part."""
+    return [(640 - x, SS_TOP + SS_BOT - y, z) for x, y, z in pts][::-1]
 
 
 def sheepshank():
-    H = 280
-    # Right half hitch: the right standing part comes from the right, loops round both parts of the right bight.
-    right = [(630, 236, 0), (520, 236, 0), (452, 236, 0), (440, 210, -1), (436, 160, -1), (436, 112, -1), (444, 84, 0),
-             (466, 78, 0), (476, 100, 1), (474, 136, 1), (470, 172, 1), (462, 196, 0.5), (430, 208, 0)]
-    left = [(10, 84, 0), (120, 84, 0), (188, 84, 0), (200, 110, -1), (204, 160, -1), (204, 208, -1), (196, 236, 0),
-            (174, 242, 0), (164, 220, 1), (166, 184, 1), (170, 148, 1), (178, 124, 0.5), (210, 112, 0)]
-    mid = [(210, 112, 0), (470, 112, 0), (512, 136, 0), (470, 160, 0), (300, 160, 0), (170, 160, 0), (128, 184, 0),
-           (170, 208, 0), (430, 208, 0)]
-    s1 = Panel(W, H); s1.add(rope(SS_FOLD, width=13)); s1.label(20, 100, "standing part", size=16, weight="400")
-    s1.label(500, 250, "standing part", size=16, weight="400"); s1.label(528, 142, "bight", size=16, weight="400"); s1.label(66, 190, "bight", size=16, weight="400")
-    s2 = Panel(W, H); s2.add(rope([(10, 112, 0), (120, 112, 0)] + mid + right[::-1], width=13)); s2.label(240, 262, "half hitch over the bight", size=16, weight="400")
-    s3 = Panel(W, H); s3.add(rope(left + mid + right[::-1], width=13))
+    H = 300
+    fold = [(10, SS_TOP, 0), (300, SS_TOP, 0)] + SS_FOLD_MID + [(630, SS_BOT, 0)]
+    s1 = Panel(W, H); s1.add(rope(fold, width=13)); s1.label(20, SS_TOP - 14, "standing part", size=16, weight="400")
+    s1.label(626, SS_BOT + 26, "standing part", anchor="end", size=16, weight="400")
+    s1.label(566, 130, "bight", size=16, weight="400"); s1.label(76, 200, "bight", anchor="end", size=16, weight="400")
+    s2 = Panel(W, H); s2.add(rope([(10, SS_TOP, 0), (300, SS_TOP, 0)] + SS_FOLD_MID + SS_RIGHT, width=13))
+    s2.label(300, 296, "half hitch over the bight", anchor="middle", size=16, weight="400")
+    s3 = Panel(W, H); s3.add(rope(_ss_mirror(SS_RIGHT) + [(250, SS_TOP, 0), (300, SS_TOP, 0)] + SS_FOLD_MID + SS_RIGHT, width=13))
     return "Sheepshank", [
         ("Fold the rope into three parts, a bight at each end", s1),
         ("A half hitch in one standing part, dropped over its bight", s2),
@@ -305,15 +330,17 @@ def spar_shape():
     return Shape(g, (38, 116, 602, 184))
 
 
-RH_SP = [(20, 150, 0), (200, 150, 1), (330, 150, 1), (380, 150, 1), (396, 138, 1), (400, 118, 0.5), (396, 102, 0),
-         (386, 97, 0), (378, 110, -1), (372, 170, -1), (366, 192, 0), (356, 199, 0), (348, 184, 1.5), (336, 150, 2),
-         (324, 118, 1.5), (316, 102, 0), (306, 97, 0)]
-RH_TURN2 = [(298, 110, -1), (292, 170, -1), (286, 192, 0), (276, 199, 0), (268, 184, 1.5), (256, 150, 2), (244, 118, 1.5),
-            (238, 104, 1)]
-# Out over the standing part, away from the pull, then round the spar and tucked under itself, as for a clove hitch.
-RH_HITCH = [(248, 96, 1), (266, 108, 2), (300, 124, 3), (340, 130, 3), (398, 130, 3), (436, 126, 2), (456, 110, 1),
-            (462, 98, 0), (472, 110, -1), (482, 170, -1), (486, 194, 0), (498, 199, 0), (504, 184, 1), (492, 164, 1),
-            (472, 144, 0.4), (450, 126, 0.4), (432, 106, 0.3), (422, 88, 0), (418, 62, 0)]
+# The standing part lies low on the front of the spar (y 170); each turn's front part climbs up and to the left across
+# it. The end then comes out across the middle (y 142), over the turns and over the standing part where it rises at the right,
+# round the spar there and under itself.
+RH_SP = [(20, 170, 1), (200, 170, 1), (330, 170, 1), (384, 170, 1), (402, 160, 1), (408, 138, 1), (404, 116, 0.5),
+         (394, 100, 0), (384, 98, 0), (378, 112, -1), (372, 172, -1), (366, 194, 0), (354, 200, 0), (346, 186, 2),
+         (336, 170, 3), (326, 140, 2), (318, 116, 1), (310, 100, 0), (300, 97, 0)]
+RH_TURN2 = [(294, 112, -1), (288, 172, -1), (282, 194, 0), (270, 200, 0), (262, 186, 2), (252, 170, 3), (242, 140, 2),
+            (234, 116, 1), (228, 104, 1)]
+RH_HITCH = [(232, 116, 2), (246, 132, 3), (270, 140, 4), (300, 142, 4), (340, 143, 4), (400, 143, 4), (438, 138, 2), (456, 120, 1),
+            (464, 98, 0), (474, 110, -1), (482, 170, -1), (486, 194, 0), (498, 200, 0), (506, 186, 1), (496, 160, 1),
+            (476, 136, 0.5), (456, 116, 0.5), (440, 96, 0.3), (430, 76, 0), (426, 56, 0)]
 
 
 def rolling_hitch():
@@ -322,10 +349,10 @@ def rolling_hitch():
     def P():
         p = Panel(W, H); p.add(spar_shape()); return p
     s1 = P(); s1.add(rope(RH_SP, width=13)); s1.label(150, 228, "pull", size=18); s1.arrow([(140, 222), (40, 222)])
-    s1.label(60, 136, "standing part", size=16)
-    s1.arrow([(298, 92), (290, 160), (280, 206)])
-    s2 = P(); s2.add(rope(RH_SP + RH_TURN2, width=13)); s2.arrow([(230, 86), (330, 110), (430, 112)])
-    s3 = P(); s3.add(rope(RH_SP + RH_TURN2 + RH_HITCH, width=13)); s3.label(430, 50, "end", size=18)
+    s1.label(40, 108, "standing part", size=16)
+    s1.arrow([(296, 84), (284, 150), (276, 214)])
+    s2 = P(); s2.add(rope(RH_SP + RH_TURN2, width=13)); s2.arrow([(226, 86), (330, 104), (440, 104)])
+    s3 = P(); s3.add(rope(RH_SP + RH_TURN2 + RH_HITCH, width=13)); s3.label(440, 52, "end", size=18)
     return "Rolling hitch", [
         ("A turn round the spar, over the standing part", s1),
         ("A second turn over it, working towards the pull", s2),
@@ -396,8 +423,7 @@ BB_UP = BOW_UP[:4] + [(364, 100, 1)]
 # The bight opened out above the knot, ready to go down over the eyes.
 BB_OPEN = [(372, 70, 0), (420, 30, 0), (500, 30, 0), (530, 80, 0), (500, 124, 0), (440, 120, 0), (380, 104, 0)]
 # Finished: the bight lies round the two standing parts like a collar, in front low down and behind higher up.
-BB_COLLAR = [(352, 96, 1), (320, 92, 2), (290, 90, 2), (252, 86, 1), (224, 70, 0), (240, 46, 0), (270, 40, -1),
-             (290, 38, -1), (330, 40, -1), (370, 48, 0), (390, 72, 0), (384, 96, 0.5)]
+BB_COLLAR = [(352, 80, 1), (320, 76, 2), (290, 74, 2), (252, 70, 1), (224, 54, 0), (240, 30, 0), (270, 24, -1), (290, 22, -1), (330, 24, -1), (370, 32, 0), (390, 56, 0), (384, 80, 0.5)]
 
 
 def bowline_on_a_bight():
@@ -407,10 +433,10 @@ def bowline_on_a_bight():
         return Rope(pts, width=11, end_start="none", end_finish="none")
     base = BOW_SP + BOW_LOOP + BOW_EYE
     s1 = Panel(W, H); s1.add(R(doubled(base)))
-    s1.label(306, 30, "rope doubled"); s1.label(456, 345, "the bight"); s1.label(428, 170, "small loop")
-    s1.arrow([(452, 318), (424, 280), (396, 220)])
+    s1.label(316, 30, "rope doubled"); s1.label(476, 330, "the bight"); s1.label(446, 150, "small loop")
+    s1.arrow([(470, 306), (452, 262), (412, 222)])
     s2 = Panel(W, H); s2.add(R(doubled(base + BOW_UP)))
-    s2.label(100, 250, "two big loops", size=18)
+    s2.label(176, 270, "two big loops", anchor="end", size=18)
     s3 = Panel(W, H); s3.add(R(doubled(base + BB_UP, cap=BB_OPEN)))
     s3.arrow([(536, 120), (560, 260), (500, 420), (330, 438), (220, 420)])
     s3.label(470, 160, "open the bight", size=18)
@@ -437,12 +463,22 @@ def _tight(pts, cx=262, cy=140, k=0.62):
     return [(cx + (x - cx) * k, cy + (y - cy) * k, z) for x, y, z in pts]
 
 
+def trefoil_open(cx, cy, sc, x_left, x_right, gap=0.8):
+    """An overhand knot pulled snug: the trefoil curve, opened at its bottom lobe into two tails that run out level to
+    x_left and x_right. Every crossing comes out evenly spaced, which shrinking the loose drawing never did."""
+    ts = np.arange(3 * math.pi - gap, math.pi + gap, -0.12)
+    pts = [(cx + sc * (math.sin(t) + 2 * math.sin(2 * t)), cy - sc * (math.cos(t) - 2 * math.cos(2 * t)),
+            -2 * math.sin(3 * t)) for t in ts]
+    yb = cy + 3 * sc
+    return [(x_left, yb, 0), (cx - 3.0 * sc, yb, 0), (cx - 1.9 * sc, yb - 0.25 * sc, 0)] + pts + [(cx + 1.9 * sc, yb - 0.25 * sc, 0), (cx + 3.0 * sc, yb, 0), (x_right, yb, 0)]
+
+
 def overhand():
     H = 260
     s1 = Panel(W, H); s1.add(rope(OH_A)); s1.label(40, 150, "standing part"); s1.label(160, 236, "end")
     s1.arrow([(228, 238), (262, 222), (276, 180)])
     s2 = Panel(W, H); s2.add(rope(OH_A + OH_THRU))
-    s3 = Panel(W, H); s3.add(rope([(30, 166, 0)] + _tight(OH_A[1:] + OH_THRU[:-1]) + [(420, 120, 0), (600, 118, 0)]))
+    s3 = Panel(W, H); s3.add(rope(trefoil_open(320, 110, 34, 30, 600)))
     return "Overhand knot", [
         ("Make a loop: end over the standing part", s1),
         ("End up through the loop from behind", s2),
@@ -458,8 +494,8 @@ def overhand_on_a_bight():
     s1 = Panel(W, H); s1.add(R(doubled(OH_A))); s1.label(40, 146, "rope doubled"); s1.label(140, 244, "the bight")
     s1.arrow([(228, 246), (262, 226), (276, 184)])
     s2 = Panel(W, H); s2.add(R(doubled(OH_A + OH_THRU)))
-    s3 = Panel(W, H); s3.add(R(doubled([(30, 166, 0)] + _tight(OH_A[1:] + OH_THRU[:-1]) + [(400, 110, 0), (460, 104, 0)], loop=60)))
-    s3.label(500, 200, "the loop", size=18)
+    s3 = Panel(W, H); s3.add(R(doubled(trefoil_open(250, 104, 36, 30, 430), loop=52)))
+    s3.label(566, 222, "the loop", size=18)
     return "Overhand knot on a bight", [
         ("Double the rope and make a loop with both parts", s1),
         ("Pass the bight up through the loop from behind", s2),
@@ -483,9 +519,10 @@ def figure_of_eight_on_a_bight():
     s2 = Panel(W, H); s2.add(R(doubled(F8_A + F8_B))); s2.arrow([(170, 96), (232, 90), (288, 122), (314, 178)])
     s3 = Panel(W, H); s3.add(R(doubled(F8_A + F8_B + F8_C)))
     cx, cy = 230, 165
-    tight = [(cx + (x - cx) * 0.72, cy + (y - cy) * 0.72, z) for x, y, z in F8_A[1:] + F8_B + F8_C[:-1]]
-    s4 = Panel(W, H + 40); s4.add(R(doubled([(30, 170, 0)] + tight + [(316, 222, -1), (322, 236, 0)], loop=34)))
-    s4.label(412, 290, "the loop", size=18)
+    # Snug, but not so tight that the doubled strands crowd: the loose shape drawn a little smaller, then out to the loop.
+    snug = [(cx + (x - cx) * 0.86, cy + (y - cy) * 0.86, z) for x, y, z in F8_A[1:] + F8_B + F8_C[:-1]]
+    s4 = Panel(W, H); s4.add(R(doubled([(30, 170, 0)] + snug + [(350, 212, -1), (392, 206, 0), (440, 204, 0)], loop=42)))
+    s4.label(560, 262, "the loop", anchor="middle", size=18)
     return "Figure of eight on a bight", [
         ("Double the rope and make a loop with both parts", s1),
         ("Take the bight round behind the standing parts", s2),
@@ -523,35 +560,34 @@ KNOTS["two-half-hitches"] = two_half_hitches
 
 
 # --- Fisherman's knot: each end tied in an overhand knot round the other rope ----------------------------------------
-FK_DX = 150
-
-
-def _fk_parts():
-    dx = FK_DX
-    knot = [(x + dx, y, z) for x, y, z in OH_A[2:] + OH_THRU]
-    through = [(dx + 420, 95, 0), (dx + 352, 95, 1), (dx + 297, 95, 0), (dx + 232, 95, -1), (dx + 180, 95, 0)]  # other rope, through the loop
-    rot = lambda pts: [(640 - x, 260 - y, z) for x, y, z in pts]
-    tan_full = [(10, 165, 0)] + rot(through) + [(dx + 200, 168, 0)] + knot
-    blue_full = [(630, 95, 0)] + through + [(440 - dx, 92, 0)] + rot(knot)
-    tan_one = [(10, 165, 0), (200, 165, 0), (dx + 200, 168, 0)] + knot
-    return tan_full, blue_full, tan_one
 
 
 def fishermans_knot():
-    H = 260
-    tan_full, blue_full, tan_one = _fk_parts()
-    straight_tan = [(10, 165, 0), (300, 165, 0), (470, 165, 0)]
-    straight_blue = [(630, 95, 0), (340, 95, 0), (170, 95, 0)]
-    s1 = Panel(W, H)
-    s1.add(Rope(straight_tan, width=14, end_start="none")); s1.add(Rope(straight_blue, colour="blue", width=14, end_start="none"))
-    s1.label(20, 200, "rope A"); s1.label(540, 70, "rope B"); s1.label(470, 200, "end of A", size=16, weight="400")
-    s1.label(110, 70, "end of B", size=16, weight="400")
-    s2 = Panel(W, H)
-    s2.add(Rope(tan_one, width=14, end_start="none")); s2.add(Rope(straight_blue, colour="blue", width=14, end_start="none"))
-    s2.label(470, 244, "overhand round B", size=16, weight="400")
-    s3 = Panel(W, H)
-    s3.add(Rope(tan_full, width=14, end_start="none")); s3.add(Rope(blue_full, colour="blue", width=14, end_start="none"))
-    s3.arrow([(80, 196), (20, 196)]); s3.arrow([(560, 128), (620, 128)])
+    # Each rope ties an even overhand (the trefoil, as in the overhand drawing) round the other, which runs straight
+    # through the middle of it. Rope B is rope A turned end for end about the panel centre, so the two match exactly.
+    H, sc, cxa = 280, 28, 400
+    cy = (H - 3 * sc) / 2           # rope B's line, through the middle of A's knot
+    ya = cy + 3 * sc                 # rope A's line, through the middle of B's knot
+    end_a = cxa + 3.4 * sc
+    tan_knot = trefoil_open(cxa, cy, sc, 10, end_a)
+    rot = lambda pts: [(640 - x, H - y, z) for x, y, z in pts]
+    blue_knot = rot(tan_knot)
+    tan_line = [(10, ya, 0), (300, ya, 0), (end_a, ya, 0)]
+    blue_line = [(630, cy, 0), (340, cy, 0), (640 - end_a, cy, 0)]
+
+    def tan(pts):
+        return Rope(pts, width=14, end_start="none")
+
+    def blue(pts):
+        return Rope(pts, colour="blue", width=14, end_start="none")
+    s1 = Panel(W, H); s1.add(tan(tan_line)); s1.add(blue(blue_line))
+    s1.label(20, ya + 34, "rope A"); s1.label(626, cy - 18, "rope B", anchor="end")
+    s1.label(end_a, ya + 34, "end of A", anchor="middle", size=16, weight="400")
+    s1.label(640 - end_a, cy - 18, "end of B", anchor="middle", size=16, weight="400")
+    s2 = Panel(W, H); s2.add(tan(tan_knot)); s2.add(blue(blue_line))
+    s2.label(end_a + 16, ya + 6, "overhand round B", size=16, weight="400")
+    s3 = Panel(W, H); s3.add(tan(tan_knot)); s3.add(blue(blue_knot))
+    s3.arrow([(90, ya + 30), (20, ya + 30)]); s3.arrow([(550, cy - 30), (620, cy - 30)])
     return "Fisherman's knot", [
         ("Lay the two ends alongside, facing opposite ways", s1),
         ("Tie an overhand knot with one end round the other rope", s2),
@@ -687,7 +723,9 @@ def _cats_paw(c1, c2, eye_cy, r, neck, ht, on_hook=False):
         left = [(x, y, -1 if y < eye_cy - r * 0.5 else z) for x, y, z in left]
         right = [(x, y, -1 if y < eye_cy - r * 0.5 else z) for x, y, z in right]
     yb = left[0][1]
-    pts = [(c1 - 120, 300, 0), (c1 - 40, yb + 30, 0)] + left + [((c1 + c2) / 2, yb + 34, 0)] + right + \
+    # The bit of the bight between the eyes: a shallow dip, or tucked straight across when the eyes are together.
+    mid = [((c1 + c2) / 2, yb + (6 if on_hook else 34), 0)]
+    pts = [(c1 - 120, 300, 0), (c1 - 40, yb + 30, 0)] + left + mid + right + \
           [(c2 + 40, yb + 30, 0), (c2 + 120, 300, 0)]
     return Rope(pts, width=12, end_start="none", end_finish="none")
 
@@ -790,7 +828,8 @@ def heaving_line_knot():
     coil = wraps(256, 456, 8)
     s2 = Panel(W, H); s2.add(rope(HL_SP + turn + coil + [(462, 192, 0), (472, 196, 0)], width=13))
     s2.arrow([(480, 206), (520, 200), (532, 168)])
-    thru = [(462, 192, 0), (488, 186, 0), (512, 162, -1), (528, 140, 0), (560, 120, 0), (600, 112, 0)]
+    # Through the bight: under its lower part, over its upper part, and out.
+    thru = [(462, 192, 0), (484, 192, 0), (504, 182, -1), (512, 166, 0), (518, 150, 1.5), (528, 132, 0), (560, 118, 0), (600, 112, 0)]
     s3 = Panel(W, H); s3.add(rope(HL_SP + turn + coil + thru, width=13))
     s3.arrow([(130, 120), (40, 120)]); s3.label(90, 104, "pull", size=18)
     return "Heaving line knot", [
