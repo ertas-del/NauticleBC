@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Card
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -59,20 +60,28 @@ fun TicketScreen(
             modifier = Modifier.fillMaxSize().padding(padding).padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            item(key = "cover") {
-                TicketCoverNotice(ticketId, modifier = Modifier.padding(top = 8.dp))
+            // What the ticket covers, and the ways up from it and into it, in one box.
+            val up = bundle.pathwaysFrom(ticketId)
+            val into = bundle.pathwaysTo(ticketId)
+            if (ticketCoverRes(ticketId) != null) {
+                item(key = "cover") {
+                    val accent = ticketAccent()
+                    TicketCoverNotice(ticketId, modifier = Modifier.padding(top = 8.dp)) {
+                        (up.map { it to R.string.pathway_moving_up } + into.map { it to R.string.pathway_how_to_get_here }).forEach { (p, heading) ->
+                            HorizontalDivider(Modifier.padding(vertical = 14.dp), color = accent.copy(alpha = 0.35f))
+                            PathwayContent(p, heading, onOpenTicket)
+                        }
+                    }
+                }
+            } else {
+                items(up, key = { "up-" + it.id }) { p -> PathwayCard(p, R.string.pathway_moving_up, onOpenTicket) }
+                items(into, key = { "in-" + it.id }) { p -> PathwayCard(p, R.string.pathway_how_to_get_here, onOpenTicket) }
             }
             if (ticketBundle.lessons.isNotEmpty()) {
                 item(key = "exam-date") {
                     val done = ticketBundle.lessons.count { progress[it.id]?.completed == true }
                     ExamDateCard(ticketId, ticketBundle.lessons.size, done)
                 }
-            }
-            items(bundle.pathwaysFrom(ticketId), key = { "up-" + it.id }) { p ->
-                PathwayCard(p, R.string.pathway_moving_up, onOpenTicket)
-            }
-            items(bundle.pathwaysTo(ticketId), key = { "in-" + it.id }) { p ->
-                PathwayCard(p, R.string.pathway_how_to_get_here, onOpenTicket)
             }
             if (modules.isEmpty()) {
                 item {

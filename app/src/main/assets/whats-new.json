@@ -363,6 +363,14 @@
       "items": [
         "The Bridge Watch Rating card now shows a real wheelhouse at night: the helmsman with radios overhead, the chart on the laptop, and a ship close ahead through the windows."
       ]
+        },
+    {
+      "id": "2026-12-29",
+      "title": "Tidier Home and ticket pages",
+      "items": [
+        "How to use NauticleBC is now at the top of Home, above the tickets.",
+        "On each ticket's page, what the ticket covers and how you move up from it now sit together in one box, with your exam date just below."
+      ]
     }
   ]
 }
